@@ -55,3 +55,16 @@ hand will cost more than the scan itself.
    bulk work first. Claude stays within the ~8-point target and 7-point checkpoint this week.
 3. **Next week:** the Claude split between this project and the math fleet will be decided with Max later. Don't
    plan around more than 15%.
+
+## Backlog (ideas only, not started)
+
+Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
+
+- **Bemyndigande check:** check each föreskrift's stated bemyndigande (legal basis) against the delegation in the
+  SFS act it names. Gustav did this for förordningar only; nobody has done it for myndighetsföreskrifter.
+- **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
+  calculator or Skatteverket's "Rättsliga regler" JSON rule files.
+
+Note for the public page: the field has about 70 near-identical repos and many withdrawn or artefact findings. Our
+main differentiators are the strict split between proved findings and unproved candidates, and the check of every
+published finding against the printed text. Keep both prominent on the page.
