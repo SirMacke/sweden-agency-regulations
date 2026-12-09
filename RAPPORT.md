@@ -5,13 +5,13 @@ Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet 
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **32 hänvisningar till lag som inte längre gäller**, i 23 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **29 i bestämmelser som fortfarande tillämpas** (20 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **33 hänvisningar till lag som inte längre gäller**, i 23 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **30 i bestämmelser som fortfarande tillämpas** (20 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **3 i föreskrifter som hör till en ordning som har upphört** (3 föreskrifter). Här är frågan snarare om föreskriften behövs.
 - **6 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **3 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 27. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -60,7 +60,7 @@ anmärkningen.
 |---|---|---|
 | Boverket (BFS) | 2 | 1 |
 | Finansinspektionen (FFFS) | 5 | 1 |
-| Socialstyrelsen (SOSFS, HSLF-FS) | 22 | 1 |
+| Socialstyrelsen (SOSFS, HSLF-FS) | 23 | 1 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -95,6 +95,7 @@ anmärkningen.
 | SOS-22 | HSLF-FS 2017:80 | 7 § och 9 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 7 § och 9 § (bevis om rätt att använda yrkestiteln undersköterska) hänvisar till socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400), som saknar en allmän hänvisningsregel. |
 | SOS-23 | HSLF-FS 2022:49 | 7 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 7 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; 2 § hänvisar i gällande lydelse (t.o.m. HSLF-FS 2025:42) till socialtjänstlagen (2025:400), men 7 § har inte ändrats. |
 | SOS-24 | HSLF-FS 2025:3 | 3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; ändringen HSLF-FS 2025:45 uppdaterade andra hänvisningar till socialtjänstlagen (2025:400) men inte dessa. |
+| SOS-25 | SOSFS 1996:28 | kommentaren i avsnitt 2 (Respekt för den avlidne) | sjukvårdslagen (1982:763, HSL) | 2017-04-01 | SFS 2017:30 | Kommentartexten hänvisar till 2 c § hälso- och sjukvårdslagen (1982:763, HSL), som upphävdes den 1 april 2017 och ersattes av hälso- och sjukvårdslagen (2017:30). Föreskriften har inga ändringar, så den tryckta grundförfattningen är gällande text. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 

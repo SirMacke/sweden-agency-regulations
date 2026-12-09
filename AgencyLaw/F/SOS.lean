@@ -1,5 +1,6 @@
 import AgencyLaw.Kernel
 import SweLaw.S.y1972
+import SweLaw.S.y1982
 import SweLaw.S.y1984
 import SweLaw.S.y1993
 import SweLaw.S.y1994
@@ -108,12 +109,16 @@ noncomputable def findings : List Finding := [
   ⟨"SOS-24", .refToInactive,
    ⟨"SOS", "HSLF-FS 2025:3", "3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 §", "consolidated through HSLF-FS 2025:45; page: gäller från 2025-07-01", "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/20253-om-skyddat-boende/"⟩,
    "socialtjänstlagen (2001:453)", "2001:453",
-   .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; ändringen HSLF-FS 2025:45 uppdaterade andra hänvisningar till socialtjänstlagen (2025:400) men inte dessa."⟩
+   .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; ändringen HSLF-FS 2025:45 uppdaterade andra hänvisningar till socialtjänstlagen (2025:400) men inte dessa."⟩,
+  ⟨"SOS-25", .refToInactive,
+   ⟨"SOS", "SOSFS 1996:28", "kommentaren i avsnitt 2 (Respekt för den avlidne)", "base text, no amendments", "https://www.socialstyrelsen.se/publikationer/sosfs-199628-socialstyrelsens-foreskrifter-och-allmanna-rad-om-kliniska-obduktioner-m.m.-1996-10-28/"⟩,
+   "sjukvårdslagen (1982:763, HSL)", "1982:763",
+   .actInactive SweLaw.S.y1982.cat 116 "sfs-1982-763", "Kommentartexten hänvisar till 2 c § hälso- och sjukvårdslagen (1982:763, HSL), som upphävdes den 1 april 2017 och ersattes av hälso- och sjukvårdslagen (2017:30). Föreskriften har inga ändringar, så den tryckta grundförfattningen är gällande text."⟩
 ]
 
 /-- Every finding in SOS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 23 := by decide +kernel
+theorem count : findings.length = 24 := by decide +kernel
 
 end AgencyLaw.F.SOS

@@ -6,7 +6,7 @@ the collections, a feasibility sample and a pilot proposal. Nothing here has bee
 no agency has been contacted.
 
 Status: Phase 1 pilot done, 9 December 2026. Results are in **[RAPPORT.md](RAPPORT.md)** (Swedish). There are
-32 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
+33 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
 checked against the current and the printed text and proved in Lean (`AgencyLaw/`, built on lean-swedish-law's
 kernel). There are also 6 misprinted SFS numbers and 3 places where an agency's consolidated version differs from
 the printed text. 10 earlier findings were withdrawn after the printed-text check (`data/verified/print_check.csv`).

@@ -32,7 +32,7 @@ NAMED = {"brottsbalken": "1962:700", "rättegångsbalken": "1942:740", "föräld
          "regeringsformen": "1974:152", "tryckfrihetsförordningen": "1949:105",
          "yttrandefrihetsgrundlagen": "1991:1469"}
 LAWWORD = r"(?:lag|lagen|lagens|förordning|förordningen|förordningens|balken|kungörelse|kungörelsen|stadgan|ordningen|formen|instruktion|instruktionen)"
-NUM = re.compile(r"(?P<pre>[\wåäöÅÄÖ\-]+(?:\s+[\wåäöÅÄÖ\-,]+){0,12}?)\s*\((?P<sfs>\d{4}:\d{1,4})\)|\bSFS\s+(?P<sfs2>\d{4}:\d{1,4})")
+NUM = re.compile(r"(?P<pre>[\wåäöÅÄÖ\-]+(?:\s+[\wåäöÅÄÖ\-,]+){0,12}?)\s*\((?P<sfs>\d{4}:\d{1,4})(?:,\s?[A-ZÅÄÖ][\wÅÄÖåäö\-]{1,12})?\)|\bSFS\s+(?P<sfs2>\d{4}:\d{1,4})")
 NAMEDRE = re.compile(r"\b(" + "|".join(NAMED) + r")\b")
 PARA = re.compile(r"(?:(?P<kap>\d+\s?[a-z]?)\s?kap\.\s?)?(?P<par>\d+\s?[a-z]?)\s?§§?"
                   r"(?:\s(?:första|andra|tredje|fjärde|femte|sjätte|sjunde|åttonde|nionde|tionde)\s(?:stycket|meningen)"
