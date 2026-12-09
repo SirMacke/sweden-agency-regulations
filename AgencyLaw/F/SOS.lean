@@ -4,7 +4,6 @@ import SweLaw.S.y1984
 import SweLaw.S.y1993
 import SweLaw.S.y1994
 import SweLaw.S.y1996
-import SweLaw.S.y1998
 import SweLaw.S.y2001
 import SweLaw.S.y2002
 import SweLaw.S.y2005
@@ -66,10 +65,6 @@ noncomputable def findings : List Finding := [
    ⟨"SOS", "SOSFS 2009:30", "2 kap. 6 a §", "consolidated through HSLF-FS 2024:18; page: gäller från 2024-10-01", "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/senaste-version-av-socialstyrelsens-foreskrifter-sosfs-200930-om-donation-och-tillvaratagande-av-vavnader-och-celler/"⟩,
    "6 kap. 7 § patientdatalagen (2008:355)", "2008:355",
    .noArt SweLaw.S.y2008.cat 38 "sfs-2008-355" "6:7", "6 a § (HSLF-FS 2017:34) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."⟩,
-  ⟨"SOS-13", .refToInactive,
-   ⟨"SOS", "SOSFS 2009:31", "1 kap. 2 § och 2 kap. 2 §", "consolidated through HSLF-FS 2022:51; page: gäller från 2022-10-01", "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/200931-om-vavnadsinrattningar-i-halso--och-sjukvarden-m.m/"⟩,
-   "6 kap. 2 § lagen (1998:531)", "1998:531",
-   .actInactive SweLaw.S.y1998.cat 72 "sfs-1998-531", "1 kap. 2 § (lydelse enligt HSLF-FS 2017:35) och 2 kap. 2 § hänvisar till 6 kap. 2 § lagen (1998:531) om yrkesverksamhet på hälso- och sjukvårdens område, som upphävdes den 1 januari 2011 och ersattes av patientsäkerhetslagen (2010:659)."⟩,
   ⟨"SOS-14", .refToInactive,
    ⟨"SOS", "SOSFS 2009:31", "1 kap. 6 §", "consolidated through HSLF-FS 2022:51; page: gäller från 2022-10-01", "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/200931-om-vavnadsinrattningar-i-halso--och-sjukvarden-m.m/"⟩,
    "lagen (2002:297)", "2002:297",
@@ -119,6 +114,6 @@ noncomputable def findings : List Finding := [
 /-- Every finding in SOS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 24 := by decide +kernel
+theorem count : findings.length = 23 := by decide +kernel
 
 end AgencyLaw.F.SOS

@@ -52,4 +52,4 @@ for coll, rs in sorted(by.items()):
     print(f"{coll}: {len(items)} findings, {len(mods)} SFS modules", file=sys.stderr)
 mods = sorted(c.replace("-", "") for c in by)
 Path(outdir.parent.parent / "AgencyLaw.lean").write_text(
-    "import AgencyLaw.Kernel\n" + "".join(f"import AgencyLaw.F.{m}\n" for m in mods), encoding="utf-8")
+    "import AgencyLaw.Kernel\nimport AgencyLaw.Test\n" + "".join(f"import AgencyLaw.F.{m}\n" for m in mods), encoding="utf-8")

@@ -5,10 +5,12 @@ Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet 
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **42 hänvisningar till lag som inte längre gäller**, i 24 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **31 i bestämmelser som fortfarande tillämpas** (20 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **11 i föreskrifter som hör till en ordning som har upphört** (4 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **7 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **32 hänvisningar till lag som inte längre gäller**, i 23 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **29 i bestämmelser som fortfarande tillämpas** (20 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **3 i föreskrifter som hör till en ordning som har upphört** (3 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **6 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **3 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
+- Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
 - Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 27. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
@@ -56,9 +58,9 @@ anmärkningen.
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
-| Boverket (BFS) | 2 | 9 |
-| Finansinspektionen (FFFS) | 6 | 1 |
-| Socialstyrelsen (SOSFS, HSLF-FS) | 23 | 1 |
+| Boverket (BFS) | 2 | 1 |
+| Finansinspektionen (FFFS) | 5 | 1 |
+| Socialstyrelsen (SOSFS, HSLF-FS) | 22 | 1 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -66,7 +68,6 @@ anmärkningen.
 |---|---|---|---|---|---|---|
 | BFS-1 | BFS 2011:14 | 9 § (lydelse enligt BFS 2025:4) | lagen (2006:545) | 2026-06-01 | SFS 2026:440 | Kunskapskrav för certifierade kontrollansvariga nämner den upphävda lagen om skyddsrum; ersatt av lagen (2026:440) om skyddsrum och skyddade utrymmen den 1 juni 2026. |
 | BFS-2 | BFS 2011:14 | 9 § (lydelse enligt BFS 2025:4) | förordningen (2006:638) | 2026-06-01 | SFS 2026:443 | Samma punktlista nämner den upphävda förordningen om skyddsrum; ersatt av förordningen (2026:443) om skyddsrum och skyddade utrymmen den 1 juni 2026. |
-| FFFS-2 | FFFS 2007:17 | 1 a kap. 10 § | 19 kap. 9 § lagen (2007:528) | se anm. |  | 1 a kap. 10 § andra stycket hänvisar till betalningsberedskap enligt 19 kap. 9 § lagen (2007:528) om värdepappersmarknaden. 19 kap. i den lagen upphävdes den 1 juli 2024 (SFS 2024:115); bestämmelser om clearingverksamhet finns nu i lagen (2024:114) om clearing och avveckling av betalningar. |
 | FFFS-3 | FFFS 2007:17 | 4 kap. 11 § | 18 § förvaltningslagen (1986:223) | 2018-07-01 | SFS 2017:900 | 4 kap. 11 § hänvisar vid omröstning i disciplinnämnden till 18 § förvaltningslagen (1986:223). Den lagen upphävdes den 1 juli 2018 och ersattes av förvaltningslagen (2017:900), där omröstning regleras i 29 §. |
 | FFFS-4 | FFFS 2011:14 | 5 § (tabell, verksamhetskod Finansföretag) | 2 kap. 15 § lagen (2007:528) | se anm. |  | Tabellen över verksamhetskoder i 5 § (konsoliderad version t.o.m. FFFS 2024:9) hänvisar till "2 kap. 15 § lagen (2007:528) om värdepappersmarknaden". 2 kap. i den lagen innehåller endast 1–6 §§ och någon 15 § tycks inte ha funnits; avsikten är troligen undantagen från tillståndsplikt i 2 kap. 5 §. |
 | FFFS-5 | FFFS 2011:27 | bilaga 3, 21 b § | 13 kap. 24 § försäkringsrörelselagen (2010:2043) | se anm. |  | Bilaga 3, 21 b § (post AA.V.1 Reservfond) hänvisar till 13 kap. 24 § försäkringsrörelselagen (2010:2043). Den paragrafen upphävdes den 1 juli 2016 genom lag (2016:121); reservfond i försäkringsföreningar regleras nu genom 13 kap. 8 § lagen (2018:672) om ekonomiska föreningar. |
@@ -84,7 +85,6 @@ anmärkningen.
 | SOS-10 | SOSFS 2009:29 | 2 kap. 3 a § | 6 kap. 7 § patientdatalagen (2008:355) | se anm. |  | 3 a § (HSLF-FS 2017:13) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation. |
 | SOS-11 | SOSFS 2009:30 | 1 kap. 5 § | lagen (2002:297) | 2023-07-01 | SFS 2023:38 | 1 kap. 5 § hänvisar till lagen (2002:297) om biobanker i hälso- och sjukvården m.m. för krav på information och samtycke; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38), som saknar en allmän hänvisningsregel. |
 | SOS-12 | SOSFS 2009:30 | 2 kap. 6 a § | 6 kap. 7 § patientdatalagen (2008:355) | se anm. |  | 6 a § (HSLF-FS 2017:34) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation. |
-| SOS-13 | SOSFS 2009:31 | 1 kap. 2 § och 2 kap. 2 § | 6 kap. 2 § lagen (1998:531) | 2011-01-01 | SFS 2010:659 | 1 kap. 2 § (lydelse enligt HSLF-FS 2017:35) och 2 kap. 2 § hänvisar till 6 kap. 2 § lagen (1998:531) om yrkesverksamhet på hälso- och sjukvårdens område, som upphävdes den 1 januari 2011 och ersattes av patientsäkerhetslagen (2010:659). |
 | SOS-14 | SOSFS 2009:31 | 1 kap. 6 § | lagen (2002:297) | 2023-07-01 | SFS 2023:38 | 1 kap. 6 § hänvisar till lagen (2002:297) om biobanker i hälso- och sjukvården m.m. för krav på information och samtycke; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38). |
 | SOS-15 | SOSFS 2009:31 | 2 kap. 4 § | 4 kap. 9 § lagen (2002:297) | 2023-07-01 | SFS 2023:38 | 2 kap. 4 § (lydelse enligt SOSFS 2013:14) hänvisar till 4 kap. 9 § lagen (2002:297) om villkoren för att lägga ned en biobank; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38). |
 | SOS-16 | SOSFS 2009:31 | 3 kap. 9 a § | 6 kap. 7 § patientdatalagen (2008:355) | se anm. |  | 9 a § (HSLF-FS 2017:35) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation. |
@@ -101,14 +101,6 @@ anmärkningen.
 | Id | Föreskrift | Hänvisar till | Upphävd | Anmärkning |
 |---|---|---|---|---|
 | BFS-3 | BFS 2016:10 | 30 § förordningen (2016:880) | se anm. | Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas? |
-| BFS-4 | BOFS 1984:8 | nansieringsförordningen (1974:946) | 1992-01-01 | Bostadsstyrelsens föreskrifter från 1984 (anges som gällande i Boverkets API). Hänvisar till bostadsfinansieringsförordningen (1974:946), upphävd 1992. |
-| BFS-5 | BOFS 1984:8 | lagen (1960:690) | 1989-01-01 | Hänvisar till lagen (1960:690) om byggnadsminnen, upphävd 1989. |
-| BFS-6 | BOFS 1984:8 | förordningen (1983:974) | 2001-01-01 | Hänvisar till förordningen (1983:974), upphävd 2001. |
-| BFS-7 | BOFS 1984:8 | 2 § lagen (1947:523) | 1993-07-01 | Hänvisar till lagen (1947:523), upphävd 1993. |
-| BFS-8 | BOFS 1984:8 | 11 §§ förordningen (1978:384) | 1992-01-01 | Hänvisar till förordningen (1978:384), upphävd 1992. |
-| BFS-9 | BOFS 1984:8 | lagen (1982:1052) | 1989-01-01 | Hänvisar till lagen (1982:1052), upphävd 1989. |
-| BFS-10 | BOFS 1984:8 | SFS 1985:1119 | 1993-07-01 | Hänvisar till förordningen (1985:1119), upphävd 1993. |
-| BFS-11 | BOFS 1984:8 | lagen (1942:350) | 1989-01-01 | Hänvisar till lagen (1942:350). |
 | FFFS-1 | FFFS 2002:8 | 13 § lagen (2000:1087) | 2019-01-01 | 1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, så föreskrifterna tycks sakna kvarvarande lagstöd. |
 | SOS-21 | HSLF-FS 2016:61 | 7 § andra stycket förordningen (2015:454) | 2023-01-01 | Föreskrifterna kompletterar förordningen (2015:454) om statsbidrag till kvinno- och tjejjourer (ingressen och 1 §), som upphävdes den 1 januari 2023 och ersattes av förordningen (2022:257); den gamla förordningen gäller bara för bidrag som beviljats före 2023. |
 
@@ -122,7 +114,14 @@ anmärkningen.
 | FFFS | FFFS 2019:21 | bilaga 1 a och 1 b, avsnitt 1.1 | Bilagorna 1 a och 1 b (ansökan om ägarprövning) hänvisar till "15 kap. 1 § försäkringsrörelselagen (2010:43)", både i den tryckta grundförfattningen och i den konsoliderade versionen. Rätt nummer är 2010:2043, vilket också anges i inledningen till samma bilagor. |
 | FFFS | FFFS 2024:21 | ingressen | Ingressen anger bemyndigande i 5 kap. 2 § 5 "förordningen (2024:329) om bank- och finansieringsrörelse"; förordningen om bank- och finansieringsrörelse har nummer 2004:329. |
 | FFFS | FFFS 2025:2 | 6 kap. 1 § | 6 kap. 1 § hänvisar till "7 § inkassolagen (1974:82)" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna. |
-| SOS | SOSFS 2009:31 | 6 kap. 4 § | 6 kap. 4 § anger 'lagen (2002:11) om biobanker i hälso- och sjukvården m.m.'; rätt SFS-nummer är 2002:297 (2002:11 är numret på Socialstyrelsens föreskrifter SOSFS 2002:11). Även den avsedda lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38). |
+
+### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
+
+| Fynd | Föreskrift | Tryckt text | Anmärkning |
+|---|---|---|---|
+| FFFS-2 | FFFS 2007:17 | FFFS 2024:8 | Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen (2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3. |
+| SOS-13 | SOSFS 2009:31 | HSLF-FS 2017:35 / HSLF-FS 2022:51 | Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade versionen på webben har kvar den gamla hänvisningen. |
+| TYPO-SOSFS 2009:31 | SOSFS 2009:31 | SOSFS 2011:16 | SOSFS 2011:16 rättade det felskrivna numret "(2002:11)" i 6 kap. 4 § till 2002:297. Den konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan 2023 (se SOS-14 och SOS-15). |
 
 Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med data i `data/findings.csv`.
 
@@ -139,7 +138,7 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 <!-- COST -->
 Piloten (tre samlingar, 220 föreskrifter, cirka 3 500 lagrumshänvisningar) gjordes den 9 december 2026 av AI-agenter
-(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 77 kandidater och Lean-bevis. Agenterna
+(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 77 kandidater, kontroll mot tryckt text och Lean-bevis. Agenterna
 arbetade parallellt, en per samling. Abonnemanget kostar 200 USD i månaden, och piloten använde en mindre del av en
 veckas kvot. Den exakta andelen redovisas i `docs/usage-log.md`.
 

@@ -15,10 +15,6 @@ noncomputable def findings : List Finding := [
    ⟨"FFFS", "FFFS 2002:8", "1 §", "last amendment FFFS 2018:22", "https://www.fi.se/sv/regler/fis-forfattningssamling-fffs/sok-fffs/2002/20028/"⟩,
    "13 § lagen (2000:1087)", "2000:1087",
    .actInactive SweLaw.S.y2000.cat 132 "sfs-2000-1087", "1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, så föreskrifterna tycks sakna kvarvarande lagstöd."⟩,
-  ⟨"FFFS-2", .danglingRef,
-   ⟨"FFFS", "FFFS 2007:17", "1 a kap. 10 §", "consolidated through FFFS 2026:37; newest amendment on page FFFS 2026:37; updated 2026-12-03", "https://www.fi.se/sv/regler/fis-forfattningssamling-fffs/sok-fffs/2007/200717/"⟩,
-   "19 kap. 9 § lagen (2007:528)", "2007:528",
-   .noArt SweLaw.S.y2007.cat 60 "sfs-2007-528" "19:9", "1 a kap. 10 § andra stycket hänvisar till betalningsberedskap enligt 19 kap. 9 § lagen (2007:528) om värdepappersmarknaden. 19 kap. i den lagen upphävdes den 1 juli 2024 (SFS 2024:115); bestämmelser om clearingverksamhet finns nu i lagen (2024:114) om clearing och avveckling av betalningar."⟩,
   ⟨"FFFS-3", .refToInactive,
    ⟨"FFFS", "FFFS 2007:17", "4 kap. 11 §", "consolidated through FFFS 2026:37; newest amendment on page FFFS 2026:37; updated 2026-12-03", "https://www.fi.se/sv/regler/fis-forfattningssamling-fffs/sok-fffs/2007/200717/"⟩,
    "18 § förvaltningslagen (1986:223)", "1986:223",
@@ -44,6 +40,6 @@ noncomputable def findings : List Finding := [
 /-- Every finding in FFFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 7 := by decide +kernel
+theorem count : findings.length = 6 := by decide +kernel
 
 end AgencyLaw.F.FFFS

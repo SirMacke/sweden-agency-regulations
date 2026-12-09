@@ -39,4 +39,4 @@ reasoning effort high.
 
 | Date | Task | Notes |
 |---|---|---|
-| 2026-12-10 | check all 42 findings and 5 typos against the printed PDFs -> `data/verified/print_check.csv` | delegated via T3 `delegate_task` |
+| 2026-12-10 | check all 42 findings and 5 typos against the printed PDFs -> `data/verified/print_check.csv` | delegated via T3 `delegate_task`; 47 rows: 36 yes, 11 no (10 findings withdrawn); lead spot-checked FFFS 2024:8 |

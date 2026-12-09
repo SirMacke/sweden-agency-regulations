@@ -6,9 +6,10 @@ the collections, a feasibility sample and a pilot proposal. Nothing here has bee
 no agency has been contacted.
 
 Status: Phase 1 pilot done, 9 December 2026. Results are in **[RAPPORT.md](RAPPORT.md)** (Swedish). There are
-42 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
-checked against the current text and proved in Lean (`AgencyLaw/`, built on lean-swedish-law's kernel). There are
-also 7 misprinted SFS numbers.
+32 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
+checked against the current and the printed text and proved in Lean (`AgencyLaw/`, built on lean-swedish-law's
+kernel). There are also 6 misprinted SFS numbers and 3 places where an agency's consolidated version differs from
+the printed text. 10 earlier findings were withdrawn after the printed-text check (`data/verified/print_check.csv`).
 
 Phase 1 pipeline (re-runnable): `tools/fetch_{bfs,fffs,sos}.py` (current texts into `work/`), `tools/sfs_index.py`
 (SFS structure from lean-swedish-law's Lean files), `tools/scan.py` and `tools/candidates.py` (citations and
@@ -20,14 +21,12 @@ candidates), verification by agents per `docs/verify-brief.md` (`data/verified/`
 ## Rules for agents working here
 
 - **Lean builds:** run them one at a time, always as
-  `timeout 30m prlimit --as=8000000000 lake build <target>` (8 GB memory cap). The T3 server has 47 GB, shared with
+  `timeout 30m prlimit --as=16000000000 lake build <target>` (16 GB address-space cap, Lean single-threaded via `-j1` in lakefile.toml; if a build hits the cap or the timeout, stop and report, never raise it). The T3 server has 47 GB, shared with
   other agent threads. An uncapped build of a false claim against lean-swedish-law's large `SweLaw.S.y2017` module
   grew to 43 GB and stalled the server (9 December 2026). Negative tests use small stub catalogues, never Gustav's
   big modules.
-  **Known problem (2026-12-10):** `prlimit --as` caps *address space*, not memory in use. Lean 4.35 reserves more than
-  8 GB of address space just to start (`failed to create thread`). With 10 GB, `lean --run` starts but compiling a
-  module still aborts. Until Max picks a cap (`--as=16000000000`, or a cgroup `MemoryMax=8G` set up by an admin),
-  don't run Lean builds here. `lakefile.toml` sets `-j1` for Lean to keep memory down.
+  The cap is 16 GB because Lean 4.35 cannot start under 8 GB of address space (`failed to create thread`); Max
+  chose 16 GB on 10 December 2026.
 - Web fetching: robots.txt; at most one request per 1.1 s per host; User-Agent
   `Mozilla/5.0 (compatible; research-crawler/0.1)`; no contact with agencies or anyone else.
 

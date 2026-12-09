@@ -7,7 +7,8 @@ import csv, re
 from collections import Counter
 from pathlib import Path
 
-F = list(csv.DictReader(open("data/findings.csv", encoding="utf-8")))
+F = [r for r in csv.DictReader(open("data/findings.csv", encoding="utf-8")) if r["status"] == "confirmed"]
+PC = {r["id"]: r for r in csv.DictReader(open("data/verified/print_check.csv", encoding="utf-8"))}
 V = {c: list(csv.DictReader(open(f"data/verified/{c}.csv", encoding="utf-8"))) for c in ("FFFS", "SOS")}
 NAME = {"BFS": "Boverket (BFS)", "FFFS": "Finansinspektionen (FFFS)", "SOS": "Socialstyrelsen (SOSFS, HSLF-FS)"}
 CAND = {c: sum(1 for _ in csv.DictReader(open(f"data/verified/{c}-candidates.csv", encoding="utf-8")))
@@ -18,7 +19,19 @@ def cell(x):
 
 live = [f for f in F if f["class"] == "live"]
 legacy = [f for f in F if f["class"] == "legacy"]
-typos = [(c, r) for c, rows in V.items() for r in rows if r["status"] == "typo"]
+typos = [(c, r) for c, rows in V.items() for r in rows if r["status"] == "typo"
+         and PC.get(f"TYPO-{r['reg']}", {}).get("found") != "no"]
+SV = {
+    "FFFS-2": "Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen "
+              "(2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3.",
+    "SOS-13": "Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) "
+              "redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade "
+              "versionen på webben har kvar den gamla hänvisningen.",
+    "TYPO-SOSFS 2009:31": "SOSFS 2011:16 rättade det felskrivna numret \"(2002:11)\" i 6 kap. 4 § till 2002:297. Den "
+              "konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan "
+              "2023 (se SOS-14 och SOS-15).",
+}
+cons = [r for r in PC.values() if r["found"] == "no" and not r["id"].startswith("BFS")]
 summary = [
     f"- **{len(F)} hänvisningar till lag som inte längre gäller**, i {len({f['reg'] for f in F})} föreskrifter. Alla har "
     "kontrollerats mot den gällande texten och bevisats i Lean.",
@@ -28,6 +41,10 @@ summary = [
     "föreskrifter). Här är frågan snarare om föreskriften behövs.",
     f"- **{len(typos) + 2} felskrivna SFS-nummer** (t.ex. \"inkassolagen (1974:82)\" för 1974:182). De kan inte bevisas "
     "i Lean och redovisas separat.",
+    f"- **{len(cons)} ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den "
+    "konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.",
+    "- Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den "
+    "kontrollen.",
     f"- Granskade kandidater: BFS {CAND['BFS']}, FFFS {CAND['FFFS']}, Socialstyrelsen {CAND['SOS']}. Övriga sorterades "
     "bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.",
 ]
@@ -50,6 +67,10 @@ rows += ["", "### Felskrivna SFS-nummer (inte bevisade i Lean)", "",
          "| BFS | BFS 2013:7 | ingressen | \"plan- och byggförordningen (2011:388)\"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en. |"]
 for c, r in typos:
     rows.append(f"| {c} | {r['reg']} | {cell(r['prov'])} | {cell(r['note'])} |")
+rows += ["", "### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)", "",
+         "| Fynd | Föreskrift | Tryckt text | Anmärkning |", "|---|---|---|---|"]
+for r in cons:
+    rows.append(f"| {r['id']} | {r['reg']} | {cell(r['printed_doc'])} | {cell(SV.get(r['id'], r['note']))} |")
 rows += ["", "Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med data i `data/findings.csv`."]
 
 s = Path("RAPPORT.md").read_text(encoding="utf-8")

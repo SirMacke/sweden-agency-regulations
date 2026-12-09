@@ -34,4 +34,4 @@ replaced_by = successor SFS act if known; note = one or two plain sentences in S
 agency report: what the text says and what has happened to the cited law). One row per candidate row.
 Final message: at most 12 lines: counts by status, the confirmed ones in one line each, anything doubtful.
 
-Lean builds only as `timeout 30m prlimit --as=8000000000 lake build <target>`, one at a time (see README).
+Lean builds only as `timeout 30m prlimit --as=16000000000 lake build <target>`, one at a time (see README).

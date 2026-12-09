@@ -1,11 +1,4 @@
 import AgencyLaw.Kernel
-import SweLaw.S.d1940
-import SweLaw.S.d1960
-import SweLaw.S.y1974
-import SweLaw.S.y1978
-import SweLaw.S.y1982
-import SweLaw.S.y1983
-import SweLaw.S.y1985
 import SweLaw.S.y2006
 import SweLaw.S.y2016
 
@@ -26,44 +19,12 @@ noncomputable def findings : List Finding := [
   ⟨"BFS-3", .refToInactive,
    ⟨"BFS", "BFS 2016:10", "ingressen och 1 §", "base BFS 2016:10 + 1 later amendment texts; last amendment BFS 2018:9", "https://rinfo.boverket.se/BFS2016-10/pdf/BFS2016-10.pdf | https://rinfo.boverket.se/BFS2016-10/pdf/BFS2018-9.pdf"⟩,
    "30 § förordningen (2016:880)", "2016:880",
-   .actInactive SweLaw.S.y2016.cat 91 "sfs-2016-880", "Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas?"⟩,
-  ⟨"BFS-4", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "nansieringsförordningen (1974:946)", "1974:946",
-   .actInactive SweLaw.S.y1974.cat 101 "sfs-1974-946", "Bostadsstyrelsens föreskrifter från 1984 (anges som gällande i Boverkets API). Hänvisar till bostadsfinansieringsförordningen (1974:946), upphävd 1992."⟩,
-  ⟨"BFS-5", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "lagen (1960:690)", "1960:690",
-   .actInactive SweLaw.S.d1960.cat 46 "sfs-1960-690", "Hänvisar till lagen (1960:690) om byggnadsminnen, upphävd 1989."⟩,
-  ⟨"BFS-6", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "förordningen (1983:974)", "1983:974",
-   .actInactive SweLaw.S.y1983.cat 119 "sfs-1983-974", "Hänvisar till förordningen (1983:974), upphävd 2001."⟩,
-  ⟨"BFS-7", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "2 § lagen (1947:523)", "1947:523",
-   .actInactive SweLaw.S.d1940.cat 106 "sfs-1947-523", "Hänvisar till lagen (1947:523), upphävd 1993."⟩,
-  ⟨"BFS-8", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "11 §§ förordningen (1978:384)", "1978:384",
-   .actInactive SweLaw.S.y1978.cat 41 "sfs-1978-384", "Hänvisar till förordningen (1978:384), upphävd 1992."⟩,
-  ⟨"BFS-9", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "lagen (1982:1052)", "1982:1052",
-   .actInactive SweLaw.S.y1982.cat 170 "sfs-1982-1052", "Hänvisar till lagen (1982:1052), upphävd 1989."⟩,
-  ⟨"BFS-10", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "SFS 1985:1119", "1985:1119",
-   .actInactive SweLaw.S.y1985.cat 216 "sfs-1985-1119", "Hänvisar till förordningen (1985:1119), upphävd 1993."⟩,
-  ⟨"BFS-11", .refToInactive,
-   ⟨"BFS", "BOFS 1984:8", "flera bestämmelser", "base BOFS 1984:8 + 5 later amendment texts; last amendment BFS 1993:50", "https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1984-8.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1986-81.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-4.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1987-32.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BOFS1988-13.pdf | https://rinfo.boverket.se/BOFS1984-8/pdf/BFS1993-50.pdf"⟩,
-   "lagen (1942:350)", "1942:350",
-   .actInactive SweLaw.S.d1940.cat 38 "sfs-1942-350", "Hänvisar till lagen (1942:350)."⟩
+   .actInactive SweLaw.S.y2016.cat 91 "sfs-2016-880", "Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas?"⟩
 ]
 
 /-- Every finding in BFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 11 := by decide +kernel
+theorem count : findings.length = 3 := by decide +kernel
 
 end AgencyLaw.F.BFS
