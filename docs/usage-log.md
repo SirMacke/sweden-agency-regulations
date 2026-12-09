@@ -10,7 +10,7 @@ Meter: `ssh eu-math-agents tail -1 /srv/oma/state/usage.tsv`. `week=` is the who
 | Phase | Date | Agent wall-clock | Weekly limit used | Model / effort | Notes |
 |---|---|---|---|---|---|
 | 0 | 2026-12-09 | 19:35–19:49 UTC (≈ 15 min) | under 1 percentage point (meter unchanged at 62% from 19:05 to 20:07 UTC) | Claude Opus 5.5, high, one agent, no subagents | ~160 HTTP requests to ~95 hosts; 18 regulations sampled |
-| 1 | 2026-12-09 | 20:25–21:00 UTC (≈ 35 min; up to three subagents in parallel) | not yet measured: VM meter frozen at 63% since 20:48 UTC; Max to read T3 Limits (baseline 63%) | lead Claude Opus 5.5 (high); 3 Sonnet fetch subagents, 2 Opus verification subagents (high) | 220 regulations fetched; 77 candidates checked; 42 findings proved |
+| 1 | 2026-12-09 | 20:25–21:00 UTC (≈ 35 min; up to three subagents in parallel) | VM meter 62% → 63% (start → end); T3 reading pending (baseline 63%) | lead Claude Opus 5.5 (high); 3 Sonnet fetch subagents, 2 Opus verification subagents (high) | 220 regulations fetched; 77 candidates checked; 42 findings proved |
 
 Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UTC (20:35 CET) and the last commit is in git.
 
@@ -23,7 +23,8 @@ Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UT
 | 2026-12-09 ~20:40 | 63% used (37% left) | T3 Limits page (Max) | **Phase 1 baseline** |
 | 2026-12-09 20:28:20 | 62% | VM meter | Phase 1 start |
 | 2026-12-09 20:38:24 | 63% | VM meter | |
-| 2026-12-09 20:48:34 | 63% | VM meter | last sample; no newer line at 20:57 |
+| 2026-12-09 20:48:34 | 63% | VM meter | no newer line at 20:57 |
+| 2026-12-09 23:33:37 | 63% | VM meter | after Phase 1; the meter did not move (1% resolution), so confirm on T3 |
 
 The VM meter is unreliable at the moment. Its readings are still logged, but a jump or drop of more than 3 points
 between two reads is treated as suspect. The T3 Limits page is the reference.
