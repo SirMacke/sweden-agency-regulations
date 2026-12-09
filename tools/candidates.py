@@ -14,7 +14,7 @@ for r in csv.DictReader(open(sys.argv[2], encoding="utf-8")):
 rows = list(csv.DictReader(open(sys.argv[1], encoding="utf-8")))
 seen, out = Counter(), []
 for r in rows:
-    if r["verdict"] in ("ok",) or r["context"] != "live":
+    if r["verdict"] in ("ok", "future") or r["context"] != "live":
         continue
     k = (r["reg"], r["cited_sfs"], r["kap"], r["par"])
     seen[k] += 1

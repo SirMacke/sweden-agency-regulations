@@ -65,6 +65,8 @@ def check(sfs, kap, par):
     act = idx.get(k)
     if not act or act["status"] in ("unknown",):
         return "unknown", k, None
+    if act["status"] == "future":
+        return "future", k, None  # adopted, in force after the SFS snapshot (2026-10-28): not a fault
     if act["status"] != "inForce":
         return "actInactive", k, None
     if not par:
