@@ -16,8 +16,8 @@ Verdicts (against build/sfs_index.json, i.e. lean-swedish-law's Lean structure, 
   inactive      the paragraph exists and "har upphävts"           -> Evidence.inactive
   noArt         the act is in force but has no such paragraph     -> Evidence.noArt
   unknown       the act is not in the index or its status is unknown
-Context: 'hist' when the sentence speaks of repeal, entry into force, earlier wording or transition, or the
-citation is in the closing provisions; 'live' otherwise. Only live non-ok rows are candidates.
+Context: 'hist' when the sentence speaks of repeal, entry into force, earlier wording or transition; 'live'
+otherwise. Only live non-ok rows are candidates.
 
 Usage: python3 -I tools/scan.py build/sfs_index.json work/BFS/docs.csv > work/BFS/citations.csv
 """
@@ -51,10 +51,14 @@ def key(sfs):
 def norm_des(s):
     return re.sub(r"\s+", "", s or "")
 
+END = re.compile(r"(?<![\d§])(?<!\b[a-zA-ZåäöÅÄÖ])(?<!m\.m)(?<!bl\.a)(?<!t\.ex)(?<!kap)\.\s+(?=[A-ZÅÄÖ])")
+
 def sentence(text, a, b):
-    s = max(text.rfind(". ", 0, a - 1), text.rfind("\n", 0, a), 0)
-    e = text.find(". ", b)
-    return text[s:e if e != -1 else b + 200].strip(" .")
+    s = 0
+    for m in END.finditer(text, max(0, a - 1500), a):
+        s = m.end()
+    e = END.search(text, b)
+    return text[s:e.start() if e else b + 300].strip(" .")
 
 def check(sfs, kap, par):
     k = key(sfs)
@@ -85,8 +89,6 @@ for d in csv.DictReader(open(docs_csv, encoding="utf-8")):
     text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", raw)
     text = re.sub(r"[ \t\r\f\v]+", " ", re.sub(r"\s*\n\s*", "\n", text))
     flat = text.replace("\n", " ")
-    cm = CLOSING.search(flat)
-    closing_at = cm.start() if cm else len(flat)
     hits = []
     for m in NUM.finditer(flat):
         sfs = m.group("sfs") or m.group("sfs2")
@@ -108,7 +110,7 @@ for d in csv.DictReader(open(docs_csv, encoding="utf-8")):
         start = max(0, a - 80) + pm.start() if pm else a
         verdict, k, extra = check(sfs, kap, par)
         sent = sentence(flat, start, b)
-        ctx = "hist" if (HIST.search(sent) or a >= closing_at) else "live"
+        ctx = "hist" if HIST.search(sent) else "live"
         act = idx.get(k) or {}
         w.writerow([d["reg"], d["text_kind"], d["version_note"], a, flat[start:b], sfs, kap or "", par or "", verdict,
                     k, act.get("module", ""), act.get("ci", ""), "" if extra is None else extra, ctx, sent[:600],
