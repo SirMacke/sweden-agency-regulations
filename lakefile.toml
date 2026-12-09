@@ -1,0 +1,10 @@
+name = "AgencyLaw"
+defaultTargets = ["AgencyLaw"]
+
+[[require]]
+name = "SweLaw"
+git = "https://github.com/GustavFredrikson/lean-swedish-law"
+rev = "7f2ef8aff53571d3ad2522aa53cec388c7ca513a"
+
+[[lean_lib]]
+name = "AgencyLaw"

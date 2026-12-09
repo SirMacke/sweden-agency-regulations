@@ -1,0 +1,16 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/GustavFredrikson/lean-swedish-law",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "7f2ef8aff53571d3ad2522aa53cec388c7ca513a",
+   "name": "SweLaw",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "7f2ef8aff53571d3ad2522aa53cec388c7ca513a",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "AgencyLaw",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
