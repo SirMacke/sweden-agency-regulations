@@ -30,7 +30,7 @@ for line in open(sys.argv[1], encoding="utf-8"):
     sfs, kap, par = f[0], f[1], f[2]
     if coll not in cache:
         cache[coll] = list(csv.DictReader(open(f"work/{coll}/citations.csv", encoding="utf-8")))
-    m = [r for r in cache[coll] if r["reg"] == reg and r["cited_sfs"] == sfs and (not kap or r["kap"] == kap)
+    m = [r for r in cache[coll] if r["reg"] == reg and r["cited_sfs"] == sfs and (not kap or r["kap"].replace(" ", "") == kap)
          and (not par or r["par"].replace(" ", "") == par) and r["verdict"] != "ok"]
     m.sort(key=lambda r: r["context"] != "live")
     if not m:
