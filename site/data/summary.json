@@ -1,0 +1,18 @@
+{
+  "collections": 91,
+  "checked": 3,
+  "regulations_checked": 220,
+  "citations_read": 3538,
+  "candidates": 78,
+  "findings_live": 30,
+  "findings_legacy": 3,
+  "typos": 6,
+  "consolidation_diffs": 3,
+  "withdrawn_after_print_check": 10,
+  "date": "2026-12-09",
+  "links": {
+    "lean-swedish-law": "https://github.com/GustavFredrikson/lean-swedish-law",
+    "lexifina/sweden-law": "https://github.com/lexifina/sweden-law",
+    "harald_schilly_map": "https://dev.harald.schil.ly/austrian-law-lean/karte.html"
+  }
+}

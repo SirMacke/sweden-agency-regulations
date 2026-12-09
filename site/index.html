@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hänvisningar till upphävd lag – pilotgranskning</title>
+  <style>
+    body { margin: 1rem; }
+    svg { display: block; width: 100%; }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 720px; }
+    th, td { padding: .35rem; border: 1px solid #aaa; text-align: left; vertical-align: top; }
+    .swatch { display: inline-block; width: .8em; height: .8em; border: 1px solid #555; }
+  </style>
+</head>
+<body>
+  <h1>Hänvisningar till upphävd lag i myndighetsföreskrifter</h1>
+  <p><strong>Pilot – inte granskad av jurist</strong></p>
+  <p>En pilotgranskning av tre svenska författningssamlingar. Ingen myndighet har kontaktats.</p>
+  <p id="summary">Läser data…</p>
+  <h2>Författningssamlingar</h2>
+  <p>Ytan visar antal gällande grundförfattningar. Storleken är en grov uppskattning för alla samlingar
+    utom BFS och FFFS. HSLF-FS är endast delvis granskad (Socialstyrelsens egna föreskrifter).</p>
+  <p>
+    <span class="swatch" style="background:#ddd"></span> Ej granskad
+    <span class="swatch" style="background:#b5dcb0"></span> Granskad utan fynd
+    <span class="swatch" style="background:#f2bf9a"></span> Fynd
+    · ~ Uppskattat antal
+  </p>
+  <svg id="treemap" role="img" aria-label="Karta över författningssamlingarna efter uppskattat antal gällande författningar"></svg>
+  <details>
+    <summary>Alla samlingar och uppskattningsmetoder</summary>
+    <div class="table-scroll" id="collections"></div>
+  </details>
+  <h2>Fynd</h2>
+  <p>Bevisen visar hänvisningar till något som inte gäller, inte att bestämmelsen saknar rättsverkan.</p>
+  <div class="table-scroll" id="findings"></div>
+  <h2>Felskrivna SFS-nummer (inte bevisade i Lean)</h2>
+  <div class="table-scroll" id="typos"></div>
+  <h2>Konsoliderad version avviker från tryckt text (inte bevisade i Lean)</h2>
+  <div class="table-scroll" id="diffs"></div>
+  <h2>Källor och tack</h2>
+  <p>Bevisramverk: Gustav Fredriksons <a id="lean-link" href="https://github.com/GustavFredrikson/lean-swedish-law">lean-swedish-law</a> (CC0).
+    SFS-data: Sveriges riksdag via <a id="data-link" href="https://github.com/lexifina/sweden-law">lexifina/sweden-law</a>.
+    Kartidén kommer från <a id="map-link" href="https://dev.harald.schil.ly/austrian-law-lean/karte.html">Harald Schillys karta över österrikisk lag</a>.</p>
+  <h2 lang="en">English summary</h2>
+  <p lang="en">This pilot audits Swedish agency regulations for references to law that is no longer in force.
+    The findings have been checked against printed regulations and formally proved using Gustav Fredrikson's Lean framework.
+    Most collections remain unaudited; the map uses rough estimates for their sizes. No lawyer has reviewed the results.</p>
+  <script>
+    const statusText = {not_checked: "Ej granskad", checked_clean: "Granskad utan fynd", findings: "Fynd"};
+    const colors = {not_checked: "#ddd", checked_clean: "#b5dcb0", findings: "#f2bf9a"};
+    const sv = value => value.toLocaleString("sv-SE");
+    const el = (tag, text) => {
+      const node = document.createElement(tag);
+      if (text !== undefined) node.textContent = text;
+      return node;
+    };
+    function table(target, columns, rows) {
+      const t = el("table"), head = t.createTHead().insertRow(), body = t.createTBody();
+      for (const [label] of columns) {
+        const th = el("th", label);
+        th.scope = "col";
+        head.append(th);
+      }
+      for (const row of rows) {
+        const tr = body.insertRow();
+        for (const [, get] of columns) {
+          const cell = tr.insertCell(), value = get(row);
+          if (value instanceof Node) cell.append(value);
+          else cell.textContent = value ?? "";
+        }
+      }
+      document.getElementById(target).replaceChildren(t);
+    }
+    function link(url, label) {
+      if (!url) return el("span", label);
+      const a = el("a", label);
+      a.href = url;
+      return a;
+    }
+    // Standard squarified treemap: add the next area while it improves the
+    // worst aspect ratio of the row, then lay the row along the short side.
+    function squarify(rows, width, height) {
+      const weight = rows.reduce((sum, r) => sum + r.in_force, 0);
+      const pending = rows.filter(r => r.in_force > 0)
+        .sort((a, b) => b.in_force - a.in_force)
+        .map(r => ({r, area: r.in_force / weight * width * height}));
+      const boxes = [];
+      let x = 0, y = 0, w = width, h = height, row = [];
+      const total = items => items.reduce((sum, i) => sum + i.area, 0);
+      function worst(items) {
+        if (!items.length) return Infinity;
+        const sum = total(items), s2 = Math.min(w, h) ** 2;
+        const areas = items.map(i => i.area);
+        return Math.max(s2 * Math.max(...areas) / sum ** 2,
+                        sum ** 2 / (s2 * Math.min(...areas)));
+      }
+      function flush() {
+        const sum = total(row);
+        if (w >= h) {
+          const strip = sum / h;
+          let at = y;
+          for (const i of row) {
+            const depth = i.area / strip;
+            boxes.push({r: i.r, x, y: at, w: strip, h: depth});
+            at += depth;
+          }
+          x += strip; w -= strip;
+        } else {
+          const strip = sum / w;
+          let at = x;
+          for (const i of row) {
+            const depth = i.area / strip;
+            boxes.push({r: i.r, x: at, y, w: depth, h: strip});
+            at += depth;
+          }
+          y += strip; h -= strip;
+        }
+        row = [];
+      }
+      while (pending.length) {
+        if (!row.length || worst([...row, pending[0]]) <= worst(row)) row.push(pending.shift());
+        else flush();
+      }
+      if (row.length) flush();
+      return boxes;
+    }
+    function treemap(rows) {
+      const svg = document.getElementById("treemap"), ns = "http://www.w3.org/2000/svg";
+      const make = (tag, attrs, label) => {
+        const node = document.createElementNS(ns, tag);
+        for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+        if (label) node.textContent = label;
+        return node;
+      };
+      function draw() {
+        const width = Math.max(1, svg.clientWidth), height = Math.max(440, Math.min(650, width * .55));
+        svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+        svg.setAttribute("height", height);
+        svg.replaceChildren();
+        for (const b of squarify(rows, width, height)) {
+          const r = b.r, g = make("g", {});
+          const count = (r.in_force_is_estimate ? "~" : "") + sv(r.in_force);
+          const label = [r.prefix + " – " + r.agency, count + " författningar", statusText[r.status],
+            r.findings ? r.findings + " fynd" : "", r.checked_scope, r.estimate_method].filter(Boolean).join("\n");
+          g.append(make("title", {}, label));
+          g.append(make("rect", {x: b.x, y: b.y, width: b.w, height: b.h,
+            fill: colors[r.status], stroke: "#fff", "stroke-width": 1}));
+          if (b.w >= r.prefix.length * 7 + 6 && b.h >= 16) {
+            g.append(make("text", {x: b.x + 3, y: b.y + 13, "font-size": 12}, r.prefix));
+            if (b.h >= 32 && b.w >= count.length * 7 + 6) {
+              g.append(make("text", {x: b.x + 3, y: b.y + 27, "font-size": 12}, count));
+            }
+          }
+          svg.append(g);
+        }
+      }
+      draw();
+      new ResizeObserver(draw).observe(svg.parentElement);
+    }
+    async function load(name) {
+      const response = await fetch("data/" + name + ".json");
+      if (!response.ok) throw new Error(response.status + " " + name);
+      return response.json();
+    }
+    async function main() {
+      const [collections, data, s] = await Promise.all(["collections", "findings", "summary"].map(load));
+      document.getElementById("summary").textContent =
+        s.date + " · " + s.checked + " av " + s.collections + " samlingar (HSLF-FS delvis) · " +
+        sv(s.regulations_checked) + " granskade föreskrifter · " + sv(s.citations_read) + " hänvisningar · " +
+        sv(s.candidates) + " kandidater · " + (s.findings_live + s.findings_legacy) + " fynd (" +
+        s.findings_live + " i tillämpade bestämmelser, " + s.findings_legacy + " i upphörda ordningar) · " +
+        s.typos + " felskrivningar · " + s.consolidation_diffs + " konsolideringsavvikelser · " +
+        s.withdrawn_after_print_check + " återkallade fynd";
+      treemap(collections);
+      table("collections", [
+        ["Samling", r => r.prefix], ["Myndighet", r => link(r.url, r.agency)],
+        ["Antal", r => (r.in_force_is_estimate ? "~" : "") + sv(r.in_force)],
+        ["Status", r => statusText[r.status]], ["Granskad del", r => r.checked_scope],
+        ["Fynd", r => r.findings], ["Uppskattningsmetod", r => r.estimate_method]
+      ], collections);
+      table("findings", [
+        ["Id", r => r.id], ["Föreskrift", r => r.reg + ", " + r.provision],
+        ["Hänvisning", r => r.words + " — " + r.cited_act],
+        ["Upphävd", r => [r.repealed || "Se anm.", r.repealed_by].filter(Boolean).join(", ")],
+        ["Anmärkning", r => r.note_sv], ["Klass", r => r.class === "live" ? "Tillämpad" : "Upphörd ordning"],
+        ["Tryckt text", r => r.printed_doc], ["Lean-modul", r => r.lean_module]
+      ], data.findings);
+      table("typos", [
+        ["Samling", r => r.collection], ["Föreskrift", r => r.reg],
+        ["Var", r => r.provision], ["Anmärkning", r => r.note_sv]
+      ], data.typos);
+      table("diffs", [
+        ["Fynd", r => r.id], ["Föreskrift", r => r.reg], ["Tryckt text", r => r.printed_doc],
+        ["Anmärkning", r => r.note_sv]
+      ], data.consolidation_diffs);
+      document.getElementById("lean-link").href = s.links["lean-swedish-law"];
+      document.getElementById("data-link").href = s.links["lexifina/sweden-law"];
+      document.getElementById("map-link").href = s.links.harald_schilly_map;
+    }
+    main().catch(err => {
+      document.getElementById("summary").textContent = "Kunde inte läsa pilotdata: " + err.message;
+      console.error(err);
+    });
+  </script>
+</body>
+</html>

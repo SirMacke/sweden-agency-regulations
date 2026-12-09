@@ -139,7 +139,7 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 <!-- COST -->
 Piloten (tre samlingar, 220 föreskrifter, cirka 3 500 lagrumshänvisningar) gjordes den 9 december 2026 av AI-agenter
-(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 77 kandidater, kontroll mot tryckt text och Lean-bevis. Agenterna
+(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 78 kandidater, kontroll mot tryckt text och Lean-bevis. Agenterna
 arbetade parallellt, en per samling. Abonnemanget kostar 200 USD i månaden, och piloten använde en mindre del av en
 veckas kvot. Den exakta andelen redovisas i `docs/usage-log.md`.
 
