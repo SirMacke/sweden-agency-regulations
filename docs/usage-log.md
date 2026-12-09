@@ -15,11 +15,14 @@ Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UT
 
 ## Meter readings
 
-| Time (UTC) | week= | Week resets | Note |
+| Time (UTC) | Reading | Source | Note |
 |---|---|---|---|
-| 2026-12-09 19:05–20:07 | 62% | Sat 12 Dec 22:00 UTC | covers all of Phase 0 (reported by Max's main thread) |
-| 2026-12-09 20:17:50 | 32% | Sat 12 Dec 22:00 UTC (1797112800) | fell from 62% to 32% with the same reset time |
+| 2026-12-09 19:05–20:07 | 62% | VM meter (`week=`), reported by Max's main thread | covers all of Phase 0 |
+| 2026-12-09 20:17:50 | 32% | VM meter | **bad reading**, not a rescale: T3's Limits page showed 63% used at about the same time |
+| 2026-12-09 ~20:40 | 63% used (37% left) | T3 Limits page (Max) | **Phase 1 baseline** |
 
-**Rescale at 20:17 UTC:** the meter fell 30 points without a weekly reset, so the percentages appear to have
-been rescaled. Readings before and after 2026-12-09 20:17 UTC are not comparable. Readings are recorded as
-read.
+The VM meter is unreliable at the moment. Its readings are still logged, but a jump or drop of more than 3 points
+between two reads is treated as suspect. The T3 Limits page is the reference.
+
+Phase 1 budget: at most 15 points of the weekly limit (63% → 78%). The agent pauses and reports at about 12 points
+by its own estimate, or after 8 agent hours, whichever comes first.
