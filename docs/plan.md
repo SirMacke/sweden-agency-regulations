@@ -32,3 +32,8 @@ About 90 collections on roughly 15–25 distinct site platforms. The 21 county c
 *Estimate (assumption):* 4–8 weeks at ≤15% a week, so 40–100% of one weekly limit in total, plus Max's time for
 access questions. Text volume is small: perhaps 3,000–5,000 documents of 5–200 pages each. Verifying findings by
 hand will cost more than the scan itself.
+
+## Decisions (Max, 2026-12-09)
+
+- D1: pilots approved: Boverket (BFS), Finansinspektionen (FFFS), Socialstyrelsen and the health agencies (HSLF-FS/SOSFS).
+- D2: Skatteverket (SKVFS) and Transportstyrelsen (TSFS) are left out of the pilot; retry them in Phase 2.
