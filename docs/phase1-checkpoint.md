@@ -11,6 +11,6 @@ Started 2026-12-09 20:25 UTC. Baseline 63% of the weekly limit (T3). Budget: 15 
 | 3. Fetch current texts: BFS, FFFS, Socialstyrelsen | done: BFS 50, FFFS 69, SOS 101 (+3 not yet in force) regulations; tools/fetch_*.py re-create work/<COLL>/ |
 | 4. Extract citations (numbered, named, paragraph level) | done: data/citations/{BFS,FFFS,SOS}.csv |
 | 5. Check against SFS structure; classify context | done: candidates BFS 19, FFFS 31, SOS 27 (tools/candidates.py) |
-| 6. Manual verification of candidates | BFS done -> data/findings.csv BFS-1..11 (2 live, 9 legacy); also BFS 2013:6/2013:7 ingress cites 'plan- och byggförordningen (2011:388)' (should be 2011:338), recorded in report only. FFFS and SOS: Opus verification agents running (docs/verify-brief.md) -> work/<COLL>/verified.csv |
-| 7. Lean proofs reusing the lean-swedish-law kernel | BFS done: AgencyLaw/F/BFS.lean builds (`lake build`) |
-| 8. Swedish report | todo |
+| 6. Manual verification of candidates | BFS done -> data/findings.csv BFS-1..11 (2 live, 9 legacy); also BFS 2013:6/2013:7 ingress cites 'plan- och byggförordningen (2011:388)' (should be 2011:338), recorded in report only. FFFS, SOS verified by Opus subagents -> data/verified/*.csv; 42 confirmed findings in data/findings.csv |
+| 7. Lean proofs reusing the lean-swedish-law kernel | done: AgencyLaw/F/{BFS,FFFS,SOS}.lean, 42 findings, `lake build` OK |
+| 8. Swedish report | draft done: RAPPORT.md (tables from tools/report_tables.py) |

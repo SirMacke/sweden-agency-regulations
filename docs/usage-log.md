@@ -10,6 +10,7 @@ Meter: `ssh eu-math-agents tail -1 /srv/oma/state/usage.tsv`. `week=` is the who
 | Phase | Date | Agent wall-clock | Weekly limit used | Model / effort | Notes |
 |---|---|---|---|---|---|
 | 0 | 2026-12-09 | 19:35–19:49 UTC (≈ 15 min) | under 1 percentage point (meter unchanged at 62% from 19:05 to 20:07 UTC) | Claude Opus 5.5, high, one agent, no subagents | ~160 HTTP requests to ~95 hosts; 18 regulations sampled |
+| 1 | 2026-12-09 | 20:25–21:00 UTC (≈ 35 min; up to three subagents in parallel) | not yet measured: VM meter frozen at 63% since 20:48 UTC; Max to read T3 Limits (baseline 63%) | lead Claude Opus 5.5 (high); 3 Sonnet fetch subagents, 2 Opus verification subagents (high) | 220 regulations fetched; 77 candidates checked; 42 findings proved |
 
 Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UTC (20:35 CET) and the last commit is in git.
 
@@ -20,9 +21,12 @@ Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UT
 | 2026-12-09 19:05–20:07 | 62% | VM meter (`week=`), reported by Max's main thread | covers all of Phase 0 |
 | 2026-12-09 20:17:50 | 32% | VM meter | **bad reading**, not a rescale: T3's Limits page showed 63% used at about the same time |
 | 2026-12-09 ~20:40 | 63% used (37% left) | T3 Limits page (Max) | **Phase 1 baseline** |
+| 2026-12-09 20:28:20 | 62% | VM meter | Phase 1 start |
+| 2026-12-09 20:38:24 | 63% | VM meter | |
+| 2026-12-09 20:48:34 | 63% | VM meter | last sample; no newer line at 20:57 |
 
 The VM meter is unreliable at the moment. Its readings are still logged, but a jump or drop of more than 3 points
 between two reads is treated as suspect. The T3 Limits page is the reference.
 
-Phase 1 budget: at most 15 points of the weekly limit (63% → 78%). The agent pauses and reports at about 12 points
+Phase 1 budget: hard ceiling 15 points (63% → 78%); target about 8, pause and report at an estimated 7 (Max, 9 Dec). Earlier rule was: pause at about 12 points
 by its own estimate, or after 8 agent hours, whichever comes first.

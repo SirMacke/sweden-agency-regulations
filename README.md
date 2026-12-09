@@ -5,7 +5,19 @@ in the spirit of the "Law in Lean" projects. This repository holds **Phase 0**: 
 the collections, a feasibility sample and a pilot proposal. Nothing here has been reviewed by a lawyer, and
 no agency has been contacted.
 
-Status: Phase 0, 9 December 2026.
+Status: Phase 1 pilot done, 9 December 2026. Results are in **[RAPPORT.md](RAPPORT.md)** (Swedish). There are
+42 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
+checked against the current text and proved in Lean (`AgencyLaw/`, built on lean-swedish-law's kernel). There are
+also 7 misprinted SFS numbers.
+
+Phase 1 pipeline (re-runnable): `tools/fetch_{bfs,fffs,sos}.py` (current texts into `work/`), `tools/sfs_index.py`
+(SFS structure from lean-swedish-law's Lean files), `tools/scan.py` and `tools/candidates.py` (citations and
+candidates), verification by agents per `docs/verify-brief.md` (`data/verified/`), `tools/import_verified.py` and
+`tools/add_findings.py` (`data/findings.csv`), `tools/gen_lean.py` (`AgencyLaw/F/*.lean`), `lake build` (proofs), and
+`tools/report_tables.py` (report tables). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
+`docs/collections/`.
+
+The Phase 0 notes below are kept as written.
 
 ## Prior work
 
