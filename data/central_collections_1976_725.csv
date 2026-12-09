@@ -1,0 +1,70 @@
+prefix,agency,also_used_by,note
+SvKFS,Affärsverket svenska kraftnät,,bilaga 1 writes SvKF; lagrummet and the agency use SvKFS
+AFFS,Arbetsförmedlingen,,
+AGVFS,Arbetsgivarverket,Statens tjänstepensionsverk,also bilaga 2 (AGV cirkulär)
+AFS,Arbetsmiljöverket,,
+BOLFS,Bolagsverket,Patentombudsnämnden,
+BFS,Boverket,,
+CSNFS,Centrala studiestödsnämnden,,
+DMYFS,Digitaliseringsmyndigheten,,new from 2027-01-02 (replaces MDFFS)
+DVFS,Domstolsverket,Notarienämnden,
+ELSÄK-FS,Elsäkerhetsverket,,
+EIFS,Energimarknadsinspektionen,,
+FFFS,Finansinspektionen,,also bilaga 2 (capital-adequacy annexes)
+FRAFS,Försvarets radioanstalt,,not on lagrummet
+FFS,Försvarsmakten,"Fortifikationsverket, Totalförsvarets forskningsinstitut, Försvarets materielverk",
+FKFS,Försäkringskassan,,
+HVMFS,Havs- och vattenmyndigheten,,also bilaga 2 (real-time fishing closures)
+IAFFS,Inspektionen för arbetslöshetsförsäkringen,,
+IMYFS,Integritetsskyddsmyndigheten,,
+KAMFS,Kammarkollegiet,"Fastighetsmäklarinspektionen, Trafikanalys (until 2027-01-01), Myndigheten för stöd till trossamfund",
+KIFS,Kemikalieinspektionen,,
+KFS,Kommerskollegium,,
+KKVFS,Konkurrensverket,,
+KOVFS,Konsumentverket,Allmänna reklamationsnämnden,also bilaga 2 (analysis methods)
+KVFS,Kriminalvården,,
+KFMFS,Kronofogdemyndigheten,,
+KBVFS,Kustbevakningen,,
+LMFS,Lantmäteriet,,
+LIVSFS,Livsmedelsverket,,
+MEMYFS,Mediemyndigheten,,
+MIGRFS,Migrationsverket,,
+MCFFS,Myndigheten för civilt försvar,Riksvärderingsnämnden,
+MDFFS,Myndigheten för digital förvaltning,,ends 2027-01-01 (agency merged into Digitaliseringsmyndigheten)
+MTFS,Myndigheten för tillväxtpolitiska utvärderingar och analyser,,becomes MTTAFS from 2027-01-01
+MTTAFS,Myndigheten för tillväxt- och transportanalys,,new from 2027-01-01
+MYHFS,Myndigheten för yrkeshögskolan,,
+NFS,Naturvårdsverket,Kustbevakningen,
+PRVFS,Patent- och registreringsverket,,
+PFS,Pensionsmyndigheten,,
+PMFS,Polismyndigheten,Säkerhetspolisen,
+PTSFS,Post- och telestyrelsen,,bilaga 1 writes PTFS; the agency uses PTSFS
+RIFS,Revisorsinspektionen,,
+RA-FS,Riksarkivet,,also bilaga 2 (agency-specific records rules)
+RGKFS,Riksgäldskontoret,,
+STFS,Sametinget,,
+SJÖFS,Sjöfartsverket,Rederinämnden,
+SKVFS,Skatteverket,,also bilaga 2 (property value areas)
+SKSFS,Skogsstyrelsen,,
+HSLF-FS,Socialstyrelsen (joint collection),"E-hälsomyndigheten, Folkhälsomyndigheten, IVO, Läkemedelsverket, Myndigheten för familjerätt och föräldraskapsstöd, Rättsmedicinalverket, TLV",older SOSFS/LVFS/FoHMFS/TLVFS series still in force
+SIFS,Spelinspektionen,,
+STEMFS,Statens energimyndighet,,
+SiSFS,Statens institutionsstyrelse,,
+SJVFS,Statens jordbruksverk,Centrala försöksdjursnämnden,
+KRFS,Statens kulturråd,"Isof, Konstnärsnämnden, KB, MTM, Riksantikvarieämbetet, SMTF, Statens musikverk, Sveriges författarfond",
+SKOLFS,Statens skolverk,"MUCF, Skolinspektionen, SPSM",
+SCB-FS,Statistiska centralbyrån,"Konjunkturinstitutet, Medlingsinstitutet, Myndigheten för kulturanalys",
+SSMFS,Strålsäkerhetsmyndigheten,,
+STAFS,Swedac,,not on lagrummet list
+SGU-FS,Sveriges geologiska undersökning,,
+TVFS,Tillväxtverket,"Vinnova, Rådet för Europeiska socialfonden",
+TPPVFS,Totalförsvarets plikt- och prövningsverk,,
+TRVFS,Trafikverket,,
+TSFS,Transportstyrelsen,"Luftfartsverket, SMHI",
+TFS,Tullverket,Inspektionen för strategiska produkter,
+UHRFS,Universitets- och högskolerådet,,
+UFS,Upphandlingsmyndigheten,,
+UBMFS,Utbetalningsmyndigheten,,new agency; not on lagrummet list
+VALFS,Valmyndigheten,,
+VRFS,Vetenskapsrådet,Etikprövningsmyndigheten,
+ÅFS,Åklagarmyndigheten,,

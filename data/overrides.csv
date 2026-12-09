@@ -1,0 +1,10 @@
+prefix,publishes_as,consolidated,in_force,in_force_method,difficulty,note
+BFS,"open JSON API (api.boverket.se/forfattningssamling/v1/forfattningar, filter upphavd=nej) + PDFs on rinfo.boverket.se; full text via API for 59 documents",some (Konsolidering PDFs for some acts),53 base acts in force (+ 63 amendments + 15 general advice),exact: API upphavd=nej on 2026-12-09; 3 of the 53 are pure repeal acts,1,"BBR (BFS 2011:6) and EKS (2011:10) replaced by BFS 2024:x series from 2025-07-01; still apply in transition"
+FFFS,"static HTML page per regulation with PDF of original, every amendment and a consolidated version (fsYYNNk-*.pdf)",yes (most),"not counted; search page lists 81 recent/in-force entries",listing page designations (heuristic),1,"robots.txt absent (404 page). Consolidated PDF names carry the last amendment included"
+SKVFS,"Skatteverket rättslig vägledning (www4.skatteverket.se)",,,,3,"www4.skatteverket.se returns 'Request Rejected' to a non-browser User-Agent; needs another route (lagen.nu mirror, or ask Skatteverket for a data export)"
+TSFS,"transportstyrelsen.se 'författningssamling' search",yes (konsoliderade TSFS),,,3,"connection from the EU T3 VM timed out (HTTP 000) on 2026-12-09; retry from another network before judging"
+HSLF-FS,"kunskapsguiden.se list linking to each agency's publication pages (PDF)",partly,"listing shows 732 designations (joint collection incl. amendments)",listing page designations (heuristic),2,"old SOSFS/LVFS series still in force; the new socialtjänstlag (2025:400) replaced 2001:453 on 2025-07-01, so many SoL references are due for update"
+KKVFS,,,,,3,HTTP 403 to this client
+KOVFS,,,,,3,HTTP 403 to this client
+KVFS,,,,,3,lagrummet URL is dead (404); find the new page
+KBVFS,,,,,3,lagrummet URL is dead (404); find the new page
