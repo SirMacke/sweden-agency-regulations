@@ -17,6 +17,20 @@ candidates), verification by agents per `docs/verify-brief.md` (`data/verified/`
 `tools/report_tables.py` (report tables). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
 
+## Rules for agents working here
+
+- **Lean builds:** run them one at a time, always as
+  `timeout 30m prlimit --as=8000000000 lake build <target>` (8 GB memory cap). The T3 server has 47 GB, shared with
+  other agent threads. An uncapped build of a false claim against lean-swedish-law's large `SweLaw.S.y2017` module
+  grew to 43 GB and stalled the server (9 December 2026). Negative tests use small stub catalogues, never Gustav's
+  big modules.
+  **Known problem (2026-12-10):** `prlimit --as` caps *address space*, not memory in use. Lean 4.35 reserves more than
+  8 GB of address space just to start (`failed to create thread`). With 10 GB, `lean --run` starts but compiling a
+  module still aborts. Until Max picks a cap (`--as=16000000000`, or a cgroup `MemoryMax=8G` set up by an admin),
+  don't run Lean builds here. `lakefile.toml` sets `-j1` for Lean to keep memory down.
+- Web fetching: robots.txt; at most one request per 1.1 s per host; User-Agent
+  `Mozilla/5.0 (compatible; research-crawler/0.1)`; no contact with agencies or anyone else.
+
 The Phase 0 notes below are kept as written.
 
 ## Prior work

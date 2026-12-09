@@ -31,3 +31,12 @@ between two reads is treated as suspect. The T3 Limits page is the reference.
 
 Phase 1 budget: hard ceiling 15 points (63% → 78%); target about 8, pause and report at an estimated 7 (Max, 9 Dec). Earlier rule was: pause at about 12 points
 by its own estimate, or after 8 agent hours, whichever comes first.
+
+## Codex usage
+
+Max allowed his remaining ~5% of Codex (resets 10 Dec morning) for bulk work in this project. Model gpt-6.2-sol,
+reasoning effort high.
+
+| Date | Task | Notes |
+|---|---|---|
+| 2026-12-10 | check all 42 findings and 5 typos against the printed PDFs -> `data/verified/print_check.csv` | delegated via T3 `delegate_task` |

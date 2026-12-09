@@ -15,4 +15,4 @@ Started 2026-12-09 20:25 UTC. Baseline 63% of the weekly limit (T3). Budget: 15 
 | 7. Lean proofs reusing the lean-swedish-law kernel | done: AgencyLaw/F/{BFS,FFFS,SOS}.lean, 42 findings, `lake build` OK |
 | 8. Swedish report | draft done: RAPPORT.md (tables from tools/report_tables.py) |
 
-Note: a negative Lean test (a false finding must fail) was started and stopped after 30 minutes without a result. Building SweLaw.S.y2017 and deciding a false claim on it is slow. Not retried. Next time, run it against a small bucket.
+Note: the first negative Lean test (a false finding against SweLaw.S.y2017) grew to 43 GB and stalled the server. Max killed it at 23:39 UTC. Replacement: `AgencyLaw/Test.lean`, negative tests on a tiny stub catalogue (not imported by AgencyLaw.lean). **Not yet built:** the required `prlimit --as=8000000000` cap stops Lean from starting, and 10 GB also fails (see README). Waiting for Max to choose a cap.
