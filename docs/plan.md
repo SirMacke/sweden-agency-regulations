@@ -37,3 +37,21 @@ hand will cost more than the scan itself.
 
 - D1: pilots approved: Boverket (BFS), Finansinspektionen (FFFS), Socialstyrelsen and the health agencies (HSLF-FS/SOSFS).
 - D2: Skatteverket (SKVFS) and Transportstyrelsen (TSFS) are left out of the pilot; retry them in Phase 2.
+
+## Decisions (Max, 2026-12-10)
+
+1. **Going public:** approved in principle, after the printed-PDF check. Only findings confirmed against the
+   printed text go out, labelled "pilot, not reviewed by a lawyer", crediting and linking Gustav Fredrikson's
+   lean-swedish-law. Prepare it, but the repo stays **private** and nothing is deployed until Max has seen the page
+   and says go.
+   - One simple static page (GitHub Pages-ready): a treemap coverage map (idea from Harald Schilly's Austrian
+     law-in-Lean map, dev.harald.schil.ly/austrian-law-lean/karte.html) and the findings table. Each of the 91
+     collections is a box sized by regulations in force (estimates marked as such), coloured grey = not checked,
+     green = checked with no findings, red = findings. In Swedish, with a short English summary.
+   - Visual design only by Claude Fable 5.2, in one Fable session at high effort for look and layout. Data prep,
+     treemap data and the findings table are done beforehand by Codex or Sonnet.
+   - Hand-back: one composite screenshot (desktop plus one phone width).
+2. **Codex budget:** up to 35% of Max's Codex weekly limit for this project (resets 10 Dec morning). Use Codex for
+   bulk work first. Claude stays within the ~8-point target and 7-point checkpoint this week.
+3. **Next week:** the Claude split between this project and the math fleet will be decided with Max later. Don't
+   plan around more than 15%.
