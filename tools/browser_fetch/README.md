@@ -94,6 +94,8 @@ items), and the script commits and pushes to `browser-fetch/2026-12-10-skvfs`
     node tools/browser_fetch/skvfs_slow.mjs > "$LOCALAPPDATA/agency-fetch/skvfs.log" 2>&1
 
 The same command resumes after a shutdown; the dedicated Chrome is closed by
-PID when the loop stops. About 380 items at one or two requests each take
+PID when the loop stops. When the runner limits a background job to 2 hours
+(Claude Code's Bash tool), add `--max-minutes 100` so the run stops cleanly
+before then (stop kind `limit`), and start the same command again. About 380 items at one or two requests each take
 roughly 5-6 hours. Run 4's first probe (10 Dec, 20:25 UTC) was served F5's
 script-check interstitial (TSPD) and the script stopped; see NOTES.md.

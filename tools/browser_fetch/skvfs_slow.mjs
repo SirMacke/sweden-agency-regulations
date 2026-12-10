@@ -1,5 +1,5 @@
 // Slow, resumable SKVFS fetch through a dedicated Chrome (see README.md, "SKVFS slow loop").
-// Usage: node tools/browser_fetch/skvfs_slow.mjs [--limit N] [--batch 25] [--no-push] [--gap-ms 31000] [--clear-stop]
+// Usage: node tools/browser_fetch/skvfs_slow.mjs [--limit N] [--batch 25] [--no-push] [--gap-ms 31000] [--max-minutes M] [--clear-stop]
 //
 // Rules (Max, 10 Dec 2026): at least 30 s between any two requests to skatteverket.se, strictly one at a
 // time; the first request of a run is one normal load of the all-years listing; stop for good at the first
@@ -33,6 +33,7 @@ const chrome = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const argv = process.argv.slice(2);
 const opt = (name, dflt) => { const i = argv.indexOf(name); return i >= 0 ? argv[i + 1] : dflt; };
 const LIMIT = Number(opt('--limit', '100000'));
+const MAX_MIN = Number(opt('--max-minutes', '100000')); // no new item starts after this many minutes
 const BATCH = Number(opt('--batch', '25'));
 const GAP = Math.max(30000, Number(opt('--gap-ms', '31000')));
 const PUSH = !argv.includes('--no-push');
@@ -163,7 +164,8 @@ class Rejection extends Error {}
 const REJECT = /request rejected|requested url was rejected|access denied|support id|captcha|verify (that )?you are human|checking your browser|är du en robot|security check/i;
 
 async function gate(url) {
-  const wait = (state.lastRequestEnd || 0) + GAP - Date.now();
+  // also count from the last start, in case a killed run never recorded its end
+  const wait = Math.max(state.lastRequestEnd || 0, state.lastRequestStart || 0) + GAP - Date.now();
   if (wait > 0) await sleep(wait);
   if (stopping) throw new Error('stopping');
   state.lastRequestStart = Date.now();
@@ -320,14 +322,17 @@ process.on('SIGINT', onSignal); process.on('SIGTERM', onSignal);
 try {
   await startChrome();
   await probe();
+  const t0 = Date.now();
   for (const row of queue) {
     if (run.fetched >= LIMIT || stopping) break;
+    if (Date.now() - t0 > MAX_MIN * 60000) break;
     const item = await fetchItem(row);
     state.items[row.reg] = item; run.fetched++; sinceCommit++; save();
     log(`${row.reg}: ${item.status}${item.pdf ? ' ' + item.pdf.bytes + ' B' : ''}${item.note ? ' (' + item.note + ')' : ''}`);
     if (sinceCommit >= BATCH) { buildCommit(`batch`); sinceCommit = 0; }
   }
-  state.stop = { kind: stopping ? 'interrupted' : run.fetched >= LIMIT && queue.length > run.fetched ? 'limit' : 'done', time: now(), reason: '' };
+  const allDone = queue.every(r => state.items[r.reg]);
+  state.stop = { kind: stopping ? 'interrupted' : allDone ? 'done' : 'limit', time: now(), reason: '' };
 } catch (e) {
   if (e instanceof Rejection) state.stop = { kind: 'rejected', time: now(), reason: e.message };
   else state.stop = { kind: stopping ? 'interrupted' : 'error', time: now(), reason: e.message };
