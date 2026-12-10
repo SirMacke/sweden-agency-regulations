@@ -1,0 +1,15 @@
+reg,text_file,pages,pages_ocr,mean_confidence,note
+24FS 1980:3,ocr/24FS-1980-3.txt,1,1,73.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1980:5,ocr/24FS-1980-5.txt,1,1,70.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1981:4,ocr/24FS-1981-4.txt,2,2,65.5,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1985:18,ocr/24FS-1985-18.txt,5,5,64.6,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1989:28,ocr/24FS-1989-28.txt,8,8,87.5,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1992:31,ocr/24FS-1992-31.txt,2,2,74.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1993:10,ocr/24FS-1993-10.txt,1,1,55.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1995:5,ocr/24FS-1995-5.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 1998:13,ocr/24FS-1998-13.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 2003:262,ocr/24FS-2003-262.txt,1,1,84.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 2004:103,ocr/24FS-2004-103.txt,2,2,59.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 2005:219,ocr/24FS-2005-219.txt,2,2,87.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 2014:21,ocr/24FS-2014-21.txt,2,2,52.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+24FS 2016:10,ocr/24FS-2016-10.txt,6,6,75.7,Unverified Swedish machine OCR; compare against printed PDF before citation
