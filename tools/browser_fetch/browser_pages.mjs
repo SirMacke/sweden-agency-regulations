@@ -92,6 +92,8 @@ try {
     documentResponses = [];
     try {
       if (blocked.has(host)) throw new Error('Previous browser request on this host was blocked');
+      if (job.viewerDownload && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url))
+        throw new Error('Unrecognised public PDF viewer URL');
       await pace(job.url);
       downloads.clear();
       const nav = await send('Page.navigate', { url: job.url }, sessionId);
@@ -110,7 +112,7 @@ try {
         continue;
       }
       if (nav.errorText) throw new Error(nav.errorText);
-      if (job.inspectPdfViewer || job.viewerDownload) {
+      if (job.viewerDownload) {
         await sleep(2500);
         record.frames = await send('Page.getFrameTree', {}, sessionId);
         record.targets = await send('Target.getTargets');
@@ -250,6 +252,29 @@ try {
         }
         Object.assign(record,page);
       }
+      if (job.sjvfsQuery) {
+        if (new URL(page.url).hostname!=='jordbruksverket.se' || new URL(page.url).pathname!=='/om-jordbruksverket/forfattningar' || !/^\d{4}:\d+$/.test(job.sjvfsQuery))
+          throw new Error('Unrecognised SJVFS public search query');
+        await pace(job.url);
+        const before = page.main;
+        const input = await evaluate(`(()=>{const inputs=[...document.querySelectorAll('input[type=search][id^="searchBox"]')].filter(e=>e.getClientRects().length);if(inputs.length!==1)return false;const i=inputs[0];i.focus();Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(i,${JSON.stringify(job.sjvfsQuery)});i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));return true})()`);
+        if(!input)throw new Error('Visible SJVFS search input not unique');
+        await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13},sessionId);
+        await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13},sessionId);
+        for(let i=0;i<30;i++){await sleep(500);page=await capture();if(page.main!==before)break;}
+        record.query=job.sjvfsQuery;
+        record.currentQuery={main:page.main,links:page.links};
+        if(challenge.test(page.title+'\n'+page.text.slice(0,4000))){blocked.add(host);throw new Error('SJVFS search challenge');}
+        if(job.includePrevious){
+          await pace(job.url);
+          const beforeFilter=page.main;
+          const clicked=await evaluate(`(()=>{const checks=[...document.querySelectorAll('input[type=checkbox]')].filter(e=>[...(e.labels||[])].some(l=>/^Aktuell\\s*\\(/.test(l.innerText.trim()))&&e.checked);if(checks.length!==1)return false;checks[0].click();return true})()`);
+          if(!clicked)throw new Error('Checked Aktuell filter not found');
+          for(let i=0;i<30;i++){await sleep(500);page=await capture();if(page.main!==beforeFilter)break;}
+          if(challenge.test(page.title+'\n'+page.text.slice(0,4000))){blocked.add(host);throw new Error('SJVFS filter challenge');}
+        }
+        Object.assign(record,page);
+      }
       const linksToDownload = [...(job.downloadLinks || [])];
       if (job.downloadPrinted) {
         if (new URL(page.url).hostname !== 'www4.skatteverket.se' || !/^(RSFS|SKVFS) \d{4}:\d+$/.test(job.reg))
@@ -266,9 +291,7 @@ try {
         else record.printedMissing = hrefs.length ? 'ambiguous exact printed PDF links' : 'no exact printed PDF link';
       }
       for (const link of linksToDownload) {
-        const externalSJVFS = link.externalPublic === true && new URL(page.url).hostname === 'jordbruksverket.se' &&
-          /^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(link.href);
-        if (new URL(link.href).origin !== new URL(page.url).origin && !externalSJVFS)
+        if (new URL(link.href).origin !== new URL(page.url).origin)
           throw new Error('Download link is not same-origin; inspect its host separately');
         // SKOLFS exposes its printed files through a public, script-backed PDF
         // control rather than an ordinary href. Allow the explicit checklist
@@ -282,7 +305,7 @@ try {
         if (existsSync(output)) throw new Error(`Refusing to overwrite ${name}`);
         await pace(link.href);
         downloads.clear();
-        await evaluate(`(()=>{let a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a&&${publicSkolfs}){a=document.createElement('a');a.href=${JSON.stringify(link.href)};document.body.append(a)}if(!a)throw Error('missing link');if(!${externalSJVFS})a.download=${JSON.stringify(name)};a.click()})()`);
+        await evaluate(`(()=>{let a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a&&${publicSkolfs}){a=document.createElement('a');a.href=${JSON.stringify(link.href)};document.body.append(a)}if(!a)throw Error('missing link');a.download=${JSON.stringify(name)};a.click()})()`);
         let done;
         for (let i = 0; i < 60; i++) {
           await sleep(500);

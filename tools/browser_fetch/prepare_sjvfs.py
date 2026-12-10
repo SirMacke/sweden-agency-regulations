@@ -104,6 +104,7 @@ def main():
     parser.add_argument("--limit", type=int, default=100)
     parser.add_argument("--pdftotext", default="pdftotext")
     parser.add_argument("--results", type=Path, nargs="*", default=[])
+    parser.add_argument("--query-capture", type=Path, help="Observed exact-base historical search results for missing original PDFs")
     args = parser.parse_args()
     stage = args.staging.resolve()
     out = ROOT / "incoming/SJVFS"
@@ -112,7 +113,29 @@ def main():
     register_sources = json.loads((stage / "register-sources.json").read_text(encoding="utf-8"))
     register_text = (stage / "register-jan-juni-2026.txt").read_text(encoding="utf-8")
     all_rows, regset, register_amendments = parse_catalog(args.capture, register_text, today)
-    rows = [r for r in all_rows if r["scope"] == "candidate"]
+    current_rows = [r for r in all_rows if r["scope"] == "candidate"]
+    supporting_rows, query_records = [], []
+    revoked_bases = set()
+    if args.query_capture:
+        for result in json.loads(args.query_capture.read_text(encoding="utf-8-sig")):
+            for link in result.get("links", []):
+                if not re.fullmatch(r"https://jvdoc\.sharepoint\.com/:b:/s/sjvfs/[A-Za-z0-9_-]+\?download=1",link["href"]):
+                    continue
+                match = re.search(r"Grundföreskriftnr:\s*([^\n]+)",link["context"])
+                if not match or ident(match[1]) != result["reg"]:
+                    continue
+                base = ident(match[1])
+                amendment = re.search(r"Ändringsföreskriftnr:\s*([^\n]+)",link["context"])
+                printed = ident(amendment[1]) if amendment else base
+                status = link["context"].strip().splitlines()[-1]
+                title = link["text"].removeprefix("Extern länk.").strip()
+                query_records.append({"base_reg":base,"printed_reg":printed,"status":status,"title":title,"source_url":link["href"]})
+                if not amendment and status == "Upphävd":
+                    revoked_bases.add(base)
+                if not amendment and status == "Historik" and not any(r["base_reg"]==base and r["printed_reg"]==base for r in current_rows):
+                    supporting_rows.append({"base_reg":base,"printed_reg":printed,"title":title,"source_url":link["href"],
+                                            "page":"exact-base query","in_june_register":"yes" if base in regset else "no","scope":"supporting original"})
+    rows = current_rows + supporting_rows
     printed_counts = Counter(r["printed_reg"] for r in rows)
     def local_name(r):
         suffix = "--" + slug(r["base_reg"]) if printed_counts[r["printed_reg"]] > 1 else ""
@@ -122,7 +145,7 @@ def main():
         jobs = [{"url": r["source_url"], "reg": r["printed_reg"], "viewerDownload": local_name(r) + ".pdf"}
                 for r in order if not (stage / (local_name(r) + ".pdf")).exists()]
         (stage / f"jobs-{args.start}.json").write_text(json.dumps(jobs[args.start:args.start+args.limit], ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"{len(all_rows)} catalog rows; {len(rows)} candidate printed PDFs ({len(jobs)} pending), {len({r['base_reg'] for r in rows})} candidate base identifiers")
+        print(f"{len(all_rows)} catalog rows; {len(current_rows)} candidate printed PDFs + {len(supporting_rows)} supporting originals ({len(jobs)} pending), {len({r['base_reg'] for r in current_rows})} candidate base identifiers")
         return
     for filename, url in register_sources.items():
         text = (stage / filename.replace(".pdf", ".txt")).read_text(encoding="utf-8")
@@ -137,11 +160,11 @@ def main():
     (out / "txt").mkdir(exist_ok=True)
     (out / "issues").mkdir(exist_ok=True)
     pdfs, docs, by_base, supporting, scans = [], [], defaultdict(list), defaultdict(dict), []
-    for row in all_rows:
+    for row in all_rows + supporting_rows:
         row["download_status"] = row["scope"]
         row["actual_printed_reg"] = ""
         row["verification_note"] = ""
-        if row["scope"] != "candidate":
+        if row["scope"] not in ("candidate","supporting original"):
             continue
         filename = local_name(row)
         local = stage / (filename + ".pdf")
@@ -167,6 +190,8 @@ def main():
                 row["actual_printed_reg"] = "LSFS 1986:18"
                 row["verification_note"] = "Identical printed scan across three catalog links; heading confirmed visually"
                 evidence["file_role"] = "base" if row["base_reg"] == "LSFS 1986:18" else "LSFS 1986:18"
+            if row["base_reg"] in revoked_bases:
+                row["verification_note"] += "; exact-base search labels original Upphävd; not a current base"
             label = row["printed_reg"] if printed_counts[row["printed_reg"]] == 1 else row["printed_reg"] + " [base " + row["base_reg"] + "]"
             scans.append({"reg":label,"local":str(local)})
             continue
@@ -217,6 +242,9 @@ def main():
         docs.append({"reg":base,"title":row["title"],"text_file":name,"text_kind":kind,
                      "version_note":note,"source_url":row["source_url"],"retrieved":today})
     write_csv(out / "catalog.csv", ["base_reg","printed_reg","actual_printed_reg","title","source_url","page","in_june_register","scope","download_status","verification_note"], all_rows)
+    if args.query_capture:
+        write_csv(out / "supporting-catalog.csv", ["base_reg","printed_reg","actual_printed_reg","title","source_url","page","in_june_register","scope","download_status","verification_note"], supporting_rows)
+        write_csv(out / "query-status.csv", ["base_reg","printed_reg","status","title","source_url"], query_records)
     write_csv(out / "docs.csv", "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(","), docs)
     write_csv(out / "pdfs.csv", "reg,file_role,source_url,sha256,bytes".split(","), pdfs)
     write_csv(out / "register-checklist.csv", ["register_heading", "apparent_amendments", "current_search_rows"],
@@ -225,10 +253,19 @@ def main():
     (stage / "ocr-manifest.json").write_text(json.dumps(scans, ensure_ascii=False, indent=2), encoding="utf-8")
     notes = ["# SJVFS browser fetch", "", f"Search: {LISTING}",
              "Official register as of 30 June 2026 plus January–September publication register; see register texts and register-pdfs.csv.",
-             f"The search's Aktuell filter returned {len(all_rows)} rows on all seven pages; {len(rows)} selected printed issues for {len({r['base_reg'] for r in rows})} candidate base identifiers after excluding repeal-only, advice-only and not-yet-effective issues. The register's Section 2.1 has {len(regset)} distinct apparent issue headings (not a count of strictly current bases).",
+             f"The search's Aktuell filter returned {len(all_rows)} rows on all seven pages; {len(current_rows)} selected printed issues for {len({r['base_reg'] for r in current_rows})} candidate base identifiers after excluding repeal-only, advice-only and not-yet-effective issues. The register's Section 2.1 has {len(regset)} distinct apparent issue headings (not a count of strictly current bases). {len(supporting_rows)} earlier original PDFs selected through exact-base queries.",
              f"PDFs retrieved: {len(pdfs)}; readable complete base/reprint candidates: {len(docs)}. All extracted printed issues are in issues/; non-reprint amendments are not passed off as full texts. See catalog.csv for per-issue status.",
              "The public SharePoint link opens the PDF reader. Downloads used the dedicated, signed-out Chrome's normal PDF-reader Download button, not direct requests to SharePoint. No PDFs committed.",
              "Register/search discrepancies: the June heading for SJVFS 2022:29 is printed JVFS 2022:29; June also lists 2022:35 while the current search shows its repeal instrument 2023:18. 2021:49 has 2026:11 listed as repeal. Some older search entries have no matching June heading; no validity assertion solely from the label Aktuell."]
+    notes.append(f"Distinct PDF hashes: {len({p['sha256'] for p in pdfs})}; image-only URL records: {len(scans)}. OCR material, if present, is separate and not independently verified.")
+    if (out / "ocr.csv").exists():
+        with (out / "ocr.csv").open(encoding="utf-8",newline="") as handle:
+            ocr = list(csv.DictReader(handle))
+        notes.append(f"Swedish machine OCR evidence: {len(ocr)} scan URL records, {sum(int(r['pages_ocr']) for r in ocr)} pages; see ocr.csv and ocr/.")
+    if args.query_capture:
+        notes.append("Exact-base search also established that the LSFS 1980:8 original is labelled Upphävd even though its amendment is labelled Aktuell. The original is excluded from current-base coverage. The SJVFS 2015:40 original was found under Historik and its 2016:10 amendment appended.")
+    if any(r.get("actual_printed_reg")=="SJVFS 2008:57" and r["printed_reg"]=="SJVFS 2007:4" for r in all_rows):
+        notes.append("The catalog's SJVFS 2007:4 link actually contains the printed 2008:57 omtryck. Three links to LSFS 1986:18 (one labelled SJVFS) return identical bytes. See actual_printed_reg and verification_note in catalog.csv.")
     (out / "NOTES.md").write_text("\n".join(notes)+"\n", encoding="utf-8")
     print("\n".join(notes))
 
