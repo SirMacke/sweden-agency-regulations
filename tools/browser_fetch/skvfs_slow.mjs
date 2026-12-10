@@ -201,6 +201,7 @@ async function probe() {
 async function pageFetch(url, asPdf) {
   if (new URL(url).origin !== ORIGIN) throw new Error('not same-origin: ' + url);
   await gate(url);
+  const blockedBefore = blockedLog.length;
   allowUrl = url;
   let r;
   try {
@@ -228,8 +229,10 @@ async function pageFetch(url, asPdf) {
       } catch (e) { return { error: String(e) }; } finally { clearTimeout(t); }
     })()`);
   } finally { allowUrl = null; ended(); }
-  if (r.error) { // network error: stop. Unless our own interception blocked it, treat it as a rejection.
-    if (blockedLog.some(b => b.url === url.slice(0, 200))) throw new Error(`fetch blocked locally for ${url}: ${r.error}`);
+  const blockedNow = blockedLog.slice(blockedBefore);
+  if (blockedNow.length) log(`interception blocked ${blockedNow.length} other request(s) during this fetch: ${blockedNow.map(b => b.url).join(' ')}`);
+  if (r.error) { // network error: stop. Unless our own interception blocked something, treat it as a rejection.
+    if (blockedNow.length) throw new Error(`fetch failed after local blocking for ${url}: ${r.error}`);
     throw new Rejection(`network failure for ${url}: ${r.error}`);
   }
   if (r.status === 403 || r.status === 429 || r.status >= 500)
