@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Import the supplied SKVFS/RSFS browser texts, offline (January 2026 register)."""
+"""Import complete SKVFS/RSFS amendment chains from browser and archive texts, offline."""
 import csv
 import re
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "incoming/SKVFS"
+ARCHIVE = ROOT / "incoming/SKVFS-archive"
 DEST = ROOT / "work/SKVFS"
 
 
-def read(name):
-    with (SOURCE / name).open(encoding="utf-8", newline="") as f:
+def read(name, source=SOURCE):
+    with (source / name).open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -18,8 +20,37 @@ def order(reg):
     return tuple(map(int, re.search(r"(\d{4}):(\d+)", reg).groups()))
 
 
+def issue_path(reg):
+    return "txt/" + reg.replace(" ", "-").replace(":", "-") + ".txt"
+
+
+def title(content, reg):
+    lines = [re.split(r"\s{2,}", line.strip().replace("föreskrifterom", "föreskrifter om"))[0]
+             for line in content.splitlines() if line.strip()]
+    for i, line in enumerate(lines):
+        if re.match(r"(?:Skatteverkets|Riksskatteverkets) föreskrifter(?:\b|$)", line) and "författningssamling" not in line:
+            parts = []
+            for line in lines[i:]:
+                if re.match(r"(?:beslutade|Skatteverket föreskriver|Riksskatteverket föreskriver)", line):
+                    break
+                parts.append(line)
+                if line.endswith(";"):
+                    break
+            return " ".join(parts)
+    return reg
+
+
 def main():
-    docs = read("docs.csv")
+    groups = defaultdict(list)
+    for row in read("coverage.csv", ARCHIVE):
+        groups[row["base_reg"] or row["reg"]].append(row)
+    complete = {reg for reg, issues in groups.items()
+                if all(r["status"] in {"obtained-before", "wayback-official"} for r in issues)}
+    # Freeze the scope to the archive coverage snapshot. A later browser
+    # delivery can be present in incoming/ without belonging to this batch.
+    delivered_complete = {reg for reg in complete
+                          if all(r["status"] == "obtained-before" for r in groups[reg])}
+    docs = [d for d in read("docs.csv") if d["reg"] in delivered_complete]
     status = read("fetch-status.csv")
     sources = []
     (DEST / "txt").mkdir(parents=True, exist_ok=True)
@@ -27,7 +58,7 @@ def main():
         reg = doc["reg"]
         issues = [r for r in status if r["reg"] == reg or r["base_reg"] == reg]
         issues.sort(key=lambda r: order(r["reg"]))
-        if not issues or issues[0]["reg"] != reg or any(
+        if [r["reg"] for r in issues] != sorted((r["reg"] for r in groups[reg]), key=order) or any(
             r["number_in_text"] != "yes" for r in issues
         ):
             raise ValueError(f"Incomplete issue delivery: {reg}")
@@ -46,6 +77,43 @@ def main():
                                 source_url=issue["pdf_url"] or issue["detail_url"],
                                 extraction=issue["source"]))
         (DEST / doc["text_file"]).write_text(content, encoding="utf-8")
+    previous = {d["reg"] for d in docs}
+    delivered = {r["reg"]: r for r in status}
+    archived = {r["issue"]: r for r in read("pdfs.csv", ARCHIVE)}
+    for reg, issues in groups.items():
+        if reg in previous or reg not in complete:
+            continue
+        issues.sort(key=lambda r: order(r["reg"]))
+        if issues[0]["reg"] != reg:
+            raise ValueError(f"Missing base issue: {reg}")
+        parts = []
+        for issue in issues:
+            name = issue["reg"]
+            is_archive = issue["status"] == "wayback-official"
+            path = (ARCHIVE if is_archive else SOURCE) / issue_path(name)
+            content = path.read_text(encoding="utf-8")
+            if not content.strip() or re.search(r"(?m)^=== AMENDMENT", content):
+                raise ValueError(f"Invalid standalone issue: {name}")
+            if is_archive:
+                meta = archived[name]
+                if meta["reg"] != reg or meta["snapshot_url"] != issue["source_url"] or meta["text_layer"] != "yes":
+                    raise ValueError(f"Archive metadata mismatch: {name}")
+                extraction = "Wayback official PDF text layer"
+            else:
+                if delivered[name]["number_in_text"] != "yes":
+                    raise ValueError(f"Incomplete issue delivery: {name}")
+                extraction = delivered[name]["source"]
+            sources.append(dict(reg=reg, printed_doc=name, source_url=issue["source_url"], extraction=extraction))
+            parts.append(content)
+        content = parts[0] + "".join(f"\n\n=== AMENDMENT {issue['reg']} ===\n\n{part}" for issue, part in zip(issues[1:], parts[1:]))
+        path = issue_path(reg)
+        (DEST / path).write_text(content, encoding="utf-8")
+        docs.append(dict(reg=reg, title=title(parts[0], reg), text_file=path,
+                         text_kind="base+amendments" if len(issues) > 1 else "base-only",
+                         version_note=("1 January 2026 register; amendments: " + ", ".join(r["reg"] for r in issues[1:]) if len(issues) > 1 else "1 January 2026 register; no amendments listed"),
+                         source_url=issues[0]["source_url"], retrieved="2026-12-10"))
+    if {d["reg"] for d in docs} != complete:
+        raise ValueError("Complete regulation set mismatch")
     for name, rows in [("docs.csv", docs), ("issues.csv", sources)]:
         with (DEST / name).open("w", encoding="utf-8", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=list(rows[0]))
