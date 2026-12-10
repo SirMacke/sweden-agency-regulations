@@ -13,3 +13,5 @@ from his PC, sequentially, 1.5 s apart, after checking robots.txt (none disallow
 | 9 AFFS | `AFFS-2023-2.txt` | Printed AFFS 2023:2. Amendments not checked (Arbetsförmedlingen's collection page URL from before now 404s). |
 | 10 FFS | `FFS-2019-3.txt`, `FFS-2019-3-konsoliderad.txt` | Base FFS 2019:3 + amendments FFS 2019:8 and 2022:5 (the consolidated version names exactly these two). |
 | 11 RA-FS | `RA-FS-2009-1.txt`, `RA-FS-2009-1-konsoliderad.txt` | Base RA-FS 2009:1 + amendments 2018:7, 2024:3, 2026:3 (Riksarkivet's register lists these three). 2018:7 is image-only (no text layer). 1 kap. 12 § carries no amendment reference in the consolidated text, so the base print should give its wording. |
+
+| 22FS 1991:5 | 22FS-1991-5.txt | Image-only official PDF rendered with PDFium; visually confirmed 6 § on physical page 2 cites miljöskyddsförordningen (1989:364). Manual transcription of the provision only; status not reassessed. |
