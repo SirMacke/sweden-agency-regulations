@@ -61,6 +61,9 @@ hand will cost more than the scan itself.
    branding borrowed. Max won't review the Swedish wording himself: a second agent reviews it instead.
 5. **Going public:** "sure, once the design is done." Max sees the redone page first; the repo is made public and
    GitHub Pages turned on after he okays it.
+6. **Licence:** MIT for code and results ("Copyright (c) 2026 Maximilian Helmersson"). The regulation texts are
+   public documents not covered by copyright (upphovsrättslagen 9 §); the dependency lean-swedish-law is CC0
+   (Gustav Fredrikson). Going public is unblocked once Max approves the design.
 
 ## Backlog (ideas only, not started)
 
