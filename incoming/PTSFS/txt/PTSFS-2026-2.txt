@@ -1,0 +1,109 @@
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Post- och telestyrelsens föreskrifter och allmänna råd om  PTSFS 2026:2
+den fredstida planeringen för totalförsvarets behov av
+elektroniska kommunikationer;                              Utkom från trycket
+                                                           den 26 februari 2026
+beslutade den 18 februari 2026.
+
+   Post- och telestyrelsen föreskriver följande med stöd av 1 kap. 8 § förordningen
+(2022:511) om elektronisk kommunikation och beslutar följande allmänna råd.
+
+Föreskrifternas innehåll
+
+1 § Dessa föreskrifter innehåller bestämmelser om den fredstida planeringen för
+totalförsvarets behov av elektroniska kommunikationer enligt 1 kap. 11 § lagen
+(2022:482) om elektronisk kommunikation.
+
+Ord och uttryck
+
+2 § I dessa föreskrifter avses med
+   tillhandahållare: den som tillhandahåller ett sådant allmänt elektroniskt
+
+kommunikationsnät eller en sådan elektronisk kommunikationstjänst som avses i
+1 kap. 7 § lagen (2022:482) om elektronisk kommunikation och som inte är en
+nummeroberoende interpersonell kommunikationstjänst.
+
+   Övriga ord och uttryck i dessa föreskrifter har samma betydelse som i lagen om
+elektronisk kommunikation och förordningen (2022:511) om elektronisk
+kommunikation.
+
+Övergripande bestämmelser
+
+3 § Tillhandahållarens arbete med kontinuitetsplanering enligt dessa föreskrifter ska
+bedrivas långsiktigt, kontinuerligt och systematiskt.
+
+4 § Tillhandahållaren ska i arbetet med kontinuitetsplanering ha en tydlig
+rollfördelning med särskilt utpekade ansvariga för arbetet. Rollfördelningen ska
+dokumenteras.
+
+5 § Tillhandahållaren ska upprätta, dokumentera och vid behov revidera de analyser
+och planer som anges i dessa föreskrifter.
+
+6 § Tillhandahållaren ska säkerställa att anställda och uppdragstagare har kunskap
+om och tillämpar de planer som de är berörda av.
+
+                                                                                     1
+Kontinuitetsplanering
+
+7 § Tillhandahållaren ska ta fram kontinuitetsplaner för höjd beredskap och krig.
+8 § Tillhandahållaren ska identifiera de verksamhetsdelar och resurser som är
+nödvändiga för att konsekvenserna av omfattande störningar eller avbrott ska kunna
+begränsas vid höjd beredskap och krig. Tillhandahållaren ska analysera vilka
+konsekvenser som kan uppstå när dessa verksamhetsdelar och resurser helt eller
+delvis blir otillgängliga. Analysen ska omfatta en bedömning av när
+kontinuitetsplaner enligt 9 § ska tillämpas.
+Allmänt råd till 8 §
+
+   En sådan verksamhetsdel och resurs som avses i 8 § kan till exempel utgöras av
+personella resurser som på grund av befattning, roll, funktion eller kunskap inom ett
+visst område är nödvändiga för att verksamheten ska fungera. Även en
+underleverantör av för tillhandahållaren helt nödvändig utrustning kan utgöra en
+sådan verksamhetsdel. En sådan verksamhetsdel kan även vara en central databas
+över användare som, om den slutar att fungera, omöjliggör användandet av tjänsten.
+9 § Tillhandahållaren ska upprätta kontinuitetsplaner utifrån konsekvensanalysen i
+8 §. Kontinuitetsplanerna ska åtminstone innehålla uppgifter om
+
+   1. de åtgärder som ska vidtas för att begränsa de konsekvenser som kan uppstå
+enligt konsekvensanalysen och för att återställa påverkade verksamhetsdelar eller
+resurser till normal funktionsförmåga,
+
+   2. när och på vilket sätt kontinuitetsplanerna ska övas, samt
+   3. när och på vilket sätt kontinuitetsplanerna ska revideras.
+   Tillhandahållaren ska utgå från etablerad standard på området vid framtagande av
+kontinuitetsplanerna.
+10 § Post- och telestyrelsen kan komma att informera tillhandahållare om
+   1. vilka verksamhetsdelar och resurser som är kritiska för totalförsvarets behov av
+elektroniska kommunikationer vid höjd beredskap och i krig, och
+   2. vad kontinuitetsplanerna ska innehålla för att tillgodose totalförsvarets behov
+av elektroniska kommunikationer vid höjd beredskap och i krig.
+   När Post- och telestyrelsen förmedlar information enligt första stycket ska
+tillhandahållaren revidera sina kontinuitetsplaner i enlighet med informationen.
+
+                                                                                                     2
+11 § Tillhandahållaren ska ta fram planer för att vid höjd beredskap och i krig kunna
+ställa personal till förfogande för samverkan med Post- och telestyrelsen i den
+omfattning som krävs. Tillhandahållaren ska planera för att upprätthålla
+samverkansfunktionen dygnet runt i 90 dagar.
+Allmänt råd till 11 §
+
+   Tillhandahållaren bör i sina planer ha utpekade personella resurser tillgängliga för
+samverkan med Post- och telestyrelsen.
+
+   Tillhandahållarens planer bör också omfatta de tekniska lösningar som krävs för
+kommunikation och samverkan med Post- och telestyrelsen vid höjd beredskap och i
+krig.
+
+Dessa föreskrifter och allmänna råd träder i kraft den 1 april 2026.
+
+På Post- och telestyrelsens vägnar
+
+DAN SJÖBLOM
+
+             Karolina Asp
+
+                           3
+

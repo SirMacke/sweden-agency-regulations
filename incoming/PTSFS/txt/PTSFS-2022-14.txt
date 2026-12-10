@@ -1,0 +1,51 @@
+Post- och telestyrelsens                                        ah}
+författningssamling
+                                                             ?TS
+
+ISSN 1400-l 87X
+
+Post- och telestyrelsens föreskrifter om vilka andra uppgifter PTSFS 2022:14
+
+som ska lagras för att identifiera abonnent och registrerad  Utkom från trycket
+
+användare vid användning av NAT1-teknik;                     den 2 november 2022
+
+beslutade den 21 oktober 2022.
+
+   Post- och telestyrelsen föreskriver följande med stöd av 9 kap. 9 § förordningen
+(2022:511) om elektronisk kommunikation.
+
+Tillämpningsområde
+
+1 § Dessa föreskrifter innehåller bestämmelser om vilka andra uppgifter som ska
+lagras enligt 9 kap. 8 § första stycket 1 förordningen (2022:511) om elektronisk
+kommunikation för att identifiera abonnent och registrerad användare vid
+användning av NAT-teknik.
+
+Ord och uttryck
+
+2 § Ord och uttryck i dessa föreskrifter har samma betydelse som i lagen (2022:482)
+om elektronisk kommunikation och förordningen (2022:511) om elektronisk
+kommunikation.
+
+Uppgifter som ska lagras för att identifiera abonnent och registrerad
+användare vid användning av NAT-teknik
+
+3 § Den lagringsskyldige ska lagra uppgifter om publik ip-adress med tillhörande
+UDP2- eller TCP3-portnummer kopplat till användares ip-adress och spårbar tid för
+kopplingen.
+
+1 Network Address Translation
+2 User Datagram Protocol
+3 Transmission Control Protocol
+1. Dessa föreskrifter träder i kraft den 15 november 2022.
+2. Genom föreskrifterna upphävs Post- och telestyrelsens föreskrifter
+(PTSFS 2019:2) om vilka andra uppgifter som ska lagras för att identifiera abonnent
+och registrerad användare vid användning av NAT-teknik.
+På Post- och telestyrelsens vägnar
+DANSJÖBLOM
+
+                                               Karolina Asp
+
+                                                                                                     2
+

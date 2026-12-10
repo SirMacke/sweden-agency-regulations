@@ -1,0 +1,161 @@
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Post- och telestyrelsens föreskrifter om nummertillstånd; PTSFS 2023:1
+
+                              Utkom från trycket
+                              den 2 maj 2023
+
+beslutade den 21 april 2023.
+
+   Post- och telestyrelsen föreskriver följande med stöd av 4 kap. 7 § 2 och 8 §
+förordningen (2022:511) om elektronisk kommunikation.
+
+Tillämpningsområde
+
+1 § Dessa föreskrifter innehåller bestämmelser om tillstånd att använda nummer ur
+följande nummerplaner som Post- och telestyrelsen har fastställt.
+
+   1. Telefoninummerplanen avseende telefonnummer, inklusive operatörsprefix,
+enligt ITU-T rekommendation E.164 ”The international public telecommunication
+numbering plan”.
+
+   2. Nummerplanen avseende internationella signalpunktskoder (ISPC –
+International Signalling Point Code) enligt ITU-T rekommendation Q.708
+”Assignment procedures for international signalling point codes”.
+
+   3. Nummerplanen avseende mobila nätkoder (MNC – Mobile Network Code)
+enligt ITU-T rekommendation E.212 “The international identification plan for
+public networks and subscriptions”.
+
+   4. Nummerplanen avseende TETRA mobila nätkoder ((T)MNC) – TETRA
+Mobile Network Code) enligt ETSI standard EG 202 118 ”Services and Protocols
+for Advanced Networks (SPAN); The structure of the TETRA numbering resource,
+interworking and high level policy for administration”.
+
+   5. Nummerplanen avseende dirigeringsprefix vid nummerportabilitet enligt
+svensk standard SS 63 63 90 ”Nummerportabilitet i Sverige – Nätlösningar för
+teleoperatörsportabilitet för fasta allmänt tillgängliga teletjänster” och SS 63 63 92
+”Nummerportabilitet i Sverige – Nätlösningar för digital mobiltelefonitjänst”.
+
+   6. Nummerplanen avseende utgivaridentitet (IIN – Issuer Identifier Numbers)
+enligt ITU-T rekommendation E.118 ”The international telecommunication charge
+card”.
+
+   7. Nummerplanen avseende nätsiffra enligt ITU-T rekommendation X.121
+”International numbering plan for public data networks”.
+
+   8. Nummerplanen avseende CUG IC (Closed User Group Interlock Code) enligt
+ITU-T rekommendation Q.763 ”Signalling System nr 7 – ISDN user part formats
+and codes”.
+
+                                                                                        1
+   9. Nummerplanen avseende nationella signalpunktskoder (NSPC – National
+Signalling Point Code) enligt tillämpningsanvisning Report ITS 20 ”Assignment of
+SS7 National Signalling Point Codes (NSPC, NI=3)”.
+
+Ord och uttryck
+
+2 § Ord och uttryck i dessa föreskrifter har samma betydelse som i lagen (2022:482)
+om elektronisk kommunikation och förordningen (2022:511) om elektronisk
+kommunikation.
+
+3 § I dessa föreskrifter avses med
+   operatörsprefix: prefix som identifierar en tillhandahållare av elektroniska
+
+kommunikationstjänster och som gör det möjligt för en slutanvändare att vid enstaka
+samtal få tillgång till elektroniska kommunikationstjänster som tillhandahålls av den
+tillhandahållaren,
+
+   teknisk plan: nummerplan som omfattar nummer avsedda för direkt eller indirekt
+funktion för elektroniska kommunikationstjänster i elektroniska kommunikationsnät,
+
+   öppnad nummerserie: nummerserie som öppnats för tilldelning av nummer
+genom beslut om ändring av telefoninummerplanen.
+
+Aktörer som kan beviljas tillstånd att använda nummer
+
+4 § Tillstånd att använda nummer kan beviljas den som tillhandahåller ett allmänt
+elektroniskt kommunikationsnät eller den som inom ett sådant nät tillhandahåller
+eller avser att tillhandahålla allmänt tillgängliga elektroniska
+kommunikationstjänster som kräver nummer.
+
+   Tillstånd att använda nummer ur telefoninummerplanen kan också beviljas
+juridiska personer eller näringsidkare, om numret eller nummerserien ska användas
+inom ett allmänt elektroniskt kommunikationsnät
+
+   1. för tjänster av samhällsviktig karaktär,
+   2. för nummerupplysning, eller
+   3. som nationellt företagsnummer.
+   Om särskilda skäl föreligger kan juridiska personer eller näringsidkare också
+beviljas tillstånd att använda nummer inom ett elektroniskt kommunikationsnät som
+inte är allmänt.
+
+Ansökan om tillstånd att använda nummer eller överlåtelse av tillstånd
+
+5 § En ansökan om tillstånd att använda nummer eller överlåtelse av sådana tillstånd
+ska lämnas in till Post- och telestyrelsen. Till ansökan ska bifogas underlag som
+visar sökandens behov av nummer.
+
+   Till ansökan om överlåtelse av tillstånd ska även bifogas ett underlag som visar
+att förvärvaren uppfyller de krav som ställdes på överlåtaren i dennes tillstånd.
+
+6 § Ansökan om tillstånd att använda nummer, inklusive operatörsprefix, ur
+telefoninummerplanen kan göras tidigast tolv månader innan numret ska tas i bruk.
+Ansökan om tillstånd att använda nummer ur de tekniska planer som anges i
+1 § 2–9 kan göras tidigast sex månader innan numret ska tas i bruk.
+
+7 § Ansökningar om tillstånd att använda nummer ur redan öppnade nummerserier i
+telefoninummerplanen prövas i den ordning som de kommer in till Post- och
+telestyrelsen.
+
+                                                                                                     2
+   När en ny nummerserie för en ny typ av tjänst öppnas prövas ansökningar om
+tillstånd att använda nummer ur den serien i ett sammanhang två veckor efter
+öppnandet. Om det vid ansökningstidens utgång finns flera fullständiga ansökningar
+som gäller samma enskilda nummer eller nummerserie ska lottning tillämpas mellan
+sökandena.
+Tillståndsprövning
+8 § Vid prövning av ansökan om tillstånd att använda nummer eller överlåtelse av
+sådana tillstånd ska huvudsakligen följande beaktas.
+
+   1. Kravet på effektiv konkurrens på marknaden för elektroniska
+kommunikationer.
+
+   2. Behovet av en effektiv och ändamålsenlig planering avseende nummer.
+   3. Den förväntade efterfrågan på sådana nummer.
+   4. Sökandens behov.
+   5. Konsekvenser för slutanvändare och andra tillhandahållare av elektroniska
+kommunikationstjänster än den sökande.
+9 § För att en ansökan om tillstånd att använda nummer eller överlåtelse av sådana
+tillstånd ska kunna beviljas krävs att sökanden inte har några obetalda fakturerade
+avgifter för nummertillstånd som har förfallit till betalning.
+10 § Beslut om tillstånd att använda nummer beviljas i enlighet med
+förutsättningarna för den nummerplan som gäller vid tidpunkten för beslutet.
+Underrättelseskyldighet
+11 § En tillståndshavare ska utan dröjsmål underrätta Post- och telestyrelsen om
+   1. tilldelade nummer används på annat sätt än som angivits i tillståndet,
+   2. tillståndshavaren inte längre är i behov av de tilldelade numren,
+   3. tillståndshavaren byter namn, eller
+   4. tillståndshavarens verksamhet upphör, till exempel genom likvidation eller att
+den försätts i konkurs eller upplöses genom fusion.
+
+                                                                                                     3
+1. Dessa föreskrifter träder i kraft den 1 juni 2023.
+2. Genom föreskrifterna upphävs
+a) Post- och telestyrelsens föreskrifter (PTSFS 2003:3) om tillstånd för användning
+och reservering av nummerkapacitet ur den svenska nummerplanen för telefoni
+(E.164),
+b) Post- och telestyrelsens föreskrifter (PTSFS 2003:4) om tillstånd för användning
+av kapacitet ur tekniska planer.
+
+På Post- och telestyrelsens vägnar
+
+DAN SJÖBLOM
+
+             Karolina Asp
+
+                                                                                     4
+
