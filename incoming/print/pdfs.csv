@@ -1,0 +1,18 @@
+reg,file_role,source_url,sha256,bytes
+KVFS 2020:2,base,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2020_2-fark-transport.pdf,6b5af0512259605008a39d2c4d492926a844e9c9e176b36ce0cb6ed103d7a4b0,319587
+KVFS 2020:2,KVFS 2024:7,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2024-7-fark-transport.pdf,20e8e9a15a2701c194c7b87113b975d76ddf488507017ef779aaf1f7d20f9f24,328142
+KVFS 2020:2,KVFS 2024:13,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2024_13-andring.pdf,c9e99ccad5dcef34d952105d4446f920cdb58b1f08d74ae54c1ad409fccc7821,35097
+KVFS 2020:2,KVFS 2025:1,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2025_1-fark-transport.pdf,cb0ae638b66565387151064282c68c2021ff19dbc2d4467c89c40f01d41e3e76,87274
+KVFS 2020:2,KVFS 2026:7,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2026_7.pdf,037088ac302b5683ea05eec258d073c5bf24590eee46f5a8098c62ebc61313fa,74938
+KVFS 2020:2,KVFS 2026:20,https://www.kriminalvarden.se/globalassets/dokument/foreskrifter/kvfs-2026_20.pdf,8aedd7894a4ee4f488efac6a5e2b9fcf6a93fd374047e71ec4537be1c344112b,22479
+AFFS 2023:2,base,https://arbetsformedlingen.se/download/18.7b61cfeb18bfa5c17ad1306/1702456917565/AFFS-2023-2-statsbidrag-till-arbetsloshetskassor.pdf,450c6e4574825acbbcee3b8deab0e37841fbad527ae076fa54c7b6ff0c24257f,186785
+FFS 2019:3,base,https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2019-3.pdf,0a13a7db35b4ed744a013626e2891b2f3502647fbf75d41d8dde655d289d7e2a,424028
+FFS 2019:3,FFS 2019:8,https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2019-08.pdf,cde144bd56758f099c71c6eaa630080b6154076e9fb60fd91cd94c4219db2176,290264
+FFS 2019:3,FFS 2022:5,https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2022-5.pdf,80a1908a047d8c47b02543e3e1be250a9ce059d2d7020ebccd5cb86b8d041b37,501722
+FFS 2019:3,consolidated,https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2019-03-konsoliderad.pdf,cdd7215cf2d2faaed4a469f4761b0f0d70d27a7adbb9dbdb33081c5a55080971,680141
+RA-FS 2009:1,base,https://foreskrifter.riksarkivet.se/api/rafs/pdf/rafs%2FRA-FS%202009-01.pdf,315b3b247801b087aabaceb914fc3829060f4a4ea053d1f3c605e493caa9dabf,131777
+RA-FS 2009:1,RA-FS 2018:7,https://foreskrifter.riksarkivet.se/api/rafs/pdf/rafs%2FRA-FS%202018-7.pdf%20(1),bafe11016d2d83072f0bb3e7bfb94139e45da66eb2809c3d4664999c06705e78,22733
+RA-FS 2009:1,RA-FS 2024:3,https://foreskrifter.riksarkivet.se/api/rafs/pdf/rafs%2FRA-FS%202024-3.pdf,8527f67835b2d0188f01bdb672a9375f09f4edc53a4942ff9f9dcd6d0b4fb42e,144638
+RA-FS 2009:1,RA-FS 2026:3,https://foreskrifter.riksarkivet.se/api/rafs/pdf/rafs%2FRA-FS%202026-3.pdf,cd882a568c30086ef6c3ad7de15137a75ff7468e1e073d9fc2b275bdbbf0a871,189455
+RA-FS 2009:1,consolidated,https://foreskrifter.riksarkivet.se/api/rafs/pdf/rafs%2FKONSOLIDERAD%20RA-FS%202009-1.pdf,85af5b32d9f2aba72a013d7e39341f60fe79ad1044fcd6e54d06d87e903dd0a9,321491
+KBVFS 2026:1,base,https://www.kustbevakningen.se/contentassets/aad6f4394c7940cb96a06b65c69cbe1f/kustbevakningens-foreskrifter-och-allmanna-rad-om-avgifter-vid-uppdragsverksamhet-kbvfs-2026_1.pdf,b2d80bf16a3e753595cc982607314012a9995e425c553ea36d06bff70a84cd44,569333
