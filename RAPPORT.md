@@ -679,7 +679,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | LST22 | 22FS 2009:8 | ingressen | Miljöbalken anges som 1998:809; det är en ändringslag till brottsbalken. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
 | LST22 | 22FS 2024:1 | Undantag från föreskrifterna | Väglagen anges som 1971:1948. Rätt nummer är 1971:948; det tryckta numret saknas i SFS-indexet. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
 | LST24 | 24FS 2011:10 | Beslut och Gällande bestämmelser | Miljöbalken anges som 1998:888 både under Beslut och Gällande bestämmelser; 1998:888 är en ändringsförordning till instruktionen för Sjöfartsverket. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2025; publiceringar till och med oktober 2026 har granskats. |
-| PTSFS | PTSFS 2026:1 | 9 kap., allmänt råd till 1 § | Det allmänna rådet hänvisar till 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation. Lagens korrekta SFS-nummer är 2022:482, vilket anges i 9 kap. 2 § och på andra ställen; 2002:482 är en ändringsförordning till den äldre postförordningen. |
+| PTSFS | PTSFS 2026:1 | 9 kap., allmänt råd till 1 § | Det allmänna rådet hänvisar till 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation. Lagens korrekta SFS-nummer är 2022:482, vilket anges i 9 kap. 2 § och på andra ställen. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
