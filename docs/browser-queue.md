@@ -37,6 +37,9 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 25 | Arjeplog (municipality) | arjeplog.se: the collection page loads, but robots.txt disallows the linked PDFs under /wp-content/uploads/ | the two linked PDFs (avfallsföreskrifter, ordningsföreskrifter) | `incoming/kommun/arjeplog/` | done (browser-fetch/2026-12-10-run3; 2 printed PDFs, 2 text layers; waste effective date placeholder) |
 | 26 | Trosa (municipality) | robots.txt disallows the three linked PDFs under /app/uploads/ (URLs in `docs/collections/kommun-M2.md`) | the three PDFs (avfallsföreskrifter, ordningsföreskrifter) | `incoming/kommun/trosa/` | open |
 | 27 | Linköping (municipality) | the collection page links three Google Drive viewers that return HTML to the server (URLs in `docs/collections/kommun-M2.md`) | the three PDFs | `incoming/kommun/linkoping/` | open |
+| 28 | Karlskrona (municipality) | https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling (verification challenge) | current waste and local public-order regulations, including any separate market/harbour rules | `incoming/kommun/karlskrona/` | open |
+| 29 | Höör (municipality) | robots.txt disallows PDFs; see `data/kommun/manifest_M4.csv` (2 links) and `docs/collections/kommun-M4.md` | current waste and local public-order regulations, printed PDFs | `incoming/kommun/hoor/` | open |
+| 30 | Staffanstorp (municipality) | robots.txt disallows PDFs; see `data/kommun/manifest_M4.csv` (3 links) | current waste, general and market regulations, printed PDFs | `incoming/kommun/staffanstorp/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
