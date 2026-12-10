@@ -93,6 +93,9 @@ hand will cost more than the scan itself.
 15. **Claude pause (Max, 10 Dec, D10b):** Claude meter at 76% after batch 6. Until the Claude weekly reset (Sat 12 Dec,
    23:00 CET) only Codex works: fetch, scan, verify, print check and the evidence files for the remaining collections.
    Opus verdicts and publishing wait for the reset; nothing is published without the second review.
+16. **Versioning (Max, 10 Dec, D11a):** the minor number marks a phase, patches mark batches and corrections within it.
+   The batch releases v0.2.0, v0.3.0 and v0.4.0 were deleted and re-created on the same commits as v0.1.1, v0.1.2 and
+   v0.1.3 (notes renamed in `docs/releases/`). v0.2.0 = end of Phase 2; v1.0.0 = settled method.
 
 ## Backlog (ideas only, not started)
 

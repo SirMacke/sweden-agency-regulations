@@ -71,7 +71,9 @@ lake build   # check the proofs; GitHub Actions runs the same on every push
 
 ## Releases
 
-Releases mark milestones, not batches: v0.1.0 is the pilot, v0.2.0–v0.4.0 are Phase 2 batches 1–3. New findings go
+Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (Phase 1) and v0.1.1–v0.1.3 are
+Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 will mark the end
+of Phase 2, and v1.0.0 a settled method. New findings go
 to `main` and the page as they are checked; the next release comes at the end of Phase 2, or at most once a week.
 Notes are in [`docs/releases/`](docs/releases/).
 
