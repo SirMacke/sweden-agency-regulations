@@ -1,9 +1,10 @@
 # sweden-agency-regulations
 
 This repository checks Swedish agency regulations (myndighetsföreskrifter) for references to SFS acts and
-paragraphs that are no longer in force, and proves each confirmed finding in Lean 4. The pilot covered three
-collections: Boverket (BFS), Finansinspektionen (FFFS) and Socialstyrelsen (SOSFS and HSLF-FS). It is a pilot:
-no lawyer has reviewed the results, and no agency has been contacted.
+paragraphs that are no longer in force, and proves each confirmed finding in Lean 4. Phase 1 covered three
+collections: Boverket (BFS), Finansinspektionen (FFFS) and Socialstyrelsen (SOSFS and HSLF-FS). Phase 2 batch 1
+added eight more: AFS, MCFFS, SSMFS, KIFS, SKSFS, HVMFS, EIFS and KFMFS. It is a pilot: no lawyer has reviewed the
+results, and no agency has been contacted.
 
 **Built on Gustav Fredrikson's [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).** Its Lean
 kernel and its structure of the SFS statute book are used unchanged (Lake dependency `SweLaw`, pinned at commit
@@ -15,19 +16,21 @@ kernel and its structure of the SFS statute book are used unchanged (Lake depend
 - [results/](results/): published findings and unpublished candidates, machine-readable
 - Site: https://sirmacke.github.io/sweden-agency-regulations/ (built from `site/` by `.github/workflows/pages.yml`)
 
-Status: Phase 1 pilot done, 9 December 2026. There are 33 references to SFS law no longer in force in Boverket,
-Finansinspektionen and Socialstyrelsen regulations, each checked against the current and the printed text and
-proved in Lean (`AgencyLaw/`). There are also 6 misprinted SFS numbers and 3 places where an agency's consolidated
-version differs from the printed text. 10 earlier findings were withdrawn after the printed-text check
-(`data/verified/print_check.csv`). Phase 2 (more collections, same pipeline) is under way; none of its results are
-in the report or among the published findings yet.
+Status: Phase 2 batch 1 done, 10 December 2026 (release v0.2.0). 11 of 91 collections checked: 429 regulations,
+5,305 citations, 215 candidates. There are 75 references to SFS law no longer in force (46 in provisions that still
+apply, 29 in regulations for schemes that have ended), each checked against the current and the printed text and
+proved in Lean (`AgencyLaw/`). There are also 7 misprinted SFS numbers and 3 places where an agency's consolidated
+version differs from the printed text. 10 Phase 1 findings were withdrawn after the printed-text check
+(`data/verified/print_check.csv`); none from Phase 2. ELSÄK-FS and NFS were skipped because their lists need
+JavaScript and have no open API. Phase 2 continues with more collections.
 
 Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
 
 ## Releases
 
-Each change to the published numbers gets a GitHub release with a tag (v0.1.0 is the pilot). A new batch of
+Each change to the published numbers gets a GitHub release with a tag (v0.1.0 is the pilot, v0.2.0 Phase 2
+batch 1). A new batch of
 findings is a minor release (v0.2.0, ...); a correction is a patch release (v0.2.1, ...). The notes have a short
 "what changed" table, and when a correction lowers a number the notes say so plainly. The notes are kept in
 `docs/releases/` and published with `gh release create <tag> --title "<tag> – <name>" --notes-file docs/releases/<tag>.md`.

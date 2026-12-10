@@ -1,23 +1,23 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av tre författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av elva författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats.
 
-Resultaten nedan är från pilotens första fas (tre samlingar, texter hämtade den 9 december 2026). En andra fas, med
-samma metod på fler samlingar, pågår; dess resultat ingår inte här ännu. Kort version på engelska:
-[REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md). Maskinläsbara resultat:
-[results/](results/). Arbetet bygger på Gustav Fredriksons
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och den första
+omgången i fas 2 (åtta samlingar till, hämtade den 10 december 2026). Fas 2 fortsätter med samma metod på fler
+samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
+Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
 
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **33 hänvisningar till lag som inte längre gäller**, i 23 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **30 i bestämmelser som fortfarande tillämpas** (20 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **3 i föreskrifter som hör till en ordning som har upphört** (3 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **6 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **75 hänvisningar till lag som inte längre gäller**, i 48 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **46 i bestämmelser som fortfarande tillämpas** (33 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **29 i föreskrifter som hör till en ordning som har upphört** (15 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **7 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **3 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -36,6 +36,18 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | BFS | Boverket | 50 | Boverkets öppna API och PDF:er på rinfo.boverket.se |
 | FFFS | Finansinspektionen | 69 (av 132 gällande; 49 rena upphävanden och 14 rena allmänna råd utelämnade) | fi.se, konsoliderade versioner där de täcker senaste ändringen |
 | SOSFS / HSLF-FS | Socialstyrelsen | 101 | Socialstyrelsens förteckning över gällande författningar, uppdaterad till 9 december 2026 |
+| AFS | Arbetsmiljöverket | 15 (en ännu inte ikraftträdd föreskrift utelämnad) | av.se, tryckta grundföreskrifter och ändringar |
+| MCFFS | Myndigheten för civilt försvar | 68, varav 58 i äldre serier (MSBFS, SRVFS, SÄIFS, KBMFS) | mcf.se, förteckningen över gällande regler |
+| SSMFS | Strålsäkerhetsmyndigheten | 39 (två rena allmänna råd utelämnade) | stralsakerhetsmyndigheten.se |
+| KIFS | Kemikalieinspektionen | 3 | kemi.se, konsoliderade versioner |
+| SKSFS | Skogsstyrelsen | 15 | skogsstyrelsen.se |
+| HVMFS | Havs- och vattenmyndigheten | 28, varav 8 i FIFS (ett rent allmänt råd utelämnat) | havochvatten.se |
+| EIFS | Energimarknadsinspektionen | 34 (två ännu inte ikraftträdda föreskrifter utelämnade) | ei.se |
+| KFMFS | Kronofogdemyndigheten | 7 (en ännu inte ikraftträdd föreskrift utelämnad) | kronofogden.se |
+
+Sammanlagt 429 föreskrifter med 5 305 lagrumshänvisningar. Två samlingar i fas 2 kunde inte granskas:
+Elsäkerhetsverkets (ELSÄK-FS) och Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan
+JavaScript, och det finns inget dokumenterat öppet API. De hoppades därför över.
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
 annars grundförfattningen följd av alla ändringsförfattningar.
@@ -51,12 +63,17 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    28 oktober 2026.
 3. **Granskning.** Varje kandidat lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till
    äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.
+   Detsamma gäller hänvisningar som en hänvisningsregel i SFS styr om till den nya lagen. Exempel: KBMFS 2003:3
+   räknar arvodet utifrån prisbasbeloppet enligt lagen (1962:381) om allmän försäkring, men 1 kap. 7 § och
+   2 kap. 4 § lagen (2010:111) om införande av socialförsäkringsbalken styr om hänvisningen till
+   socialförsäkringsbalken. I fas 2 läste en andra granskare (Claude Opus) alla fynd som Codex hade bekräftat. Av
+   43 fynd och ett felskrivet nummer behölls alla utom KBMFS 2003:3, och anmärkningarna skrevs om.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
 5. **Tryckt text.** Varje fynd jämfördes med den tryckta författningen: grundförfattningen eller den
    ändringsförfattning som gav bestämmelsen dess nuvarande lydelse. Bara fynd som finns i den tryckta texten
-   redovisas som fynd.
+   redovisas som fynd. Tio fynd från fas 1 återkallades vid den kontrollen; inget av fynden från fas 2.
 
 Ett bevis visar att hänvisningen pekar på något som inte gäller. Det visar inte att bestämmelsen saknar
 rättsverkan. Övergångsregler eller allmänna hänvisningsregler kan ge den verkan ändå, och sådana fall anges i
@@ -64,12 +81,27 @@ anmärkningen.
 
 ## Fynd
 
+De flesta fynden i MCFFS (25 av 31) gäller föreskrifter för en ordning som har upphört. 20 av dem finns i åtta
+äldre föreskrifter från Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) och MSB (MSBFS 2009:7) som
+meddelades med stöd av lagen (1988:868) och förordningen (1988:1145) om brandfarliga och explosiva varor. Båda
+ersattes den 1 september 2010 (SFS 2010:1011 och 2010:1075), men föreskrifterna har inte meddelats på nytt och
+står fortfarande som gällande i myndighetens förteckning. För dem är frågan snarare om de ska upphävas eller
+ersättas än om hänvisningen ska rättas.
+
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
 | Boverket (BFS) | 2 | 1 |
 | Finansinspektionen (FFFS) | 5 | 1 |
 | Socialstyrelsen (SOSFS, HSLF-FS) | 23 | 1 |
+| Arbetsmiljöverket (AFS) | 0 | 0 |
+| Myndigheten för civilt försvar (MCFFS) | 6 | 25 |
+| Strålsäkerhetsmyndigheten (SSMFS) | 2 | 0 |
+| Kemikalieinspektionen (KIFS) | 1 | 0 |
+| Skogsstyrelsen (SKSFS) | 1 | 0 |
+| Havs- och vattenmyndigheten (HVMFS) | 5 | 0 |
+| Energimarknadsinspektionen (EIFS) | 1 | 1 |
+| Kronofogdemyndigheten (KFMFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -105,6 +137,22 @@ anmärkningen.
 | SOS-23 | HSLF-FS 2022:49 | 7 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 7 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; 2 § hänvisar i gällande lydelse (t.o.m. HSLF-FS 2025:42) till socialtjänstlagen (2025:400), men 7 § har inte ändrats. |
 | SOS-24 | HSLF-FS 2025:3 | 3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; ändringen HSLF-FS 2025:45 uppdaterade andra hänvisningar till socialtjänstlagen (2025:400) men inte dessa. |
 | SOS-25 | SOSFS 1996:28 | kommentaren i avsnitt 2 (Respekt för den avlidne) | sjukvårdslagen (1982:763, HSL) | 2017-04-01 | SFS 2017:30 | Kommentartexten hänvisar till 2 c § hälso- och sjukvårdslagen (1982:763, HSL), som upphävdes den 1 april 2017 och ersattes av hälso- och sjukvårdslagen (2017:30). Föreskriften har inga ändringar, så den tryckta grundförfattningen är gällande text. |
+| P2-KIFS-1 | KIFS 2017:7 | 12 kap. 7 § | förordningen (2007:1205) | 2020-04-01 | SFS 2020:57 | 12 kap. 7 §, i lydelse enligt KIFS 2020:6, anger att det av förordningen (2007:1205) med instruktion för Läkemedelsverket framgår att Giftinformationscentralen är det utsedda organet i Sverige. Den förordningen upphävdes den 1 april 2020 och ersattes av förordningen (2020:57) med instruktion för Läkemedelsverket, där uppgiften finns i 20 §. |
+| P2-SKSFS-1 | SKSFS 2002:2 | 7 kap. 5 § | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | Enligt 7 kap. 5 § får växtdelar och plantor saluföras endast om de står i överensstämmelse med växtskyddslagen (1972:318) eller föreskrifter som meddelats med stöd av den. Lagen upphävdes den 1 juli 2022 och ersattes av växtskyddslagen (2022:725). |
+| P2-EIFS-2 | EIFS 2022:11 | 2 kap. 5 § | lagen (1997:614) | 2019-01-01 | SFS 2018:597 | 2 kap. 5 § hänvisar till lagen (1997:614) om kommunal redovisning. Den lagen upphävdes redan den 1 januari 2019 och ersattes av lagen (2018:597) om kommunal bokföring och redovisning. |
+| P2-MCFFS-1 | MCFFS 2026:4 | 1 kap. 3 och 5 §§, 2 kap. 5–7 §§ och 3 kap. 4 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Undantagen i 1 kap. 3 och 5 §§, 2 kap. 5–7 §§ och 3 kap. 4 § hänvisar till vapenlagen (1996:67). Den lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-MCFFS-2 | MCFFS 2026:3 | 2 kap. 2, 4 och 5 §§ | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Undantagen från tillståndsplikt i 2 kap. 2, 4 och 5 §§ hänvisar till vapenlagen (1996:67). Den lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-MCFFS-3 | MSBFS 2024:11 | bilaga, 16.1.2 anm. 2 | avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | Anmärkning 2 till avsnitt 16.1.2 i bilagan anger att transport av avfall även regleras i avfallsförordningen (2011:927). Den förordningen upphävdes redan den 1 augusti 2020 och ersattes av avfallsförordningen (2020:614). |
+| P2-MCFFS-4 | MSBFS 2021:8 | bilagan, punkt 1 | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | Punkt 1 i bilagan beskriver vård och omsorg bland annat som verksamhet enligt socialtjänstlagen (2001:453). Den lagen upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400). |
+| P2-MCFFS-5 | MSBFS 2021:8 | bilagan, punkt 4 | lagen (1966:742) | 2025-01-01 | SFS 2024:1082 | Punkt 4 i bilagan avser byggnader med verksamhet som kräver tillstånd enligt lagen (1966:742) om hotell- och pensionatrörelse. Den lagen upphävdes den 1 januari 2025 och ersattes av lagen (2024:1082) om hotell- och pensionatsrörelser, som i stället kräver anmälan till Polismyndigheten. |
+| P2-MCFFS-9 | MSBFS 2011:5 | 2 § | 24 § förordningen (2006:942) | 2016-04-01 | SFS 2015:1051 | 2 § hänvisar till signalen beredskapslarm enligt 24 § förordningen (2006:942) om krisberedskap och höjd beredskap. Den förordningen upphävdes den 1 april 2016; signalen beskrivs nu i 10 § förordningen (2015:1053) om totalförsvar och höjd beredskap. |
+| P2-SSMFS-1 | SSMFS 2018:3 | 3 § | avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | Ordförklaringarna i 3 § hänvisar till avfallsförordningen (2011:927). Den förordningen upphävdes den 1 augusti 2020 och ersattes av avfallsförordningen (2020:614). |
+| P2-SSMFS-2 | SSMFS 2008:12 | 7 § tredje stycket | säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | 7 § tredje stycket, i lydelse enligt SSMFS 2022:3 (beslutad den 9 februari 2022), hänvisar till säkerhetsskyddsförordningen (2018:658). Den förordningen upphävdes redan den 1 december 2021 och ersattes av säkerhetsskyddsförordningen (2021:955). |
+| P2-HVMFS-1 | FIFS 1994:14 | 1 § andra stycket och 2 § 3 | lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | 1 § andra stycket (lydelse enligt FIFS 2011:11) och definitionen av inomskärs i 2 § 3 utgår från baslinjerna i lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner. |
+| P2-HVMFS-2 | FIFS 1994:14 | 2 § 4 | 3 § lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | Definitionen av utomskärs i 2 § 4 hänvisar till territorialhavet enligt 3 § lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner. |
+| P2-HVMFS-3 | HVMFS 2019:21 | 3 § | förordningen (2018:1939) | 2026-05-15 | SFS 2026:311 | 3 § ger termer och begrepp samma betydelse som i förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter. |
+| P2-HVMFS-4 | HVMFS 2019:21 | 8 § och 11 § | 8 § förordning (2018:1939) | 2026-05-15 | SFS 2026:311 | 8 § och 11 § (lydelse enligt HVMFS 2020:16) hänvisar till tillstånd enligt 8 § förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter. |
+| P2-HVMFS-5 | FIFS 2004:2 | bilaga 2, punkt 8 | 21 § första stycket djurskyddslagen (1988:534) | 2019-04-01 | SFS 2018:1192 | Bilaga 2 punkt 8 avser Djurförsöksetiska nämndens utlåtande vid etisk prövning enligt 21 § första stycket djurskyddslagen (1988:534). Den lagen upphävdes den 1 april 2019 och ersattes av djurskyddslagen (2018:1192). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -113,6 +161,32 @@ anmärkningen.
 | BFS-3 | BFS 2016:10 | 30 § förordningen (2016:880) | se anm. | Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas? |
 | FFFS-1 | FFFS 2002:8 | 13 § lagen (2000:1087) | 2019-01-01 | 1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, och föreskriften hänvisar därför till en paragraf som inte längre gäller. Om föreskriften har stöd i annan lag har inte prövats här. |
 | SOS-21 | HSLF-FS 2016:61 | 7 § andra stycket förordningen (2015:454) | 2023-01-01 | Föreskrifterna kompletterar förordningen (2015:454) om statsbidrag till kvinno- och tjejjourer (ingressen och 1 §), som upphävdes den 1 januari 2023 och ersattes av förordningen (2022:257); den gamla förordningen gäller bara för bidrag som beviljats före 2023. |
+| P2-EIFS-1 | EIFS 2013:3 | 3 kap. 9 c § ellagen (1997:857) | 2027-01-01 | Enligt 1 § gäller föreskrifterna de risk- och sårbarhetsanalyser och åtgärdsplaner som ska upprättas enligt 3 kap. 9 c § ellagen (1997:857). Den paragrafen upphävdes den 1 juli 2022 (SFS 2022:596) och kraven finns nu i 3 kap. 45 § ellagen; föreskrifterna meddelades med stöd av elförordningen (2013:208), som upphävdes den 1 juni 2023. |
+| P2-MCFFS-6 | MSBFS 2020:7 | 19 § förordningen (2015:1052) | 2022-10-01 | 1 kap. 1 § anger att föreskrifterna gäller säkerhetskrav enligt 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, med stöd av vilken föreskrifterna också meddelades. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap. |
+| P2-MCFFS-7 | MSBFS 2020:7 | 10 § förordning (2015:1052) | 2022-10-01 | 5 kap. 1 § ställer särskilda krav på myndigheter som har ett särskilt ansvar för krisberedskapen enligt 10 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap. |
+| P2-MCFFS-8 | MSBFS 2020:6 | 19 § förordningen (2015:1052) | 2022-10-01 | 1 kap. 1 § anger att föreskrifterna gäller säkerhetskrav enligt 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, med stöd av vilken föreskrifterna också meddelades. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap. |
+| P2-MCFFS-10 | MSBFS 2009:7 | lagen (1988:868) | 2010-09-01 | 1 kap. 2 § ger begreppen samma betydelse som i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-11 | MSBFS 2009:7 | förordningen (1988:1145) | 2010-09-01 | 1 kap. 2 § ger begreppen samma betydelse som i förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-12 | MSBFS 2009:7 | lagen (1992:1119) | 2011-08-01 | Definitionerna av ackrediterat certifieringsorgan, kontrollorgan och laboratorium i 1 kap. 2 § hänvisar till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll. |
+| P2-MCFFS-13 | SRVFS 2006:6 | 3 kap. 3 § första stycket lagen (2006:545) | 2026-06-01 | Föreskrifterna gäller undantag från underrättelseskyldigheten enligt 3 kap. 3 § första stycket lagen (2006:545) om skyddsrum (rubriken, 1 och 2 §§). Lagen upphävdes den 1 juni 2026 och ersattes av lagen (2026:440) om skyddsrum och skyddade utrymmen, där underrättelseskyldigheten finns i 3 kap. 2 §. |
+| P2-MCFFS-14 | SRVFS 2006:6 | 3 kap. 2 § förordningen (2006:638) | 2026-06-01 | 1 § hänvisar till 3 kap. 2 § andra stycket förordningen (2006:638) om skyddsrum, med stöd av vilken föreskrifterna meddelades. Förordningen upphävdes den 1 juni 2026 och ersattes av förordningen (2026:443) om skyddsrum och skyddade utrymmen. |
+| P2-MCFFS-15 | SRVFS 2004:7 | lagen (1988:868) | 2010-09-01 | 2 § ger begreppen samma betydelse som i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-16 | SRVFS 2004:7 | förordningen (1988:1145) | 2010-09-01 | 2 § ger begreppen samma betydelse som i förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-18 | SÄIFS 1999:2 | lagen (1988:868, LBE) | 2010-09-01 | Punkt 1.2 anger att väteperoxid är brandfarlig vara enligt lagen (1988:868) om brandfarliga och explosiva varor, och punkt 12.1 hänvisar till samma lag för ansvar. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-19 | SÄIFS 1998:5 | lagen (1992:1119) | 2011-08-01 | Definitionen av ackrediterat kontrollorgan i tredjepartsställning i 2.1 hänvisar till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll. |
+| P2-MCFFS-20 | SÄIFS 1998:5 | lagen (1988:868) | 2010-09-01 | Punkt 6.1 anger att bestämmelser om ansvar och förverkande finns i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-21 | SÄIFS 1996:4 | lagen (1988:868) | 2010-09-01 | Punkt 1.2, förkortningen LBE i 2.1 och punkt 11.1 hänvisar till lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-22 | SÄIFS 1996:4 | Förordning (1988:1145) | 2010-09-01 | Förkortningen FBE i 2.1 avser förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-23 | SÄIFS 1995:6 | lagen (1988:868) | 2010-09-01 | Punkt 1.2 anger att ammoniumnitrat är brandfarlig vara enligt lagen (1988:868) om brandfarliga och explosiva varor och förordningen (1988:1145). Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-24 | SÄIFS 1995:6 | förordningen (1988:1145) | 2010-09-01 | Punkt 1.2 hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-25 | SÄIFS 1989:5 | lagen (1988:868) | 2010-09-01 | 2 § anger att bestämmelserna om brandfarliga varor i lagen (1988:868) om brandfarliga och explosiva varor gäller för NC-varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-26 | SÄIFS 1989:5 | förordningen (1988:1145) | 2010-09-01 | 2 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-27 | SÄIFS 1989:5 | 14 § förordningen (1988:1145) | 2010-09-01 | 10 § gör undantag från kravet på varningsanslag enligt 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-28 | SÄIFS 1989:5 | 11 § första stycket lagen (1988:868) | 2010-09-01 | 11 § gäller tillstånd till hantering enligt 11 § första stycket lagen (1988:868) om brandfarliga och explosiva varor. Lagen ersattes den 1 september 2010 av lagen (2010:1011) om brandfarliga och explosiva varor. |
+| P2-MCFFS-29 | SÄIFS 1989:4 | lagen (1988:868) | 2010-09-01 | 2 § anger att bestämmelserna om brandfarliga varor i lagen (1988:868) om brandfarliga och explosiva varor gäller för brandfarlig biograffilm. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-30 | SÄIFS 1989:4 | förordningen (1988:1145) | 2010-09-01 | 2 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-31 | SÄIFS 1989:4 | 14 § förordningen (1988:1145) | 2010-09-01 | 10 § gör undantag från kravet på varningsanslag enligt 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-MCFFS-32 | SÄIFS 1989:4 | 11 § första stycket lagen (1988:868) | 2010-09-01 | 11 § anger när tillstånd enligt 11 § första stycket lagen (1988:868) om brandfarliga och explosiva varor krävs för brandfarlig biograffilm. Lagen ersattes den 1 september 2010 av lagen (2010:1011) om brandfarliga och explosiva varor. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -124,6 +198,7 @@ anmärkningen.
 | FFFS | FFFS 2019:21 | bilaga 1 a och 1 b, avsnitt 1.1 | Bilagorna 1 a och 1 b (ansökan om ägarprövning) hänvisar till "15 kap. 1 § försäkringsrörelselagen (2010:43)", både i den tryckta grundförfattningen och i den konsoliderade versionen. Rätt nummer är 2010:2043, vilket också anges i inledningen till samma bilagor. |
 | FFFS | FFFS 2024:21 | ingressen | Ingressen anger bemyndigande i 5 kap. 2 § 5 "förordningen (2024:329) om bank- och finansieringsrörelse"; förordningen om bank- och finansieringsrörelse har nummer 2004:329. |
 | FFFS | FFFS 2025:2 | 6 kap. 1 § | 6 kap. 1 § hänvisar till "7 § inkassolagen (1974:82)" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna. |
+| HVMFS | HVMFS 2019:25 | 4 kap. 8 § | 4 kap. 8 § hänvisar till 25 och 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter har nummer 1998:1388. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -137,6 +212,8 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
+- Elva av 91 samlingar är granskade. ELSÄK-FS och NFS hoppades över (se ovan). I den gemensamma samlingen HSLF-FS
+  granskades bara Socialstyrelsens egna föreskrifter.
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
 - Paragrafhänvisningar kontrolleras bara när kapitlet står utskrivet direkt före lagen.
 - Konsoliderade versioner är inte officiella. Alla redovisade fynd har kontrollerats mot den tryckta
@@ -151,9 +228,13 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 <!-- COST -->
 Piloten (tre samlingar, 220 föreskrifter, cirka 3 500 lagrumshänvisningar) gjordes den 9 december 2026 av AI-agenter
-(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 78 kandidater, kontroll mot tryckt text och Lean-bevis. Agenterna
-arbetade parallellt, en per samling. Abonnemanget kostar 200 USD i månaden, och piloten använde en mindre del av en
-veckas kvot. Den exakta andelen redovisas i `docs/usage-log.md`.
+(Claude) på ungefär 35 minuter. Det omfattar hämtning, läsning, granskning av 78 kandidater och Lean-bevis.
+Agenterna arbetade parallellt, en per samling. Kontrollen mot tryckt text gjordes efteråt av Codex. Abonnemanget
+kostar 200 USD i månaden, och fas 1 använde en mindre del av en veckas kvot.
+
+Fas 2, omgång 1 (åtta samlingar, 209 föreskrifter, 1 767 lagrumshänvisningar, 137 kandidater) kördes natten till den
+10 december 2026, till största delen av Codex: hämtning, läsning, granskning och kontroll mot tryckt text. Claude
+Opus gjorde den andra granskningen av fynden. Tid och kvot för båda faserna redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
 aktuella. Någon jämförelse görs därför inte här. Varje fynd behöver ändå läsas av en människa på myndigheten innan
@@ -162,5 +243,7 @@ det rättas.
 ## Källor och tack
 
 SFS-data: Sveriges riksdag via lexifina/sweden-law. Bevisramverk: Gustav Fredrikson, lean-swedish-law (CC0), som
-i sin tur bygger på Lexifinas lean-romania-law. Föreskrifterna har hämtats från Boverket, Finansinspektionen och
-Socialstyrelsen. Författningar omfattas inte av upphovsrätt (1 kap. 9 § upphovsrättslagen).
+i sin tur bygger på Lexifinas lean-romania-law. Föreskrifterna har hämtats från Boverket, Finansinspektionen,
+Socialstyrelsen, Arbetsmiljöverket, Myndigheten för civilt försvar, Strålsäkerhetsmyndigheten, Kemikalieinspektionen,
+Skogsstyrelsen, Havs- och vattenmyndigheten, Energimarknadsinspektionen och Kronofogdemyndigheten. Författningar
+omfattas inte av upphovsrätt (1 kap. 9 § upphovsrättslagen).

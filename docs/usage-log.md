@@ -52,7 +52,7 @@ One Claude Fable 5.2 session (high effort), look and layout of `site/index.html`
 
 | Date | Task | Agent | Notes |
 |---|---|---|---|
-| 2026-12-10 | batch 1: 10 collections fetched, scanned, verified, print-checked | Codex gpt-6.2-sol (high) | 8 done, 2 skipped (ELSÄK-FS, NFS: JavaScript listings); 209 regulations, 137 candidates, 43 confirmed + 1 typo, all print yes |
+| 2026-12-10 | batch 1: 10 collections fetched, scanned, verified, print-checked | Codex gpt-6.2-sol (high) | 8 done, 2 skipped (ELSÄK-FS, NFS: JavaScript listings); 209 regulations, 137 candidates, 43 confirmed + 1 typo, all print yes; after the Opus second review 42 published (KBMFS 2003:3 dropped: redirected by lagen (2010:111)) |
 | 2026-12-10 | repo structure: results/, SOURCE_COMMIT, CI | Codex | |
 | 2026-12-10 | README top, REPORT.md, REPRODUCE.md, RAPPORT updates | Claude Opus (high) | Max: Opus for anything important |
 | 2026-12-10 | Swedish wording review of the page | Codex | |
