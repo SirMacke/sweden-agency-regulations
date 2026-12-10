@@ -1,0 +1,176 @@
+Skatteverkets författningssamling
+
+ISSN 1652-1420                                 *
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                          SKVFS 2012:5
+Skatteverkets föreskrifter
+om ändring av Skatteverkets föreskrifter                                                 Kassaregister
+(SKVFS 2009:2) om kontrollenhet till                                                     Utkom från trycket
+kassaregister;                                                                           den 19 oktober 2012
+
+beslutade den 15 oktober 2012.
+
+   Skatteverket föreskriver med stöd av 9 kap. 3 § skatteförfarandeför-
+ordningen (2011:1261) i fråga om Skatteverkets föreskrifter (SKVFS
+2009:2) om kontrollenhet till kassaregister1
+   dels att 14 kap. 3 § ska upphöra att gälla,
+   dels att 1 kap. 1 §, 2 kap. 1, 2, 7 och 11 §§, 11 kap. 1 §, 14 kap. 1
+ och 6 §§ ska ha följande lydelse,
+   dels att det i föreskrifterna ska införas en ny paragraf, 3 kap. 7 §,
+samt närmast före 3 kap. 7 § ska införas en ny rubrik av följande lydel-
+se.
+
+1 kap.           Föreskrifternas tillämpningsområde
+1 §    I Skatteverkets föreskrifter (SKVFS 2009:1) om krav på kassa-
+register finns allmänna bestämmelser om krav på sådana kassaregister
+som avses i 39 kap. 2 § skatteförfarandelagen (2011:1244). Av 1 §
+Skatteverkets föreskrifter om krav på kassaregister framgår att till
+kassaregistret ska alltid vara kopplat en kontrollenhet som en del i
+systemet. I dessa föreskrifter finns särskilda bestämmelser om kon-
+trollenheten.
+
+2 kap.           Definitioner
+1 §    Med  företag avses i dessa föreskrifter den som ska använda
+kassaregister enligt 39 kap. 4 § skatteförfarandelagen (2011:1244).
+   Med registrering avses i dessa föreskrifter att uppgifter om försälj-
+ning och annan löpande användning har behandlats av ett kassaregister
+så att uppgifterna ska kunna ingå i en Z-dagrapport.
+2 §    Med  kontrollremsa och journalminne avses i dessa föreskrifter
+detsamma som sägs i 42 kap. 2 § skatteförfarandelagen (2011:1244).
+
+
+
+
+
+1   Författningen omtryckt SKVFS 2009:12.
+av den 22 juni 1998 om ett informationsförfarande beträffande tekniska Anmälan har gjorts enligt Europaparlamentets och rådets direktiv 98/34/EG
+standarder och föreskrifter och beträffande föreskrifter för informations-
+samhällets tjänster (EGT L 204, 21.7.1998, s.37, Celex 31998L0034, ändrat
+genom Europaparlamentets och rådets direktiv 98/48/EG (EGT L 217,
+5.8.1998, s.18, Celex 31998L0048).
+
+
+                                                                                                              1
+
+ SKVFS 2012:5
+                              7 §    Med  kvittotyp  normal avses i dessa föreskrifter dels ett sådant
+                              kvitto (kassakvitto) som enligt 39 kap. 7 § skatteförfarandelagen
+                              (2011:1244) ska tas fram och erbjudas kunden och dels returkvitto
+                              enligt 2 § Skatteverkets föreskrifter (SKVFS 2009:1) om krav på
+                              kassaregister.
+                              11 §    Med  tillverkningsnummer avses i dessa föreskrifter ett unikt
+                              nummer på 17 alfanumeriska tecken som identifierar en kontrollenhet
+                              och tillverkaren. De fem första tecknen ska vara en unik identitet för
+                              tillverkaren. Dessa ska efterföljas av tolv tecken som ska vara en unik
+                              identitet för en kontrollenhet.
+                                 Tecken för tillverkningsnumret får endast utgöras av a–z, A–Z, 0–9,
+                              mellanslag och bindestreck.
+
+                              3 kap.           Allmänna krav på en kontrollenhet
+                              Skatteverkets huvudnyckel
+
+                              7 §    Av 11 kap. 1 § första stycket framgår att en giltig huvudnyckel
+                              utfärdad av Skatteverket ska användas vid generering av individuella
+                              krypteringsnycklar till varje kontrollenhet. På ansökan av den som vill
+                              tillverka kontrollenheter ska Skatteverket skyndsamt utfärda en huvud-
+                              nyckel om sökanden kan uppvisa certifikat att aktuell kontrollenhets-
+                              modell är certifierad i enlighet med dessa föreskrifter. Skatteverkets
+                              huvudnyckel utfärdas endast för en viss tid eller för tillverkning av ett
+                              visst antal kontrollenheter. I 14 kap. 29–33 §§ finns bestämmelser om
+                              hur tillverkaren ska hantera Skatteverkets huvudnyckel i sin produk-
+                              tionsmiljö.
+                                 Skatteverkets huvudnyckel får inte användas för tillverkning av
+                              kontrollenheter om sådana övervakande åtgärder som ett certifierings-
+                              organ ska utföra enligt 14 kap. 17 och 18 §§ inte utförs. Om sådana
+                              åtgärder inte kan utföras beroende på att certifieringsorganets ackre-
+                              ditering upphört att gälla utgör detta inte hinder mot att Skatteverkets
+                              huvudnyckel får användas för tillverkning av kontrollenheter under
+                              högst sex månader efter det att certifieringsorganets ackreditering åter-
+                              kallades.
+
+                              11 kap.         Kryptering
+                              1 §    En giltig huvudnyckel utfärdad av Skatteverket ska användas vid
+                              generering av individuella krypteringsnycklar till varje kontrollenhet. I
+                              3 kap. 7 § finns bestämmelser om utfärdande av Skatteverkets huvud-
+                              nyckel. I 14 kap. 29–33 §§ finns bestämmelser om hur tillverkaren ska
+                              hantera Skatteverkets huvudnyckel i sin produktionsmiljö.
+                                 Skatteverkets huvudnyckel får inte användas för annat ändamål än
+                              vad som anges i första stycket.
+
+
+
+
+
+2
+
+                                                                                         SKVFS 2012:5
+14 kap.         Certifiering av kontrollenhet
+1 §    Bestämmelser om krav på certifiering av kontrollenheter och om
+ackreditering av de organ som får utföra certifieringen finns i 39 kap.
+8 § andra stycket skatteförfarandelagen (2011:1244) respektive i
+9 kap. 2 § första stycket skatteförfarandeförordningen (2011:1261). Av
+1 § andra stycket Skatteverkets föreskrifter (SKVFS 2009:1) om krav
+på kassaregister framgår att en kontrollenhet alltid ska ingå som en del
+i ett kassaregister. Av 14 § andra stycket i samma föreskrifter framgår
+att en kontrollenhet ska vara certifierad.
+   Ett certifieringsorgan ska uppfylla kraven i SWEDAC:s föreskrifter
+om organ som certifierar produkter.
+
+6 §    Av 9 kap. 2 § andra stycket skatteförfarandeförordningen
+(2011:1261) framgår att certifiering även får utföras av ett organ från
+ett annat land inom Europeiska ekonomiska samarbetsområdet (EES)
+eller från ett land utanför EES som Europeiska unionen har träffat
+avtal med om ömsesidigt erkännande.
+   Certifieringsorganet ska i sådant fall uppfylla kraven i standarden
+SS-EN 45011:1998 – Certifieringsorgan – Allmänna krav vid certifie-
+ring av produkter (ISO/IEC Guide 65:1996) och ha ackrediterats för
+uppgiften av ett ackrediteringsorgan som uppfyller kraven i standarden
+SS-EN ISO/IEC 17011:2005.
+___________
+
+   Dessa föreskrifter träder i kraft den 1 november 2012.
+
+På Skatteverkets vägnar
+
+INGEMAR HANSSON
+                                         Anders Bäck
+                                         (Produktionsavdelningen,
+                                         verksamhetsenhet 3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                           3

@@ -1,0 +1,414 @@
+reg,kind,base_reg,status,source_url
+RSFS 1996:14,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/330977.html?date=1996-01-01
+RSFS 2000:12,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/369878.html?date=2000-06-19
+RSFS 2001:23,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/18721.html?date=2001-01-01
+RSFS 2002:20,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/18701.html?date=2002-10-18
+RSFS 2002:29,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/18691.html?date=2002-01-01
+RSFS 2002:32,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/411040.html?date=2002-12-06
+RSFS 2003:25,amendment,RSFS 2002:32,obtained-before,https://www4.skatteverket.se/rattsligvagledning/428512.html?date=2023-02-08
+RSFS 2003:31,amendment,RSFS 2002:32,obtained-before,https://www4.skatteverket.se/rattsligvagledning/18621.html?date=2003-01-01
+RSFS 2003:16,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332127.html?date=2003-04-11
+RSFS 2003:39,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/411092.html?date=2003-12-15
+SKVFS 2004:7,amendment,RSFS 2003:39,none,
+SKVFS 2004:15,amendment,RSFS 2003:39,none,
+SKVFS 2004:37,amendment,RSFS 2003:39,obtained-before,https://www4.skatteverket.se/rattsligvagledning/321508.html?date=2004-12-17
+SKVFS 2004:31,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332128.html?date=2004-01-01
+SKVFS 2004:36,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332129.html?date=2004-12-10
+SKVFS 2005:29,amendment,SKVFS 2004:36,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332141.html?date=2005-12-27
+SKVFS 2004:38,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/411104.html?date=2004-12-13
+SKVFS 2004:39,amendment,SKVFS 2004:38,none,
+SKVFS 2005:13,amendment,SKVFS 2004:38,none,
+SKVFS 2005:16,amendment,SKVFS 2004:38,obtained-before,https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4c77/1698821619609/SKVFS%202005%2016.pdf
+SKVFS 2005:28,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/411166.html?date=2005-12-16
+SKVFS 2006:16,amendment,SKVFS 2005:28,none,
+SKVFS 2006:25,amendment,SKVFS 2005:28,obtained-before,https://www4.skatteverket.se/rattsligvagledning/18551.html?date=2006-11-17
+SKVFS 2006:13,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332200.html?date=2006-06-26
+SKVFS 2006:14,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332210.html?date=2006-06-29
+SKVFS 2006:19,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332213.html?date=2006-10-13
+SKVFS 2009:10,amendment,SKVFS 2006:19,obtained-before,https://www4.skatteverket.se/download/18.23a7d9f315064c2d0294791/1698823998875/SKVFS%202009%2010.pdf
+SKVFS 2006:21,base,,obtained-before,https://www4.skatteverket.se/rattsligvagledning/332214.html?date=2006-10-27
+SKVFS 2007:29,amendment,SKVFS 2006:21,obtained-before,https://www4.skatteverket.se/download/18.23a7d9f315064c2d0294d84/1698825109800/SKVFS%202007%2029.pdf
+SKVFS 2006:30,base,,obtained-before,https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e100c/1698825125499/SKVFS%202006%2030.pdf
+SKVFS 2007:8,amendment,SKVFS 2006:30,wayback-official,https://web.archive.org/web/20250517104103id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d02947ea/1698823948384/SKVFS%202007%208.pdf
+SKVFS 2007:18,amendment,SKVFS 2006:30,wayback-official,https://web.archive.org/web/20240622003926id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0ec76/1698823943830/SKVFS%202007_18.pdf
+SKVFS 2007:10,base,,wayback-official,https://web.archive.org/web/20250519154601id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0ed65/1698823947371/SKVFS%202007%2010.pdf
+SKVFS 2007:19,base,,wayback-official,https://web.archive.org/web/20250517105706id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4d73/1698823949358/SKVFS%202007%2019.pdf
+SKVFS 2007:23,base,,wayback-official,https://web.archive.org/web/20250517103238id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0ebe5/1698824077709/SKVFS%202007%2023.pdf
+SKVFS 2008:5,amendment,SKVFS 2007:23,wayback-official,https://web.archive.org/web/20250517113420id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841536103/1698823943266/SKVFS%202008%205.pdf
+SKVFS 2008:18,amendment,SKVFS 2007:23,wayback-official,https://web.archive.org/web/20250516144929id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4dd1/1698825086138/SKVFS%202008_18.pdf
+SKVFS 2007:28,base,,wayback-official,https://web.archive.org/web/20250327235618id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0eb34/1698825110436/SKVFS%202007%2028.pdf
+SKVFS 2008:23,amendment,SKVFS 2007:28,wayback-official,https://web.archive.org/web/20250516163354id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4dec/1698823994170/SKVFS%202008%2023.pdf
+SKVFS 2008:21,base,,wayback-official,https://web.archive.org/web/20250519153458id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e8f0/1698823996843/SKVFS%202008%2021.pdf
+SKVFS 2009:15,amendment,SKVFS 2008:21,wayback-official,https://web.archive.org/web/20250517121057id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295dc0/1698823939657/SKVFS%202009%2015.pdf
+SKVFS 2009:25,amendment,SKVFS 2008:21,wayback-official,https://web.archive.org/web/20250516160147id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84153611e/1698824138798/SKVFS%202009_25.pdf
+SKVFS 2009:2,base,,wayback-official,https://web.archive.org/web/20231205121428id_/https://www4.skatteverket.se/download/18.7d4d4f0515244e542f5a9fd/1698823966856/SKVFS%202009%202.pdf
+SKVFS 2009:12,amendment,SKVFS 2009:2,wayback-official,https://web.archive.org/web/20250519145608id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4e40/1698823941070/SKVFS%202009%2012.pdf
+SKVFS 2012:5,amendment,SKVFS 2009:2,wayback-official,https://web.archive.org/web/20240229015735id_/https://www4.skatteverket.se/download/18.241626861892077c213760/1698824164071/SKVFS%202012%205.pdf
+SKVFS 2016:1,amendment,SKVFS 2009:2,wayback-official,https://web.archive.org/web/20240413063939id_/http://www4.skatteverket.se/download/18.7d4d4f0515244e542f5a9a8/1698824243258/SKVFS%202016_1.pdf
+SKVFS 2009:7,base,,wayback-official,https://web.archive.org/web/20250516170139id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295fcd/1698824006489/SKVFS%202009%207.pdf
+SKVFS 2009:14,base,,wayback-official,https://web.archive.org/web/20250516162226id_/https://www4.skatteverket.se/download/18.71e5c03417f5a7815e81ae6/1698823940127/SKVFS%202009%2014.pdf
+SKVFS 2019:5,amendment,SKVFS 2009:14,wayback-official,https://web.archive.org/web/20250517173009id_/https://www4.skatteverket.se/download/18.241626861892077c213911/1698825145008/SKVFS%202019_5.pdf
+SKVFS 2021:9,amendment,SKVFS 2009:14,wayback-official,https://web.archive.org/web/20250516153103id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec101f7/1698824065198/SKVFS%202021_9.pdf
+SKVFS 2009:16,base,,wayback-official,https://web.archive.org/web/20250519131922id_/https://www4.skatteverket.se/download/18.129e67831531c34942b3974/1698823939133/SKVFS%202009%2016.pdf
+SKVFS 2009:26,base,,wayback-official,https://web.archive.org/web/20250517114230id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295cad/1698824138038/SKVFS%202009%2026.pdf
+SKVFS 2009:28,base,,wayback-official,https://web.archive.org/web/20250517120719id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295c7b/1698823967819/SKVFS%202009%2028.pdf
+SKVFS 2009:29,base,,wayback-official,https://web.archive.org/web/20250517113227id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4e11/1698824076635/SKVFS%202009%2029.pdf
+SKVFS 2009:32,base,,wayback-official,https://web.archive.org/web/20250517133143id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295b2d/1698823505384/SKVFS%202009%2032.pdf
+SKVFS 2009:33,base,,wayback-official,https://web.archive.org/web/20250517122551id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295a82/1698825156402/SKVFS%202009%2033.pdf
+SKVFS 2010:6,amendment,SKVFS 2009:33,wayback-official,https://web.archive.org/web/20250517133647id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c1eb4/1698824137386/SKVFS%202010%206.pdf
+SKVFS 2010:11,amendment,SKVFS 2009:33,wayback-official,https://web.archive.org/web/20250517143452id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841536139/1698824134370/SKVFS%202010_11.pdf
+SKVFS 2010:3,base,,wayback-official,https://web.archive.org/web/20250516143745id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e46c0/1698824132130/SKVFS%202010%203.pdf
+SKVFS 2010:7,base,,wayback-official,https://web.archive.org/web/20250517111821id_/https://www4.skatteverket.se/download/18.129e67831531c34942b317d/1698824136839/SKVFS%202010%207.pdf
+SKVFS 2010:8,base,,wayback-official,https://web.archive.org/web/20250517114930id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4677/1698824136152/SKVFS%202010%208.pdf
+SKVFS 2010:9,base,,wayback-official,https://web.archive.org/web/20250517111803id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e465f/1698824135580/SKVFS%202010_9.pdf
+SKVFS 2010:12,base,,wayback-official,https://web.archive.org/web/20250517111602id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e461b/1698823501203/SKVFS%202010%2012.pdf
+SKVFS 2010:13,base,,wayback-official,https://web.archive.org/web/20250517130644id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e45f0/1698823500120/SKVFS%202010%2013.pdf
+SKVFS 2010:14,base,,wayback-official,https://web.archive.org/web/20250517125856id_/https://www4.skatteverket.se/download/18.129e67831531c34942b31f0/1698825159124/SKVFS%202010%2014.pdf
+SKVFS 2010:15,base,,wayback-official,https://web.archive.org/web/20250517155415id_/https://www4.skatteverket.se/download/18.129e67831531c34942b31b5/1698825158150/SKVFS%202010%2015.pdf
+SKVFS 2010:16,base,,wayback-official,https://web.archive.org/web/20240621064816id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e1698/1698825157414/SKVFS%202010%2016.pdf
+SKVFS 2010:17,base,,wayback-official,https://web.archive.org/web/20250517122413id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e166f/1698825156853/SKVFS%202010%2017.pdf
+SKVFS 2010:18,base,,wayback-official,https://web.archive.org/web/20250520204120id_/https://www4.skatteverket.se/download/18.129e67831531c34942b33ba/1698824133284/SKVFS%202010%2018.pdf
+SKVFS 2010:24,base,,wayback-official,https://web.archive.org/web/20250517110036id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c23b9/1698824022592/SKVFS%202010%2024.pdf
+SKVFS 2011:3,amendment,SKVFS 2010:24,wayback-official,https://web.archive.org/web/20250517131629id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c1e1c/1698824018103/SKVFS%202011%203.pdf
+SKVFS 2011:9,amendment,SKVFS 2010:24,wayback-official,https://web.archive.org/web/20240724115107id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841536154/1698824021854/SKVFS%202011_9.pdf
+SKVFS 2010:25,base,,wayback-official,https://web.archive.org/web/20250519121614id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e15bd/1698824021131/SKVFS%202010%2025.pdf
+SKVFS 2011:2,base,,wayback-official,https://web.archive.org/web/20250517114526id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7262/1698824019575/SKVFS%202011%202.pdf
+SKVFS 2011:19,amendment,SKVFS 2011:2,wayback-official,https://web.archive.org/web/20250517111759id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e4765/1698824146396/SKVFS%202011%2019.pdf
+SKVFS 2011:4,base,,wayback-official,https://web.archive.org/web/20231206071857id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7af1/1698824017343/SKVFS%202011%204.pdf
+SKVFS 2011:5,base,,wayback-official,https://web.archive.org/web/20250519132009id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7228/1698824016808/SKVFS%202011%205.pdf
+SKVFS 2011:6,base,,wayback-official,https://web.archive.org/web/20250519211854id_/https://www4.skatteverket.se/download/18.3bee4a67191ef7cad187c/1726476150966/SKVFS%202011%206.pdf
+SKVFS 2012:6,amendment,SKVFS 2011:6,wayback-official,https://web.archive.org/web/20250516171953id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7284/1698824163650/SKVFS%202012%206.pdf
+SKVFS 2021:1,amendment,SKVFS 2011:6,wayback-official,https://web.archive.org/web/20250516154549id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415363b2/1698824215612/SKVFS%202021_1.pdf
+SKVFS 2024:10,amendment,SKVFS 2011:6,wayback-official,https://web.archive.org/web/20250516145629id_/https://www4.skatteverket.se/download/18.3bee4a67191ef7cad186c/1726475970454/SKVFS%202024_10.pdf
+SKVFS 2011:7,base,,wayback-official,https://web.archive.org/web/20250517135815id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7210/1698824068842/SKVFS%202011%207.pdf
+SKVFS 2011:12,base,,wayback-official,https://web.archive.org/web/20250517111543id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e484a/1698824150803/SKVFS%202011%2012.pdf
+SKVFS 2011:13,base,,wayback-official,https://web.archive.org/web/20250517113845id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e480e/1698824149975/SKVFS%202011%2013.pdf
+SKVFS 2011:14,base,,wayback-official,https://web.archive.org/web/20250517110832id_/https://www4.skatteverket.se/download/18.129e67831531c34942b3286/1698824149454/SKVFS%202011%2014.pdf
+SKVFS 2011:15,base,,wayback-official,https://web.archive.org/web/20250517115741id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c1cf8/1698824148651/SKVFS%202011%2015.pdf
+SKVFS 2011:16,base,,wayback-official,https://web.archive.org/web/20250517112728id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e47f6/1698824148151/SKVFS%202011%2016.pdf
+SKVFS 2011:17,base,,wayback-official,https://web.archive.org/web/20250517130520id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e47d4/1698824147598/SKVFS%202011%2017.pdf
+SKVFS 2011:18,base,,wayback-official,https://web.archive.org/web/20250517123141id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c1689/1698824146955/SKVFS%202011%2018.pdf
+SKVFS 2011:20,base,,wayback-official,https://web.archive.org/web/20250517114952id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e474d/1698824145451/SKVFS%202011%2020.pdf
+SKVFS 2011:22,base,,wayback-official,https://web.archive.org/web/20231206083959id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d02949a4/1698824143786/SKVFS%202011_22.pdf
+SKVFS 2015:10,amendment,SKVFS 2011:22,wayback-official,https://web.archive.org/web/20240617081940id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0294972/1698824247754/SKVFS%202015_10.pdf
+SKVFS 2011:23,base,,wayback-official,https://web.archive.org/web/20250517110649id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c161d/1698824166521/SKVFS%202011%2023.pdf
+SKVFS 2012:1,amendment,SKVFS 2011:23,wayback-official,https://web.archive.org/web/20250517111456id_/https://www4.skatteverket.se/download/18.129e67831531c34942b3401/1698824166963/SKVFS%202012%201.pdf
+SKVFS 2012:7,amendment,SKVFS 2011:23,wayback-official,https://web.archive.org/web/20250517114651id_/https://www4.skatteverket.se/download/18.129e67831531c34942b2dc2/1698824163014/SKVFS%202012%207.pdf
+SKVFS 2012:10,amendment,SKVFS 2011:23,wayback-official,https://web.archive.org/web/20250517181329id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84153616f/1698824161753/SKVFS%202012_10_omtryck.pdf
+SKVFS 2012:3,base,,wayback-official,https://web.archive.org/web/20250519110433id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7185/1698824165360/SKVFS%202012%203.pdf
+SKVFS 2013:1,amendment,SKVFS 2012:3,wayback-official,https://web.archive.org/web/20250517140957id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e686c/1698824185690/SKVFS%202013%201.pdf
+SKVFS 2012:4,base,,wayback-official,https://web.archive.org/web/20240621071737id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e716d/1698824164570/SKVFS%202012_4.pdf
+SKVFS 2012:8,base,,wayback-official,https://web.archive.org/web/20250517111726id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e714b/1698824162379/SKVFS%202012_8.pdf
+SKVFS 2012:9,base,,wayback-official,https://web.archive.org/web/20240805033633id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7b39/1698824168601/SKVFS%202012_9.pdf
+SKVFS 2012:11,base,,wayback-official,https://web.archive.org/web/20250519122233id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e70ef/1698824160984/SKVFS%202012_11.pdf
+SKVFS 2012:12,base,,wayback-official,https://web.archive.org/web/20250519142933id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e70c4/1698824160458/SKVFS%202012%2012.pdf
+SKVFS 2012:15,base,,wayback-official,https://web.archive.org/web/20250519192224id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7070/1698824158916/SKVFS%202012%2015.pdf
+SKVFS 2012:16,base,,wayback-official,https://web.archive.org/web/20250517110321id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7058/1698824158436/SKVFS%202012%2016.pdf
+SKVFS 2012:17,base,,wayback-official,https://web.archive.org/web/20250517121929id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cc8e/1698823510875/SKVFS%202012%2017.pdf
+SKVFS 2012:18,base,,wayback-official,https://web.archive.org/web/20250517125414id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cc52/1698823509947/SKVFS%202012%2018.pdf
+SKVFS 2012:19,base,,wayback-official,https://web.archive.org/web/20250519130310id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e719d/1698824196501/SKVFS%202012%2019.pdf
+SKVFS 2012:20,base,,wayback-official,https://web.archive.org/web/20250517122535id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7040/1698824187425/SKVFS%202012%2020.pdf
+SKVFS 2012:21,base,,wayback-official,https://web.archive.org/web/20250519143724id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cc27/1698823511495/SKVFS%202012%2021.pdf
+SKVFS 2012:22,base,,wayback-official,https://web.archive.org/web/20250519120636id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7003/1698824182931/SKVFS%202012%2022.pdf
+SKVFS 2012:23,base,,wayback-official,https://web.archive.org/web/20250517111110id_/https://www4.skatteverket.se/download/18.129e67831531c34942b32a0/1698824186970/SKVFS%202012%2023.pdf
+SKVFS 2013:3,amendment,SKVFS 2012:23,wayback-official,https://web.archive.org/web/20250517120217id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e5d7d/1698824184653/SKVFS%202013%203.pdf
+SKVFS 2013:11,amendment,SKVFS 2012:23,wayback-official,https://web.archive.org/web/20240420231610id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84153618c/1698824117605/SKVFS%202013_11.pdf
+SKVFS 2012:25,base,,wayback-official,https://web.archive.org/web/20250517111752id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f00360d9a4/1698824186177/SKVFS%202012%2025.pdf
+SKVFS 2013:2,base,,wayback-official,https://web.archive.org/web/20250519141235id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6854/1698824185205/SKVFS%202013%202.pdf
+SKVFS 2014:1,amendment,SKVFS 2013:2,wayback-official,https://web.archive.org/web/20240715204918id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e63cd/1698824122566/SKVFS%202014%201.pdf
+SKVFS 2013:4,base,,wayback-official,https://web.archive.org/web/20240902194248id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6832/1698824184008/SKVFS%202013%204.pdf
+SKVFS 2013:5,base,,wayback-official,https://web.archive.org/web/20250520204557id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6810/1698824183515/SKVFS%202013%205.pdf
+SKVFS 2013:6,base,,wayback-official,https://web.archive.org/web/20250519225140id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e67f8/1698824105523/SKVFS%202013%206.pdf
+SKVFS 2013:7,base,,wayback-official,https://web.archive.org/web/20250516181505id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e67e0/1698824125691/SKVFS%202013%207.pdf
+SKVFS 2013:8,base,,wayback-official,https://web.archive.org/web/20250517110845id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e67b5/1698824124986/SKVFS%202013%208.pdf
+SKVFS 2013:9,base,,wayback-official,https://web.archive.org/web/20250519144803id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e8cc6/1698824123892/SKVFS%202013_9.pdf
+SKVFS 2013:10,base,,wayback-official,https://web.archive.org/web/20241118114711id_/http://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e679d/1698824123050/SKVFS%202013_10.pdf
+SKVFS 2013:12,base,,wayback-official,https://web.archive.org/web/20250421202025id_/https://www4.skatteverket.se/download/18.3bee4a67191ef7cad1868c1/1728992877557/SKVFS%202013_12.pdf
+SKVFS 2022:17,amendment,SKVFS 2013:12,wayback-official,https://web.archive.org/web/20250516153923id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e8c11/1698822610352/SKVFS%202022%2017%20.pdf
+SKVFS 2013:13,base,,wayback-official,https://web.archive.org/web/20250519132331id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e676d/1698824113827/SKVFS%202013_13.pdf
+SKVFS 2013:14,base,,wayback-official,https://web.archive.org/web/20250519121910id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6755/1698824112518/SKVFS%202013%2014.pdf
+SKVFS 2013:15,base,,wayback-official,https://web.archive.org/web/20250327141745id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cae9/1698824091887/SKVFS%202013%2015.pdf
+SKVFS 2014:11,amendment,SKVFS 2013:15,wayback-official,https://web.archive.org/web/20250517105128id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e59f7/1698824193166/SKVFS%202014%2011.pdf
+SKVFS 2014:13,amendment,SKVFS 2013:15,wayback-official,https://web.archive.org/web/20250516154528id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415361a7/1698824192021/SKVFS%202014_13.pdf
+SKVFS 2013:16,base,,wayback-official,https://web.archive.org/web/20250517104312id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e673d/1698824091374/SKVFS%202013%2016.pdf
+SKVFS 2013:17,base,,wayback-official,https://web.archive.org/web/20250517112737id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6725/1698824090949/SKVFS%202013%2017.pdf
+SKVFS 2013:19,base,,wayback-official,https://web.archive.org/web/20250327230837id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e670d/1698824106601/SKVFS%202013%2019.pdf
+SKVFS 2013:21,base,,wayback-official,https://web.archive.org/web/20250520180434id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e66f4/1698824116891/SKVFS%202013%2021.pdf
+SKVFS 2013:22,base,,wayback-official,https://web.archive.org/web/20250516153700id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e66db/1698824116260/SKVFS%202013%2022.pdf
+SKVFS 2013:23,base,,wayback-official,https://web.archive.org/web/20250516152054id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e18cd/1698824115451/SKVFS%202013%2023.pdf
+SKVFS 2013:24,base,,wayback-official,https://web.archive.org/web/20250421205827id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c888/1698824089784/SKVFS%202013%2024.pdf
+SKVFS 2013:25,base,,wayback-official,https://web.archive.org/web/20250427035029id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e66c3/1698824089123/SKVFS%202013%2025.pdf
+SKVFS 2013:26,base,,wayback-official,https://web.archive.org/web/20250421214313id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2ca9c/1698824088599/SKVFS%202013%2026.pdf
+SKVFS 2013:27,base,,wayback-official,https://web.archive.org/web/20250421214833id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cac1/1698824087842/SKVFS+2013+27.pdf
+SKVFS 2013:28,base,,wayback-official,https://web.archive.org/web/20250427024616id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e66ab/1698824086791/SKVFS%202013%2028.pdf
+SKVFS 2014:3,base,,wayback-official,https://web.archive.org/web/20240413054606id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e8c98/1698824121270/SKVFS%202014-3.pdf
+SKVFS 2014:4,base,,wayback-official,https://web.archive.org/web/20240620081543id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e63ff/1698824120680/SKVFS%202014-4.pdf
+SKVFS 2014:5,base,,wayback-official,https://web.archive.org/web/20250322060756id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6435/1698824120148/SKVFS%202014%205.pdf
+SKVFS 2015:1,amendment,SKVFS 2014:5,wayback-official,https://web.archive.org/web/20250517111618id_/https://www4.skatteverket.se/download/18.22f626eb14fb326a4b64a70/1698824188410/SKVFS%202015_1.pdf
+SKVFS 2014:9,base,,wayback-official,https://web.archive.org/web/20240303044412id_/https://www4.skatteverket.se/download/18.71e5c03417f5a7815e81e74/1698824194349/SKVFS%202014%209.pdf
+SKVFS 2014:15,amendment,SKVFS 2014:9,wayback-official,https://web.archive.org/web/20250516155929id_/https://www4.skatteverket.se/download/18.241626861892077c213973/1698824190951/SKVFS%202014_15.pdf
+SKVFS 2020:10,amendment,SKVFS 2014:9,wayback-official,https://web.archive.org/web/20250516144514id_/https://www4.skatteverket.se/download/18.241626861892077c21395b/1698823928528/SKVFS%202020_10.pdf
+SKVFS 2021:17,amendment,SKVFS 2014:9,wayback-official,https://web.archive.org/web/20240530132311id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec3e41/1698824220274/SKVFS%202021_17.pdf
+SKVFS 2014:10,base,,wayback-official,https://web.archive.org/web/20231205063247id_/https://www4.skatteverket.se/download/18.241626861892077c2137ba/1698824193781/SKVFS%202014%2010.pdf
+SKVFS 2017:27,amendment,SKVFS 2014:10,wayback-official,https://web.archive.org/web/20240621224907id_/https://www4.skatteverket.se/download/18.241626861892077c2138e3/1698824234514/SKVFS%202017_27.pdf
+SKVFS 2020:11,amendment,SKVFS 2014:10,wayback-official,https://web.archive.org/web/20240617072319id_/https://www4.skatteverket.se/download/18.241626861892077c2138f4/1698823927543/SKVFS%202020_11.pdf
+SKVFS 2021:18,amendment,SKVFS 2014:10,wayback-official,https://web.archive.org/web/20240530143135id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec42f5/1698824219803/SKVFS%202021_18.pdf
+SKVFS 2025:8,amendment,SKVFS 2014:10,secondary-only,https://lagen.nu/skvfs/2025:8
+SKVFS 2014:12,base,,wayback-official,https://web.archive.org/web/20240520061328id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2cb23/1698824192678/SKVFS%202014-12.pdf
+SKVFS 2014:16,base,,wayback-official,https://web.archive.org/web/20250316163928id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6512/1698824190345/SKVFS%202014_16.pdf
+SKVFS 2014:17,base,,wayback-official,https://web.archive.org/web/20250517105102id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e652e/1698824189787/SKVFS%202014_17.pdf
+SKVFS 2014:18,base,,wayback-official,https://web.archive.org/web/20250316154712id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295152/1698824189319/SKVFS%202014_18.pdf
+SKVFS 2014:19,base,,wayback-official,https://web.archive.org/web/20250517112501id_/https://www4.skatteverket.se/download/18.23a7d9f315064c2d0295474/1698824182223/SKVFS%202014_19.pdf
+SKVFS 2015:3,amendment,SKVFS 2014:19,wayback-official,https://web.archive.org/web/20250517112020id_/https://www4.skatteverket.se/download/18.69a07d6a154e74e840c24e5/1698824176370/SKVFS%202015_03.pdf
+SKVFS 2015:11,amendment,SKVFS 2014:19,wayback-official,https://web.archive.org/web/20250517110637id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841536212/1698824247240/SKVFS%202015_11.pdf
+SKVFS 2014:20,base,,wayback-official,https://web.archive.org/web/20250316164141id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6549/1698824181653/SKVFS%202014_20.pdf
+SKVFS 2014:21,base,,wayback-official,https://web.archive.org/web/20240419162308id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6561/1698824181100/SKVFS%202014_21.pdf
+SKVFS 2014:22,base,,wayback-official,https://web.archive.org/web/20250516155420id_/https://www4.skatteverket.se/download/18.241626861892077c213888/1698824180518/SKVFS%202014_22.pdf
+SKVFS 2016:6,amendment,SKVFS 2014:22,wayback-official,https://web.archive.org/web/20250516154822id_/https://www4.skatteverket.se/download/18.241626861892077c213899/1698824070453/SKVFS%202016_6.pdf
+SKVFS 2016:23,amendment,SKVFS 2014:22,wayback-official,https://web.archive.org/web/20250516152935id_/https://www4.skatteverket.se/download/18.241626861892077c2138aa/1698823961753/SKVFS%202016_23.pdf
+SKVFS 2019:13,amendment,SKVFS 2014:22,wayback-official,https://web.archive.org/web/20250516163055id_/https://www4.skatteverket.se/download/18.241626861892077c213855/1698823925823/SKVFS%202019_13.pdf
+SKVFS 2020:19,amendment,SKVFS 2014:22,wayback-official,https://web.archive.org/web/20240617071606id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415dd33/1698824223514/SKVFS%202020_19.pdf
+SKVFS 2014:23,base,,wayback-official,https://web.archive.org/web/20240804184941id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e6593/1698823506895/SKVFS%202014_23.pdf
+SKVFS 2014:24,base,,wayback-official,https://web.archive.org/web/20250421164919id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e65a5/1698824195109/SKVFS%202014_24.pdf
+SKVFS 2014:25,base,,wayback-official,https://web.archive.org/web/20250519160726id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e65c1/1698823880837/SKVFS%202014_25.pdf
+SKVFS 2014:26,base,,wayback-official,https://web.archive.org/web/20250517112512id_/https://www4.skatteverket.se/download/18.798b1fb714fd1b494ce38d7/1698823879083/SKVFS%202014_26.pdf
+SKVFS 2014:27,base,,wayback-official,https://web.archive.org/web/20231203070243id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e65d2/1698824188892/SKVFS%202014_27.pdf
+SKVFS 2015:2,base,,wayback-official,https://web.archive.org/web/20250517115201id_/https://www4.skatteverket.se/download/18.2b732ed2152a09da8a9bfb/1698824187874/SKVFS%202015_2.pdf
+SKVFS 2016:2,amendment,SKVFS 2015:2,wayback-official,https://web.archive.org/web/20250322063529id_/https://www4.skatteverket.se/download/18.2b732ed2152a09da8a9beb/1698824242747/SKVFS%202016_2.pdf
+SKVFS 2015:4,base,,wayback-official,https://web.archive.org/web/20240531125243id_/http://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e8d14/1698824195921/SKVFS%202015_4.pdf
+SKVFS 2015:5,base,,wayback-official,https://web.archive.org/web/20250517105319id_/https://www4.skatteverket.se/download/18.22f626eb14fb326a4b64a35/1698824250592/SKVFS%202015_5.pdf
+SKVFS 2015:6,base,,wayback-official,https://web.archive.org/web/20240515232329id_/http://www4.skatteverket.se/download/18.190ee20e163797380b13eea/1698824249985/SKVFS%202015_06.pdf
+SKVFS 2018:6,amendment,SKVFS 2015:6,wayback-official,https://web.archive.org/web/20240820080925id_/https://www4.skatteverket.se/download/18.190ee20e163797380b13ed1/1698824254428/SKVFS%202018%206.pdf
+SKVFS 2015:7,base,,wayback-official,https://web.archive.org/web/20250516184003id_/https://www4.skatteverket.se/download/18.3bee4a67191ef7cad184718/1728372178924/SKVFS%202015_07.pdf
+SKVFS 2015:8,base,,wayback-official,https://web.archive.org/web/20250517110256id_/https://www4.skatteverket.se/download/18.53a7d880152caa67f2e11ff/1698824249098/SKVFS%202015_08.pdf
+SKVFS 2016:3,amendment,SKVFS 2015:8,wayback-official,https://web.archive.org/web/20250327231440id_/https://www4.skatteverket.se/download/18.53a7d880152caa67f2e11ef/1698824200856/SKVFS%202016_3.pdf
+SKVFS 2015:12,base,,wayback-official,https://web.archive.org/web/20240803134035id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec2fffd/1698824200007/SKVFS%202015_12.pdf
+SKVFS 2015:13,base,,wayback-official,https://web.archive.org/web/20240806220956id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e26a5/1698824199193/SKVFS%202015_13.pdf
+SKVFS 2015:14,base,,wayback-official,https://web.archive.org/web/20240804154221id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec2ffc6/1698824198354/SKVFS%202015_14.pdf
+SKVFS 2015:15,base,,wayback-official,https://web.archive.org/web/20250517113422id_/https://www4.skatteverket.se/download/18.314b76c215c9e672b356491/1698824251224/SKVFS%202015_15.pdf
+SKVFS 2016:5,amendment,SKVFS 2015:15,wayback-official,https://web.archive.org/web/20250327131426id_/https://www4.skatteverket.se/download/18.69a07d6a154e74e840c2818/1698824071858/SKVFS%202016_5.pdf
+SKVFS 2016:10,amendment,SKVFS 2015:15,wayback-official,https://web.archive.org/web/20250516150259id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415361c2/1698823924116/SKVFS%202016_10.pdf
+SKVFS 2017:3,amendment,SKVFS 2015:15,wayback-official,https://web.archive.org/web/20250517163901id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff29ee/1698823959008/SKVFS%202017_3.pdf
+SKVFS 2015:16,base,,wayback-official,https://web.archive.org/web/20240806104612id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e5749/1698824086182/SKVFS%202015_16.pdf
+SKVFS 2015:17,base,,wayback-official,https://web.archive.org/web/20250517112401id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e77c1/1698824084985/SKVFS_2015_17.pdf
+SKVFS 2015:18,base,,wayback-official,https://web.archive.org/web/20240806230928id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e77ec/1698824084189/SKVFS%202015_18.pdf
+SKVFS 2015:19,base,,wayback-official,https://web.archive.org/web/20250517103648id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7807/1698824245964/SKVFS%202015_19.pdf
+SKVFS 2015:20,base,,wayback-official,https://web.archive.org/web/20250517111557id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e7859/1698824245298/SKVFS%202015_20.pdf
+SKVFS 2015:21,base,,wayback-official,https://web.archive.org/web/20250519215927id_/https://www4.skatteverket.se/download/18.5ab19137150f7e5ca0e787d/1698824244706/SKVFS%202015_21.pdf
+SKVFS 2015:22,base,,wayback-official,https://web.archive.org/web/20250519135331id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c2d00/1698824244199/SKVFS%202015_22.pdf
+SKVFS 2015:23,base,,wayback-official,https://web.archive.org/web/20240527124433id_/https://www4.skatteverket.se/download/18.77c3569d151a97c9d2c2e26/1698824243712/SKVFS%202015_23.pdf
+SKVFS 2016:4,base,,wayback-official,https://web.archive.org/web/20250519162537id_/https://www4.skatteverket.se/download/18.71e5c03417f5a7815e81f56/1698824072604/Skatteverkets%20f%C3%B6rskrifter%20om%20fartyg%20p%C3%A5%20vilka%20de%20anst%C3%A4llda%20ska%20f%C3%A5%20sj%C3%B6inkomstavdag%20och%20skattereduktion%20samt%20om%20vilket%20fartomr%C3%A5de%20fartyget%20g%C3%A5r%20i%20(klassificering)%20att%20ill%C3%A4mpas%20vid%20beskakttnings%C3%A5ret%202016.pdf
+SKVFS 2017:2,amendment,SKVFS 2016:4,wayback-official,https://web.archive.org/web/20250517104517id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff29d5/1698823959729/SKVFS%202017_2.pdf
+SKVFS 2016:7,base,,wayback-official,https://web.archive.org/web/20250517121352id_/https://www4.skatteverket.se/download/18.69a07d6a154e74e840c627c/1698824069898/SKVFS%202016_7.pdf
+SKVFS 2016:8,base,,wayback-official,https://web.archive.org/web/20240621084541id_/https://www4.skatteverket.se/download/18.69a07d6a154e74e840c62fd/1698824197548/SKVFS%202016_8.pdf
+SKVFS 2016:9,base,,wayback-official,https://web.archive.org/web/20240621065835id_/https://www4.skatteverket.se/download/18.69a07d6a154e74e840c8bfd/1698823963163/SKVFS%202016_9.pdf
+SKVFS 2016:11,base,,wayback-official,https://web.archive.org/web/20250517112611id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f246d/1698823923545/SKVFS%202016_11.pdf
+SKVFS 2016:12,base,,wayback-official,https://web.archive.org/web/20250519165026id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f3f2d/1698823923017/SKVFS%202016_12.pdf
+SKVFS 2016:14,base,,wayback-official,https://web.archive.org/web/20250322064208id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f5cf1/1698823497859/SKVFS%202016_14.pdf
+SKVFS 2016:15,base,,wayback-official,https://web.archive.org/web/20250517104215id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f5e33/1698824169744/SKVFS%202016_15.pdf
+SKVFS 2016:16,base,,wayback-official,https://web.archive.org/web/20250517102928id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f6060/1698823513334/SKVFS%202016_16.pdf
+SKVFS 2016:17,base,,wayback-official,https://web.archive.org/web/20250517112721id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f6085/1698823512531/SKVFS%202016_17.pdf
+SKVFS 2016:18,base,,wayback-official,https://web.archive.org/web/20250519174428id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f6178/1698824169240/SKVFS%202016_18.pdf
+SKVFS 2016:19,base,,wayback-official,https://web.archive.org/web/20250427034155id_/https://www4.skatteverket.se/download/18.41feb47d15866ad8f3f92f4/1698824074350/SKVFS%202016_19.pdf
+SKVFS 2016:20,base,,wayback-official,https://web.archive.org/web/20250517120751id_/https://www4.skatteverket.se/download/18.23fa67a159821a78a714b02/1698824073574/SKVFS%202016_20.pdf
+SKVFS 2016:21,base,,wayback-official,https://web.archive.org/web/20250517105100id_/https://www4.skatteverket.se/download/18.23fa67a159821a78a714b19/1698824073092/SKVFS%202016_21.pdf
+SKVFS 2016:22,base,,wayback-official,https://web.archive.org/web/20250517104404id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff2547/1698823962428/SKVFS%202016_22.pdf
+SKVFS 2017:5,amendment,SKVFS 2016:22,wayback-official,https://web.archive.org/web/20250517115422id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff2a15/1698823934887/SKVFS%202017_5.pdf
+SKVFS 2017:10,amendment,SKVFS 2016:22,wayback-official,https://web.archive.org/web/20231205114222id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415361d6/1698823931707/SKVFS%202017_10.pdf
+SKVFS 2017:1,base,,wayback-official,https://web.archive.org/web/20250516151222id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff292b3/1698823960787/SKVFS%202017_1.pdf
+SKVFS 2018:1,amendment,SKVFS 2017:1,wayback-official,https://web.archive.org/web/20250516153927id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff2929b/1698824235358/SKVFS%202018_1.pdf
+SKVFS 2017:4,base,,wayback-official,https://web.archive.org/web/20250517121556id_/https://www4.skatteverket.se/download/18.77dab5581614c3a29a712e3/1698823958336/SKVFS%202017_4.pdf
+SKVFS 2018:2,amendment,SKVFS 2017:4,wayback-official,https://web.archive.org/web/20250517102345id_/https://www4.skatteverket.se/download/18.77dab5581614c3a29a712c3/1698824257450/SKVFS%202018_2.pdf
+SKVFS 2017:6,base,,wayback-official,https://web.archive.org/web/20241204030856id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff26225/1698823934331/SKVFS%202017_6.pdf
+SKVFS 2017:7,base,,wayback-official,https://web.archive.org/web/20250517070523id_/https://www4.skatteverket.se/download/18.314b76c215c9e672b357c74/1698823933726/SKVFS%202017_7.pdf
+SKVFS 2017:9,base,,wayback-official,https://web.archive.org/web/20250326182240id_/https://www4.skatteverket.se/download/18.314b76c215c9e672b357ab4/1698823932637/SKVFS%202017_9.pdf
+SKVFS 2017:11,base,,wayback-official,https://web.archive.org/web/20250421175939id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff2cfb/1698824261474/SKVFS%202017_11.pdf
+SKVFS 2017:15,base,,wayback-official,https://web.archive.org/web/20250517073758id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0affa2a4/1698824258005/SKVFS%202017_15.pdf
+SKVFS 2017:16,base,,wayback-official,https://web.archive.org/web/20250521075540id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0affeb9a/1698823879890/SKVFS%202017_16.pdf
+SKVFS 2017:17,base,,wayback-official,https://web.archive.org/web/20250517061312id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0affec76/1698824139376/SKVFS%202017_17.pdf
+SKVFS 2017:18,base,,wayback-official,https://web.archive.org/web/20250517113850id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b13ade/1698823882516/SKVFS%202017_18.pdf
+SKVFS 2017:19,base,,wayback-official,https://web.archive.org/web/20250425102717id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0affecb6/1698823881795/SKVFS%202017_19.pdf
+SKVFS 2017:20,base,,wayback-official,https://web.archive.org/web/20250517080604id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0affecd2/1698824262126/SKVFS%202017_20.pdf
+SKVFS 2017:21,base,,wayback-official,https://web.archive.org/web/20250517064300id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff10c37/1698824267741/SKVFS%202017_21.pdf
+SKVFS 2017:22,base,,wayback-official,https://web.archive.org/web/20240621083757id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff10cd2/1698824267193/SKVFS%202017_22.pdf
+SKVFS 2017:23,base,,wayback-official,https://web.archive.org/web/20240621231117id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff15fba/1698824233756/SKVFS%202017_23.pdf
+SKVFS 2018:5,amendment,SKVFS 2017:23,wayback-official,https://web.archive.org/web/20250517123649id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b15bb3/1698824255278/SKVFS%202018_5.pdf
+SKVFS 2018:13,amendment,SKVFS 2017:23,wayback-official,https://web.archive.org/web/20250425081114id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415361ea/1698824262760/SKVFS2018_13.pdf
+SKVFS 2017:26,base,,wayback-official,https://web.archive.org/web/20250316154802id_/https://www4.skatteverket.se/download/18.388e34d615f1d9e0aff156b9/1698824231756/SKVFS%202017_26.pdf
+SKVFS 2018:3,base,,wayback-official,https://web.archive.org/web/20250327223826id_/https://www4.skatteverket.se/download/18.310431fa1683971195511895/1698824256566/SKVFS%202018_3.pdf
+SKVFS 2019:1,amendment,SKVFS 2018:3,wayback-official,https://web.archive.org/web/20250517071842id_/https://www4.skatteverket.se/download/18.310431fa1683971195515dc3/1698825147714/SKVFS%202019_1.pdf
+SKVFS 2018:4,base,,wayback-official,https://web.archive.org/web/20250516145724id_/https://www4.skatteverket.se/download/18.77dab5581614c3a29a79ba0/1698824255875/SKVFS%202018_4.pdf
+SKVFS 2018:7,base,,wayback-official,https://web.archive.org/web/20250326174706id_/https://www4.skatteverket.se/download/18.190ee20e163797380b18a03/1698824253767/SKVFS%202018_7.pdf
+SKVFS 2018:8,base,,wayback-official,https://web.archive.org/web/20250421174755id_/https://www4.skatteverket.se/download/18.190ee20e163797380b18ea6/1698824253191/SKVFS%202018_8.pdf
+SKVFS 2018:9,base,,wayback-official,https://web.archive.org/web/20250516144728id_/https://www4.skatteverket.se/download/18.190ee20e163797380b1b90a/1698824252388/SKVFS%202018_9.pdf
+SKVFS 2018:12,base,,wayback-official,https://web.archive.org/web/20250516175519id_/https://www4.skatteverket.se/download/18.65c5305c1668c75795f5a3/1698824263593/SKVFS%202018_12.pdf
+SKVFS 2018:14,base,,wayback-official,https://web.archive.org/web/20240617081653id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b2d97/1698825151860/SKVFS%202018_14.pdf
+SKVFS 2018:15,base,,wayback-official,https://web.archive.org/web/20250519131649id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b2dbd/1698825149513/SKVFS%202018_15.pdf
+SKVFS 2018:17,base,,wayback-official,https://web.archive.org/web/20240715195903id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b10391/1698825148360/SKVFS%202018_17.pdf
+SKVFS 2018:18,base,,wayback-official,https://web.archive.org/web/20250517105520id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b103c3/1698825150545/SKVFS%202018_18.pdf
+SKVFS 2018:19,base,,wayback-official,https://web.archive.org/web/20250517102723id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b10402/1698825149944/SKVFS%202018_19.pdf
+SKVFS 2018:20,base,,wayback-official,https://web.archive.org/web/20250519193627id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b10440/1698824241948/SKVFS%202018_20.pdf
+SKVFS 2018:22,base,,wayback-official,https://web.archive.org/web/20240621224734id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b139a5/1698824240903/SKVFS%202018_22.pdf
+SKVFS 2018:23,base,,wayback-official,https://web.archive.org/web/20250517104017id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b139ca/1698824240038/SKVFS%202018_23.pdf
+SKVFS 2018:24,base,,wayback-official,https://web.archive.org/web/20250318193236id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b13a0d/1698824239573/SKVFS%202018_24.pdf
+SKVFS 2018:25,base,,wayback-official,https://web.archive.org/web/20250318211341id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b13ab2/1698824230932/SKVFS%202018_25.pdf
+SKVFS 2018:26,base,,wayback-official,https://web.archive.org/web/20250517115617id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b13ace/1698824230100/SKVFS%202018_26.pdf
+SKVFS 2018:27,base,,wayback-official,https://web.archive.org/web/20240523215517id_/https://www4.skatteverket.se/download/18.2c2f49fe16a5638f37e1300/1698824228812/SKVFS%202018_27.pdf
+SKVFS 2019:3,amendment,SKVFS 2018:27,wayback-official,https://web.archive.org/web/20250517140402id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be70c48/1698825146374/SKVFS%202019_3.pdf
+SKVFS 2019:10,amendment,SKVFS 2018:27,wayback-official,https://web.archive.org/web/20240420224003id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f003608b8/1698824264880/SKVFS%202019_10.pdf
+SKVFS 2018:28,base,,wayback-official,https://web.archive.org/web/20240529024354id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b14ec1/1698824228028/SKVFS%202018_28.pdf
+SKVFS 2018:29,base,,wayback-official,https://web.archive.org/web/20240715211402id_/https://www4.skatteverket.se/download/18.88db137166a8c5861b14fa4/1698825151140/SKVFS%202018_29.pdf
+SKVFS 2019:2,base,,wayback-official,https://web.archive.org/web/20250517030938id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec30d0a/1698825146997/SKVFS%202019_2.pdf
+SKVFS 2020:1,amendment,SKVFS 2019:2,wayback-official,https://web.archive.org/web/20240530215100id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be7030165/1698824057982/SKVFS%202020_1.pdf
+SKVFS 2019:4,base,,wayback-official,https://web.archive.org/web/20250516161809id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f0036079f/1698825145723/SKVFS%202019_4.pdf
+SKVFS 2019:6,base,,wayback-official,https://web.archive.org/web/20250517181508id_/https://www4.skatteverket.se/download/18.2c2f49fe16a5638f37e6bcf/1698825144463/SKVFS%202019_6.pdf
+SKVFS 2019:7,base,,wayback-official,https://web.archive.org/web/20250516150609id_/https://www4.skatteverket.se/download/18.2c2f49fe16a5638f37e6be9/1698825143769/SKVFS%202019_7.pdf
+SKVFS 2019:8,base,,wayback-official,https://web.archive.org/web/20240413055337id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e65a8/1698825142949/SKVFS%202019_8.pdf
+SKVFS 2022:18,amendment,SKVFS 2019:8,wayback-official,https://web.archive.org/web/20250516150812id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e8c28/1698822608901/SKVFS%202022%2018.pdf
+SKVFS 2019:9,base,,wayback-official,https://web.archive.org/web/20240419154335id_/https://www4.skatteverket.se/download/18.2c2f49fe16a5638f37e8b78/1698825142386/SKVFS%202019_9.pdf
+SKVFS 2019:11,base,,wayback-official,https://web.archive.org/web/20250517033204id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be70bd0/1698823926997/SKVFS%202019_11.pdf
+SKVFS 2019:12,base,,wayback-official,https://web.archive.org/web/20240702192738id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be704bff/1698823926481/SKVFS%202019_12.pdf
+SKVFS 2019:14,base,,wayback-official,https://web.archive.org/web/20250517025922id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be7090f8/1698823498689/SKVFS%202019_14.pdf
+SKVFS 2019:15,base,,wayback-official,https://web.archive.org/web/20250517033727id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be709130/1698823924940/SKVFS%202019_15.pdf
+SKVFS 2019:16,base,,wayback-official,https://web.archive.org/web/20250318204017id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be70915a/1698824213750/SKVFS%202019_16.pdf
+SKVFS 2019:17,base,,wayback-official,https://web.archive.org/web/20250517022336id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be709194/1698825141899/SKVFS%202019_17.pdf
+SKVFS 2019:18,base,,wayback-official,https://web.archive.org/web/20240413064121id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be7091af/1698825141199/SKVFS%202019_18.pdf
+SKVFS 2019:20,base,,wayback-official,https://web.archive.org/web/20250519052154id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be70c37e/1698825140033/SKVFS%202019_20.pdf
+SKVFS 2019:21,base,,wayback-official,https://web.archive.org/web/20240420225927id_/https://www4.skatteverket.se/download/18.241626861892077c213922/1698824060619/SKVFS%202019_21.pdf
+SKVFS 2020:3,amendment,SKVFS 2019:21,wayback-official,https://web.archive.org/web/20240420224400id_/https://www4.skatteverket.se/download/18.241626861892077c213936/1698825139355/SKVFS%202020_3.pdf
+SKVFS 2020:7,amendment,SKVFS 2019:21,wayback-official,https://web.archive.org/web/20250519160603id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af12ca6/1703759916457/SKVFS%202020_7.pdf
+SKVFS 2019:22,base,,wayback-official,https://web.archive.org/web/20250519034740id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be70113a1/1698824059969/SKVFS%202019_22.pdf
+SKVFS 2019:23,base,,wayback-official,https://web.archive.org/web/20250519030538id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be701142a/1698824059312/SKVFS%202019_23.pdf
+SKVFS 2019:24,base,,wayback-official,https://web.archive.org/web/20250517043050id_/https://www4.skatteverket.se/download/18.7433fa3716e1e22be701145c/1698824058786/SKVFS%202019_24.pdf
+SKVFS 2020:2,base,,wayback-official,https://web.archive.org/web/20250519114019id_/https://www4.skatteverket.se/download/18.71e5c03417f5a7815e81de5/1698824057506/SKVFS%202020_2.pdf
+SKVFS 2021:2,amendment,SKVFS 2020:2,wayback-official,https://web.archive.org/web/20250521004724id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841531b79/1698824214930/SKVFS%202021_2.pdf
+SKVFS 2020:4,base,,wayback-official,https://web.archive.org/web/20250516150400id_/https://www4.skatteverket.se/download/18.bcbf6081721ad7ade99c86/1698825138792/SKVFS%202020_4.pdf
+SKVFS 2020:5,base,,wayback-official,https://web.archive.org/web/20250316163455id_/https://www4.skatteverket.se/download/18.bcbf6081721ad7ade99c9f/1698825138165/SKVFS%202020_5.pdf
+SKVFS 2020:6,base,,wayback-official,https://web.archive.org/web/20250326182949id_/https://www4.skatteverket.se/download/18.bcbf6081721ad7ade9b50d/1698825137520/SKVFS%202020_6.pdf
+SKVFS 2020:8,base,,wayback-official,https://web.archive.org/web/20250519195446id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841549b/1698823930494/SKVFS%202020_8.pdf
+SKVFS 2020:9,base,,wayback-official,https://web.archive.org/web/20240917101438id_/http://www4.skatteverket.se/download/18.1aec3436175c97b8415658a/1698823929573/SKVFS%202020_9.pdf
+SKVFS 2020:12,base,,wayback-official,https://web.archive.org/web/20240804110509id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841579d9/1698823506135/SKVFS%202020_12.pdf
+SKVFS 2020:13,base,,wayback-official,https://web.archive.org/web/20250322062126id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84157a5f/1698824171780/SKVFS%202020_13.pdf
+SKVFS 2020:14,base,,wayback-official,https://web.archive.org/web/20240621235709id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84157ac0/1698823878299/SKVFS%202020_14.pdf
+SKVFS 2020:15,base,,wayback-official,https://web.archive.org/web/20240524173133id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84157b8b/1698823877595/SKVFS%202020_15.pdf
+SKVFS 2020:16,base,,wayback-official,https://web.archive.org/web/20250519052054id_/https://www4.skatteverket.se/download/18.1aec3436175c97b84157b4c/1698824171128/SKVFS%202020_16.pdf
+SKVFS 2020:17,base,,wayback-official,https://web.archive.org/web/20250519031040id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415997e/1698824170300/SKVFS%202020_17.pdf
+SKVFS 2020:18,base,,wayback-official,https://web.archive.org/web/20250217101357id_/https://www4.skatteverket.se/download/18.1aec3436175c97b841599d6/1698824224333/SKVFS%202020_18.pdf
+SKVFS 2020:20,base,,wayback-official,https://web.archive.org/web/20240527120548id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415dd4d/1698824222612/SKVFS%202020_20.pdf
+SKVFS 2020:21,base,,wayback-official,https://web.archive.org/web/20250517041318id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415dd6f/1698824221765/SKVFS%202020_21.pdf
+SKVFS 2020:22,base,,wayback-official,https://web.archive.org/web/20250214024031id_/https://www4.skatteverket.se/download/18.1aec3436175c97b8415ddab/1698824226176/SKVFS%202020_22.pdf
+SKVFS 2020:23,base,,wayback-official,https://web.archive.org/web/20240303064114id_/https://www4.skatteverket.se/download/18.346ca927179bad278e72d3/1698821392007/SKVFS_2020_23.pdf
+SKVFS 2021:5,amendment,SKVFS 2020:23,wayback-official,https://web.archive.org/web/20250517060846id_/https://www4.skatteverket.se/download/18.346ca927179bad278e71d0a/1698821391278/SKVFS_2021_5.pdf
+SKVFS 2021:14,amendment,SKVFS 2020:23,wayback-official,https://web.archive.org/web/20250519223005id_/https://www4.skatteverket.se/download/18.c354ab718cb4ffaaa2192/1703858727890/SKVFS%202021_14.pdf
+SKVFS 2021:3,base,,wayback-official,https://web.archive.org/web/20250327235747id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec311a8/1698824214470/SKVFS%202021_3.pdf
+SKVFS 2022:1,amendment,SKVFS 2021:3,wayback-official,https://web.archive.org/web/20250519135950id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec3117d/1698824061986/SKVFS%202022_1.pdf
+SKVFS 2021:10,base,,wayback-official,https://web.archive.org/web/20241118094718id_/http://www4.skatteverket.se/download/18.2dfd799417a87efd90a3c0a/1698824225169/SKVFS%202021_10.pdf
+SKVFS 2021:11,base,,wayback-official,https://web.archive.org/web/20250516171021id_/https://www4.skatteverket.se/download/18.2dfd799417a87efd90a3c24/1698824055109/SKVFS%202021_11.pdf
+SKVFS 2021:12,base,,wayback-official,https://web.archive.org/web/20250516174657id_/https://www4.skatteverket.se/download/18.2dfd799417a87efd90a789d/1698824054039/SKVFS%202021_12.pdf
+SKVFS 2021:13,base,,wayback-official,https://web.archive.org/web/20250519092721id_/https://www4.skatteverket.se/download/18.2dfd799417a87efd90ac51e/1698824053351/SKVFS%202021_13.pdf
+SKVFS 2021:15,base,,wayback-official,https://web.archive.org/web/20240725102657id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec3e75/1698824227246/SKVFS%202021_15.pdf
+SKVFS 2021:16,base,,wayback-official,https://web.archive.org/web/20240405152647id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec12069/1698824221107/SKVFS%2020221_16.pdf
+SKVFS 2021:19,base,,wayback-official,https://web.archive.org/web/20250519061538id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec60d6/1698824218733/SKVFS%202021_19.pdf
+SKVFS 2021:20,base,,wayback-official,https://web.archive.org/web/20250520162622id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec8b43/1698824216618/SKVFS%202021_20.pdf
+SKVFS 2021:22,base,,wayback-official,https://web.archive.org/web/20250517073029id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9e5d/1698824238947/SKVFS%202021_22.pdf
+SKVFS 2021:23,base,,wayback-official,https://web.archive.org/web/20250517062300id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9ea0/1698824238176/SKVFS%202021_23.pdf
+SKVFS 2021:24,base,,wayback-official,https://web.archive.org/web/20250517060920id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec4b7/1698824237423/SKVFS%202021_24.pdf
+SKVFS 2021:25,base,,wayback-official,https://web.archive.org/web/20250517060955id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9f39/1698824236730/SKVFS%202021_25.pdf
+SKVFS 2021:26,base,,wayback-official,https://web.archive.org/web/20250519122747id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9f6b/1698824236158/SKVFS%202021_26.pdf
+SKVFS 2021:27,base,,wayback-official,https://web.archive.org/web/20250517044652id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9f9b/1698824056931/SKVFS%202021_27.pdf
+SKVFS 2021:28,base,,wayback-official,https://web.archive.org/web/20250517063726id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec9fbc/1698824055948/SKVFS%202021_28.pdf
+SKVFS 2021:29,base,,wayback-official,https://web.archive.org/web/20240707103755id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f00360ddb3/1698821390446/SKVFS_2021_29.pdf
+SKVFS 2022:3,amendment,SKVFS 2021:29,wayback-official,https://web.archive.org/web/20240303053939id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f0036082/1698822606716/SKVFS_2022_3.pdf
+SKVFS 2022:8,amendment,SKVFS 2021:29,wayback-official,https://web.archive.org/web/20250516180407id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f00360154ef/1698822596028/SKVFS_2022_8.pdf
+SKVFS 2021:30,base,,wayback-official,https://web.archive.org/web/20250517112656id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec135e7/1698824063899/SKVFS%202021_30.pdf
+SKVFS 2021:31,base,,wayback-official,https://web.archive.org/web/20250517071845id_/https://www4.skatteverket.se/download/18.566df4d617d171254ec13601/1698824063167/SKVFS%202021_31.pdf
+SKVFS 2022:2,base,,wayback-official,https://web.archive.org/web/20240617080154id_/https://www4.skatteverket.se/download/18.151ea9f918577c510fa1e441/1698824061358/SKVFS%202022_2.pdf
+SKVFS 2023:2,amendment,SKVFS 2022:2,wayback-official,https://web.archive.org/web/20250519144556id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af12a90/1703750124545/SKVFS%202023_2.pdf
+SKVFS 2022:4,base,,wayback-official,https://web.archive.org/web/20250517161247id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f0036020cc/1698822600075/SKVFS%202022_4.pdf
+SKVFS 2022:5,base,,wayback-official,https://web.archive.org/web/20250517160102id_/https://www4.skatteverket.se/download/18.72bd87b81905f4654ef1e61/1723470475984/SKVFS%202022_5.pdf
+SKVFS 2022:6,base,,wayback-official,https://web.archive.org/web/20250516152313id_/https://www4.skatteverket.se/download/18.50eeddb3181d0f003606eaf/1698822597279/SKVFS%202022_6.pdf
+SKVFS 2022:7,base,,wayback-official,https://web.archive.org/web/20240606050655id_/http://www4.skatteverket.se/download/18.50eeddb3181d0f00360d850/1698822596683/SKVFS%202022_7.pdf
+SKVFS 2022:10,base,,wayback-official,https://web.archive.org/web/20250519070321id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e622e/1698822616939/SKVFS%202022_10.pdf
+SKVFS 2022:11,base,,wayback-official,https://web.archive.org/web/20250517050916id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e6247/1698822616181/SKVFS%202022_11.pdf
+SKVFS 2022:12,base,,wayback-official,https://web.archive.org/web/20250517111301id_/https://www4.skatteverket.se/download/18.21d0226b18f71a8d0761bcc/1716894777348/SKVFS%202022_12.pdf
+SKVFS 2022:13,base,,wayback-official,https://web.archive.org/web/20240224234334id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e8b89/1698822613965/SKVFS%202022%2013.pdf
+SKVFS 2022:15,base,,wayback-official,https://web.archive.org/web/20250516154015id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e8bdd/1698822612254/SKVFS%202022%2015.pdf
+SKVFS 2022:16,base,,wayback-official,https://web.archive.org/web/20250516145350id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e8bfa/1698822611262/SKVFS%202022%2016.pdf
+SKVFS 2022:20,base,,wayback-official,https://web.archive.org/web/20250517053323id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec4ca/1698822595294/SKVFS%202022_20.pdf
+SKVFS 2022:21,base,,wayback-official,https://web.archive.org/web/20250517062635id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec555/1698822594444/SKVFS%202022_21.pdf
+SKVFS 2022:22,base,,wayback-official,https://web.archive.org/web/20250318210350id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec5ee/1698822593778/SKVFS%202022_22.pdf
+SKVFS 2022:23,base,,wayback-official,https://web.archive.org/web/20250517035033id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec666/1698822592876/SKVFS%202022_23.pdf
+SKVFS 2022:24,base,,wayback-official,https://web.archive.org/web/20250517065322id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86ec69b/1698822625563/SKVFS%202022_24.pdf
+SKVFS 2022:25,base,,wayback-official,https://web.archive.org/web/20250517070042id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e10320/1698822624765/SKVFS%202022_25.pdf
+SKVFS 2022:26,base,,wayback-official,https://web.archive.org/web/20250517051500id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e10339/1698822624029/SKVFS%202022_26.pdf
+SKVFS 2022:27,base,,wayback-official,https://web.archive.org/web/20240527121724id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e103a8/1698822623262/SKVFS%202022_27.pdf
+SKVFS 2022:28,base,,wayback-official,https://web.archive.org/web/20250516155411id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e103c1/1698822622460/SKVFS%202022_28.pdf
+SKVFS 2022:30,base,,wayback-official,https://web.archive.org/web/20250516155200id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e10424/1698822620787/SKVFS%202022_30.pdf
+SKVFS 2022:31,base,,wayback-official,https://web.archive.org/web/20250517160807id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e1043d/1698822620011/SKVFS%202022_31.pdf
+SKVFS 2022:32,base,,wayback-official,https://web.archive.org/web/20250316153323id_/https://www4.skatteverket.se/download/18.169278fa1848da6f86e10456/1698822619255/SKVFS%202022_32.pdf
+SKVFS 2022:34,base,,wayback-official,https://web.archive.org/web/20250517060012id_/https://www4.skatteverket.se/download/18.382f9af4188733af1da3e7e/1698822605899/SKVFS%202022_34%20.pdf
+SKVFS 2023:4,amendment,SKVFS 2022:34,wayback-official,https://web.archive.org/web/20250519115340id_/https://www4.skatteverket.se/download/18.382f9af4188733af1da3bc7/1698822602445/SKVFS_2023_4.pdf
+SKVFS 2023:12,amendment,SKVFS 2022:34,wayback-official,https://web.archive.org/web/20240919082509id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af12ab3/1703750574406/SKVFS%202023_12.pdf
+SKVFS 2023:3,base,,wayback-official,https://web.archive.org/web/20250517144503id_/https://www4.skatteverket.se/download/18.c354ab718cb4ffaaa219772/1707739785006/SKVFS%202023_3.pdf
+SKVFS 2024:2,amendment,SKVFS 2023:3,wayback-official,https://web.archive.org/web/20240529030419id_/https://www4.skatteverket.se/download/18.c354ab718cb4ffaaa219844/1707748080765/SKVFS%202024_2.pdf
+SKVFS 2023:5,base,,wayback-official,https://web.archive.org/web/20250516155922id_/https://www4.skatteverket.se/download/18.d0610b9189d4e60bf6d8b/1698822601568/SKVFS%202023_5.pdf
+SKVFS 2023:6,base,,wayback-official,https://web.archive.org/web/20250517201224id_/https://www4.skatteverket.se/download/18.63df2470191746371ce5fc/1724738190364/SKVFS%202023_6.pdf
+SKVFS 2024:6,amendment,SKVFS 2023:6,wayback-official,https://web.archive.org/web/20250421214819id_/https://www4.skatteverket.se/download/18.63df2470191746371ce579/1724680943266/SKVFS%202024_6.pdf
+SKVFS 2023:8,base,,wayback-official,https://web.archive.org/web/20250516152526id_/https://www4.skatteverket.se/download/18.d0610b9189d4e60bf6e05/1698822424668/SKVFS%202023_8.pdf
+SKVFS 2023:9,base,,wayback-official,https://web.archive.org/web/20250517214141id_/https://www4.skatteverket.se/download/18.72bd87b81905f4654ef1e72/1723470621535/SKVFS%202023_9.pdf
+SKVFS 2023:10,base,,wayback-official,https://web.archive.org/web/20250517145302id_/https://www4.skatteverket.se/download/18.55bb489518a42cc125426a1/1698822422885/SKVFS%202023_10.pdf
+SKVFS 2023:11,base,,wayback-official,https://web.archive.org/web/20250516160509id_/https://www4.skatteverket.se/download/18.77f5b9c018b1ac328bd22e1/1698825168628/SKVFS%202023_11.pdf
+SKVFS 2023:13,base,,wayback-official,https://web.archive.org/web/20240917190402id_/https://www4.skatteverket.se/download/18.77f5b9c018b1ac328bd3ee3/1698825194543/SKVFS%202023_13.pdf
+SKVFS 2023:14,base,,wayback-official,https://web.archive.org/web/20250517161518id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af7dce/1702294373954/SKVFS%202023_14%20.pdf
+SKVFS 2023:15,base,,wayback-official,https://web.archive.org/web/20241211010150id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af7df6/1702294861088/SKVFS%202023_15.pdf
+SKVFS 2023:16,base,,wayback-official,https://web.archive.org/web/20250517174301id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af809d/1702300289649/SKVFS%202023_16.pdf
+SKVFS 2023:17,base,,wayback-official,https://web.archive.org/web/20250517184009id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af8870/1702361933703/SKVFS%202023_17.pdf
+SKVFS 2023:18,base,,wayback-official,https://web.archive.org/web/20250517151018id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af7f6d/1702298142038/SKVFS%202023_18.pdf
+SKVFS 2023:19,base,,wayback-official,https://web.archive.org/web/20250516170519id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af802b/1702298890065/SKVFS%202023_19.pdf
+SKVFS 2023:20,base,,wayback-official,https://web.archive.org/web/20250516145959id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af815f/1702302054172/SKVFS%202023_20.pdf
+SKVFS 2023:21,base,,wayback-official,https://web.archive.org/web/20250517175223id_/https://www4.skatteverket.se/download/18.1e129a1318be03035af8200/1702302558497/SKVFS%202023_21.pdf
+SKVFS 2023:22,base,,wayback-official,https://web.archive.org/web/20250516150411id_/https://www4.skatteverket.se/download/18.1e129a1318be03035afd2ef/1702900169134/SKVFS%202023_22.pdf
+SKVFS 2023:23,base,,wayback-official,https://web.archive.org/web/20250214013034id_/https://www4.skatteverket.se/download/18.1e129a1318be03035afd3e0/1702901173715/SKVFS%202023_23.pdf
+SKVFS 2023:24,base,,wayback-official,https://web.archive.org/web/20250517104724id_/https://www4.skatteverket.se/download/18.397265b81929f943dd05c77/1730732238479/SKVFS%202023_24.pdf
+SKVFS 2024:1,amendment,SKVFS 2023:24,wayback-official,https://web.archive.org/web/20250425094429id_/https://www4.skatteverket.se/download/18.21d0226b18f71a8d0762d1d/1717502766549/SKVFS%202024_1.pdf
+SKVFS 2024:4,amendment,SKVFS 2023:24,wayback-official,https://web.archive.org/web/20250327124620id_/https://www4.skatteverket.se/download/18.63df2470191746371ce965/1724822283165/SKVFS%202024_4.pdf
+SKVFS 2024:13,amendment,SKVFS 2023:24,wayback-official,https://web.archive.org/web/20250516150248id_/https://www4.skatteverket.se/download/18.4c24889f1938243563136df/1733393716064/SKVFS%202024_13.pdf
+SKVFS 2024:3,base,,wayback-official,https://web.archive.org/web/20250516144653id_/https://www4.skatteverket.se/download/18.83edaa719445949e1419c79/1739187184645/SKVFS%202024_3%20.pdf
+SKVFS 2025:1,amendment,SKVFS 2024:3,wayback-official,https://web.archive.org/web/20250421173136id_/https://www4.skatteverket.se/download/18.83edaa719445949e1419d05/1739255579801/SKVFS%202025_1.pdf
+SKVFS 2024:7,base,,wayback-official,https://web.archive.org/web/20240828081850id_/https://www4.skatteverket.se/download/18.72bd87b81905f4654ef2b6d/1724065471107/SKVFS%202024_7.pdf
+SKVFS 2024:8,base,,wayback-official,https://web.archive.org/web/20241110050123id_/https://www4.skatteverket.se/download/18.72bd87b81905f4654ef2b7d/1724066909115/SKVFS%202024_8.pdf
+SKVFS 2024:9,base,,wayback-official,https://web.archive.org/web/20250516150245id_/https://www4.skatteverket.se/download/18.2fa4917f1919d10a7201b6c/1725273197991/SKVFS%202024_9.pdf
+SKVFS 2024:11,base,,wayback-official,https://web.archive.org/web/20241106174142id_/https://www4.skatteverket.se/download/18.3bee4a67191ef7cad18ed8/1727074665639/SKVFS%202024_11.pdf
+SKVFS 2024:12,base,,wayback-official,https://web.archive.org/web/20250516155824id_/https://www4.skatteverket.se/download/18.397265b81929f943dd033eb/1730109183893/SKVFS%202024_12.pdf
+SKVFS 2024:14,base,,wayback-official,https://web.archive.org/web/20250517172028id_/https://www4.skatteverket.se/download/18.397265b81929f943dd0e24b/1732526022811/SKVFS%202024_14.pdf
+SKVFS 2024:15,base,,wayback-official,https://web.archive.org/web/20250517160750id_/https://www4.skatteverket.se/download/18.af8c508193bf21a0a6a260/1736317355657/SKVFS%202024_15.pdf
+SKVFS 2024:16,base,,wayback-official,https://web.archive.org/web/20241213053731id_/https://www4.skatteverket.se/download/18.4c24889f19382435631521/1733133771071/SKVFS%202024_16.pdf
+SKVFS 2024:17,base,,wayback-official,https://web.archive.org/web/20250517142236id_/https://www4.skatteverket.se/download/18.4c24889f1938243563150c9/1733748809457/SKVFS%202024_17.pdf
+SKVFS 2024:18,base,,wayback-official,https://web.archive.org/web/20250516145617id_/https://www4.skatteverket.se/download/18.4c24889f1938243563150f7/1733748941168/SKVFS%202024_18.pdf
+SKVFS 2024:19,base,,wayback-official,https://web.archive.org/web/20250516145047id_/https://www4.skatteverket.se/download/18.83edaa719445949e1414867/1738065169902/SKVFS%202024_19.pdf
+SKVFS 2024:20,base,,wayback-official,https://web.archive.org/web/20250516182116id_/https://www4.skatteverket.se/download/18.83edaa719445949e14144d6/1738058602270/SKVFS%202024_20.pdf
+SKVFS 2024:21,base,,wayback-official,https://web.archive.org/web/20250517155243id_/https://www4.skatteverket.se/download/18.83edaa719445949e14149d8/1738067136197/SKVFS%202024_21.pdf
+SKVFS 2024:22,base,,wayback-official,https://web.archive.org/web/20250516145516id_/https://www4.skatteverket.se/download/18.4c24889f1938243563152d9/1733752768777/SKVFS%202024_22.pdf
+SKVFS 2024:23,base,,wayback-official,https://web.archive.org/web/20250521002051id_/https://www4.skatteverket.se/download/18.4c24889f193824356315356/1733752945445/SKVFS%202024_23.pdf
+SKVFS 2024:25,base,,wayback-official,https://web.archive.org/web/20250516143726id_/https://www4.skatteverket.se/download/18.af8c508193bf21a0a64bfb/1734600198869/SKVFS%202024_25.pdf
+SKVFS 2025:3,amendment,SKVFS 2024:25,wayback-official,https://web.archive.org/web/20250526200718id_/https://www4.skatteverket.se/download/18.7b6a9c631958b000a1c141b0/1748257577586/SKVFS%202025_3.pdf
+SKVFS 2025:10,amendment,SKVFS 2024:25,secondary-only,https://lagen.nu/skvfs/2025:10
+SKVFS 2024:28,base,,wayback-official,https://web.archive.org/web/20250421230940id_/https://www4.skatteverket.se/download/18.af8c508193bf21a0a61502/1734355738481/SKVFS%202024_28.pdf
+SKVFS 2024:29,base,,wayback-official,https://web.archive.org/web/20250516181252id_/https://www4.skatteverket.se/download/18.af8c508193bf21a0a6179d/1734360181284/SKVFS%202024_29.pdf
+SKVFS 2025:2,base,,wayback-official,https://web.archive.org/web/20250427033928id_/https://www4.skatteverket.se/download/18.67ee0e931952db1e8cb279d/1741701889289/SKVFS%202025_2.pdf
+SKVFS 2025:4,base,,secondary-only,https://lagen.nu/skvfs/2025:4
+SKVFS 2025:5,base,,secondary-only,https://lagen.nu/skvfs/2025:5
+SKVFS 2025:6,base,,secondary-only,https://lagen.nu/skvfs/2025:6
+SKVFS 2025:7,base,,secondary-only,https://lagen.nu/skvfs/2025:7
+SKVFS 2025:9,base,,secondary-only,https://lagen.nu/skvfs/2025:9
+SKVFS 2025:11,base,,secondary-only,https://lagen.nu/skvfs/2025:11
+SKVFS 2025:20,base,,secondary-only,https://lagen.nu/skvfs/2025:20
+SKVFS 2025:21,base,,secondary-only,https://lagen.nu/skvfs/2025:21
+SKVFS 2025:22,base,,secondary-only,https://lagen.nu/skvfs/2025:22
+SKVFS 2025:23,base,,secondary-only,https://lagen.nu/skvfs/2025:23
+SKVFS 2025:24,base,,secondary-only,https://lagen.nu/skvfs/2025:24
+SKVFS 2025:25,base,,secondary-only,https://lagen.nu/skvfs/2025:25
+SKVFS 2025:26,base,,secondary-only,https://lagen.nu/skvfs/2025:26
+SKVFS 2025:27,base,,secondary-only,https://lagen.nu/skvfs/2025:27
+SKVFS 2025:28,base,,secondary-only,https://lagen.nu/skvfs/2025:28
+SKVFS 2025:29,base,,secondary-only,https://lagen.nu/skvfs/2025:29

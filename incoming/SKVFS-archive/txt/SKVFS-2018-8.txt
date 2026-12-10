@@ -1,0 +1,1844 @@
+Skatteverkets författningssamling
+
+ISSN 1652-1420
+
+Skatteverkets föreskrifter                                                             SKVFS 2018:8
+om värderingen av hyreshus-, ägarlägenhets-,                                           Fastighetstaxering
+industri- och elproduktionsenheter vid 2019 års                                        Utkom från trycket
+allmänna fastighetstaxering;                                                           den 24 augusti 2018
+
+beslutade den 20 augusti 2018.
+
+   Skatteverket föreskriver med stöd av 7 kap. 7 § fastighetstaxerings-
+lagen  (1979:1152)  och  6  kap.  1  §  första  stycket  fastighetstaxerings-
+förordningen (1993:1199) följande.
+
+Tillämpningsområde
+1 §   Dessa  föreskrifter  tillämpas  vid  allmän  fastighetstaxering  2019
+och därefter vid särskilda fastighetstaxeringar 2020–2021 av hyreshus-
+och  ägarlägenhetsenheter  samt  vid  särskild  fastighetstaxering  2020–
+2024 av industri- och elproduktionsenheter samt täktmark.
+
+Värdefaktorer för tomtmark för hyreshus och
+ägarlägenheter
+Storlek
+2 §   Vid  klassificering  av  värdefaktorn  storlek   för  tomtmark  för
+hyreshus och ägarlägenheter är byggrätt den rätt som finns att uppföra
+en ny byggnad på värderingsenheten.
+   Byggrätt ska anges i kvadratmeter bruttoarea ovan mark. Vad som
+framgår av svensk standard SS 21054:2009 ska gälla vid mätning av
+bruttoarea ovan mark. Med ovan mark avses att golvet i närmast högre
+våning ligger mer än 1,5 meter över omgivande markyta.
+
+Lägenhetstyp
+3 §   Värdefaktorn lägenhetstyp ska  indelas  i  klasserna  bostäder  och
+lokaler.  Med  bostäder  avses  utrymmen  inrättade  för  boende  samt
+biutrymmen enligt svensk standard SS 21054:2009. Med lokaler avses
+detsamma som framgår av 12 kap. 1 § tredje stycket jordabalken.
+
+Värdefaktorer för täktmark
+Väntetid och brytningstid
+4 §   Värdefaktorn väntetid avser tiden från taxeringsårets ingång till
+den tidpunkt då brytningen påbörjas.
+
+
+
+
+                                                                                                           1
+
+SKVFS 2018:8                  5 §     Värdefaktorn  brytningstid  ska  när  brytning  pågår  beräknas             från
+                              ingången av det år då taxering ska ske till och med den tidpunkt när
+                              brytning   väntas   vara   avslutad.   Pågår   inte   någon   brytning               ska
+                              brytningstiden räknas från väntetidens slut.
+                                  Föreligger täkttillstånd ska brytningstiden räknas som längst till den
+                              tidpunkt    när    täkttillståndet    löper    ut.    Saknas    täkttillstånd    får
+                              brytningstiden bestämmas till högst tio år.
+                              6 §     Värdefaktorerna   väntetid  och  brytningstid            klassindelas  enligt
+                              följande tabell. Brytningsfaktorn ska för hela riket bestämmas till de tal
+                              som  anges  i  tabellen.  Med  brytningsfaktorn  avses  de  tal  som  anger
+                              faktorn vid varierande väntetid och brytningstid.
+
+                                Brytningstid,        Brytning        Väntetid, beräknad från
+                                år                   pågår           taxeringsåret ingång i hela år
+                                                                     1          2–3       4–5       6–10       >10
+                                1                    0,95            0,90       0,85      0,75      0,65       0,45
+                                2–3                  0,90            0,85       0,80      0,75      0,60       0,45
+                                4–5                  0,85            0,85       0,80      0,70      0,60       0,40
+                                6–10                 0,80            0,75       0,70      0,65      0,55       0,40
+                                >10                  0,70            0,65       0,60      0,55      0,45       0,30
+
+                              Värdefaktorer för hyreshus och ägarlägenheter
+                              Hyra
+                              7 §     Vid klassificeringen av värdefaktorn hyra ska hyran bestämmas
+                              till den hyra som gäller enligt kontraktet och som är den totala faktiska
+                              årshyran för år 2017 inom värderingsenheten. Detta gäller oavsett när
+                              hyreskontraktet tecknats.
+                              8 §     Årshyran ska för bostäder motsvara hela det belopp hyresgästen
+                              har  att  betala  till  hyresvärden.  I  årshyran  ska  ingå  kostnader  för
+                              uppvärmning,  vatten  och  avlopp,  fastighetsskatt  och  andra  kostnader
+                              men inte avgifter för hushållsförbrukning av elektricitet och gas, kabel-
+                              tv, bredband och liknande avgifter eller mervärdesskatt. I årshyran ska
+                              inte heller ingå ersättning från uthyrning av mark eller markanläggning.
+                                  Hyran ska anges i hela tusental kronor.
+                              9 §     Årshyran ska för lokaler motsvara hela det belopp hyresgästerna
+                              normalt har att erlägga till hyresvärden samt hyra för uppsatta skyltar
+                              och master. I årshyran ska ingå kostnader för uppvärmning, vatten och
+                              avlopp,  fastighetsskatt  och  andra  kostnader  men  inte  avgifter  för
+                              förbrukning av elektricitet och gas eller mervärdesskatt. I årshyran ska
+                              inte    heller    ingå    ersättning    från    uthyrning    av    mark    eller
+                              markanläggningar.
+                                  Hyran ska anges i hela tusental kronor.
+                              10 §  När uppgifter om faktisk årshyra för 2017 saknas för hela eller
+                              delar  av  värderingsenheten  eller  om  värderingsenhetens  beskaffenhet
+
+
+2
+
+har förändrats efter 2017 så att årshyran har ändrats mer än vad som                             SKVFS 2018:8
+motsvaras  av  på  ortens  normala  hyresförändringar,  ska  den  faktiska
+årshyran för ett senare år användas. I sådana fall ska det senare årets
+hyra omräknas till 2017 års nivå.
+11 §  Till grund för värderingen av bostäder och lokaler ska i stället för
+faktisk årshyra i vissa fall läggas jämförelsehyra. Med jämförelsehyra
+avses   när   bruksvärdehyra   respektive            marknadsmässig   hyra   ska
+bestämmas  till  vad  som  gäller  för  likvärdiga  bostäder  och  lokaler  i
+värdeområdet.  Jämförelsehyra  ska  tillämpas  för  sådana  bostäder  och
+lokaler som
+   1. innehas med bostadsrätt,
+   2. är andelslägenheter,
+   3. disponeras av ägaren eller närstående till ägaren,
+   4.  varit  outhyrda  under  hela  året  eller  del  av  året  eller  för  vilka
+hyresrabatter utgår, eller
+   5. har en faktisk hyra som är en internhyra.
+   Med internhyra i första stycket 5 avses att hyran har överenskommits
+mellan parterna med intressegemenskap.
+   Detsamma gäller om den faktiska årshyran på annat sätt uppenbart
+avviker från bruksvärdehyra då det gäller bostäder eller från marknads-
+mässig hyra i fråga om lokaler. Med marknadsmässig hyra 2017 avses
+genomsnittlig årshyra för likartade lokaler detta år.
+
+Ålder
+12 §  Vid  klassificeringen  av  värdefaktorn  ålder  för  hyreshus  och
+ägarlägenheter  är  nybyggnadsår  det  år  den  övervägande  delen  av
+hyreshuset eller ägarlägenheten togs eller kunde ha tagits i bruk. Det
+tidigaste nybyggnadsår som ska användas är 1929.
+
+Värdefaktorer för industribyggnad och övrig byggnad
+Ålder
+13 §  Vid  klassificeringen  av  värdefaktorn  ålder  för  industribyggnad
+och övrig byggnad är nybyggnadsår det år då den övervägande delen av
+byggnaden togs eller kunde ha tagits i bruk. Det tidigaste nybyggnadsår
+som ska användas är 1929.
+
+Lokaltyp
+14 §  Värdefaktorn  lokaltyp  ska  vid  värdering              med  ledning      av  en
+avkastningsberäkning indelas i klasserna produktionslokaler, industri-
+kontor och lager m.m.
+   Med   produktionslokaler   avses   lokaler   som   är   inrättade   för
+produktion, verkstad, service eller liknande.
+   Med   industrikontor   avses  lokaler   som   är   inrättade   för   kontor,
+personalutrymme, utställning eller liknande och är belägna i en byggnad
+som till övervägande del inrymmer produktionslokaler eller lager m.m.
+
+
+                                                                                                                      3
+
+SKVFS 2018:8                       Med lager m.m. avses lokaler som är inrättade för lager, förråd eller
+                               liknande  samt  övriga  lokaler  som  inte  kan  hänföras  till  någon  av
+                               ovanstående lokaltyper.
+
+                               Standard
+                               15 §  Värdefaktorn   standard   för   produktionslokaler   ska   indelas   i
+                               klasserna mycket enkel standard, enkel standard, normal standard och
+                               hög standard.
+                                   Klass 1.         Till mycket enkel standard ska hänföras produktions-
+                                                    lokaler  med     mycket  ogynnsamma  förutsättningar  för
+                                                    normal    industriproduktion,    t.ex.    dåliga    tillfarts-
+                                                    förhållanden,   produktion   i   flera         våningsplan,   låg
+                                                    takhöjd,    ogynnsamma    dagsljusförhållanden,    små
+                                                    avstånd mellan bärande element som begränsar lokal-
+                                                    ens    utnyttjande    och        ingen     uppvärmning    eller
+                                                    ventilation.
+                                   Klass 2.         Till  enkel  standard  ska  hänföras  produktionslokaler
+                                                    med  begränsade        förutsättningar  för  normal  industri-
+                                                    produktion,    t.ex.    besvärande    tillfartsförhållanden,
+                                                    produktion  i  flera  våningsplan, låg          eller  relativt  låg
+                                                    takhöjd och endast enklare ventilation.
+                                   Klass 3.         Till  normal  standard  ska  hänföras  produktionslokaler
+                                                    med    tillfredsställande    förutsättningar    för    normal
+                                                    industriproduktion.
+                                   Klass 4.         Till hög standard ska hänföras produktionslokaler med
+                                                    goda  eller  mycket  goda  förutsättningar  för  normal
+                                                    industriproduktion,   t.ex.   goda   tillfartsförhållanden,
+                                                    produktion  i  ett eller  två  plan,  gynnsam  takhöjd  och
+                                                    relativt  stort  avstånd  mellan  bärande  element  som
+                                                    begränsar byggnadens inre utnyttjande.
+                                   För standardklassificering avseende produktionslokaler ska anges
+                               standardpoäng för lokalytans utförande och utrustning enligt bilaga 1.
+                               16 §  Värdefaktorn standard för industrikontor ska indelas i klasserna
+                               enkla    industrikontor,    normala    industrikontor    och    högklassiga
+                               industrikontor.
+                                   Klass 1.         Till enkla industrikontor ska hänföras kontor med t.ex.
+                                                    enkel  golvbeläggning,  skärmväggar  av  träfiberplattor
+                                                    eller     liknande,     låg     belysningsstandard,     endast
+                                                    självdragsventilation, låg standard i våtutrymmen dvs.
+                                                    enklare  golv  och  väggbeklädnad och  enkel  sanitär
+                                                    utrustning.
+                                   Klass 2.         Till  normala  industrikontor  ska  hänföras kontor  med
+                                                    t.ex. golvbeläggning av enklare textil-, linoleum- eller
+                                                    plastmatta, regelväggar med gipsplattor eller liknande,
+                                                    mekanisk      ventilation,      god      belysningsstandard,
+                                                    tillfredsställande  standard  i  våtutrymmen            dvs.  golv-
+
+
+
+4
+
+                    och      väggbeklädnad      av      modernt      slag      och                SKVFS 2018:8
+                    tillfredsställande sanitär utrustning.
+   Klass 3.         Till  högklassiga  industrikontor  ska  hänföras             kontor
+                    med    t.ex. textil-,  linoleum-     eller  plastmatta  av  högre
+                    kvalitet,    parkett    eller    likvärdig    golvbeläggning,
+                    möjlighet      till      tempererad      luft      och      hög
+                    belysningsstandard,  hög  standard  i  våtutrymmen dvs.
+                    golv-    och   väggbeklädnad   av   modernt   slag   och
+                    högklassig sanitär utrustning.
+17 §  Värdefaktorn  standard  för  lager  m.m.  ska  indelas  i  klasserna,
+mycket enkel standard, enkel standard, normal standard, hög standard
+och mycket hög standard.
+   Klass 1.         Till mycket enkel standard ska hänföras lager m.m. som
+                    t.ex. tidigare ekonomibyggnad liksom byggnader med
+                    mycket enkla väggar och utan eller med mycket enkel
+                    belysning.
+   Klass 2.         Till enkel standard ska hänföras lager m.m. som t.ex.
+                    kallförråd,   enkla   oisolerade          byggnader   med   låg
+                    takhöjd,   låg   bjälklagsbärighet,   enkla   väggar,   låg
+                    belysningsstandard           och           utan           särskild
+                    ventilationsutrustning.
+   Klass 3.         Till normal standard ska hänföras lager m.m. som t.ex.
+                    i   isolerade   byggnader   med   godtagbar   planlösning,
+                    tillfredsställande     takhöjd     och     bjälklagsbärighet,
+                    mekanisk  ventilation,  tillfredsställande  belysning  och
+                    in- och utlastningsförhållanden.
+   Klass 4.         Till hög standard ska hänföras lager m.m. som t.ex. i
+                    isolerade byggnader med stora friytor, normal eller hög
+                    takhöjd,  hög      bjälklagsbärighet,  god  ventilation  och
+                    belysning och direktinfart eller lastkaj.
+   Klass 5.         Till mycket hög standard ska hänföras t.ex. utpräglade
+                    s.k.  höglager  och moderna  lager  med  stort  inslag  av
+                    automatiserad hantering.
+18 §  Vid   bestämmande   av   värdefaktorn   ortstyp   för   byggnads-
+kategorierna 1–9 i IN-tabellerna ska kommunerna delas in på sätt som
+framgår av bilaga 2.
+Indelning i värdeområden och provvärderingsområden
+19 §  Hyreshus och ägarlägenheter samt tomtmark till dessa ska indelas
+i   värde-    och   provvärderingsområden   på   sätt   som   framgår   av
+riktvärdekarta H i bilaga 31.
+
+20 §  Industribyggnader   och   övriga   byggnader   som   värderas   med
+ledning av avkastningsberäkning samt tomtmark för industribyggnader
+
+
+1  Bilagan    utesluten    här.    Den    finns    tillgänglig    hos    Skatteverket    och    på
+www.skatteverket.se.
+
+
+                                                                                                                        5
+
+SKVFS 2018:8                    och övriga byggnader ska indelas i värde- och provvärderingsområden
+                                på sätt som framgår av riktvärdekarta I i bilaga 42.
+                                    För  industribyggnader  och  övriga  byggnader  som  värderas  med
+                                ledning  av  en  produktionskostnadsberäkning  ska  hela  riket  vara  ett
+                                värdeområde.
+                                21 §  Täktmark  ska  indelas  i  värdeområden  på  sätt  som  framgår  av
+                                riktvärdekarta T i bilaga 53.
+
+                                22 §  För elproduktionsenheter ska hela riket vara ett värdeområde.
+                                ___________
+                                    Dessa föreskrifter träder i kraft den 1 september 2018 och tillämpas
+                                första  gången vid  allmän  fastighetstaxering  år  2019  och  därefter  vid
+                                särskilda   fastighetstaxeringar   för   år   2020–2021   av   hyreshus-                 och
+                                ägarlägenhetsenheter samt vid särskild fastighetstaxering för år 2020–
+                                2024 av industri- och elproduktionsenheter samt täktmark.
+
+
+                                På Skatteverkets vägnar
+
+                                KATRIN WESTLING PALM
+                                                                               Lena Abrahamsson
+                                                                               (Rättsavdelningen, enhet 1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                2   Bilagan    utesluten    här.    Den    finns    tillgänglig    hos    Skatteverket    och    på
+                                www.skatteverket.se.
+                                3   Bilagan    utesluten    här.    Den    finns    tillgänglig    hos    Skatteverket    och    på
+                                www.skatteverket.se.
+
+
+
+6
+
+   Bilaga 1                                                                                    SKVFS 2018:8
+
+Standardpoäng för produktionslokaler
+
+1.Tillfartsförhållanden
+
+ Mindre goda:                 Kan nås med endast  mindre            1 poäng
+                              (2-axliga)  lastfordon.  Vissa
+                              trånga passager etc.
+
+ Normala:                     Kan  nås  med  normala  (2–3          2 poäng
+                              axliga) lastfordon även med
+                              mindre släp etc.
+
+ Goda:                        Kan      nås      med      större     3 poäng
+                              lastfordon, trailer, godsvagn
+                              eller liknande
+
+
+2. In- och utlastningsförhållanden
+
+ Mindre goda:                 Endast enklare hiss till              0 poäng
+                              produktionslokaler    i    övre
+                              plan eller liknande
+
+ Normala:                     Lastkaj    eller    liknande    i     1 poäng
+                              markplanet, s.k. industrihiss
+                              eller liknande till eventuella
+                              övre plan etc.
+
+ Goda:                        Markplan         med      lastkaj,    2 poäng
+                              körramp till eventuella övre
+                              plan eller liknande
+
+3. Antal våningsplan i produktionsenheten
+
+ Tre eller flera:                                                   0 poäng
+
+ Två:                                                               2 poäng
+
+ Ett:                                                               5 poäng
+
+
+
+
+
+
+
+                                                                                                                    7
+
+SKVFS 2018:8                  4. Dagsljusförhållanden
+
+                                Mindre goda:                 Produktionslokaler     med          0 poäng
+                                                             begränsat   dagsljusinsläpp
+                                                             genom  vägg- eller  takpla-
+                                                             cerade fönster
+
+                                Normala:                     Produktionslokaler          med     3 poäng
+                                                             tillfredsställande
+                                                             dagsljusinsläpp
+
+                                Goda:                        Produktionslokaler     med          5 poäng
+                                                             goda      dagsljusförhållan-
+                                                             den,      ombyggnad      till
+                                                             kontor  möjlig  (ljusinsläpp
+                                                             företrädesvis           genom
+                                                             väggplacerade fönster)
+
+
+                              5. Fri takhöjd under bärande balk
+
+                                Mindre         än                                                 0 poäng
+                                3,5m:
+
+                                3,5–6,0 m:                                                        3 poäng
+
+                                Mer än 6,0 m:                                                     5 poäng
+
+
+                              6. Bärande element
+
+                                Avståndet      mellan      bärande
+                                element         som         begränsar
+                                byggnaden inre nyttjande
+
+                                Mindre än 6 m:                                                    0 poäng
+
+                                6 m eller mer:                                                    5 poäng
+
+                              7. Maximal golvbelastning
+
+                                Mindre än 500 kg/kvm                                              0 poäng
+
+                                500–1 500 kg/kvm                                                  1 poäng
+
+                                Mer än 1 500 kg/kvm                                               3 poäng
+
+
+
+8
+
+8. Uppvärmning                                                                                  SKVFS 2018:8
+
+ Nej:                  Möjligheter till uppvärm-                   0 poäng
+                       ning saknas. Värmepanna
+                       eller varmluftsinblåsning
+                       inte installerad
+
+ Ja:                   El-, fjärr- eller egen                      5 poäng
+                       centralvärme eller varm-
+                       luftsinblåsning installerad
+
+
+9. El installation
+
+ Mindre än 100 ampere:                                             0 poäng
+
+ 100–200 ampere:                                                   1 poäng
+
+ Mer än 200 ampere:                                                2 poäng
+
+10. Ventilation
+ Mindre god:           Ventilation saknas, själv-                  0 poäng
+                       dragsventilation eller
+                       frånluftsventilation
+
+ Normal:               Från- och tillufts-                         2 poäng
+                       ventilation
+
+ God:                  Från- och tilluftsventil-                   5 poäng
+                       ation med värmeåter-
+                       vinning, komfortkyla,
+                       lufttemperering eller
+                       liknande
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                     9
+
+SKVFS 2018:8
+                                                                                                                Bilaga 2
+
+                              Värdefaktorn ortstyp för byggnadskategorierna 1–9.
+                              Byggnadskategori 1–4
+                              För värdefaktorn ortstyp ska kommunerna indelas enligt följande
+                              för byggnadskategorierna 1 oljeraffinaderier eller petrokemiska
+                              industrier, 2 massa- eller pappersbruk, 3 järn- och stålindustrier
+                              eller  metallsmältverk,         och  4  cement-       eller  kalkindustrier  eller
+                              industrier för framställning av industrimineral.
+
+                                                  Län                   Ortstyp 1          Ortstyp 2               Ortstyp 3
+                                                  Stockholm             Nacka              Botkyrka                Danderyd
+                                                                         Norrtälje          Huddinge                Ekerö
+                                                                         Nynäshamn          Järfälla                Haninge
+                                                                         Stockholm          Nykvarn                 Lidingö
+                                                                         Södertälje         Salem                   Sollentuna
+                                                                                             Sigtuna                 Solna
+                                                                                             Upplands-Bro            Sundbyberg
+                                                                                             Upplands Väsby          Tyresö
+                                                                                                                      Täby
+                                                                                                                      Vallentuna
+                                                                                                                      Vaxholm
+                                                                                                                      Värmdö
+                                                                                                                      Österåker
+
+                                                  Uppsala               Älvkarleby         Enköping                Heby
+                                                                         Östhammar          Håbo
+                                                                                             Knivsta
+                                                                                             Tierp
+                                                                                             Uppsala
+                                                  Södermanland          Nyköping           Eskilstuna           
+                                                                         Oxelösund          Flen
+                                                                                            Gnesta
+                                                                                             Katrineholm
+                                                                                             Strängnäs
+                                                                                             Trosa
+                                                                                             Vingåker
+                                                  Östergötland          Norrköping         Boxholm                 Finspång
+                                                                                             Linköping               Kinda
+                                                                                             Mjölby                  Söderköping
+                                                                                             Motala                  Vadstena
+                                                                                                                      Valdemarsvik
+                                                                                                                      Ydre
+                                                                                                                      Åtvidaberg
+
+                                                                                                                      Ödeshög
+
+
+10
+
+   Län                 Ortstyp 1           Ortstyp 2            Ortstyp 3                 SKVFS 2018:8
+  Jönköping                             Aneby               Eksjö
+                                          Nässjö              Jönköping
+                                          Sävsjö              Gislaved
+                                          Tranås              Gnosjö
+                                                               Habo
+                                                               Mullsjö
+                                                               Vaggeryd
+                                                               Vetlanda
+                                                               Värnamo
+  Kronoberg                             Alvesta             Lessebo
+                                          Älmhult             Ljungby
+                                                               Markaryd
+                                                               Tingsryd
+                                                               Uppvidinge
+                                                               Växjö
+  Kalmar             Kalmar             Borgholm            Emmaboda
+                      Mönsterås          Mörbylånga          Hultsfred
+                      Oskarshamn         Torsås              Högsby
+                      Västervik                               Nybro
+                                                               Vimmerby
+  Gotland            Gotland                             
+  Blekinge           Karlshamn                              Olofström
+                      Karlskrona
+                      Ronneby
+                      Sölvesborg
+   Skåne               Helsingborg         Bjuv                 Bromölla
+                       Höganäs             Båstad               Burlöv
+                       Kristianstad        Eslöv                Hörby
+                       Kävlinge            Hässleholm           Klippan
+                       Landskrona          Höör                 Lomma
+                       Malmö               Lund                 Perstorp
+                       Trelleborg          Osby                 Sjöbo
+                      Ystad               Simrishamn           Skurup
+                                           Staffanstorp         Svedala
+                                           Svalöv               Tomelilla
+                                           Åstorp               Vellinge
+                                          Ängelholm            Örkelljunga
+                                                               Östra Göinge
+   Halland             Falkenberg          Kungsbacka           Hylte
+                       Halmstad            Laholm
+                       Varberg
+
+
+
+
+
+
+
+                                                                                                            11
+
+SKVFS 2018:8
+                                 Län           Ortstyp 1        Ortstyp 2          Ortstyp 3
+                                  Västra        Göteborg         Ale                Bengtsfors
+                                  Götaland      Lysekil          Alingsås           Bollebygd
+                                                Sotenäs          Falköping          Borås
+                                                Stenungsund      Grästorp           Dals-Ed
+                                                Strömstad        Gullspång          Essunga
+                                                Tjörn            Götene             Färgelanda
+                                                Uddevalla        Herrljunga         Hjo
+                                                                  Kungälv            Härryda
+                                                                  Lerum              Karlsborg
+                                                                  Lidköping          Mark
+                                                                  Lilla Edet         Skara
+                                                                  Mariestad          Svenljunga
+                                                                  Mellerud           Tibro
+                                                                  Munkedal           Tidaholm
+                                                                  Mölndal            Tranemo
+                                                                  Orust              Ulricehamn
+                                                                  Partille           Vara
+                                                                  Skövde          
+                                                                  Tanum
+                                                                  Trollhättan
+                                                                  Töreboda
+                                                                  Vårgårda
+                                                                  Vänersborg
+                                                                  Åmål
+                                                                  Öckerö
+                                 Värmland                       Arvika             Filipstad
+                                                                  Eda                Forshaga
+                                                                  Grums              Hagfors
+                                                                  Hammarö            Munkfors
+                                                                  Karlstad           Storfors
+                                                                  Kil                Sunne
+                                                                  Kristinehamn       Torsby
+                                                                  Säffle             Årjäng
+                                 Örebro                         Askersund          Hällefors
+                                                                  Degerfors          Karlskoga
+                                                                  Hallsberg          Lekeberg
+                                                                  Kumla              Nora
+                                                                  Laxå
+                                                                  Lindesberg
+                                                                  Ljusnarsberg
+                                                                  Örebro
+
+
+
+
+12
+
+ Län                 Ortstyp 1          Ortstyp 2             Ortstyp 3                 SKVFS 2018:8
+ Västmanland                            Arboga                Fagersta
+                                        Hallstahammar         Norberg
+                                        Kungsör               Sala
+                                        Köping                Surahammar
+                                        Skinnskatte-
+                                        berg
+                                        Västerås
+ Dalarna                                Avesta                Gagnef
+                                        Borlänge              Leksand
+                                        Falun                 Malung-Sälen
+                                        Hedemora              Mora
+                                        Ludvika               Orsa
+                                        Säter                 Rättvik
+                                                              Smedjebacken
+                                                              Vansbro
+                                                              Älvdalen
+ Gävleborg           Gävle              Hofors                Bollnäs
+                     Hudiksvall         Sandviken             Ljusdal
+                     Nordanstig                               Ockelbo
+                     Söderhamn                                Ovanåker
+ Västernorrland      Härnösand          Örnsköldsvik          Sollefteå
+                     Kramfors                                 Ånge
+                     Sundsvall
+                     Timrå
+ Jämtland                                                     Samtliga
+                                                              kommuner
+ Västerbotten                           Nordmaling            Bjurholm
+                                        Robertsfors           Dorotea
+                                        Skellefteå            Lycksele
+                                        Umeå                  Norsjö
+                                                              Malå
+                                                              Sorsele
+                                                              Storuman
+                                                              Vilhelmina
+                                                              Vindeln
+                                                              Vännäs
+                                                              Åsele
+ Norrbotten                             Boden                 Arjeplog
+                                        Gällivare             Arvidsjaur
+                                        Haparanda             Jokkmokk
+                                        Kalix                 Pajala
+                                        Kiruna                Älvsbyn
+                                        Luleå                 Överkalix
+                                        Piteå                 Övertorneå
+
+
+
+
+
+
+                                                                                                          13
+
+SKVFS 2018:8
+                            Byggnadskategori 5, Spannmålssilor
+
+                              Län                Ortstyp 1            Ortstyp 2            Ortstyp 3
+                              Stockholm         Stockholm           Ekerö               Botkyrka
+                                                                     Haninge             Danderyd
+                                                                     Nacka               Järfälla
+                                                                     Lidingö             Huddinge
+                                                                     Norrtälje           Nykvarn
+                                                                     Nynäshamn           Salem
+                                                                     Södertälje          Sigtuna
+                                                                     Tyresö              Sollentuna
+                                                                     Vaxholm             Solna
+                                                                     Värmdö              Sundbyberg
+                                                                     Österåker           Täby
+                                                                                          Upplands-Bro
+                                                                                          Upplands Väsby
+                                                                                           Vallentuna
+                              Uppsala                                Enköping            Heby
+                                                                     Håbo                Knivsta
+                                                                     Tierp                Uppsala
+                                                                     Älvkarleby
+                                                                      Östhammar
+                              Södermanland                           Eskilstuna          Flen
+                                                                     Nyköping            Gnesta
+                                                                     Oxelösund           Katrineholm
+                                                                     Strängnäs            Vingåker
+                                                                      Trosa
+                              Östergötland       Norrköping          Söderköping         Boxholm
+                                                                     Valdemarsvik        Finspång
+                                                                                          Kinda
+                                                                                          Linköping
+                                                                                          Mjölby
+                                                                                          Motala
+                                                                                          Vadstena
+                                                                                          Ydre
+                                                                                          Åtvidaberg
+                                                                                           Ödeshög
+                              Jönköping                                                    Samtliga
+                                                                                           kommuner
+                              Kronoberg                                                    Samtliga
+                                                                                           kommuner
+
+
+
+
+
+14
+
+                                                                                          SKVFS 2018:8
+   Län                 Ortstyp 1           Ortstyp 2           Ortstyp 3
+   Kalmar                                  Borgholm            Emmaboda
+                                           Kalmar              Hultsfred
+                                           Mönsterås           Högsby
+                                           Mörbylånga          Nybro
+                                           Oskarshamn          Vimmerby
+                                           Torsås
+                                           Västervik
+  Gotland                               Gotland          
+  Blekinge                               Karlshamn          Olofström
+                                           Karlskrona
+                                           Ronneby
+                                          Sölvesborg
+  Skåne              Helsingborg         Bromölla            Bjuv
+                                           Båstad              Burlöv
+                                           Höganäs             Eslöv
+                                           Kristianstad        Hässleholm
+                                           Kävlinge            Hörby
+                                           Landskrona          Höör
+                                           Lomma               Klippan
+                                           Malmö               Lund
+                                           Simrishamn          Osby
+                                           Trelleborg          Perstorp
+                                           Vellinge            Sjöbo
+                                           Ystad               Skurup
+                                           Ängelholm           Staffanstorp
+                                                              Svalöv
+                                                               Svedala
+                                                               Tomelilla
+                                                               Åstorp
+                                                               Örkelljunga
+                                                              Östra Göinge
+  Halland                                Falkenberg          Hylte
+                                           Halmstad
+                                           Kungsbacka
+                                           Laholm
+                                          Varberg
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                            15
+
+SKVFS 2018:8
+                              Län                Ortstyp 1        Ortstyp 2            Ortstyp 3
+                             Västra            Uddevalla        Ale                  Alingsås
+                              Götaland                            Gullspång            Bengtsfors
+                                                                  Göteborg             Bollebygd
+                                                                  Götene               Borås
+                                                                  Kungälv              Dals-Ed
+                                                                  Lidköping            Essunga
+                                                                  Lilla Edet           Falköping
+                                                                  Lysekil              Färgelanda
+                                                                  Mariestad            Grästorp
+                                                                  Mellerud             Herrljunga
+                                                                  Munkedal             Hjo
+                                                                  Orust                Härryda
+                                                                  Sotenäs              Karlsborg
+                                                                  Stenungsund          Lerum
+                                                                  Strömstad            Mark
+                                                                  Tanum                Mölndal
+                                                                  Tjörn                Partille
+                                                                  Trollhättan          Skara
+                                                                  Vänersborg           Skövde
+                                                                  Åmål                 Svenljunga
+                                                                 Öckerö               Tibro
+                                                                                       Tidaholm
+                                                                                       Tranemo
+                                                                                       Töreboda
+                                                                                       Ulricehamn
+                                                                                       Vara
+                                                                                      Vårgårda
+                             Värmland                           Hammarö              Arvika
+                                                                  Grums                Eda
+                                                                  Karlstad             Filipstad
+                                                                  Kristinehamn         Forshaga
+                                                                 Säffle               Hagfors
+                                                                                       Kil
+                                                                                       Munkfors
+                                                                                       Storfors
+                                                                                       Sunne
+                                                                                       Torsby
+                                                                                      Årjäng
+                             Örebro                                                Samtliga
+                                                                                       kommuner
+
+
+
+
+
+
+
+
+16
+
+                                                                                         SKVFS 2018:8
+ Län                  Ortstyp 1         Ortstyp 2             Ortstyp 3
+ Västmanland                            Hallstahammar         Arboga
+                                        Kungsör               Fagersta
+                                        Köping                Norberg
+                                        Västerås              Sala
+                                                              Skinnskatteberg
+                                                              Surahammar
+ Dalarna                                                      Samtliga
+                                                              kommuner
+ Gävleborg                              Gävle                 Bollnäs
+                                        Hudiksvall            Hofors
+                                        Nordanstig            Ljusdal
+                                        Söderhamn             Ockelbo
+                                                              Ovanåker
+                                                              Sandviken
+ Västernorrland                         Härnösand             Sollefteå
+                                        Kramfors              Ånge
+                                        Sundsvall
+                                        Timrå
+                                        Örnsköldsvik
+ Jämtland                                                     Samtliga
+                                                              kommuner
+ Västerbotten                           Nordmaling            Bjurholm
+                                        Robertsfors           Dorotea
+                                        Skellefteå            Lycksele
+                                        Umeå                  Malå
+                                                              Norsjö
+                                                              Sorsele
+                                                              Storuman
+                                                              Vilhelmina
+                                                              Vindeln
+                                                              Vännäs
+                                                              Åsele
+ Norrbotten                             Haparanda             Arjeplog
+                                        Kalix                 Arvidsjaur
+                                        Luleå                 Boden
+                                        Piteå                 Gällivare
+                                                              Jokkmokk
+                                                              Kiruna
+                                                              Pajala
+                                                              Älvsbyn
+                                                              Överkalix
+                                                              Övertorneå
+
+
+
+
+
+
+                                                                                                            17
+
+SKVFS 2018:8               Byggnadskategori 6, Sågverk
+                             Län                Ortstyp 1       Ortstyp 2             Ortstyp 3
+                             Stockholm          Norrtälje       Botkyrka              Ekerö
+                                                Nynäshamn       Järfälla              Danderyd
+                                                                Huddinge              Haninge
+                                                                Nykvarn               Lidingö
+                                                                Salem                 Nacka
+                                                                Sigtuna               Sollentuna
+                                                                Södertälje            Solna
+                                                                Upplands-Bro          Stockholm
+                                                                Upplands Väsby        Sundbyberg
+                                                                                      Tyresö
+                                                                                      Täby
+                                                                                      Vallentuna
+                                                                                      Vaxholm
+                                                                                      Värmdö
+                                                                                      Österåker
+                             Uppsala            Älvkarleby      Enköping              Heby
+                                                                Håbo
+                                                                Knivsta
+                                                                Tierp
+                                                                Uppsala
+                                                                Östhammar
+                             Södermanland       Oxelösund       Eskilstuna
+                                                                Flen
+                                                                Gnesta
+                                                                Katrineholm
+                                                                Nyköping
+                                                                Strängnäs
+                                                                Trosa
+                                                                Vingåker
+                             Östergötland       Norrköping      Boxholm               Finspång
+                                                                Linköping             Kinda
+                                                                Mjölby                Söderköping
+                                                                Motala                Vadstena
+                                                                                      Valdemarsvik
+                                                                                      Ydre
+                                                                                      Åtvidaberg
+                                                                                      Ödeshög
+
+
+
+
+
+
+
+
+
+
+18
+
+   Län                Ortstyp 1            Ortstyp 2           Ortstyp 3                 SKVFS 2018:8
+   Jönköping                               Aneby               Eksjö
+                                           Nässjö              Gislaved
+                                           Sävsjö              Gnosjö
+                                           Tranås              Habo
+                                                               Jönköping
+                                                               Mullsjö
+                                                               Vaggeryd
+                                                               Vetlanda
+                                                               Värnamo
+  Kronoberg                              Alvesta             Lessebo
+                                          Älmhult             Ljungby
+                                                               Markaryd
+                                                               Tingsryd
+                                                               Uppvidinge
+                                                              Växjö
+  Kalmar             Kalmar               Torsås              Borgholm
+                      Mönsterås                                Emmaboda
+                      Oskarshamn                               Hultsfred
+                     Västervik                                Högsby
+                                                               Mörbylånga
+                                                               Nybro
+                                                               Vimmerby
+  Gotland           Gotland
+   Blekinge           Karlshamn                                Olofström
+                      Karlskrona
+                      Ronneby
+                      Sölvesborg
+   Skåne                                   Bjuv                Burlöv
+                                           Bromölla            Båstad
+                                           Eslöv               Höganäs
+                                           Helsingborg         Hörby
+                                           Hässleholm          Lomma
+                                           Höör                Malmö
+                                           Klippan             Osby
+                                           Kristianstad        Simrishamn
+                                           Kävlinge            Sjöbo
+                                           Landskrona          Tomelilla
+                                           Lund                Östra Göinge
+                                           Perstorp
+                                           Skurup
+                                           Staffanstorp
+                                           Svalöv
+                                           Svedala
+
+
+
+
+
+
+                                                                                                           19
+
+SKVFS 2018:8                  Län               Ortstyp 1            Ortstyp 2             Ortstyp 3
+                                                                     Trelleborg
+                                                                     Vellinge
+                                                                     Ystad
+                                                                     Åstorp
+                                                                     Ängelholm
+                                                                     Örkelljunga
+                              Halland           Falkenberg           Hylte
+                                                Halmstad             Kungsbacka
+                                                Varberg              Laholm
+                             Västra            Lysekil              Ale                   Bengtsfors
+                              Götaland          Munkedal             Alingsås              Bollebygd
+                                                Orust                Falköping             Borås
+                                                Sotenäs              Gullspång             Dals-Ed
+                                                Stenungsund          Grästorp              Essunga
+                                                Strömstad            Göteborg              Färgelanda
+                                                Tanum                Götene                Hjo
+                                                Tjörn                Herrljunga            Härryda
+                                               Uddevalla            Lerum                 Karlsborg
+                                                                     Kungälv               Mark
+                                                                     Lidköping             Mölndal
+                                                                     Lilla Edet            Öckerö
+                                                                     Mariestad             Partille
+                                                                     Mellerud              Skara
+                                                                     Skövde                Svenljunga
+                                                                     Trollhättan           Tibro
+                                                                     Töreboda              Tidaholm
+                                                                     Vårgårda              Tranemo
+                                                                     Vänersborg            Ulricehamn
+                                                                     Åmål                  Vara
+                             Värmland                              Arvika                Filipstad
+                                                                     Eda                   Forshaga
+                                                                     Grums                 Hagfors
+                                                                     Hammarö               Munkfors
+                                                                     Karlstad              Storfors
+                                                                     Kil                   Sunne
+                                                                     Kristinehamn          Torsby
+                                                                     Säffle                Årjäng
+                              Örebro                                 Degerfors             Askersund
+                                                                     Hallsberg             Karlskoga
+                                                                     Hällefors             Lekeberg
+                                                                     Kumla                 Nora
+                                                                     Laxå
+                                                                     Lindesberg
+                                                                     Ljusnarsberg
+                                                                     Örebro
+
+
+
+
+20
+
+   Län                  Ortstyp 1         Ortstyp 2            Ortstyp 3                  SKVFS 2018:8
+   Västmanland                            Arboga               Fagersta
+                                          Hallstahammar        Norberg
+                                          Kungsör              Sala
+                                          Köping               Surahammar
+                                          Skinnskatteberg
+                                          Västerås
+  Dalarna                               Avesta               Gagnef
+                                          Borlänge             Leksand
+                                          Falun                Malung-Sälen
+                                          Hedemora             Mora
+                                          Ludvika              Orsa
+                                          Säter                Rättvik
+                                                               Smedjebacken
+                                                               Vansbro
+                                                               Älvdalen
+   Gävleborg            Gävle             Hofors               Bollnäs
+                        Hudiksvall        Sandviken            Ljusdal
+                        Nordanstig                             Ockelbo
+                        Söderhamn                              Ovanåker
+   Västernorrland       Härnösand         Örnsköldsvik         Sollefteå
+                        Kramfors                               Ånge
+                        Sundsvall
+                        Timrå
+   Jämtland                                                    Samtliga
+                                                               kommuner
+   Västerbotten                           Nordmaling           Bjurholm
+                                          Robertsfors          Dorotea
+                                          Skellefteå           Lycksele
+                                          Umeå                 Malå
+                                                               Norsjö
+                                                               Sorsele
+                                                               Storuman
+                                                               Vilhelmina
+                                                               Vindeln
+                                                               Vännäs
+                                                               Åsele
+   Norrbotten                             Haparanda            Arjeplog
+                                          Kalix                Arvidsjaur
+                                          Luleå                Boden
+                                          Piteå                Gällivare
+                                                               Jokkmokk
+                                                               Kiruna
+                                                               Pajala
+                                                               Älvsbyn
+                                                               Överkalix
+                                                               Övertorneå
+
+
+
+                                                                                                            21
+
+SKVFS 2018:8               Byggnadskategori 7, Bensinstationer
+                             Län                Ortstyp 1             Ortstyp 2          Ortstyp 3
+                             Stockholm          Botkyrka              Ekerö              Norrtälje
+                                                Danderyd              Haninge            Nynäshamn
+                                                Huddinge              Tyresö
+                                                Järfälla              Vallentuna
+                                                Lidingö               Vaxholm
+                                                Nacka                 Värmdö
+                                                Nykvarn               Österåker
+                                                Salem
+                                                Sigtuna
+                                                Sollentuna
+                                                Solna
+                                                Stockholm
+                                                Sundbyberg
+                                                Södertälje
+                                                Täby
+                                                Upplands-Bro
+                                                Upplands Väsby
+                             Uppsala            Enköping              Älvkarleby         Heby
+                                                Håbo                                     Östhammar
+                                                Knivsta
+                                                Tierp
+                                                Uppsala
+                             Södermanland       Eskilstuna            Oxelösund          Flen
+                                                Nyköping                                 Gnesta
+                                                Strängnäs                                Katrineholm
+                                                Trosa                                    Vingåker
+                             Östergötland       Linköping             Motala             Boxholm
+                                                Mjölby                Söderköping        Finspång
+                                                Norrköping            Valdemarsvik       Kinda
+                                                Ödeshög                                  Vadstena
+                                                                                         Ydre
+                                                                                         Åtvidaberg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+22
+
+ Län                 Ortstyp 1           Ortstyp 2           Ortstyp 3                SKVFS 2018:8
+ Jönköping           Jönköping           Habo                Aneby
+                     Vaggeryd            Mullsjö             Eksjö
+                     Värnamo                                 Gislaved
+                                                             Gnosjö
+                                                             Nässjö
+                                                             Sävsjö
+                                                             Tranås
+                                                             Vetlanda
+ Kronoberg           Ljungby             Växjö               Alvesta
+                     Markaryd                                Lessebo
+                                                             Tingsryd
+                                                             Uppvidinge
+                                                             Älmhult
+ Kalmar                                  Kalmar              Borgholm
+                                         Mönsterås           Emmaboda
+                                         Oskarshamn          Hultsfred
+                                         Torsås              Högsby
+                                         Västervik           Mörbylånga
+                                                             Nybro
+                                                             Vimmerby
+ Gotland                                 Gotland
+ Blekinge                                Karlshamn           Olofström
+                                         Karlskrona
+                                         Ronneby
+                                         Sölvesborg
+ Skåne               Burlöv              Bjuv                Eslöv
+                     Helsingborg         Bromölla            Hässleholm
+                     Klippan             Båstad              Höganäs
+                     Kävlinge            Hörby               Osby
+                     Landskrona          Höör                Perstorp
+                     Lomma               Kristianstad        Simrishamn
+                     Malmö               Lund                Sjöbo
+                     Åstorp              Staffanstorp        Skurup
+                     Ängelholm           Svedala             Svalöv
+                     Örkelljunga         Vellinge            Tomelilla
+                                                             Trelleborg
+                                                             Ystad
+                                                             Östra Göinge
+ Halland             Falkenberg                              Hylte
+                     Halmstad
+                     Kungsbacka
+                     Laholm
+                     Varberg
+
+
+
+
+
+
+                                                                                                        23
+
+SKVFS 2018:8                 Län                Ortstyp 1            Ortstyp 2          Ortstyp 3
+                             Västra             Alingsås             Ale                Bengtsfors
+                             Götaland           Gullspång            Bollebygd          Dals-Ed
+                                                Göteborg             Borås              Essunga
+                                                Götene               Härryda            Falköping
+                                                Kungälv              Lilla Edet         Färgelanda
+                                                Lerum                Skövde             Grästorp
+                                                Mariestad            Trollhättan        Herrljunga
+                                                Munkedal             Vänersborg         Hjo
+                                                Mölndal                                 Karlsborg
+                                                Partille                                Lidköping
+                                                Skara                                   Lysekil
+                                                Stenungsund                             Mark
+                                                Strömstad                               Mellerud
+                                                Tanum                                   Orust
+                                                Uddevalla                               Sotenäs
+                                                Vara                                    Svenljunga
+                                                Vårgårda                                Tibro
+                                                                                        Tidaholm
+                                                                                        Tjörn
+                                                                                        Tranemo
+                                                                                        Töreboda
+                                                                                        Ulricehamn
+                                                                                        Åmål
+                                                                                        Öckerö
+                             Värmland                                Eda                Arvika
+                                                                     Grums              Filipstad
+                                                                     Karlstad           Forshaga
+                                                                     Kil                Hagfors
+                                                                     Kristinehamn       Hammarö
+                                                                     Sunne              Munkfors
+                                                                     Säffle             Storfors
+                                                                     Torsby
+                                                                     Årjäng
+                             Örebro             Hallsberg            Karlskoga          Askersund
+                                                Kumla                                   Degerfors
+                                                Laxå                                    Hällefors
+                                                Örebro                                  Lekeberg
+                                                                                        Lindesberg
+                                                                                        Ljusnarsberg
+                                                                                        Nora
+                             Västmanland        Arboga               Sala               Fagersta
+                                                Hallstahammar                           Norberg
+                                                Kungsör                                 Skinnskatteberg
+                                                Köping                                  Surahammar
+                                                Västerås
+
+
+
+
+24
+
+   Län                 Ortstyp 1            Ortstyp 2            Ortstyp 3                 SKVFS 2018:8
+   Dalarna                                 Avesta              Orsa
+                                           Borlänge            Smedjebacken
+                                           Falun                Älvdalen
+                                           Gagnef
+                                           Hedemora
+                                           Leksand
+                                           Ludvika
+                                           Malung-Sälen
+                                           Mora
+                                           Rättvik
+                                           Säter
+                                            Vansbro
+   Gävleborg          Gävle               Bollnäs             Ockelbo
+                                           Hofors              Ovanåker
+                                           Hudiksvall
+                                           Ljusdal
+                                           Nordanstig
+                                           Sandviken
+                                            Söderhamn
+  Västernorrland                         Härnösand           Sollefteå
+                                           Kramfors         
+                                           Sundsvall
+                                           Timrå
+                                           Ånge
+                                           Örnsköldsvik
+  Jämtland                               Berg                Ragunda
+                                           Bräcke              Strömsund
+                                           Härjedalen
+                                           Krokom
+                                           Åre
+                                           Östersund
+  Västerbotten                           Nordmaling          Bjurholm
+                                           Robertsfors         Dorotea
+                                           Skellefteå          Lycksele
+                                           Umeå                Malå
+                                                               Norsjö
+                                                                Sorsele
+                                                                Storuman
+                                                                Vilhelmina
+                                                                Vindeln
+                                                                Vännäs
+                                                                Åsele
+
+
+
+
+                                                                                                              25
+
+SKVFS 2018:8                    Län                  Ortstyp 1             Ortstyp 2             Ortstyp 3
+                               Norrbotten                               Haparanda            Arjeplog
+                                                                          Kalix                Arvidsjaur
+                                                                          Luleå                Boden
+                                                                          Piteå                Gällivare
+                                                                                               Jokkmokk
+                                                                                                Kiruna
+                                                                                                Pajala
+                                                                                                Älvsbyn
+                                                                                                Överkalix
+                                                                                                Övertorneå
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+26
+
+ Byggnadskategori 8, Master                                                               SKVFS 2018:8
+
+
+   Län                 Ortstyp 1             Ortstyp 2           Ortstyp 3
+  Stockholm          Botkyrka             Nykvarn            Norrtälje
+                      Danderyd             Södertälje      
+                      Ekerö              
+                      Haninge
+                      Huddinge
+                      Järfälla
+                      Lidingö
+                      Nacka
+                      Nynäshamn
+                      Salem
+                      Sigtuna
+                      Sollentuna
+                      Solna
+                      Stockholm
+                      Sundbyberg
+                      Tyresö
+                      Täby
+                      Upplands-Bro
+                      Upplands Väsby
+                      Vallentuna
+                      Vaxholm
+                      Värmdö
+                      Österåker
+  Uppsala            Håbo                 Enköping        
+                                           Heby
+                                            Knivsta
+                                            Tierp
+                                            Uppsala
+                                            Älvkarleby
+                                            Östhammar
+  Södermanland                            Eskilstuna         Katrineholm
+                                            Flen               Nyköping
+                                            Gnesta             Oxelösund
+                                            Strängnäs          Vingåker
+                                            Trosa
+
+
+
+
+
+
+
+
+
+                                                                                                             27
+
+SKVFS 2018:8                 Län                Ortstyp 1          Ortstyp 2            Ortstyp 3
+                             Östergötland                          Finspång             Boxholm
+                                                                   Kinda                Vadstena
+                                                                   Linköping            Ydre
+                                                                   Mjölby               Ödeshög
+                                                                   Motala
+                                                                   Norrköping
+                                                                   Söderköping
+                                                                   Valdemarsvik
+                                                                   Åtvidaberg
+                            Jönköping                            Aneby                Eksjö
+                                                                   Habo                 Gislaved
+                                                                   Jönköping            Gnosjö
+                                                                   Mullsjö              Sävsjö
+                                                                   Nässjö               Värnamo
+                                                                   Tranås              Vetlanda
+                                                                  Vaggeryd
+                            Kronoberg                            Alvesta              Ljungby
+                                                                   Lessebo              Markaryd
+                                                                   Tingsryd            Älmhult
+                                                                   Uppvidinge
+                                                                  Växjö
+                            Kalmar                                Borgholm             Emmaboda
+                                                                                        Hultsfred
+                                                                                        Högsby
+                                                                                        Kalmar
+                                                                                        Mörbylånga
+                                                                                        Mönsterås
+                                                                                        Nybro
+                                                                                        Oskarshamn
+                                                                                        Torsås
+                                                                                        Västervik
+                                                                                        Vimmerby
+                             Gotland                                                    Gotland
+                             Blekinge                                                   Karlshamn
+                                                                                        Karlskrona
+                                                                                        Ronneby
+                                                                                        Sölvesborg
+                                                                                        Olofström
+
+
+
+
+
+
+
+
+
+
+
+28
+
+ Län                 Ortstyp 1           Ortstyp 2            Ortstyp 3                 SKVFS 2018:8
+ Skåne               Burlöv              Bjuv                 Bromölla
+                     Kävlinge            Båstad               Hässleholm
+                     Lomma               Eslöv                Kristianstad
+                     Malmö               Helsingborg          Osby
+                     Skurup              Höganäs              Simrishamn
+                     Staffanstorp        Hörby                Tomelilla
+                     Svedala             Höör                 Ystad
+                     Trelleborg          Klippan              Östra Göinge
+                     Vellinge            Landskrona
+                                         Lund
+                                         Perstorp
+                                         Sjöbo
+                                         Svalöv
+                                         Åstorp
+                                         Ängelholm
+                                         Örkelljunga
+ Halland             Kungsbacka          Halmstad             Falkenberg
+                                         Hylte                Varberg
+                                         Laholm
+
+ Västra              Ale                 Borås                Bengtsfors
+ Götaland            Alingsås            Färgelanda           Dals-Ed
+                     Bollebygd           Grästorp             Essunga
+                     Göteborg            Herrljunga           Falköping
+                     Härryda             Lysekil              Gullspång
+                     Kungälv             Mark                 Götene
+                     Lerum               Sotenäs              Hjo
+                     Lilla Edet          Strömstad            Karlsborg
+                     Mölndal             Svenljunga           Lidköping
+                     Partille            Tanum                Mariestad
+                     Stenungsund         Tranemo              Mellerud
+                     Öckerö              Trollhättan          Munkedal
+                                         Uddevalla            Orust
+                                         Ulricehamn           Skara
+                                         Vänersborg           Skövde
+                                                              Tibro
+                                                              Tidaholm
+                                                              Tjörn
+                                                              Töreboda
+                                                              Vara
+                                                              Vårgårda
+                                                              Åmål
+
+
+
+
+
+
+
+                                                                                                          29
+
+SKVFS 2018:8                  Län                Ortstyp 1         Ortstyp 2            Ortstyp 3
+                             Värmland                            Eda                  Arvika
+                                                                   Forshaga             Filipstad
+                                                                   Grums                Hagfors
+                                                                   Hammarö              Storfors
+                                                                   Karlstad             Sunne
+                                                                   Kil                  Torsby
+                                                                   Kristinehamn        Årjäng
+                                                                   Munkfors
+                                                                  Säffle
+                             Örebro                              Askersund            Degerfors
+                                                                   Hallsberg            Hällefors
+                                                                   Kumla                Karlskoga
+                                                                   Laxå                 Ljusnarsberg
+                                                                   Lekeberg          
+                                                                   Lindesberg
+                                                                   Nora
+                                                                  Örebro
+                              Västmanland                          Hallstahammar        Arboga
+                                                                   Köping               Kungsör
+                                                                   Sala                 Fagersta
+                                                                   Surahammar           Norberg
+                                                                   Västerås             Skinnskatteberg
+                             Dalarna                             Borlänge             Avesta
+                                                                   Gagnef               Falun
+                                                                   Leksand              Hedemora
+                                                                   Malung-Sälen         Ludvika
+                                                                   Orsa                 Mora
+                                                                   Rättvik              Smedjebacken
+                                                                   Säter               Vansbro
+                                                                  Älvdalen
+                             Gävleborg                           Gävle                Bollnäs
+                                                                   Hofors               Hudiksvall
+                                                                   Ockelbo              Ljusdal
+                                                                  Sandviken            Nordanstig
+                                                                                        Söderhamn
+                                                                                       Ovanåker
+
+
+
+
+
+
+
+
+
+
+
+
+
+30
+
+   Län                 Ortstyp 1            Ortstyp 2            Ortstyp 3                 SKVFS 2018:8
+  Västernorrland                          Sundsvall            Härnösand
+                                            Timrå                Kramfors
+                                                                Sollefteå
+                                                                 Ånge
+                                                                Örnsköldsvik
+   Jämtland                                 Berg                 Ragunda
+                                            Bräcke               Strömsund
+                                            Härjedalen
+                                            Krokom
+                                            Åre
+                                            Östersund
+   Västerbotten                             Bjurholm             Dorotea
+                                            Nordmaling           Lycksele
+                                            Robertsfors          Malå
+                                            Storuman             Norsjö
+                                            Umeå                 Skellefteå
+                                            Vindeln              Sorsele
+                                            Vännäs               Vilhelmina
+                                                                 Åsele
+   Norrbotten                               Arjeplog             Arvidsjaur
+                                            Boden                Gällivare
+                                            Luleå                Haparanda
+                                            Älvsbyn              Jokkmokk
+                                                                 Kalix
+                                                                 Kiruna
+                                                                 Pajala
+                                                                 Piteå
+                                                                 Överkalix
+                                                                 Övertorneå
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                              31
+
+SKVFS 2018:8                Byggnadskategori 9, annan verksamhet än som framgår
+                            av punkt 1–8.
+
+                             Län                 Ortstyp 1         Ortstyp 2              Ortstyp 3
+                             Stockholm          Danderyd         Botkyrka
+                                                Lidingö          Ekerö
+                                                Nacka            Haninge
+                                                Sollentuna       Huddinge
+                                                Solna            Järfälla
+                                                Stockholm        Norrtälje
+                                                Sundbyberg       Nykvarn
+                                                Södertälje       Nynäshamn
+                                                Täby             Salem
+                                                                  Sigtuna
+                                                                  Tyresö
+                                                                  Upplands-Bro
+                                                                  Upplands Väsby
+                                                                  Vallentuna
+                                                                  Vaxholm
+                                                                  Värmdö
+                                                                   Österåker
+                             Uppsala             Uppsala          Enköping              Heby
+                                                                  Håbo                  Tierp
+                                                                  Knivsta               Älvkarleby
+                                                                                          Östhammar
+                             Södermanland                         Eskilstuna            Flen
+                                                                  Nyköping              Gnesta
+                                                                  Strängnäs             Katrineholm
+                                                                                         Oxelösund
+                                                                                         Trosa
+                                                                                          Vingåker
+                            Östergötland       Linköping        Mjölby                Boxholm
+                                                Norrköping       Motala                Finspång
+                                                                                        Kinda
+                                                                                         Söderköping
+                                                                                         Vadstena
+                                                                                         Valdemarsvik
+                                                                                         Ydre
+                                                                                         Åtvidaberg
+                                                                                         Ödeshög
+
+
+
+
+
+
+
+
+32
+
+   Län                Ortstyp 1           Ortstyp 2           Ortstyp 3                 SKVFS 2018:8
+  Jönköping         Jönköping           Habo                Aneby
+                                          Nässjö              Eksjö
+                                         Värnamo             Gnosjö
+                                                              Gislaved
+                                                              Mullsjö
+                                                              Sävsjö
+                                                              Tranås
+                                                              Vaggeryd
+                                                             Vetlanda
+  Kronoberg         Växjö              Ljungby             Alvesta
+                                                              Lessebo
+                                                              Markaryd
+                                                              Tingsryd
+                                                              Uppvidinge
+                                                             Älmhult
+  Kalmar                                Kalmar              Borgholm
+                                          Oskarshamn          Emmaboda
+                                          Västervik           Hultsfred
+                                                             Högsby
+                                                              Mönsterås
+                                                              Mörbylånga
+                                                              Nybro
+                                                              Torsås
+                                                             Vimmerby
+   Gotland                                                    Gotland
+   Blekinge                               Karlshamn           Olofström
+                                          Karlskrona          Sölvesborg
+                                          Ronneby
+   Skåne              Burlöv              Bjuv                Bromölla
+                      Helsingborg         Eslöv               Båstad
+                      Lomma               Hässleholm          Hörby
+                      Lund                Höganäs             Höör
+                      Malmö               Kristianstad        Klippan
+                      Staffanstorp        Kävlinge            Osby
+                                          Landskrona          Perstorp
+                                          Trelleborg          Simrishamn
+                                          Vellinge            Sjöbo
+                                          Ystad               Skurup
+                                          Ängelholm           Svalöv
+                                                              Svedala
+                                                              Tomelilla
+                                                              Åstorp
+                                                              Örkelljunga
+                                                              Östra Göinge
+
+
+
+
+
+                                                                                                          33
+
+SKVFS 2018:8                 Län                  Ortstyp 1           Ortstyp 2           Ortstyp 3
+                            Halland              Halmstad            Falkenberg          Hylte
+                                                 Kungsbacka         Varberg            Laholm
+                            Västra               Göteborg            Ale                 Bengtsfors
+                             Götaland             Härryda             Alingsås            Dals-Ed
+                                                  Kungälv             Bollebygd           Essunga
+                                                  Mölndal             Borås               Färgelanda
+                                                 Partille            Falköping           Grästorp
+                                                                      Lerum               Gullspång
+                                                                      Lidköping           Götene
+                                                                      Lilla Edet          Herrljunga
+                                                                      Mariestad           Hjo
+                                                                      Skövde              Karlsborg
+                                                                      Stenungsund         Lysekil
+                                                                      Strömstad           Mark
+                                                                      Trollhättan         Mellerud
+                                                                      Uddevalla           Munkedal
+                                                                      Vänersborg          Orust
+                                                                                         Skara
+                                                                                          Sotenäs
+                                                                                          Svenljunga
+                                                                                          Tanum
+                                                                                          Tibro
+                                                                                          Tidaholm
+                                                                                          Tjörn
+                                                                                          Tranemo
+                                                                                          Töreboda
+                                                                                          Ulricehamn
+                                                                                          Vårgårda
+                                                                                          Vara
+                                                                                          Åmål
+                                                                                         Öckerö
+                            Värmland                                 Hammarö             Arvika
+                                                                      Karlstad            Eda
+                                                                      Kristinehamn        Filipstad
+                                                                                          Forshaga
+                                                                                          Grums
+                                                                                          Hagfors
+                                                                                          Kil
+                                                                                          Munkfors
+                                                                                          Storfors
+                                                                                          Sunne
+                                                                                          Säffle
+                                                                                          Torsby
+                                                                                          Årjäng
+
+
+
+
+
+34
+
+ Län                  Ortstyp 1         Ortstyp 2            Ortstyp 3                  SKVFS 2018:8
+ Örebro               Örebro            Karlskoga            Askersund
+                                        Kumla                Degerfors
+                                                             Hallsberg
+                                                             Hällefors
+                                                             Laxå
+                                                             Lekeberg
+                                                             Lindesberg
+                                                             Ljusnarsberg
+                                                             Nora
+
+ Västmanland          Västerås          Arboga               Fagersta
+                                        Köping               Hallstahammar
+                                                             Kungsör
+                                                             Norberg
+                                                             Sala
+                                                             Skinnskatteberg
+                                                             Surahammar
+ Dalarna                                Borlänge             Avesta
+                                        Falun                Gagnef
+                                                             Hedemora
+                                                             Leksand
+                                                             Ludvika
+                                                             Malung-Sälen
+                                                             Mora
+                                                             Orsa
+                                                             Rättvik
+                                                             Smedjebacken
+                                                             Säter
+                                                             Vansbro
+                                                             Älvdalen
+ Gävleborg                              Gävle                Bollnäs
+                                        Sandviken            Hofors
+                                                             Hudiksvall
+                                                             Ljusdal
+                                                             Nordanstig
+                                                             Ockelbo
+                                                             Ovanåker
+                                                             Söderhamn
+ Västernorrland                         Sundsvall            Härnösand
+                                        Örnsköldsvik         Kramfors
+                                                             Sollefteå
+                                                             Timrå
+                                                             Ånge
+
+
+
+
+
+
+                                                                                                          35
+
+SKVFS 2018:8                 Län                 Ortstyp 1           Ortstyp 2           Ortstyp 3
+                             Jämtland                                Östersund           Berg
+                                                                                         Bräcke
+                                                                                         Härjedalen
+                                                                                         Krokom
+                                                                                         Ragunda
+                                                                                         Strömsund
+                                                                                         Åre
+
+                            Västerbotten       Umeå                Skellefteå          Bjurholm
+                                                                                         Dorotea
+                                                                                         Lycksele
+                                                                                         Malå
+                                                                                         Nordmaling
+                                                                                         Norsjö
+                                                                                         Robertsfors
+                                                                                         Sorsele
+                                                                                         Storuman
+                                                                                         Vilhelmina
+                                                                                         Vindeln
+                                                                                         Vännäs
+                                                                                         Åsele
+                            Norrbotten                             Luleå               Arjeplog
+                                                                     Piteå               Arvidsjaur
+                                                                                         Boden
+                                                                                         Gällivare
+                                                                                         Haparanda
+                                                                                         Jokkmokk
+                                                                                         Kalix
+                                                                                         Kiruna
+                                                                                         Pajala
+                                                                                         Älvsbyn
+                                                                                         Överkalix
+                                                                                         Övertorneå
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+36
