@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "incoming/SKVFS"
 ARCHIVE = ROOT / "incoming/SKVFS-archive"
 DEST = ROOT / "work/SKVFS"
+# Complete official prints delivered after the frozen archive snapshot.
+ADDITIONAL_BASES = {f"SKVFS 2025:{n}" for n in range(26, 30)}
 
 
 def read(name, source=SOURCE):
@@ -46,12 +48,17 @@ def main():
         groups[row["base_reg"] or row["reg"]].append(row)
     complete = {reg for reg, issues in groups.items()
                 if all(r["status"] in {"obtained-before", "wayback-official"} for r in issues)}
-    # Freeze the scope to the archive coverage snapshot. A later browser
-    # delivery can be present in incoming/ without belonging to this batch.
+    # Keep the archive snapshot fixed, extending it only with the four
+    # subsequently delivered official prints included in batch 19.
     delivered_complete = {reg for reg in complete
                           if all(r["status"] == "obtained-before" for r in groups[reg])}
+    complete |= ADDITIONAL_BASES
+    delivered_complete |= ADDITIONAL_BASES
     docs = [d for d in read("docs.csv") if d["reg"] in delivered_complete]
     status = read("fetch-status.csv")
+    printed = {(r["reg"], r["source_url"]) for r in read("pdfs.csv")}
+    if {d["reg"] for d in docs} != delivered_complete:
+        raise ValueError("Complete browser delivery set mismatch")
     sources = []
     (DEST / "txt").mkdir(parents=True, exist_ok=True)
     for doc in docs:
@@ -62,6 +69,10 @@ def main():
             r["number_in_text"] != "yes" for r in issues
         ):
             raise ValueError(f"Incomplete issue delivery: {reg}")
+        if reg in ADDITIONAL_BASES and any(
+            r["source"] != "printed PDF" or (r["reg"], r["pdf_url"]) not in printed for r in issues
+        ):
+            raise ValueError(f"Missing official print metadata: {reg}")
         # Incoming base files already contain exactly the appended amendments.
         # Validate the boundaries; do not append the standalone copies again.
         path = SOURCE / doc["text_file"]
