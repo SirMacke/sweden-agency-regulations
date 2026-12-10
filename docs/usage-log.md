@@ -63,6 +63,9 @@ One Claude Fable 5.2 session (high effort), look and layout of `site/index.html`
 | 2026-12-10 | prose for v0.2.0 (RAPPORT, REPORT, README, release notes) | Claude Opus (high) | |
 | 2026-12-10 | page design v5 (approved, live) | Claude Fable 5.2 (high), 1 session | English text and notes by Claude Opus |
 | 2026-12-10 | batch 2: 10 collections | Codex gpt-6.2-sol (high) | started 01:30 UTC |
+| 2026-12-10 | batch 2 second review | Claude Opus (high) | 84 kept; 31 PMFS reclassified legacy; 1 typo -> consolidation |
+| 2026-12-10 | batch 2 English notes, prose, v0.3.0 notes | Claude Opus (high) | v0.3.0 released 02:40 UTC: 19 collections, 159 findings |
+| 2026-12-10 | batch 3: 10 small collections | Codex gpt-6.2-sol (high) | started 02:42 UTC |
 
-VM meter: 66% at 00:55 UTC, 67% at 01:26 UTC 10 Dec (Phase 1 baseline 63%; checkpoint at about 70%).
+VM meter: 66% at 00:55 UTC, 67% at 01:26 and 02:38 UTC 10 Dec (Phase 1 baseline 63%; checkpoint at about 70%).
 
