@@ -65,7 +65,7 @@ git status
 - `lake build` fetches SweLaw into `.lake/packages`, then checks every proof: in each collection's module,
   `findings_ok` (every finding holds) and `count`, plus the negative tests in `AgencyLaw/Test.lean` on a small stub
   catalogue. The first run also compiles the SweLaw modules the findings import. Run one build at a time, always with
-  this cap (16 GB of address space, 30 minutes; see "Rules for agents working here" in README.md). If it hits the
+  this cap (16 GB of address space, 30 minutes; see AGENTS.md). If it hits the
   cap or the timeout, stop and report; do not raise it. CI runs the same command (`.github/workflows/lean.yml`).
 - `data/checked.csv` is the registry of checked and skipped collections, their scope, exact counts where known,
   and fetch dates. The two reporting scripts read this registry, the archived scanner inputs and the positive
@@ -110,7 +110,7 @@ With only the Phase 1 data, `results/summary.json` has `published_findings: 33`,
 
 ## B. Re-run the whole pipeline
 
-Per collection `C` (Phase 1: `BFS`, `FFFS`, `SOS`). Fetching follows the rules in README.md: robots.txt, at most one
+Per collection `C` (Phase 1: `BFS`, `FFFS`, `SOS`). Fetching follows the rules in AGENTS.md: robots.txt, at most one
 request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawler/0.1)`.
 
 1. **Fetch** the current texts into `work/C/` (`docs.csv`, `raw/`, `txt/`). Downloads are cached in `work/C/raw/`.
@@ -195,7 +195,7 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
 Steps 4 and 5 involve judgement. A re-run with other agents or people may reach different conclusions on borderline
 candidates; the published findings are the ones in `data/findings.csv` as committed.
 
-Releases: each change to the published numbers is tagged and released on GitHub (see README, "Releases"). To
-reproduce a published state, check out its tag, e.g. `git checkout v0.1.0`, and follow section A.
+Releases mark milestones and are tagged on GitHub (see README, "Releases"); between releases, `main` is the
+published state. To reproduce a release, check out its tag, e.g. `git checkout v0.1.0`, and follow section A.
 
 Licence: the code and results are MIT ([LICENSE](LICENSE)); lean-swedish-law is CC0.

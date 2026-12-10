@@ -4,7 +4,7 @@ Goal: run the Phase 1 pipeline on new collections. For each one, produce verifie
 the **printed** (official) text. Work **one collection at a time, end to end**, so that a usage limit leaves
 finished collections behind.
 
-Read first (all under `/home/t3/foreskrifter/`): `README.md` (rules for agents, pipeline), `docs/fetch-brief.md`,
+Read first (all under `/home/t3/foreskrifter/`): `AGENTS.md` (rules for agents), `REPRODUCE.md` (pipeline), `docs/fetch-brief.md`,
 `docs/verify-brief.md`, `docs/print-check-brief.md`. Look at one existing example end to end, e.g. `tools/fetch_fffs.py`,
 `work/FFFS/docs.csv`, `data/verified/FFFS.csv`, and the FFFS rows of `data/verified/print_check.csv`. The
 collection inventory with listing URLs is in `data/inventory.csv`.
