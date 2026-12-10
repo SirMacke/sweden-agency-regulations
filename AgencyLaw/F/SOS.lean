@@ -93,7 +93,7 @@ noncomputable def findings : List Finding := [
   ⟨"SOS-20", .refToInactive,
    ⟨"SOS", "HSLF-FS 2016:6", "bilaga 1 (fotnot) och bilaga 3", "base text, no amendments", "https://www.socialstyrelsen.se/publikationer/hslf-fs-20166-socialstyrelsens-foreskrifter-om-sterilisering-2016-2-25/"⟩,
    "1 § lagen (1972:119)", "1972:119",
-   .actInactive SweLaw.S.y1972.cat 11 "sfs-1972-119", "Blanketterna i bilaga 1 och 3 hänvisar till 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall och till 3 § 3 steriliseringslagen; lagen upphävdes den 1 juli 2025 (ersatt av lagen (2024:238) om fastställande av kön i vissa fall) och 3 § steriliseringslagen har sedan dess bara två punkter (SFS 2024:240)."⟩,
+   .actInactive SweLaw.S.y1972.cat 11 "sfs-1972-119", "Blanketterna i bilagorna 1 och 3 hänvisar till 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall och till 3 § 3 steriliseringslagen; lagen upphävdes den 1 juli 2025 (ersatt av lagen (2024:238) om fastställande av kön i vissa fall) och 3 § steriliseringslagen har sedan dess bara två punkter (SFS 2024:240)."⟩,
   ⟨"SOS-21", .refToInactive,
    ⟨"SOS", "HSLF-FS 2016:61", "ingressen och 1 §", "base text, no amendments", "https://www.socialstyrelsen.se/publikationer/hslf-fs-201661-socialstyrelsens-foreskrifter-om-statsbidrag-till-kvinno--och-tjejjourer-2016-6-24/"⟩,
    "7 § andra stycket förordningen (2015:454)", "2015:454",

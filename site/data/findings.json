@@ -10,7 +10,7 @@
       "repealed": "2026-06-01",
       "repealed_by": "SFS 2026:440",
       "class": "live",
-      "note_sv": "Kunskapskrav för certifierade kontrollansvariga nämner den upphävda lagen om skyddsrum; ersatt av lagen (2026:440) om skyddsrum och skyddade utrymmen den 1 juni 2026.",
+      "note_sv": "Kunskapskrav för certifierade kontrollansvariga nämner den upphävda lagen (2006:545) om skyddsrum. Den ersattes den 1 juni 2026 av lagen (2026:440) om skyddsrum och skyddade utrymmen.",
       "printed_doc": "BFS 2025:4",
       "lean_module": "AgencyLaw.F.BFS"
     },
@@ -24,7 +24,7 @@
       "repealed": "2026-06-01",
       "repealed_by": "SFS 2026:443",
       "class": "live",
-      "note_sv": "Samma punktlista nämner den upphävda förordningen om skyddsrum; ersatt av förordningen (2026:443) om skyddsrum och skyddade utrymmen den 1 juni 2026.",
+      "note_sv": "Samma punktlista nämner den upphävda förordningen (2006:638) om skyddsrum. Den ersattes den 1 juni 2026 av förordningen (2026:443) om skyddsrum och skyddade utrymmen.",
       "printed_doc": "BFS 2025:4",
       "lean_module": "AgencyLaw.F.BFS"
     },
@@ -52,7 +52,7 @@
       "repealed": "2019-01-01",
       "repealed_by": "SFS 2018:1625",
       "class": "legacy",
-      "note_sv": "1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, så föreskrifterna tycks sakna kvarvarande lagstöd.",
+      "note_sv": "1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, och föreskriften hänvisar därför till en paragraf som inte längre gäller. Om föreskriften har stöd i annan lag har inte prövats här.",
       "printed_doc": "FFFS 2018:22",
       "lean_module": "AgencyLaw.F.FFFS"
     },
@@ -388,7 +388,7 @@
       "repealed": "2025-07-01",
       "repealed_by": "SFS 2024:239",
       "class": "live",
-      "note_sv": "Blanketterna i bilaga 1 och 3 hänvisar till 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall och till 3 § 3 steriliseringslagen; lagen upphävdes den 1 juli 2025 (ersatt av lagen (2024:238) om fastställande av kön i vissa fall) och 3 § steriliseringslagen har sedan dess bara två punkter (SFS 2024:240).",
+      "note_sv": "Blanketterna i bilagorna 1 och 3 hänvisar till 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall och till 3 § 3 steriliseringslagen; lagen upphävdes den 1 juli 2025 (ersatt av lagen (2024:238) om fastställande av kön i vissa fall) och 3 § steriliseringslagen har sedan dess bara två punkter (SFS 2024:240).",
       "printed_doc": "HSLF-FS 2016:6",
       "lean_module": "AgencyLaw.F.SOS"
     },
