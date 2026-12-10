@@ -1,0 +1,8 @@
+id,coll,reg,prov,cited_sfs,verdict,status,cls,decided_by
+P2-BOLFS-1,BOLFS,BOLFS 2007:1,4 §,1986:223,keep,confirmed,live,codex
+P2-BOLFS-2,BOLFS,BOLFS 2009:2,8 §,1986:223,keep,confirmed,live,codex
+P2-BOLFS-3,BOLFS,BOLFS 2022:1,1 §,1982:713,drop,unverified,,codex
+P2-BOLFS-4,BOLFS,BOLFS 2022:1,1 §,1982:790,drop,unverified,,codex
+P2-BOLFS-5,BOLFS,BOLFS 2022:1,1 §,1995:1570,keep,confirmed,live,codex
+P2-BOLFS-6,BOLFS,BOLFS 2022:1,1 §,2009:62,keep,confirmed,live,codex
+TYPO-BOLFS 2019:1,BOLFS,BOLFS 2019:1,rubrik,2010:1053,keep,typo,,codex

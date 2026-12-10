@@ -56,12 +56,12 @@
     "name": "Författningssamling – Bolagsverket",
     "agency": "Bolagsverket",
     "kind": "central",
-    "in_force": 14,
-    "in_force_is_estimate": true,
-    "estimate_method": "Medianen (14) av positiva antal beteckningar på centrala listsidor.",
-    "status": "not_checked",
-    "checked_scope": "",
-    "findings": 0,
+    "in_force": 12,
+    "in_force_is_estimate": false,
+    "estimate_method": "",
+    "status": "findings",
+    "checked_scope": "Alla 12 gällande grundföreskrifter enligt förteckningen uppdaterad den 3 september 2025 samt sju ändringsförfattningar; texterna hämtades i webbläsare.",
+    "findings": 4,
     "url": "https://bolagsverket.se/omoss/varverksamhet/styrochplaneringsdokument/bolagsverketsforeskrifterbolfs.2161.html"
   },
   {

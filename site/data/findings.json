@@ -4649,6 +4649,66 @@
       "printed_doc": "TVFS 2019:1",
       "lean_module": "AgencyLaw.F.TVFS",
       "note_en": "The reprinted regulation TVFS 2019:1 cites lagen (2007:459) om strukturfondspartnerskap, repealed on 1 August 2025 by lagen (2025:680). The regulation concerns the 2014–2020 programme period."
+    },
+    {
+      "id": "P2-BOLFS-1",
+      "collection": "BOLFS",
+      "reg": "BOLFS 2007:1",
+      "provision": "4 §",
+      "words": "10 § tredje stycket förvaltningslagen (1986:223)",
+      "cited_act": "Förvaltningslag (1986:223)",
+      "repealed": "2018-07-01",
+      "repealed_by": "SFS 2017:900",
+      "class": "live",
+      "note_sv": "I 4 § hänvisas till 10 § tredje stycket förvaltningslagen (1986:223), som upphävdes den 1 juli 2018. Motsvarande regler om bekräftelse av handlingar finns i 21 § förvaltningslagen (2017:900). Punkt 3 i övergångsbestämmelserna till 2017:900 omfattar bara hänvisningar i annan lag eller förordning.",
+      "printed_doc": "BOLFS 2007:1",
+      "lean_module": "AgencyLaw.F.BOLFS",
+      "note_en": "Section 4 cites the third paragraph of section 10 of förvaltningslagen (1986:223), repealed on 1 July 2018. Section 21 of förvaltningslagen (2017:900) contains corresponding rules on confirmation of documents. Transitional provision 3 of 2017:900 covers only references in another act or ordinance."
+    },
+    {
+      "id": "P2-BOLFS-2",
+      "collection": "BOLFS",
+      "reg": "BOLFS 2009:2",
+      "provision": "8 §",
+      "words": "10 § tredje stycket förvaltningslagen (1986:223)",
+      "cited_act": "Förvaltningslag (1986:223)",
+      "repealed": "2018-07-01",
+      "repealed_by": "SFS 2017:900",
+      "class": "live",
+      "note_sv": "I 8 § hänvisas till 10 § tredje stycket förvaltningslagen (1986:223), som upphävdes den 1 juli 2018. Motsvarande regler om bekräftelse av handlingar finns i 21 § förvaltningslagen (2017:900). Punkt 3 i övergångsbestämmelserna till 2017:900 omfattar bara hänvisningar i annan lag eller förordning.",
+      "printed_doc": "BOLFS 2009:2",
+      "lean_module": "AgencyLaw.F.BOLFS",
+      "note_en": "Section 8 cites the third paragraph of section 10 of förvaltningslagen (1986:223), repealed on 1 July 2018. Section 21 of förvaltningslagen (2017:900) contains corresponding rules on confirmation of documents. Transitional provision 3 of 2017:900 covers only references in another act or ordinance."
+    },
+    {
+      "id": "P2-BOLFS-5",
+      "collection": "BOLFS",
+      "reg": "BOLFS 2022:1",
+      "provision": "1 §",
+      "words": "lagen (1995:1570)",
+      "cited_act": "Lag (1995:1570) om medlemsbanker",
+      "repealed": "2021-01-01",
+      "repealed_by": "SFS 2020:665",
+      "class": "live",
+      "note_sv": "1 § räknar upp lagen (1995:1570) om medlemsbanker bland de författningar som föreskrifterna om elektronisk ingivning gäller enligt. Lagen upphävdes den 1 januari 2021 genom SFS 2020:665.",
+      "printed_doc": "BOLFS 2022:1",
+      "lean_module": "AgencyLaw.F.BOLFS",
+      "note_en": "Section 1 lists lagen (1995:1570) om medlemsbanker among the instruments under which the rules on electronic filing apply. The Act was repealed on 1 January 2021 by SFS 2020:665."
+    },
+    {
+      "id": "P2-BOLFS-6",
+      "collection": "BOLFS",
+      "reg": "BOLFS 2022:1",
+      "provision": "1 §",
+      "words": "lagen (2009:62)",
+      "cited_act": "Lag (2009:62) om åtgärder mot penningtvätt och finansiering av terrorism",
+      "repealed": "2017-08-01",
+      "repealed_by": "SFS 2017:630",
+      "class": "live",
+      "note_sv": "1 § räknar även upp lagen (2009:62) om åtgärder mot penningtvätt och finansiering av terrorism, upphävd den 1 augusti 2017 genom lagen (2017:630) med samma namn. Övergångsbestämmelserna behåller den äldre lagen för överträdelser före ikraftträdandet.",
+      "printed_doc": "BOLFS 2022:1",
+      "lean_module": "AgencyLaw.F.BOLFS",
+      "note_en": "Section 1 also lists lagen (2009:62) om åtgärder mot penningtvätt och finansiering av terrorism, repealed on 1 August 2017 by the Act (2017:630) of the same name. The transitional provisions retain the old Act for violations occurring before it entered into force."
     }
   ],
   "typos": [
@@ -4935,6 +4995,13 @@
       "provision": "9 kap., allmänt råd till 1 §",
       "note_sv": "Det allmänna rådet hänvisar till 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation. Lagens korrekta SFS-nummer är 2022:482, vilket anges i 9 kap. 2 § och på andra ställen.",
       "note_en": "The general advice to chapter 9, section 1, cites 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation in the printed regulation. The correct SFS number is 2022:482, as given in section 2 and elsewhere."
+    },
+    {
+      "collection": "BOLFS",
+      "reg": "BOLFS 2019:1",
+      "provision": "rubrik",
+      "note_sv": "Den tryckta rubriken anger \"3 § lagen (2010:1053) om auktorisation av patentombud\". SFS 2010:1053 är förordningen med det namnet, inte lagen (2010:1052). Rubriken kallar alltså förordningen för lagen; ingressen anger korrekt förordningen (2010:1053).",
+      "note_en": "The printed title cites \"3 § lagen (2010:1053) om auktorisation av patentombud\". SFS 2010:1053 is the ordinance of that name, not the Act (2010:1052). The title calls the ordinance an Act; the preamble correctly names the ordinance (2010:1053)."
     }
   ],
   "consolidation_diffs": [
