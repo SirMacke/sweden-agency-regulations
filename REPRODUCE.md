@@ -60,14 +60,16 @@ python3 -I tools/export_results.py --sweden-law ../sweden-law
 git status
 ```
 
-- `gen_lean.py` writes `AgencyLaw/F/{BFS,FFFS,SOS}.lean` and `AgencyLaw.lean` from the rows of `data/findings.csv`
+- `gen_lean.py` writes one `AgencyLaw/F/<COLL>.lean` per collection with findings and `AgencyLaw.lean` from the rows of `data/findings.csv`
   with `status=confirmed`. Each finding's evidence is rebuilt from the index.
 - `lake build` fetches SweLaw into `.lake/packages`, then checks every proof: in each collection's module,
   `findings_ok` (every finding holds) and `count`, plus the negative tests in `AgencyLaw/Test.lean` on a small stub
   catalogue. The first run also compiles the SweLaw modules the findings import. Run one build at a time, always with
   this cap (16 GB of address space, 30 minutes; see "Rules for agents working here" in README.md). If it hits the
   cap or the timeout, stop and report; do not raise it. CI runs the same command (`.github/workflows/lean.yml`).
-- `report_tables.py` rewrites the generated parts of `RAPPORT.md` (between `<!-- FINDINGS-SUMMARY -->`,
+- `data/checked.csv` is the registry of checked and skipped collections, their scope, exact counts where known,
+  and fetch dates. The two reporting scripts read this registry, the archived scanner inputs and the positive
+  printed-text checks. `report_tables.py` rewrites the generated parts of `RAPPORT.md` (between `<!-- FINDINGS-SUMMARY -->`,
   `<!-- FINDINGS-TABLE -->` and the next section) from `data/findings.csv` and `data/verified/`.
 - `build_site_data.py` writes `site/data/*.json`.
 - `export_results.py` writes:
@@ -80,7 +82,12 @@ git status
     clone given by `--sweden-law` (default `~/src/sweden-law`; it must be a git clone), and the retrieval dates per
     collection from `data/citations/*-docs.csv` and, where present, `work/*/docs.csv`.
 
-All four Python steps are deterministic, and on a clean clone `git status` should show no changes. One exception
+All four Python steps are deterministic. During Phase 2 work, the registry and scanner archives can precede
+publication: do not regenerate the live site or report until the verification review and Lean build are complete.
+To reproduce the original pilot rather than the expanded data, use `--phase1` on both reporting scripts; this also
+omits the newly added `date_first` and `date_last` summary fields for byte compatibility. Run
+`python3 -I tools/test_phase1.py` to compare the three JSON files and RAPPORT.md against the committed pilot
+snapshot in a temporary tree (no site files in the current checkout are touched). One exception
 while Phase 2 is under way: the committed `results/candidates.jsonl`, `results/summary.json` and `SOURCE_COMMIT` were
 written with Phase 2 files in `data/verified/` and `work/` that are not all in git yet, so these three can differ.
 `results/findings.csv` and the `phase1` block of `results/summary.json` do not.
@@ -130,12 +137,19 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
    python3 -I tools/candidates.py work/C/citations.csv ../lean-swedish-law/results/redirects.csv > work/C/candidates.csv
    ```
 
-   The committed copies from 9 December 2026 are `data/citations/C-docs.csv`, `data/citations/C.csv` and
-   `data/verified/C-candidates.csv`. With the 9 December texts in `work/`, steps 2 and 3 reproduce them byte for byte.
+   Record the collection in `data/checked.csv` (including checked scope/counts and retrieval date from `docs.csv`,
+   or skipped status and reason if access was not possible). Archive the scanner inputs for each checked collection:
+
+   ```sh
+   python3 -I tools/archive_scan.py C
+   ```
+
+   This copies `work/C/docs.csv`, `work/C/citations.csv` and `work/C/candidates.csv` to
+   `data/citations/C-docs.csv`, `data/citations/C.csv` and `data/verified/C-candidates.csv` respectively.
 
 4. **Verify (manual, done by agents).** Each candidate is read in context and given a status (`confirmed`,
    `superseded`, `historical`, `not_yet`, `misread`, `typo`) as described in `docs/verify-brief.md`, written to
-   `work/C/verified.csv` and copied to `data/verified/C.csv`. In Phase 1, FFFS and SOS were verified by AI agents;
+   `data/verified/C.csv`. In Phase 1, FFFS and SOS were verified by AI agents;
    BFS was checked by hand without a per-candidate file. No script does this step.
 
 5. **Print check (manual, done by an agent).** Each `confirmed` and `typo` row is looked up in the printed PDF that
@@ -144,19 +158,39 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
    `found=yes` is published: `export_results.py` keeps a confirmed finding without it out of `results/findings.csv`
    (status `confirmed_without_positive_print_check`), and `build_site_data.py` stops with an error.
 
-6. **Add findings** to `data/findings.csv`:
+6. **Add findings** to `data/findings.csv` after the printed-text check and review (Phase 2 and later):
 
    ```sh
    python3 -I tools/import_verified.py C > build/spec_C.txt
    python3 -I tools/add_findings.py build/spec_C.txt ../sweden-law/laws.csv
    ```
 
-   `import_verified.py` reads `work/C/verified.csv`; `add_findings.py` reads `work/C/citations.csv`, skips ids already
-   in `data/findings.csv` and appends the rest with `status=confirmed`. The Phase 1 spec files (including the hand-written BFS spec and the later SOS-25) are kept in `data/specs/`; `data/findings.csv` is the record. In Phase 1 the
+   `import_verified.py` reads `data/verified/C.csv` and matches confirmed rows to `P2-C-n` print-check ids
+   by regulation, provision and cited SFS number in the printed quote. Missing or ambiguous matches stop the import;
+   only `found=yes` yields a spec row. `add_findings.py` reads `data/citations/C.csv`, skips ids already
+   in `data/findings.csv` and appends the rest with `status=confirmed`. The historical Phase 1 spec files
+   (including the hand-written BFS spec and the later SOS-25) are kept in `data/specs/`; `data/findings.csv` is the record. In Phase 1 the
    print check came after this step, so the 10 findings it ruled out were kept in `data/findings.csv` with
    `status=withdrawn`, set by hand.
 
-7. **Generate the Lean files, build and export**: level A above.
+7. **Generate the Lean files, build and export**: level A above. For Phase 2 batch 1 (after review, with the
+   archived scanner inputs already committed), the complete command sequence is:
+
+   ```sh
+   set -e
+   for C in AFS MCFFS SSMFS KIFS SKSFS HVMFS EIFS KFMFS; do
+       python3 -I tools/import_verified.py "$C" > "build/spec_$C.txt"
+       python3 -I tools/add_findings.py "build/spec_$C.txt" ../sweden-law/laws.csv
+   done
+   python3 -I tools/gen_lean.py build/sfs_index.json data/findings.csv AgencyLaw/F
+   MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build
+   python3 -I tools/build_site_data.py
+   python3 -I tools/report_tables.py
+   python3 -I tools/export_results.py --sweden-law ../sweden-law
+   ```
+
+   Use the actual path to the sweden-law clone if it differs. Update the manually written report and site prose
+   separately before publishing; the scripts regenerate only the findings sections and JSON data.
 
 Steps 4 and 5 involve judgement. A re-run with other agents or people may reach different conclusions on borderline
 candidates; the published findings are the ones in `data/findings.csv` as committed.

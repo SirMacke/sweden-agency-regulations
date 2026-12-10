@@ -1,0 +1,103 @@
+"""Shared inputs for reporting and importing verified agency-regulation findings."""
+import csv
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read_csv(path):
+    with (ROOT / path).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def registry(phase1=False):
+    rows = read_csv("data/checked.csv")
+    if phase1:
+        rows = [r for r in rows if r["phase"] == "1"]
+    for col in ("dir", "prefix"):
+        if len(rows) != len({r[col] for r in rows}):
+            raise ValueError(f"Duplicate {col} in data/checked.csv")
+    return rows
+
+
+def checked(rows):
+    return [r for r in rows if r["status"] == "checked"]
+
+
+def print_checks():
+    rows = read_csv("data/verified/print_check.csv")
+    by_id = {r["id"]: r for r in rows}
+    if len(by_id) != len(rows):
+        raise ValueError("Duplicate print check ids")
+    return by_id
+
+
+def matching_print_check(coll, row, prints, *, typo=False, required=True):
+    """Require an exact provision and SFS number in the evidence, not row order."""
+    candidates = [p for p in prints.values()
+                  if (re.fullmatch(rf"P2-{re.escape(coll)}-[0-9]+", p["id"]) or
+                      (typo and p["id"] == f"TYPO-{row['reg']}"))
+                  and p["reg"] == row["reg"] and p["prov"] == row["prov"]]
+    sfs = re.escape(row["cited_sfs"].strip())
+    matches = [p for p in candidates
+               if re.search(rf"(?<![0-9]){sfs}(?![0-9])", p["printed_quote"])]
+    if not matches and not required:
+        return None
+    if len(matches) != 1:
+        raise ValueError(f"{coll}: expected one print check for {row['reg']} / {row['prov']} / "
+                         f"{row['cited_sfs']}; found {len(matches)} (provision matches: "
+                         f"{[p['id'] for p in candidates]})")
+    return matches[0]
+
+
+# Historical manual checks lack BFS.csv; preserve the original wording.
+BFS_TYPOS = [
+    ("BFS", {"reg": reg, "prov": "ingressen", "note":
+             '"plan- och byggförordningen (2011:388)"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en.'})
+    for reg in ("BFS 2013:6 (omtryck av BFS 2011:19)", "BFS 2013:7")
+]
+
+
+def verified_typos(collections, prints):
+    result = []
+    for c in collections:
+        coll = c["dir"]
+        path = f"data/verified/{coll}.csv"
+        if coll == "BFS" and c["phase"] == "1":
+            result.extend(BFS_TYPOS)
+        if not (ROOT / path).exists() and coll == "BFS" and c["phase"] == "1":
+            continue
+        for r in read_csv(path):
+            if r["status"] != "typo":
+                continue
+            # Negative checks can quote a different SFS number. Only a
+            # matching positive check qualifies a verified typo for publication.
+            pc = matching_print_check(coll, r, prints, typo=True, required=False)
+            if pc and pc["found"] == "yes":
+                result.append((coll, r))
+    return result
+
+
+# These are documented Phase 1 consolidation discrepancies, not all withdrawn
+# findings: a negative print check alone does not establish a consolidation error.
+CONSOLIDATION_NOTES = {
+    "FFFS-2": "Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen "
+              "(2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3.",
+    "SOS-13": "Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) "
+              "redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade "
+              "versionen på webben har kvar den gamla hänvisningen.",
+    "TYPO-SOSFS 2009:31": "SOSFS 2011:16 rättade det felskrivna numret \"(2002:11)\" i 6 kap. 4 § till 2002:297. Den "
+              "konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan "
+              "2023 (se SOS-14 och SOS-15).",
+}
+
+
+def consolidation_diffs(collections, prints):
+    dirs = {c["dir"] for c in collections}
+    for id_, coll in (("FFFS-2", "FFFS"), ("SOS-13", "SOS"), ("TYPO-SOSFS 2009:31", "SOS")):
+        if coll in dirs:
+            p = prints[id_]
+            if p["found"] != "no":
+                raise ValueError(f"Expected negative print check for {id_}")
+            yield coll, {**p, "note": CONSOLIDATION_NOTES[id_]}

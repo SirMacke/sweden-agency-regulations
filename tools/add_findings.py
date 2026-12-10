@@ -26,17 +26,23 @@ for line in open(sys.argv[1], encoding="utf-8"):
     fid, coll, reg, prov, cls, note, filt = [x.strip() for x in line.rstrip("\n").split("|")]
     if fid in ids:
         continue
+    # Phase 2 specs preserve all three fields, including empty chapter/paragraph.
+    # Historical hand-written specs may use empty fields as wildcards.
+    exact = fid.startswith("P2-")
     f = filt.split(",") + ["", ""]
     sfs, kap, par = f[0], f[1], f[2]
     if coll not in cache:
-        cache[coll] = list(csv.DictReader(open(f"work/{coll}/citations.csv", encoding="utf-8")))
-    m = [r for r in cache[coll] if r["reg"] == reg and r["cited_sfs"] == sfs and (not kap or r["kap"].replace(" ", "") == kap)
-         and (not par or r["par"].replace(" ", "") == par) and r["verdict"] != "ok"]
+        cache[coll] = list(csv.DictReader(open(f"data/citations/{coll}.csv", encoding="utf-8")))
+    m = [r for r in cache[coll] if r["reg"] == reg and r["cited_sfs"] == sfs and ((not exact and not kap) or r["kap"].replace(" ", "") == kap)
+         and ((not exact and not par) or r["par"].replace(" ", "") == par) and r["verdict"] != "ok"]
+    if exact:
+        m = [r for r in m if r["context"] == "live"]
     m.sort(key=lambda r: r["context"] != "live")
     if not m:
         raise SystemExit(f"{fid}: no scanner row for {reg} {filt}")
     r = m[0]
     lw = laws.get(sfs, {})
+    ids.add(fid)
     have.append(dict(id=fid, coll=coll, reg=reg, prov=prov, **{"class": cls}, status="confirmed",
                      verdict=r["verdict"], words=r["words"], cites=sfs, act_key=r["act_key"],
                      ai_or_des=r["ai_or_des"], cited_title=lw.get("title", ""), repealed=lw.get("repealed", ""),

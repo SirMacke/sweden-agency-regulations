@@ -1,0 +1,14 @@
+dir,prefix,phase,regs_checked,in_force,scope_sv,fetched,status,skip_reason,report_name,candidate_label,estimate_note
+BFS,BFS,1,50,53,50 av 53 grundförfattningar; 3 rena upphävanden utelämnade.,2026-12-09,checked,,Boverket (BFS),BFS,
+FFFS,FFFS,1,69,132,69 av 132 grundförfattningar; 49 rena upphävanden och 14 rena allmänna råd utelämnade.,2026-12-09,checked,,Finansinspektionen (FFFS),FFFS,
+SOS,HSLF-FS,1,101,,Socialstyrelsens egna föreskrifter (101 i SOSFS och HSLF-FS); övriga myndigheter i den gemensamma samlingen ej granskade.,2026-12-09,checked,,"Socialstyrelsen (SOSFS, HSLF-FS)",Socialstyrelsen,Avser den gemensamma listasidan; 101 är Socialstyrelsens granskade del (inkl. SOSFS).
+AFS,AFS,2,15,15,Alla 15 gällande grundföreskrifter; ännu ej ikraftträdd författning utelämnad.,2026-12-10,checked,,,,
+MCFFS,MCFFS,2,68,68,68 gällande grundföreskrifter inklusive äldre författningsserier; ändringar och rena allmänna råd m.m. utelämnade.,2026-12-10,checked,,,,
+SSMFS,SSMFS,2,39,39,39 gällande grundföreskrifter; två rena allmänna råd utelämnade.,2026-12-10,checked,,,,
+KIFS,KIFS,2,3,3,Alla tre gällande grundföreskrifter.,2026-12-10,checked,,,,
+SKSFS,SKSFS,2,15,15,15 gällande grundförfattningar; upphävda författningar och rena allmänna råd m.m. utelämnade.,2026-12-10,checked,,,,
+HVMFS,HVMFS,2,28,28,28 gällande grundföreskrifter inklusive FIFS; ett rent allmänt råd utelämnat.,2026-12-10,checked,,,,
+EIFS,EIFS,2,34,34,34 gällande grundföreskrifter; två ännu ej ikraftträdda författningar utelämnade.,2026-12-10,checked,,,,
+KFMFS,KFMFS,2,7,7,Alla sju gällande grundföreskrifter; en ännu ej ikraftträdd författning utelämnad.,2026-12-10,checked,,,,
+ELSAKFS,ELSÄK-FS,2,0,,,,skipped,Listsidan visar bara 10 av 66 träffar (30 gällande); JavaScript krävs för paginering och filtrering; inget dokumenterat öppet API.,,,
+NFS,NFS,2,0,,,,skipped,Listsidan kräver JavaScript för att visa fler än 12 av 196 träffar; inget dokumenterat öppet API.,,,
