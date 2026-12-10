@@ -48,6 +48,10 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 36 | Trollhättan (municipality) | collection links four PDF endpoints returning 404; see `data/kommun/manifest_M6.csv` | current waste, general, market and harbour regulations | `incoming/kommun/trollhattan/` | open |
 | 37 | Bollebygd (municipality) | https://meeting.bollebygd.se/committees/kommunfullmaktige/mote-2024-09-19 | current complete general local public-order regulation | `incoming/kommun/bollebygd/` | open |
 | 38 | Herrljunga (municipality) | `docs/collections/kommun-M6.md` (indexed 2025 waste PDF, current listing unestablished) | current waste regulation and official publication chain | `incoming/kommun/herrljunga/` | open |
+| 39 | Tidaholm (municipality) | municipal collection's embedded Samhällsbyggnad folder link returns 404; see `docs/collections/kommun-M7.md` | current waste and local public-order regulations | `incoming/kommun/tidaholm/` | open |
+| 40 | Storfors (municipality) | https://www.storfors.se/kommunochpolitik/lagarochregler.4.7f1aedeb14e64fcd26ce55b5.html (robots.txt redirect; 2026 consultation) | current waste and local public-order regulations | `incoming/kommun/storfors/` | open |
+| 41 | Karlstad (municipality) | collection and waste page embed SharePoint document widget, no direct public PDF links; see `docs/collections/kommun-M7.md` | current waste, general, market and harbour regulations | `incoming/kommun/karlstad/` | open |
+| 42 | Skövde (municipality) | market PDF indexed on host whose robots.txt redirects; see `data/kommun/manifest_M7.csv` | current separate market regulation with official publication chain | `incoming/kommun/skovde/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
