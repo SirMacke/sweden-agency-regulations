@@ -25,6 +25,13 @@ in the report or among the published findings yet.
 Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
 
+## Releases
+
+Each change to the published numbers gets a GitHub release with a tag (v0.1.0 is the pilot). A new batch of
+findings is a minor release (v0.2.0, ...); a correction is a patch release (v0.2.1, ...). The notes have a short
+"what changed" table, and when a correction lowers a number the notes say so plainly. The notes are kept in
+`docs/releases/` and published with `gh release create <tag> --title "<tag> – <name>" --notes-file docs/releases/<tag>.md`.
+
 ## Licens / License
 
 - The code and the results in this repository are under the MIT licence (see [LICENSE](LICENSE)).
