@@ -69,3 +69,31 @@ one Save dialog. `prepare_skvfs.py UNPACK_DIR REGISTER_CSV OUT_DIR --pdftotext
 PATH` turns an SKVFS tar (pdf/, html/, meta.json) into `incoming/SKVFS/`:
 printed PDF text where one was linked, otherwise the detail page's issued text.
 Skatteverket's WAF rejected the run after about 25 page requests in a minute.
+
+## SKVFS slow loop (run 4)
+
+`skvfs_slow.mjs` fetches the SKVFS register items still missing, newest first, in
+the dedicated Chrome profile: one request at a time, at least 30 s apart (Max's
+rules of 10 Dec 2026). Each run starts with one normal load of the all-years
+listing; after it renders, CDP interception fails every request the script did
+not issue itself. Detail pages and exact-issue printed PDFs are then read with
+single same-origin `fetch()` calls. The first rejection (403/429/5xx, F5
+"Request Rejected", a challenge page, or a page that does not render) stops the
+loop for good and is recorded in the state file; later runs refuse to start.
+`--clear-stop` removes a recorded stop and is only for Max's explicit decision.
+
+State: `%LOCALAPPDATA%\agency-fetch\skvfs-state.json` (done items, hashes,
+request times, stop reason); raw HTML/PDFs and the text cache:
+`%LOCALAPPDATA%\agency-fetch\skvfs\`. Every 25 items (`--batch`) and at the end,
+`skvfs_build.py` merges everything into `incoming/SKVFS/` (keeping run 3's
+items), and the script commits and pushes to `browser-fetch/2026-12-10-skvfs`
+(`--no-push` to keep it local). It runs from a worktree of that branch:
+
+    git worktree add ../sweden-agency-regulations-skvfs browser-fetch/2026-12-10-skvfs   # once
+    cd ../sweden-agency-regulations-skvfs
+    node tools/browser_fetch/skvfs_slow.mjs > "$LOCALAPPDATA/agency-fetch/skvfs.log" 2>&1
+
+The same command resumes after a shutdown; the dedicated Chrome is closed by
+PID when the loop stops. About 380 items at one or two requests each take
+roughly 5-6 hours. Run 4's first probe (10 Dec, 20:25 UTC) was served F5's
+script-check interstitial (TSPD) and the script stopped; see NOTES.md.
