@@ -105,6 +105,13 @@ hand will cost more than the scan itself.
    (73 of 91 collections). The main thread fetches the open browser-queue rows (1–5, 12–23) on Max's PC and pushes
    `browser-fetch/<date>` branches; this thread merges, checks and publishes them. v0.2.0 is released when the browser
    queue is done; if it isn't done by 17 Dec 2026, a weekly roll-up v0.1.4 is released that day instead.
+19. **Next phase: municipalities, pilot first (Max, 10 Dec, via the main thread):** about 10 municipalities of
+   different size and region, two document types only (avfallsföreskrifter/renhållningsordning and lokala
+   ordningsföreskrifter; no local traffic rules). Same pipeline as Phase 2, sources from each municipality's own
+   författningssamling. Goal: findings per municipality and fetch cost, so Max can decide on all 290. Codex where
+   possible; polite-crawler rules; blocked sites to the browser queue. **Pilot findings are not published on the site
+   until Max has seen the pilot summary** (counts, examples, cost estimate for 290). Phase 2 browser rows keep
+   priority. Brief: [`docs/municipal-pilot-brief.md`](municipal-pilot-brief.md).
 
 ## Backlog (ideas only, not started)
 
@@ -115,7 +122,9 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
 - **References to repealed EU law:** check each föreskrift's references to EU directives and regulations against
   EUR-Lex repeal/replacement metadata via the Cellar SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql).
   Nobody else does this, and it reuses our fetched texts.
-- **Phase 3 candidates (Max decides later):** (1) the bemyndigande check, (2) references to repealed EU law.
+- **Later candidates (not decided; municipalities come first, item 19):** (1) the bemyndigande check, (2) references
+  to repealed EU law.
+- **Municipal pilot (item 19):** after the pilot summary, Max decides whether to cover all 290 municipalities.
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
 - **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
