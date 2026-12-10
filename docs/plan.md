@@ -112,6 +112,14 @@ hand will cost more than the scan itself.
    possible; polite-crawler rules; blocked sites to the browser queue. **Pilot findings are not published on the site
    until Max has seen the pilot summary** (counts, examples, cost estimate for 290). Phase 2 browser rows keep
    priority. Brief: [`docs/municipal-pilot-brief.md`](municipal-pilot-brief.md).
+20. **SKVFS after the WAF block (Max, 10 Dec, via the main thread):** no retry from the server and no request to
+   Skatteverket except as a last resort. First, from the server with the polite-crawler rules, look for third-party
+   copies: web.archive.org snapshots of Skatteverket's own PDFs count as the official print (record snapshot URL and
+   date); lagen.nu and other re-publications are secondary, used only to find candidates, and findings resting on
+   them are marked unverified. Whatever is still missing is fetched by a slow overnight run in Max's own Chrome: one
+   request per minute, a manual check first that the earlier block has lifted, stop for good at the first rejection,
+   and not in a week when Max files anything with Skatteverket. No VPN, no switching browsers or clearing cookies to
+   get around a block. This thread hands the main thread the list of remaining items with detail-page URLs.
 
 ## Backlog (ideas only, not started)
 
