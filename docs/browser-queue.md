@@ -52,6 +52,11 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 40 | Storfors (municipality) | https://www.storfors.se/kommunochpolitik/lagarochregler.4.7f1aedeb14e64fcd26ce55b5.html (robots.txt redirect; 2026 consultation) | current waste and local public-order regulations | `incoming/kommun/storfors/` | open |
 | 41 | Karlstad (municipality) | collection and waste page embed SharePoint document widget, no direct public PDF links; see `docs/collections/kommun-M7.md` | current waste, general, market and harbour regulations | `incoming/kommun/karlstad/` | open |
 | 42 | Skövde (municipality) | market PDF indexed on host whose robots.txt redirects; see `data/kommun/manifest_M7.csv` | current separate market regulation with official publication chain | `incoming/kommun/skovde/` | open |
+| 43 | Karlskoga (municipality) | https://www.karlskoga.se/kommun--politik/politik-och-demokrati/kommunal-forfattningssamling.html (robots.txt redirect) | current local public-order regulation and publication chain | `incoming/kommun/karlskoga/` | open |
+| 44 | Nora (municipality) | 2025-10-22 council protocol PDF returned 404; see `docs/collections/kommun-M8.md` | signed adoption decision for current joint North Örebro waste regulation | `incoming/kommun/nora/` | open |
+| 45 | Hallstahammar (municipality) | collection transitioning to new document publishing system; direct links inaccessible | current general order and municipal-specific Vafab waste regulation/adoption | `incoming/kommun/hallstahammar/` | open |
+| 46 | Kungsör (municipality) | KF 2026-05-11 §51 adoption, current final text not found; see `docs/collections/kommun-M8.md` | final general order effective 2026-06-01; current Vafab adoption/text | `incoming/kommun/kungsor/` | open |
+| 47 | Rättvik (municipality) | own order page supplies summary only; current complete text not found | full current local public-order regulation | `incoming/kommun/rattvik/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
