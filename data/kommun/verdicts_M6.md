@@ -1,0 +1,61 @@
+# M6 second-review verdicts (2026-12-11)
+
+**Internal, not approved for publication.** All 272 original first-pass IDs and candidate keys retained. 56 keeps (50 confirmed live, six printed typos), 216 drops, zero reclasses; no legacy. Drops include unresolved gates, not determinations of enforceability.
+
+| Verdict | High | Medium | Low | Total |
+|---|---:|---:|---:|---:|
+| keep | 2 | 54 | 0 | 56 |
+| drop | 1 | 209 | 6 | 216 |
+| reclass | 0 | 0 | 0 | 0 |
+| Total | 3 | 263 | 6 | 272 |
+
+Status totals: confirmed/live 50, typo 6, historical 111, unverified 104, misread 1. First pass 146 confirmed, 14 typos, 111 held, one misread. No IDs or candidate keys added or discarded.
+
+## Print, currency and completeness
+
+- Recomputed all 77 manifest PDF hashes (65 distinct), checked against documents and manifest source URLs. Candidate, verified and print keys match exactly, 272 unique IDs in order. Independently extracted all 271 indicated PDF page occurrences (78 unique hash/page combinations) with PDFium; each printed SFS or named act matches the actual page and corresponding saved render exists. All 14 original typo renders visually inspected (typos-1.png through typos-4.png); Strömstad id 158 occurs three times on pp.2–3, one retained typo key. One HTML-only key, Götene 28, has no PDF print, drop/unverified low. The independent page text is in page-checks.txt.
+- **Kungälv** own listing names final PDF, p.1 carries KS2025/1400, KF 2025-12-04 §200, replacement of 2023 §183 and effect 2026-01-01; operative commencement agrees. Body heading “Förslag” p.4 is residual on the evidence, not sufficient to invalidate the adopted-document chain; keep medium, not high. Priority check 78–79,81–82,265,272. Harbour and general are separate directly linked current instruments, dates unknown in print.
+- **Alingsås** own collection links adopted 2026 text; official [KF 2026-03-25 §65 protocol p.11](https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-03-25/protocol/protokoll-kf-2026-03-25pdf?downloadMode=open) reported in first-pass evidence explicitly adopts and sets effect on decision finality, not the body placeholder. Exact finality date not documented; direct current publication nine months later supports medium keeps 1–4, not high.
+- **Borås** cover expressly says adopted/revised/commencing 2025-04-24; body retains 2024-xx-xx. Own current collection link and cover support medium keeps 10–12. Separate market text adopted 1995-12-14 effective 1996-01-01; current listing corroborates despite age.
+- **Herrljunga** printed revision 2025-02-27 §12 and “tills vidare” establish an adoption, but own collection and tax page do not link the indexed PDF. Keep every waste key held; drops/unverified low 65,155,215–217. No proof of later supersession. **Uddevalla** 2026-12-09 waste proposal, final adoption/current commencement unverified; no waste candidates in M6, not a clean result. Both actual Uddevalla keys 131–132 are market rules, separately current-linked, adopted 2008-11-12 §333, county revision 2009-02-19; waste chain does not taint these.
+- All source gaps remain: Bollebygd general, Svenljunga general, Vänersborg general currency, Lysekil Rambo TLS and possible newer waste, Trollhättan four 404 documents, other unlocated separate instruments. No blocked host retried or bypassed. Gullspång five image-only general-order pages previously manually read; no candidate from these. Not zero-finding determinations for missing documents.
+- Old but directly linked Bengtsfors/Mellerud Dalsland rules separately adopted/revised 2020-06-08 §45 and 2020-06-24 §82; §1 present applicable-law lists 5/93 list-only, sorting annex 6/94 ongoing. Svenljunga and Tranemo final own listed versions have printed commencement 2025-03-17 and 2026-03-01 respectively; adoption dates not established, medium. Tranemo §25 not among clauses revoked by county board 2023-06-22. Karlsborg market citation 156 in current general order (effective 2024-07-01); Gullspång separate market 64 adopted 2021-04-26 §40. No inferred legal powers.
+
+## Critical finding: eight separately adopted Skaraborg instruments
+
+The first-pass 96 confirmed references are **all in Annex 1 pp.24–25**, not in the operative definitions themselves. §3 p.4 adopts definitions in force from time to time (“vid var tid gällande definitioner”); Annex 1 repeats this, then expressly dates the examples: “Nedan följer en hänvisning till definitioner gällande i januari 2022”. In each adopted version these are a historical snapshot, not unqualified current definitions. Drop/historical medium all 96 (M6-15 precedent). This is not a national transitional redirect, and is distinct from M5’s undated present-tense applicable-act lists or integral actionable sorting annexes. **This is the major hard case for the final reviewer.** Actual print, not just repeated extract, confirmed. The 2020:614 1:10 keys in the same snapshot (205,208,211,214,220,244,247,260) remain held as reused numbers, with historical caveat; no new D5 decision. Enabling recital 9:1–2 is separate and held as reused.
+
+Separate adoption and currency checked for each, not inferred from identical text. All eight covers explicitly name each municipality, p.2 records its own council decision, p.23 sets 2023-01-16 commencement and expressly supersedes the earlier waste texts in the named municipalities; same historical qualifier in each independent PDF. The saved AÅS current official listing names all eight and explicitly labels the 2023 adopted regulation and 17 March 2025 instructions; 2026 consultation relates to proposed 2027 rules, not a demonstrated superseding adoption. Saved links in work/kommun/M6-links.csv; exact hashes and extracted p.2/4/23/24 by municipality in shared-checks.txt.
+
+| Municipality | Distinct adoption printed p.2 | Current source chain examined | Historical confirmed keys |
+|---|---|---|---|
+| Essunga | 2022-11-28 §66 KS 2022/330 | AÅS current official operator publication names Essunga; own collection still links 2011 older text and municipal waste page timed out. Express adoption and supersession in AÅS PDF support chain, not inferred from neighbours. | 15–25,160 |
+| Götene | 2022-12-19 §209 KSK 2022/529 | Own 2008 HTML older, AÅS current list and specifically adopted PDF supersede it. | 29–39,161 |
+| Grästorp | 2022-11-28 §90 2022/410 | Own waste service → AÅS current list → PDF. | 40–50,162 |
+| Gullspång | 2022-11-24 §161 2022-00407 | Own collection directly links 2023 joint PDF; own waste service → AÅS. | 52–62,163 |
+| Karlsborg | 2022-11-28 §134 2022-000455 | Own collection and waste page → AÅS current list → PDF. | 66–76,164 |
+| Tibro | 2022-11-28 §155 2022-000175 45 | Own collection directly links joint PDF; municipal waste page → AÅS. | 105–115,165 |
+| Töreboda | 2022-11-28 §153 2022/231 | Own waste page → AÅS current list → PDF. | 117–127,166 |
+| Vara | 2022-11-28 §87 KS 2022/161 | Own collection separately links 2023 HTML, corresponding adopted PDF in operator list. | 137–147,167 |
+
+**Eight shared typo keys 26,27,51,63,77,116,128,136**: 2025 operator instructions dated 17 March and made under municipal rules, but p.22 expressly introduces a list of rules and guidance that should be considered (“Regler och anvisningar som bör beaktas”). 2022:1474 is a genuine wrong number for 2022:1274; exclude from operative municipal finding inventory at medium, retaining editorial note. This is not the same legal question as an operative sorting duty (M5-37 distinction).
+
+## Redirect and scope determinations
+
+- **D5 80,87,172,176,186,192**: 2026:678 removes 1:5a and 5:18 2026-07-01; 2026:507 transfers subjects to MB 15:5 pt 26 and 15:27. 1998:811 §3 redirects only provisions replaced by MB/that introduction act; temporal reach undecided. No new determination (M5-18). All six held.
+- **Reused section numbers**: 2025:820 rewrites ch.3–4 with pt 3 savings for previously begun cases; old 4:8 replacement deferred until 2028-01-01, current harbour reporting 3:40–41. 2026:678 expressly removes and reuses ch.1 §§5,10 and ch.9 §§1–2 (new chapter concerns national waste plans, not former enabling provisions). Hold these pending existing scope/index decisions, including 266 old 3:16 dispensation, not Bollebygd 175: current 3:16 textilavfall exception matches actual wording (drop/misread high). Do not equate changed bemyndigande citation with invalid regulation.
+- **Absent former sections**: 2025:820 transition pt 3 saves cases begun before commencement only; pt 2 saves certain already-granted dispensations until 2027-01-01, no general redirect. Former 3:4a,11a,1c,1d,1e,12b absent in structural index. 265/193 former 3:1e enabling counterpart 4:14 same ordinance; 272 fish gear current 3:21. No determination of enforceability. With 103 Svenljunga typo, correcting only the SFS does not correct former 3:15b reference; do not add an unreviewed key. M5-17/83–87 precedents.
+- **2000:208 / 2008:834 §2 / 2005:220**: independently opened primary [2021:750 p.1](https://svenskforfattningssamling.se/sites/default/files/sfs/2021-06/SFS2021-750.pdf), pt 2 explicitly preserves 2000:208 for lamps manufactured before 2023-01-01; not blanket continuation. [2025:814 pp.1–2](https://svenskforfattningssamling.se/sites/default/files/sfs/2025-07/SFS2025-814.pdf) expressly removes §2 of still partly current 2008:834 from 2025-08-18; no broad redirect. 2022:1274 pt 2(b) repeals old 2005:220, pts 16–19 limited older bottling/import, data, approval/dispensation savings, no general redirect. However shared snapshot independently excludes all these references. No need to classify whether the old-product exception would save a present broad definition.
+- **84 Kungälv sign-permit typo**: first-pass redirect rationale too broad. [1964:822 §22](https://data.riksdagen.se/dokument/sfs-1964-822.html) sign-permit subject corresponds to 1998:814 §6, not MB. 1998:811 §3 only reaches provisions replaced by MB or that act; 1998:814 transition pt 3 deems certain old regulations issued under corresponding new provisions and saves old permits, not a general citation substitution. Actual printed 1965:822 remains typo only, not an extra corrected-SFS finding. Independent local statutory text and public legal search substantiate distinction.
+- **12 Borås invasive plants**: 2026:311 transition pts 1–2 repeals 2018:1939 from 2026-05-15 without general redirect; current §3.2.9 uses old act to define the relevant waste category. **83 Marstrand harbour**: 2023:421 pts 3–4 preserve former appeals and appointments until no later than end-2025, not ongoing §3 wording. Both keep medium.
+- **99/100 Strömstad** detached “Mer information finns i” informational references; 150–154 Borås §2.2 descriptive producer-law sentence rather than municipal operative duty (unlike §1 applicability list at 5/93). Drop/historical medium; latter numbered heading makes it a judgment call for next reviewer. 2023:132 pt 4 preserves pre-2023 data, not general reference substitution. Other recurring legal rules (2014:1075, 2011:927, 1994:1236, 2018:1462, 1971:511/807, 1990:1183) checked against local laws.csv, successor transitions and prior final review sources; limited previous decisions, permits, control/data/application savings only, not broad substitution (M3, M4 and M5 precedents in CSV).
+- No publication, tracked edit, commit, agency contact, Claude/Fable or Lean build. The only new public legal lookups were the two official SFS PDFs and the nature-law sign-permit distinction; existing municipal evidence/manifest used to review currency. No blocked path attempted.
+
+## Final reviewer queue
+
+All drops, all medium keeps and all redirect questions per brief. Priorities: shared historical snapshot and guidance list above (96 + 8 keys), 84 redirect distinction, 12/83 new legal groups, 78/79/81/82/265/272 Kungälv, 1–4/10–12 date placeholders, 150–154 numbered information list, 28/65/155/215–217 low chain/print gates, reused and D5 holds.
+- Drop, low (6): 28, 65, 155, 215–217.
+- Drop, medium (209): 15–27, 29–63, 66–77, 80, 87, 99–100, 105–128, 136–147, 150–154, 160–174, 176–189, 191–192, 195–214, 218–264, 266–271.
+- Drop, high (1): 175.
+- Keep, medium (54): 1–6, 8–12, 14, 64, 78–79, 81–86, 88–98, 101–104, 129–135, 148–149, 156–159, 190, 193–194, 265, 272.
+- Keep, high (2): 7, 13.
