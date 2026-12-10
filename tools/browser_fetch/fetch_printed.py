@@ -21,6 +21,7 @@ import subprocess
 import tempfile
 import time
 from urllib.parse import urlsplit
+from urllib.error import HTTPError
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
 
@@ -67,6 +68,12 @@ class Fetcher:
             raise ValueError("robots.txt disallows URL")
         try:
             data = self.request(url)
+        except HTTPError as error:
+            # Individual archive files can have stale links. Do not confuse
+            # an ordinary missing document with an origin-wide denial.
+            if error.code not in (404, 410):
+                self.blocked.add(origin)
+            raise
         except Exception:
             self.blocked.add(origin)
             raise
@@ -152,7 +159,7 @@ def main():
              "Text extracted with `pdftotext -enc UTF-8 -layout`; no PDFs committed.",
              "Image-only: " + (", ".join(scans) or "none"), "Failures: " + ("; ".join(failures) or "none")]
     if args.save_incomplete_parts:
-        notes[-1] = f"Missing/failed parts: {len(failures)} (see printed-status.csv where supplied). Incomplete readable parts retained separately in partial/."
+        notes[-1] = f"Missing/failed parts: {len(failures)} (see printed-status.csv or gap-status.csv where supplied). Incomplete readable parts retained separately in partial/."
     (out / "NOTES.md").write_text("\n".join(notes) + "\n", encoding="utf-8")
     print("\n".join(notes))
     return int(bool(failures or scans))

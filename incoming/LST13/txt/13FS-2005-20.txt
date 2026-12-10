@@ -1,0 +1,2478 @@
+Hallands läns författningssamling
+Länsstyrelsen
+
+Sammanställning                                                                13 FS 2005:20
+                                                                               Utkom från
+enligt 13 kap 1 § trafikförordningen (1998:1276) över allmänna vägar och       trycket den
+andra viktigare vägar, bärighetsklasser och vissa lokala trafikföreskrifter i  31 mars 2005
+Hallands län.
+
+Utfärdad den 31 mars 2005.
+
+INNEHÅLL
+
+I.   Utdrag ur 4 kap trafikförordningen och upplysningar.
+
+II.  Förteckning över riksvägar och länsvägar med bärighetsklasser samt
+
+     vissa lokala trafikföreskrifter.
+
+III. Kommunala gator och vägar som är upplåtna för bärighetsklass I (BK1).
+
+IV. Lämpliga leder och gällande inskränkningar för tunga lastbilar och
+
+     andra större fordon inom vissa tätorter.
+
+V.   Lokala trafikföreskrifter om farligt gods.
+
+Bilageförteckning:
+
+A. Tabell:    Högsta tillåtna bruttovikter vid olika axelavstånd på väg med BK 1.
+
+B. Tabell:    Högsta tillåtna bruttovikter vid olika axelavstånd på väg med BK 2.
+
+C. Tabell:    Högsta tillåtna bruttovikter vid olika axelavstånd på väg med BK 3.
+
+D. Tabell:    Förteckning över vägsträckor på allmänna vägar där kommun
+
+              är väghållare.
+
+E. Kartor:    Planskilda trafikplatser.
+
+F. Kartor:    Förbudsområden för transport av farligt gods samt
+
+              undantagna vägar och gator.
+
+G. Kartor:    Väginformation N Hallands län, allmänna vägar, bärighetsklasser,
+
+              framkomlighetsbegränsningar, rekommenderade färdvägar för
+
+              transporter av farligt gods.
+
+Bo Johansson
+
+                                       Ulla-Britt Påhlsson
+
+                                                                               ISSN 0347 1535
+13 FS 2005:20
+
+I. Utdrag ur 4 kap trafikförordningen och upplysningar
+
+11 §
+
+Vägar som inte är enskilda delas in i tre bärighetsklasser. Om inte annat har
+föreskrivits tillhör en allmän väg bärighetsklass 1 (BK 1) och övriga vägar som inte är
+enskilda bärighetsklass 2 (BK 2). Föreskrifter om att en allmän väg eller del av en en
+sådan väg skall tillhöra bärighetsklass 2 eller 3 medddelas av Vägverket eller, om
+kommunen är väghållare, av kommunen. Föreskrifter om att någon annan väg som
+inte är enskild eller en del av sådan väg skall tillhöra bärighetsklass 1 eller 3
+meddelas av kommunen.
+
+12 §
+
+På vägar som inte är enskilda får motordrivna fordon eller därtill kopplade fordon föras
+endast om de värden för respektive bärighetsklass som anges nedan inte överskrids.
+
+1.    Axeltryck                                              BK 1      BK 2               BK 3
+                                                             10 ton    10 ton             8 ton
+      a. Axel som inte är drivande                           11,5 ton  10 ton             8 ton
+
+      b. Drivande axel
+
+2.    Boggitryck
+
+      a. Avståndet mellan axlarna är mindre än 1,0 meter 11.5 ton 11,5 ton 11,5 ton
+
+      b. Avståndet mellan axlarna är 1,0 meter eller större
+
+      men inte 1,3 meter                                     16 ton 16 ton 12 ton
+
+      c. Avståndet mellan axlarna är 1,3 meter eller
+
+      större men inte 1,8 meter                              18 ton 16 ton 12 ton
+
+      d. Avståndet mellan axlarna är 1,3 meter eller
+
+      större men inte 1,8 meter och drivaxeln är
+
+      försedd med dubbelmonterade hjul och luft-
+
+      fjädring eller likvärdig fjädring, eller drivax-
+
+      larna är försedda med dubbelmonterade hjul och
+
+      vikten överstiger inte 9,5 ton på någon av axlarna 19 ton 16 ton 12 ton
+
+      e. Avståndet mellan axlarna är 1,8 meter eller större 20 ton 16 ton 12 ton
+
+3.    Trippelaxeltryck
+
+      a. Avståndet mellan de yttre axlarna är mindre
+
+      än 2,6 meter                                           21 ton 20 ton 13 ton
+
+      b. Avståndet mellan de yttre axlarna är 2,6 meter 24 ton 22 ton 13 ton
+
+      eller större
+
+4.    Bruttovikt av fordon och fordonståg
+
+      a. Fordon på hjul                                      Bilaga 1 Bilaga 2 Bilaga 3
+                                                             18 ton 18 ton 18 ton
+      b. Fordon på band eller medar
+
+      Vägverket får föreskriva att fordon eller fordonståg får föras trots att de värden som anges
+      i första stycket överskrids. Föreskrifterna skall vara förenade med sådana villkor att trafik-
+      säkerheten inte äventyras.
+
+2
+13 §                                                                    13 FS 2005:20
+
+På vägar som inte är enskilda får fordonståg föras endast om de värden som
+
+anges nedan för avståndet mellan den första axeln på ett tillkopplat fordon och
+
+den sista axeln på fordonet som det är kopplat till inte underskridas.
+
+                                                    BK 1  BK2 BK3
+
+1. Båda axlarna är enkelaxlar                       3 meter 3 meter 3 meter
+
+2. Den den ena axeln är en enkelaxel och den andra
+
+ingår i en boggi eller trippelaxel                  3 meter 4 meter 4 meter
+
+3. Axlarna ingår i var sin boggi                    4 meter 4 meter 4 meter
+
+4. Den ena axeln ingår i en boggi och den andra i
+
+en trippelaxel eller båda i en trippelaxel          5 meter –                    –
+
+Ett fordonståg får dock föras på sådan väg som avses i första stycket om vikten för
+varje möjlig kombination av axlar inom fordonståg understiger högsta tillåtna
+bruttovikt för motsvarande avstånd mellan första och sista axeln enligt bilaga 1-3 till
+denna förordning. Vid jämförelse med bilaga 1 skall de värden som anges för släp-
+vagnar gälla, om den tillåtna bruttoviken därigenom blir högre.
+
+Vägverket får föreskriva att fordonståg får föras trots att de värden som anges i första
+och andra styckena underskrids. Föreskrifterna skall vara förenade med sådana villkor
+att trafiksäkerheten inte äventyras.
+
+14 §
+
+Trots bestämmelserna i 12 § 4, 13 § och bilaga 1 får fordon och fordonståg som
+huvudsakligen används i internationell trafik föras på vägar med bärighetsklass 1 om
+följande längdmått och bruttovikter inte överskrids.
+
+1. 26 ton för treaxligt motorfordon.
+
+2. 38 ton för fyraxligt fordonståg.
+
+3. 40 ton för fem- eller sexaxligt fordonståg
+
+4. 44 ton för treaxligt motorfordon med två- eller treaxlig påhängsvagn vid transport
+   av 40 fots ISO-container
+
+5. 16,5 meter för bil med påhängsvagn.
+
+6. 18,75 meter för bil med släpvagn.
+
+                                                                                    3
+13 FS 2005:20
+Upplysningar
+Bilagorna 1 , 2 och 3 till trafikförordningen är i denna sammanställning intagna som
+bilaga A, B respektive C.
+Tillfälliga ändringar av tillåten belastning
+Den myndighet som har hand om väg- eller gatuhållningen inom området kan med stöd av 10
+kap. 14 § 1. och 2. trafikförordningen (1998:1276) till följd av skador eller risk för skador på
+vägen införa förbud mot trafik med fordon eller visst slag av fordon eller begränsa axeltryck,
+boggitryck, trippelaxeltryck eller bruttovikt. Sådan inskränkning tillkännages med vägmärken.
+Från förbud enligt ovan får undantag medges enligt 13 kap 4 § första stycket trafikförordningen.
+Aktuella upplysningar om framkomlighet och bärighet lämnas dygnet runt av Vägverkets
+trafikantinformationscentral i Göteborg, 031-63 52 52.
+Fordonshöjd
+Vägport eller annat hinder med begränsad fri höjd under 4,5 m redovisas under
+II eller IV. Sådan inskränkning tillkännages med vägmärken. Begränsad fri höjd
+över 4,5 m redovisas ej och utmärks ej heller med vägmärken.
+Förbifart
+Är förbifart anvisad genom vägmärken anges detta under II eller IV. Förbifart är upplåten för
+åtminstone samma axel/boggitryck och bruttovikt som gäller för den genomgående vägen.
+Övrigt
+I denna sammanställning har endast medtagits sådana föreskrifter och upplysningar som
+trafikanterna bedömts ha särskilt intresse av att känna till vid planläggningen av främst
+godstransporter på viktigare vägar och gator.
+I fråga om enskild väg ankommer det på vägens ägare att avgöra om trafik med motordrivna
+fordon eller visst eller vissa slag av sådana fordon får äga rum.
+
+4
+                                                                                                 13 FS 2005:20
+
+II. Förteckning över riksvägar och länsvägar med bärighetsklasser samt
+II. vissa lokala trafikföreskrifter.
+
+                                                                                                  Bk 1 Bk 2 Bk 3
+
+E6, E 20 (Malmö-) Skåne läns gräns vid Pråmhuset - tpl 40 Skottorp - tpl 41 X
+            Laholm (24) - Snapparp - tpl 43 Halmstad Syd (117) - tpl 44
+            Halmstad Östra (25) – tpl 45 Halmstad Nord (26) – tpl 46 Kvibille –
+            tpl 47 Getinge – Susedalen - tpl 48 Slöinge - tpl 49 Heberg - tpl 50
+            Falkenberg Syd (150) - tpl 51 Falkenberg Centrum (154) - tpl 52
+            Morup - tpl 53 Tvååker - Himle - tpl 54 Varberg Centrum (153) - tpl
+            55 Varberg Nord (41) - tpl 56 Värö - tpl 57 Frillesås - tpl 58 Fjärås -
+            tpl 59 Kungsbacka Syd (E 6.14) - tpl 60 Kungsbacka Centrum (158) -
+            tpl 61 Kungsbacka Nord (E 6.15) - Västra Götalands läns gräns vid
+            Sandsjöbacka (Göteborg)
+
+    Motorväg: Länsgränsen vid Pråmhuset - länsgränsen vid
+    Sandsjöbacka
+
+E 6.04 Tpl Halmstad Syd - Halmstads Centrum (Laholmsvägen -                X
+
+    Viktoriagatan - Slottsbron - Slottsgatan - Rondellen) (E6.06)
+
+    Begränsad fordonshöjd: Vägport under SJ i Halmstad (Laholms-
+    vägen) 3,50 m (förbifart anvisad)
+
+E 6.05 Tpl Halmstad Östra - Laholmsvägen (E6.04) (Växjövägen -             X
+
+    Enslövsvägen)
+
+E 6.06 Tpl Halmstad Nord - Halmstads Centrum (Norra infartsleden –         X
+
+    Järnvägsleden – Timmermansleden – Rondellen) (600, E6.04)
+
+E 6.14 TplKungsbackaSyd-Onsalavägen-Säröleden(158)-Kungsgatan-Varlavägen(959) X
+
+    Varlavägen (959) - Vallgatan - Storgatan (E6.15, 939)                        X
+
+E 6.15 Arendalsleden (959) - Hede (970,976) - Göteborgsvägen - Kraftvägen  X
+            Kraftvägen - Storgatan (E6.14,939)                                   X
+
+24  Tpl Laholm (E6) - Laholm - Våxtorp (115) - Skåne läns gräns vid X
+
+    Drakabygget (-Örkelljunga)
+
+25  Halmstad (tpl Halmstad Östra) (E6, E6.05) - Simlångsdalen -            X
+
+    Kronobergs läns gräns vid Hillershult (-Ljungby)
+
+26  Halmstad (tpl Halmstad Nord) (E6, E6.06) - Oskarström - Torup          X
+
+    (150.01, 150) - Hyltebruk - Jönköpings läns gräns vid Skeppshult
+
+    (- Smålandsstenar)
+
+41  Varberg (Cirkulationsplats Lassabacka) (153, 760, 801, 844) - tpl      X
+
+    Varberg Nord (E6, E20. 807) - Veddige - Västra Götalands läns gräns             5
+
+    vid Jonsjö (-Borås)
+13 FS 2005:20
+
+115 (Båstad) - Skåne läns gräns vid Ö Karup - Hasslöv (509) -                  Bk 1 Bk 2 Bk 3
+            Våxtorp (24)                                                       X
+
+117 Halmstad (tpl Halmstad Syd) (E6, E6.04) - Kistinge - Trönninge - X
+            Genevad - Daggarp (585) - Veinge - Skogaby (529) - Uddared (583)
+            – Knäred – Lagered (534) – Kronobergs läns gräns vid
+            Majenfors (-Markaryd)
+
+150 Falkenberg (154, 744) (Holgersgatan) – Nygatan (735)                       X
+            Nygatan (735) –Brogatan (Tullbron) – Strandvägen (696) –                 X
+            Halmstadsvägen
+            Halmstadsvägen – tpl Ågård (767) – tpl Falkenberg Syd (E6) –       X
+            Årstad – Torup (26)
+                                                                               X
+            Tullbron får ej passeras av fordon med släpvagn eller husvagn och
+            av fordon eller fordonskombinationer med en total längd
+            överstigande tio (10.0) m även som av traktorer och motorredskap
+            inkl. dumpers. Förbudet gäller ej buss.
+
+150.01 Skravelsbo (26) – Torups jvgstn (150)
+
+153 Varberg (Cirkulationsplats Lassabacka) (41, 760, 801, 844) - tpl           X
+
+   Varberg Centrum (E6) - Klastorp - Rolfstorp - Ullared (154) - Ätran
+
+   - Fegen - Jönköpings läns gräns vid Hökabäck (-Smålandsstenar)
+
+154 Falkenberg (150, 744) (Holgersgatan - Lasarettsvägen -                     X
+
+   Varbergsvägen) - Tångakrysset (767) - tpl Falkenberg Centrum
+
+   (E6) - Vinberg - Köinge (711, 782) - Nydala (784) - Ullared (153) -
+
+   Fridhemsberg (825) - Hårsared - Älvsered - Västra Götalands läns
+
+   gräns vid Vik (-Svenljunga)
+
+158 Kungsbacka (E6.14) (Säröleden) - tpl Kungsbacka Centrum (E6) - X
+            Vallda (942) - Kyrkobyn - tpl Särö - tpl Kullavik - Västra Götalands
+            läns gräns vid Lindåsmotet (-Göteborg)
+
+            Motortrafikled: Kyrkobyn - länsgränsen vid Lindåsmotet
+
+503 Skåne läns gräns vid Frestenfälla (M 1754) - Ekered - Hasslöv (509) X
+
+504 Hasslöv (115) – Hasslövs k:a – Hasslöv (115)                               X
+
+505 Hasslövs bro (115) - Bondåkra (509) - Vindrarp (506) -                     X
+
+   Jonstorp (507) - Kungsbygget - Tobo (24)
+
+506 Vindrarp (505) - Björbäck (115)                                            X
+
+507 Våxtorp (24) - Jonstorp (505) - Skåne läns gräns vid Koarp                 X
+
+   (M 1796) (- Rössjöholm)
+
+   Förbud mot transport av farligt gods: se V
+
+6
+                                                                    13 FS 2005:20
+
+508 Nordanå (24) - Skåne läns gräns vid Stavershult (M 1798)        Bk 1 Bk 2 Bk 3
+                                                                    X
+
+509 Hasslöv (115,503) - Bondåkra (505)                              X
+
+510 Våxtorp (115) - Våxtorps k:a – Våxtorp (24)                     X
+
+511 Våxtorp (24) - Fågelsång (512) - Skönhult (530)                 X
+
+511.01 Våxtorp (511) – Våxtorp (24)                                 X
+
+512 Fågelsång (511) - Pershult (513)                                X
+
+513 Nordanå (24) - Pershult (512) - Hishult (514, 530)              X
+
+514 Hishult (513) - Skåne läns gräns norr Boalt (M 1836)            X
+
+(- Örkelljunga)
+
+515 Bögilt (530) - Skåne läns gräns vid Skogsgård (517, M 1845)     X
+
+(- Fagerhult)
+
+516 Skottorp (585) - Skummeslövs k:a (518) - tpl Skottorp (E6, E20) - X
+            Skummeslövsstrand (522)
+
+516.01 Skottorp (516) – Skottorp (585)                              X
+
+517 Skogsgård (515) - Ingvarsbygget - N Össjö (530)                 X
+
+518 Skummeslövs k:a (516) - Rännenäs (520) - S Mellby (521, 521) -  X
+
+Mellby (24)
+
+519 Vallberga (585) - Edenberga (24, 531) - Tvärbäck (530)          X
+
+520 Vallberga (585, 526) – Rännenäs (518)                           X
+
+520.01 Vallberga (520) – Vallberga jvgstn                           X
+
+521 Olestorp (24) - S Mellby (518)                                  X
+
+522 Kustvägen Skummeslövsstrand (516) - tpl Laholm (E6, 24)         X
+
+523 Trulstorp (24) - Laholm (585) - Glänninge (547)                 X
+
+524 Skottorp (585) - Skottorps kvarn (525) - Hasslövs bro (115)     X
+
+525 Skottorps kvarn (524) - Smedjebron (585)                        X
+
+526 Vallberga (585, 520) - Ränneslöv (528, 528, 527) - Sandvad (24) - X
+            Stäme (530)
+
+                                                                         7
+13 FS 2005:20
+
+527 Ränneslöv (526) - Tormarp (24)                                   Bk 1 Bk 2 Bk 3
+                                                                     X
+
+528 Menlösa (115) - Värestorp - Ränneslöv (526) - Edenberga (24, 531) X
+
+529 Hov (530) - Ysby (532, 575) - Skogaby (117)                      X
+
+530 Laholm (585) - Sofiero (547) - Såghuset (530.01) - Hov (529) -   X
+
+   Matsgård (532, 531) - Tvärbäck (519) - Stäme (533, 526) -
+
+   Skönhult (511) - Hishult (534, 513) - Bögilt (515) - Kornhult
+
+   (582) - N Össjö (582, 517) - Kronobergs läns gräns vid Björnhult
+
+   (G 510) (- Markaryd)
+
+530.01 Såghuset (530) – (24)                                         X
+
+531 Edenberga (24, 528, 519) - Matsgård (530)                        X
+
+532 Matsgård (530) - Ysby (529)                                      X
+
+533 Stäme (530) - Lagered (534)                                      X
+
+534 Hishult (530) - Lagered (533, 117)                               X
+
+535 Knäred (583) – Knäreds jvgstn                                    X
+
+536 Daggarp (117) – Genevad (557) – Ågård (117)                      X
+
+537 Trälshult (580) - Kronobergs läns gräns NO Trälshult (G 522)     X
+
+   (- Hinneryd)
+
+539 Kövlinge (585) - Klägstorp (24)                                  X
+
+540 L Tjärby (585) - Snapparp (541) - St Fladje (117, 560)           X
+
+540.01 Snapparp V (540 – E6, E20)                                    X
+
+540.02 Snapparp Ö (540 – E6, E20)                                    X
+
+541 Tjärby k:a (585) - Snapparp (540)                                X
+
+542 Fladje (117) - Gullbranna - Domen (544) - Laxvik - Påarp -       X
+
+   Hillasgården (544) - Trönninge S (565, 117)
+
+   Begränsad fordonshöjd: Vägport vid Laxvik 3,5 m
+
+544 Domen (542) - Hillasgården (542)                                 X
+
+546 L Tjärby (585) - Årnaberga (549) - Veinge (117)                  X
+
+547 Laholm (24) – Glänninge (523) – Sofiero (530) – Sofieroleden –   X
+
+   Laholms kraftstation (585)
+
+8
+                                                                    13 FS 2005:20
+
+549 Årnaberga (546) - Vessingedal (117) - Kapplet (554)             Bk 1 Bk 2 Bk 3
+                                                                    X
+
+550 Laholms kraftstation (585) - Skogaby (117)                      X
+
+551 Tjärby k:a (585) - Elestorp (117)                               X
+
+552 Veinge (117, 553) - Vessinge (554) - Veinge kyrkby (555, 557) - X
+            Öringe (558) - Alslöv (562) - Perstorp (559) - Stjärnarp (574) -
+            Klastorp (581) - Kistinge (117)
+
+            Belastning: Bro över Brostorpsån SV Brostorp, BK2 vikter får ej
+            överskridas
+
+553 Förbindelseväg i Veinge (117) – (552)                           X
+
+554 Vessinge (552) – Kapplet (549) – Bölarp (555) – Mästocka (567,  X
+
+578) – Porsabygget (579) – Kronobergs läns gräns nordost
+
+Porsabygget (G 523)
+
+Belastning: Bro över Vessingeån vid Kapplet, BK2 vikter får ej
+överskridas
+
+555 Veinge kyrkby (552, 556) - Bölarp (554)                         X
+
+556 Veinge kyrkby (555) - Bäckamot (567)                            X
+
+557 Genevad (536) - Nygård (558) - Veinge kyrkby (552)              X
+
+Begränsad fordonshöjd: Vägport i Genevad 3,5 m
+
+558 Nygård (557) - Öringe (552)                                     X
+
+559 Eldsberga (117) –Eldsberga (561, 574) – Perstorp (552) –        X
+
+Dalabygget (562, 569) – Ekeberg (567) – Åbacken (569) –
+
+Simlångsdalen (25)
+
+560 St Fladje (117) - Kommunalhusvägen - Eldsberga (561)            X
+
+561 Eldsberga (559, 560) - Eldsbergavägen - Eldsberga (559, 574)    X
+
+562 Alslöv (552) - Bruket (563) - Dalabygget (559)                  X
+
+563 Bruket (562) - Boarp - Tönnersjö k:a (569)                      X
+
+564 Trönninge (117) - Krontorp (574)                                X
+
+565 Trönninge S (542) - Trönninge centrum - Trönninge N (117)       X
+
+                                                                              9
+13 FS 2005:20
+
+566 Fyllebro (117) - Prästvägen                                  Bk 1 Bk 2 Bk 3
+            Prästvägen - Snöstorps prästgård (567)
+            Snöstorps prästgård (567) - Vallås (25)              X
+                                                                        X
+
+                                                                 X
+
+567 Snöstorps prästgård (566) - Björkås (581) - Årnarp (568) -   X
+
+    Ekeberg (559) - Börjebro (569) - Bäckamot (556) - Mästocka
+
+    (554) - Abborrasjön (579) - Knäred (580, 583)
+
+567.01 Mästocka (567) – Mästocka kapell                          X
+
+568 Årnarp (567) - Skedala (25)                                  X
+
+569 Dalabygget (559) - Tönnersjö k:a (563) - Börjebro (567) -    X
+
+    Torared (571) - Åbacken (559)
+
+571 Torared (569) - Esmared (25)                                 X
+
+574 Eldsberga (559) - Krontorp (564) - Stjärnarp (552)           X
+
+575 Ysby k:a (529) - Perstorp                                    X
+
+576 Skallinge (652) - Fröböke (650)                                                 X
+
+578 Mästocka (554) - Ebbared                                     X
+
+579 Abborrasjön (567) - Porsabygget (554)                        X
+
+580 Knäred (567) – Trälshult (537) – Kronobergs läns gräns vid Sjöared X
+            (G513)
+
+    Belastning: Bro över Vänneån N Åhuset, BK2 vikter får ej
+    överskridas
+
+581 Klastorp (552) - Björkås (567)                               X
+
+582 Kornhult (530) - Högaryd - N Össjö (530)                     X
+
+583 Uddared (117) – Knäred (567) – Lagered (534)                 X
+
+    Belastning: Bro över järnvägen i Uddared, BK2 vikter får ej
+    överskridas
+
+585 Skåne läns gräns vid Dömestorp och Pråmhuset (M 1755) - Skottorp X
+            (516, 516.01, 524) - Smedjebron (525) - Vallberga (520.01, 520,
+            526, 519) - Kövlinge (539) - Laholm (24, 523, 530) - Laholms kraft-
+            station (547, 550) - Lilla Tjärby (546, 540) – Tjärby k:a (541, 551) -
+            Daggarp (117) (genomfart Ängelholmsvägen–Lagavägen)
+
+10
+                                                                      13 FS 2005:20
+
+591 Vapnö (611) - Ågarp (601)                                         Bk 1 Bk 2 Bk 3
+                                                                      X
+
+593 Marskog (608) - Lynga (610)                                       X
+
+594 Halmstad (Kärleken) (E6.06) - Sperlingsholm - Fotstad (636)       X
+
+Begränsad fordonshöjd: Vägportar under E6 och järnvägen 3,4 m
+
+600 Halmstad (Rondellen) (E6.04, E6.06) - Knebildstorp (602) -        X
+
+Bäckagård - Karlstorp (602, 603) - Frösakull - Ringenäs (607) -
+
+Vilshärad (608)
+
+601 Kaggagård (610) - Ågarp (591) - Kullarna (612) - tpl Kvibille (E6, X
+            E20) - Fastarp (614) – Skogsgård (678) - Gillarp (634) - Fröllinge
+            (628) - Getinge - (625, 676) - Slöinge (661, 671, 669, 659) - Heberg
+            (610) - Rondellen (667, 767)
+
+602 Knebildstorp (600) - Olofsdalsvägen                               X
+            Olofsdalsvägen - Hallägra (604)                                X
+            Hallägra (604) - Hovgård (605) - Karlstorp (600)
+                                                                      X
+603 Karlstorp (600) - Tylösands vägskäl                                    X
+
+                                                                      X
+
+604 Söndrums k:a (602) - Korsväga (610)                               X
+
+605 Hovgård (602) - Mjällby (606) - Onsjö (607)                       X
+
+606 Mjällby (605) - Heagård (610)                                     X
+
+607 Kaggagård (610) - Onsjö (605) - Ringenäs (600)                    X
+
+608 Gullbrandstorp (610) - Marskog (593) - Vilshärad (600) - Stenrör  X
+
+609 Haverdal (610) - Tångvik - Båtabacken                             X
+
+                                                                                  11
+13 FS 2005:20
+
+                                                                            Bk 1 Bk 2 Bk 3
+
+610 Halmstad (E6.06, E6.04, 600) - Korsväga (604) - Heagård (606)           X
+
+    - Kaggagård (607, 601) - Gullbrandstorp (608) - Lynga (593) -
+
+    Brotorpet (613) - Haverdal (683, 609) - Slätter (623) - Särdal (624) -
+
+    Steninge (625) - Ugglarp (658) - Skällentorp (660) - Eftra (662) -
+
+    Heberg (667, 601)
+
+611 Halmstad (Järnvägsleden E6.06) - Flygflottiljen - Vapnö (591) -         X
+
+    Stålsberg (612)
+
+612 Halmstad (Kårarp) (E6.06) - Stålsberg (611) - Brödesborg (632)          X
+
+    - Kullarna (601)
+
+613 Brotorpet (610) - Harplinge (614, 621) - Dränggård (623) -              X
+
+    Lassagård (627, 626) - Rävinge (625)
+
+614 Harplinge (613, 615) - Lyngåkra (616) - Fastarp (601)                   X
+
+615 Harplinge (614) - Harplinge k:a (616) - Plönninge                       X
+
+616 Harplinge k:a (615) - Lyngåkra (614)                                    X
+
+621 Harplinge (613) - Kullagård (622) - Skintaby (623) - Steninge           X
+
+    kyrkby (625)
+
+622 Gubbilt (623) - Kullagård (621)                                         X
+
+623 Slätter (610) - Hallagård (624) - Gubbilt (622) - Skintaby (621) -      X
+
+    Dränggård (613)
+
+624 Särdal (610) - Hallagård (623)                                          X
+
+625 Steninge (610) - Steninge kyrkby (621) - Nortorp (626, 659) -           X
+
+    Rävinge (613) - Getinge (629, 628) - tpl Getinge (E6, E20) -
+
+    Getinge kyrkby (601)
+
+626 Nortorp (625) - Lassagård (613)                                         X
+
+627 Lassagård (613) - Brännarp - Ljungberget (628)                          X
+
+628 Getinge (625) - Ljungberget (627) - Fröllinge (601)                     X
+
+    Belastning: Bro över Suseån vid Folkastad, BK2 vikter får ej
+    överskridas
+
+12
+                                                                     13 FS 2005:20
+
+629 Getinge (625) - Getinge (676)                                    Bk 1 Bk 2 Bk 3
+                                                                     X
+
+629.01 Getinge (601) – Getinge (629)                                 X
+
+632 Brödesborg (612) - Wrangelsro (26)                               X
+
+634 Kvibille (678) - Gillarp (601)                                   X
+
+635 Skedala (25) - Åled (637, 638) - Sennan (644) - Oskarström (641) X
+
+636 Karlstorp (Karl XI:s stuga) (26) - Fotstad (594) - Åled (637)    X
+
+637 Spånstad (26) - Åled (636, 635, 638)                             X
+
+638 Åled (635, 637) - Enslövs k:a - Hertered (648) - Simlångsdalen   X
+
+(649, 645) - Kullen (650)
+
+639 Hallingstorp (26) - Oskarströms vägport (641) - Oskarströms k:a  X
+
+(640) - Brandshult (678) - Johansfors (639.01) - Nissaström (26)
+
+639.01 Johansfors (639) – Johansfors (26)                            X
+
+640 Oskarström (26) – Oskarströms k:a (639)                          X
+
+641 Oskarströms vägport (639) - Oskarström (635, 643) - Barkås (644) X
+
+Begränsad fordonshöjd: Vägport i Oskarström 3,9 m
+
+643 Oskarström (641) - Nissaström - Boås (644)                       X
+
+644 Sennan (635) - Barkås (641) - Virshult (645) - Öja (646) - Bockalt - X
+            Boås (643) - Fröslida bro (656) - Rönnskog (657) - Övregård (652)
+
+Belastning: Bro över Färgeån 2 km NO Nyebro,
+BK2 vikter får ej överskridas
+
+645 Simlångsdalen (25, 638) - Virshult (644)                         X
+
+646 Öja (644) - Gastensbo (656) - Mjäla (652)                        X
+
+647 Tofta (25) - Marbäck - Skärkered (25)                            X
+
+Belastning: Bro över Ulfsnäsbäcken O Marbäcks stn, BK2 vikter
+får ej överskridas
+
+648 Skärkered (25) - Hertered (638)                                  X
+
+649 Simlångsdalen (25) – Simlångsdalen (638)                         X
+
+                                                                               13
+13 FS 2005:20
+
+                                                                                                  Bk 1 Bk 2 Bk 3
+
+650 Simlångsdalen (25) - Kullen (638) - Mahult (652) - Gyltige (654) - X
+            Fridhem (655) - Fröböke (576) - Bygget - Kullhult (690) -
+            Håknabygget (651) - Femsjö (875) - Hallaböke (687) - Skoga
+            (873) - Kerstinabo (872) - Hyltebruk (871)
+
+651 Kronobergs läns gräns vid Sännö (G 540) - Håknaböke (650)                 X
+
+652 Mahult (650) - Ryaberg (656, 656.01)                               X
+
+    Ryaberg (656) - Skallinge (576) - Skifteboån                              X
+
+    Skifteboån - 1,5 km norr Skifteboån                                          X
+
+    1,5 km norr Skifteboån - Mjälahult (690) - Mjäla (646) - Övregård         X
+
+    (644) - Gustavsberg (686)
+
+653 Esmared (25) - Sefsered (654) - Klerekull (655)                    X
+
+654 Gyltige (650) - Håralt - Sefsered (653)                            X
+
+655 Fridhem (650) - Klerekull (653) - Kronobergs läns gräns vid Äskilt X
+            (G 538)
+
+656 Ryaberg (652) - Gastensbo (646) - Fröslida bro (644) - Fröslida (26) X
+
+656.01 Ryaberg (656) – Ryaberg (652)                                   X
+
+656.02 Fröslida (656) – Fröslida jvgstn                                X
+
+656.03 Förbindelseväg (26-656) vid Fröslida                            X
+
+657 Rönnskog (644) - Skravelsbo (26)                                   X
+
+    Lokal trafikföreskrift: Bro över Nissan vid Nyebro, axeltryck 8
+    ton, bruttovikt 18 ton (gäller även fordonståg)
+
+658 Ugglarp (610) - Ugglarps havsbad                                   X
+
+659 Nortorp (625) - Vastad (660) - tpl Slöinge (E6, E20) - Slöinge (661, X
+            662, 601)
+
+660 Vastad (659) - Skällentorp (610)                                   X
+
+661 Slöinge (601, 671) - Slöinge (659)                                 X
+
+662 Slöinge (659) - Eftra (610, 610) - Boberg (664, 689) - Skrea k:a (767) X
+
+664 Boberg (662) - Heberg (667)                                        X
+
+667 Heberg (610) – (668, 601, 767) – Heberg (668)                      X
+
+14
+                                                                        13 FS 2005:20
+
+668 Heberg (667) - Årstads k:a (672) - Årstad (150)                     Bk 1 Bk 2 Bk 3
+                                                                        X
+
+669 Perstorp (601) - Blixtorp (672)                                     X
+
+670 Slöinge (671) – Slöinge k:a                                         X
+
+671 Slöinge (601, 661, 670) – Asige (673)                               X
+
+672 Ljungslätt (673) - Blixtorp (669) - Årstads k:a (668)               X
+
+673 Getinge kyrkby (676) - Asige (674, 671, 675) - Ljungslätt (672,     X
+
+677) - Abild (150, 710)
+
+674 Getinge k:a (676) - Öinge - Asige (673)                             X
+
+675 Asige (673) - Bjärnared (693) - Gräsås (680)                        X
+
+676 Väg genom Getinge kyrkby (601-674-629-673-601)                      X
+
+678 Skogsgård (601) - Kvibille (634) - Bolet (680) - Slättåkra (679) -  X
+
+Brandshult (26, 639)
+
+679 Slättåkra (678) - Bårarp (680)                                      X
+
+680 Bolet (678) - Bårarp (679) - Gräsås (675) - Torup (150)             X
+
+681 Givagård (150.01) - Torups k:a (150)                                X
+
+682 Spenshult (26) – Spenshults sjukhus                                 X
+
+683 Haverdal (610) – Haverdals badstrand                                X
+
+686 Torup (26) - Gustavsberg (652) - Rydöbruk (687)                     X
+
+                                                                           15
+13 FS 2005:20
+
+687 Kronobergs läns gräns vid Yaböke (G 539) - Bäck (875) - Sara-       Bk 1 Bk 2 Bk 3
+            böke (874) - Hallaböke (650) - Sofieslätt (872)             X
+            Sofieslätt (872) - Rydöbruk (686)
+            Rydöbruk (686) - Rydöbruk (26)                                     X
+                                                                        X
+
+    Lokal trafikföreskrift: Bro över kraftkanal i Rydöbruk,
+    axel/boggitryck 8/12 ton, bruttovikt 18 ton
+
+    Lokal Trafikföreskrift: Bro över Nissan vid Rydöbruk, bruttovikt
+    18 ton (gäller även fordonståg)
+
+688 Rydöbruk (26) - Äskeryd (721)                                       X
+
+689 Ringsegård (696) - Bobergs udde - Veka                                    X
+            Veka - Boberg (662)                                         X
+
+690 Kullhult (650) - Mjälahult (652)                                       X
+
+693 Bjärnared (675) - Mosilt (150)                                      X
+
+694 Johansfors (26) - Dalshult                                          X
+
+695 Skrea k:a (767) - Ågård (150)                                       X
+
+696 Falkenberg (150) - Kristineslättsallén                                    X
+            Kristineslättsallén - St Hansagård - Ringsegård (689)       X
+            - Skrea k:a (767)
+
+    Begränsad fordonshöjd: Vägport på Strandvägen i Falkenberg
+    4,0 m
+
+700 Falkenberg (154) (Lasarettsvägen - Österleden) - tpl Tröingeberg       X
+
+    (767) - Tröinge (729)
+
+    Tröinge (729) - Vinbergs kyrkby (701, 702) - Tågarp (729) - Alfshög X
+
+    (705) - Vessigebro (712) - Vessige (714) - Ringarekullen (708) -
+
+    Lassagård (709) - Sjönevad (710) - Kila (727) - Drängsered (718) -
+
+    Kinnared (728)
+
+    Belastning: Bro över Ätran i Vessigebro, BK2 vikter får ej
+    överskridas
+
+    Begränsad fordonshöjd: Vägport under 767 i Falkenberg 3,5 m
+
+701 Korset (154) - Vinbergs kyrkby (700)                                X
+
+702 Vinbergs kyrkby (700) - Vinberg (703)                               X
+
+703 Vinbergshed (154) - Vinberg (702) - Sannagård (154)                 X
+
+16
+                                                                           13 FS 2005:20
+
+705 Alfshög (700) - Ljungby k:a (711, 154)                                 Bk 1 Bk 2 Bk 3
+                                                                           X
+            Belastning: Bro över Lillån SO Ljungby k:a, BK2 vikter får ej
+            överskridas                                                    X
+
+708 Årstad (150) -– Vessigebro (700)                                       X
+
+            Belastning: Bro över Lillån SO Vessigebro, BK2 vikter får ej
+            överskridas
+
+709 Lassagård (700) - Svarte Påle (710)
+
+Belastning: Bro över Lillån vid Bräcke, BK2 vikter får ej
+överskridas
+
+710 Abild (150) - Svarte Påle (709) - Sjönevad (700) - Lyngen (717) - X
+            Krogsered (718)
+
+Belastning: Broar över Lillån vid Hukered och Månsabo,
+BK2 vikter får ej överskridas
+
+711 Ljungby k:a (705) - Lyngen (759) - Yttre Höstena (712) -               X
+
+Ätrafors (715) - Köinge (154, 782)
+
+712 Vessigebro (700) - Yttre Höstena (711)                                    X
+
+Lokal trafikföreskrift: Vid Falkenbergs vattentäkt Kärreberg
+mellan gränsen för yttre skyddsområdet söder om vattentäkten och
+gränsen för yttre skyddsområdet norr om vattentäkten får fordon
+eller därtill kopplat fordon vars bruttovikt överstiger 3,5 ton inte
+föras.
+
+Föreskriften gäller endast för genomfartstrafik. Traktorer och
+jordbruksredskap är undantagna från förbudet.
+
+714 Vessige (700) - Askome (716) - Ätrafors (715) - Okome (783,            X
+
+784) -Ulvsbo (154)
+
+715 Förbindelseväg vid Ätrafors (711-714)                                  X
+
+716 Askome (714) -Yngered (717) - Gällared (153)                           X
+
+717 Lyngen (710) - Yngered (716)                                           X
+
+718 Torup (728) - Drängsered (700, 719) - Krogsered (710) -                X
+
+Krogsereds k:a (720) - Ätran (153,832)
+
+719 Drängsered (718) - Vanered (728)                                       X
+
+720 Krogsereds k:a (718) - Allbäckshult (728)                              X
+
+                                                                                 17
+13 FS 2005:20                                                               Bk 1 Bk 2 Bk 3
+                                                                            X
+721 Kinnared (728, 726) - Äskeryd (688) - Skärkehylte (730, 730) -
+            Lindhult (26)                                                   X
+                                                                            X
+722 Nygård (728) - Jönköpings läns gräns vid Kindhult (F 526)               X
+723 Björkedal (728) - Jönköpings läns gräns vid Åhylte (F 527)              X
+724 Sandsered (728) - Jönköpings läns gräns vid Skogsgärde (F 528)          X
+                                                                            X
+726 Kinnared (721) – Kinnareds jvgstn
+727 Bökstorp (150) - Kila (700)                                             X
+728 Torup (150, 718) - Kinnared (700, 721) - Nygård (722) - Björkedal       X
+
+            (723) - Vanered (719, 724) - Allbäckshult (720) - Fegen (153)   X
+729 Tröinge (700) - Faurås - Tågarp (700)
+730 Hyltebruk (26) - Skärkehylte (721) - Landeryd (731)                     X
+                                                                            X
+            Belastning: Bro över Österån vid Hälghult, BK2 vikter får ej    X
+            överskridas
+731 Nyarp (26) - Landeryd (734, 730, 732) - Jönköpings läns gräns           X
+            N Landeryd (F 525)                                              X
+732 Landeryd (731) - Jönköpings läns gräns vid Möcklehult (F531)
+734 Landeryd (731) - Sotaryd (26)                                           X
+735 Falkenberg (150) (Nygatan - Sanddynevägen - Agerörsvägen) -             X
+            Holmarör (736) - Torsåsen (742) - Långaveka (737) - Stranninge  X
+            - Morup (768)                                                   X
+736 Skogstorp (767, 741) - Holmarör (735)
+737 Bölse kvarn (767) - Bölse skola (738) - Långaveka (735) -
+            Glommens hamn
+738 Bölse skola (737) - Stubbhult (767)
+739 Galtabäck (768) - Galtabäcks hamn
+740 Nygård (760) - Träslövsläge - fiskehamnen i Träslövsläge
+741 Skogstorp (736) - Olofsbäck (767)
+
+18
+                                                                   13 FS 2005:20
+
+742 Torsåsen (735) - Äspelunda (767)                               Bk 1 Bk 2 Bk 3
+                                                                   X
+
+744 Falkenberg (150, 154) (Holgersgatan) - Bräckeviadukten (767)   X
+
+746 Falkenberg (154) - Stafsinge (747) - Breås (749) - Långås (752, 752) X
+            - Dylpered (756) - Ryen (758) - Folkared - Sibbarp (760)
+
+            Belastning: Bro över Törlan vid Kärret, BK2 vikter får ej överskridas
+
+747 Stafsinge (746) - Korset (154)                                 X
+
+749 Stubbhult (767) - Breås (746)                                  X
+
+Belastning: Bro över Ramsjökanalen, BK2 vikter får ej överskridas
+
+751 Morup (767) - Morups k:a (753) - Morup (768)                   X
+
+752 Vinberg (154) - Hällerup (757) - Hässlås (756) - Långås (746, 746, 767) X
+            - Hägared (753) - Tvååker (754, 760)
+
+753 Morups k:a (751) - Askhult - Hägared (752)                     X
+
+754 Björkäng (768) - Tvååker (752)                                 X
+
+755 Utterås (768) - Moarna (760)                                   X
+
+756 Hässlås (752) - Dylpered (746)                                 X
+
+757 Hällerup (752) - Murtan (758)                                  X
+
+758 Bergagård (154) - Murtan (757) - Ryen (746) - Järnvirke (760)  X
+
+759 Lyngen (711) - Gisslestad (154) - Gödeby (760)                 X
+
+760 Varberg (Cirkulationsplats Lassabacka) (41, 153, 801, 844) -   X
+
+Varbergs centrum (Birger Svenssons väg – V Vallgatan -
+
+Rosenfredsgatan - S vägen - Almers väg - S vägen) - Rondellen
+
+(844) - Nygård (740) - Vare (761) - Ås (768) - tpl Tvååker
+
+(755, E6) - Tvååker (764, 752,) - Fastarp (777) - Järnvirke (758,
+
+778) - Sibbarp (746, 779) - Gödeby (759, 154)
+
+Begränsad fordonshöjd: Vägport under järnvägen vid Jonstaka i
+Varberg 4,30 m
+
+761 Vare (760) - Pixsjö - Himle (762) - Matsagården (764)          X
+
+762 Himle (761) - Spannarp (765)                                   X
+
+763 Ekekullen (764) - Spannarp (765)                               X
+
+                                                                                   19
+13 FS 2005:20                                                               Bk 1 Bk 2 Bk 3
+                                                                            X
+764 Tvååker (760) - Matsagården (761) - Ekekullen (763) - Jonsgård
+            (765) - Tjärby (769) - Grimetons k:a (766) - Rolfstorp (772) -  X
+            Rolfstorps k:a (153)                                            X
+
+764.01 Grimeton (764) – Grimetons k:a
+764.02 Rolfstorp (764) – Rolfstorp (153)
+
+765 Träslöv (798) - Blixtorp (766) - Spannarp (762, 763) -                  X
+
+    Jonsgård (764) - Dagsås (777)
+
+766 Blixtorp (765) - Hunnestad (769) - Lillebörs (770) - Grimetons k:a X
+            (764)
+
+767 Heberg (667, 601) - tpl Heberg (E6, E20) - Skrea (662, 695, 696) - X
+            tpl Ågård (150) - tpl Tröingeberg (700) - Tånga (154) - Skogstorp
+            (736) - Olofsbäck(741) - Äspelunda (742) - Bölse kvarn (737) -
+            Stubbhult (738, 749) - Morup (768) - tpl Morup (751, E6) - Långås
+            (752)
+
+768 Morup (767, 751, 735) - Björkäng (754) - Utterås (755) -                X
+
+    Galtabäck (739) - Ås (760)
+
+769 Tjärby (764) - Hunnestad (766) - Klastorp (153)                         X
+
+    Belastning: Bro över Himleån NNV Hunnestads k:a, BK2 vikter
+    får ej överskridas
+
+769.01 Hunnestad (769) – Hunnestads k:a                                     X
+
+770 Lillebörs (766) - Gödestad (153)                                        X
+
+772 Rolfstorp (764) - Havstorp (153)                                        X
+
+777 Fastarp (760) - Klev (778) - Dagsås (793, 765) - Angryd (779) -         X
+
+    Stegared (781) - Åkulla (785) - Haxered (153)
+
+778 Järnvirke (760) - Klev (777)                                            X
+
+779 Sibbarp (760) - Öv Högryd (793) - Ästad - Angryd (777)                  X
+
+781 Köinge (782) - Stegared (777)                                           X
+
+20
+                                                                  13 FS 2005:20
+
+                                                                                                  Bk 1 Bk 2 Bk 3
+
+782 Köinge (154 , 711, 781) - Svartrå (785) - Skinnarlyngen (786, 787) - X
+            Ullared (153)
+
+Belastning: Bro över kraftkanal V Ullared, BK2 vikter får ej
+överskridas
+
+783 Okome (714) - Normanstorp (153)                               X
+
+784 Nydala (154) - Okome (714)                                    X
+
+785 Rolfstorps k:a (153) - Åkulla (777) - Svartrå (782)           X
+
+786 Boarp (154) - Skinnarlyngen (782)                             X
+
+787 Skinnarlyngen (782) - Kushult (153)                           X
+
+793 Dagsås (777) - Öv Högryd (779)                                X
+
+798 Varberg (Träslövsvägen - Österängsvägen - Österleden)         X
+
+(844-765-153)
+
+800 Varberg (N Hamnvägen - Ö Hamnvägen) (760-801)                 X
+
+801 Varberg (Cirkulationsplats Lassabacka) (41, 153, 844, 760) -  X
+
+Ö Hamnvägen (800) - Getterön
+
+802 Tångaberg (845) - Kärra mosse (802.01) - Stämmet (845)        X
+
+802.01 Kärra mosse (802) - Burekulle (803)                        X
+
+803 Pilagården (845) - Burekulle (802.01) - Duveslätt - Årnäs -   X
+
+Burekulle (802.01)
+
+804 Varberg (153) - Trönninge (805) - Lindberg (806) - Pletered (810) - X
+            Lassagård (818) - Långared (817) - Grimmared (854) - Rud (808) -
+            Stackenäs (815) - Kungsäter (843, 822) -
+            Västra Götalands läns gräns vid Skogsslätt (O 1511)
+
+Belastning: Bro över Himleån vid Göinge gård, BK2 vikter får ej
+överskridas
+
+805 Lindhov (41,845) - Trönninge (804) - Klastorp (153)           X
+
+806 Gunnestorp (807) - Tofta - Lindberg (804) - Valinge (810)     X
+
+807 Gunnestorp (41, 806) - Torpa (809) - V Derome (41)            X
+
+808 Rud (804) - Västa Götalands läns gräns vid Unnebo (O 1500)    X
+
+809 Torpa (807) – Torpa k:a                                       X
+
+                                                                              21
+13 FS 2005:20
+
+810 Krysagården (153) - Valinge (806, 812, 816) - Pletered (804) -  Bk 1 Bk 2 Bk 3
+            V Derome (41)                                           X
+
+811 Valinge (812) – Valinge (816)                                   X
+
+812 Havstorp (153) - Valinge (811, 810)                             X
+
+813  Karl Gustav (815) - Tuvan (821)                                          X
+
+814 Rolfstorp (153) - Rolfstorps k:a (153)                          X
+
+815 Rolfstorp (153) - Skällinge (816) - Nösslinge (820)             X
+            Nösslinge (820) - Karl Gustav (813)                           X
+            Karl Gustav (813) - Stackenäs (804)
+                                                                    X
+
+816 Valinge (810, 811) - Ragnarp (817) - Skällinge (815)            X
+
+817 Ragnarp (816) - Brostorp (818)                                  X
+            Brostorp (818) - Långared (804)                               X
+
+818 Lassagård (804) - Brostorp (817)                                X
+
+819 Haxered (153) - St Böttås (820)                                              X
+
+820 Nösslinge (815) - St Böttås (819) - Källsjö (821)                         X
+
+     Källskö (821) - Egnared (824) - Boa (826) - Fagered (825) - Lia (154) X
+
+821 Ytt Hjärtared (153) - Öv Hjärtared (823) - Källsjö (820) - Tuvan (813) X
+
+     Tuvan (813) - Stenbäck (826) - Gunnarsjö (822)                           X
+
+     Gunnarsjö (822) -Västra Götalands läns gräns vid Rökåsen (O 1520) X
+
+822 Kungsäter (804) - Gunnarsjö (821)                               X
+
+823 Flähult (153) - Öv Hjärtared (821) - St Amås (824) - Fridhemsberg X
+            (825)
+
+824 St Amås (823) - Egnared (820)                                   X
+
+825 Fridhemsberg (154, 823) - Fagered (820) - Maa (827) -           X
+
+     Gunnarshult (839)
+
+22
+                                                                      13 FS 2005:20
+
+826 Boa (820) - Vinterhylte (827)                                     Bk 1 Bk 2 Bk 3
+            Vinterhylte (827) - Stenbäck (821)
+                                                                      X
+                                                                            X
+
+827 Vinterhylte (826) - Maa (825)                                         X
+
+828 SV Hårsared (154) - Kärnebygd (829) - Sjögård (830)               X
+
+829 Gällared (153) - Kärnebygd (828)                                      X
+
+829.01 Gällared (829) – Gällareds k:a – Gällared (153)                X
+
+830 Gunnarp (832, 833) - Sjögård (828)                                X
+            Sjögård (828) - Horsaberg (838) - Ryd (840)                    X
+
+832 Ätran (153,718) - Esered (836) - Gunnarp (834, 830, 833)          X
+
+833 Övrarp (153) - Gunnarp (832, 830) - Västra Götalands läns gräns   X
+
+vid Yttre Skåpanäs (O 1559)
+
+834 Gunnarp (832, 835) - Västra Götalands läns gräns vid Mjöhult      X
+
+(O 1560)
+
+835 Gunnarp (834) - Dentershult (836)                                 X
+
+836 Esered (832) - Dentershult (835) - Västra Götalands läns gräns vid X
+            Ävje (O 1561)
+
+837 Fegen (153) - Västra Götalands läns gräns vid Joarsbro (O 1558)   X
+
+838 Älvsered (154, 838.01) – Horsaberg (830)                              X
+
+838.01 Älvsered (838) – Älvsereds k:a – Älvsered (840)                    X
+
+839 Älvsered (154,840) - Gunnarshult (825) - Västra Götalands läns    X
+
+gräns vid Måkåsen (O 1526)
+
+840 Älvsered (154, 839) - Ryd (830) - Västra Götlands läns gräns vid  X
+
+Älmhult (O 1534)
+
+842 Västra Götalands läns gräns vid Österby (O 1507) - Österby (843) X
+
+843 Västra Götalands läns gräns vid Värbogården (O 1505) -            X
+
+Österby (842) - Kungsäter (804)
+
+844 Varberg (Cirkulationsplats Apelviken) (760) - Österängsvägen      X
+
+(798) - Cikulationsplats Lassabacka (41, 153, 760, 801)
+
+                                                                              23
+13 FS 2005:20                                                                   Bk 1 Bk 2 Bk 3
+                                                                                X
+845 Lindhov (41,806) - Tångaberg (802) - Stämmet (802) - Pilagården
+            (803) - Åskloster (854) - L Sunnvära (856) - tpl Väröbacka (850) -  X
+            Väröbacka (853, 848) - Stråvalla strand (853) - Frillesås (900) -   X
+            Rågelund, Frillesås (905, 939)                                      X
+                                                                                X
+            Belastning: Bro över Löftaån                                        X
+            S Frillesås, BK2 vikter får ej överskridas                          X
+                                                                                X
+847 Bua (850) - Ringhals (848)
+                                                                                X
+848 Väröbacka (845) - Ringhals (847) - Videbergs hamn
+                                                                                X
+850 Veddige (41) - Syllinge (856) - tpl Värö (E6) - tpl Väröbacka               X
+            (845) - Bua (847) - Bua brygga
+                                                                                X
+853 Väröbacka (845) - Värö k:a - Stråvalla (853.01) -                                  X
+            Stråvalla strand (845)
+                                                                                X
+853.01 Stråvalla (853) – Stråvalla k:a
+
+854 Åskloster (845) - Bjurum (855) - Ås (857, 866) - Ävjedal (41) -
+            Sällstorp (860) - Grimmared (804)
+
+855 Nyebro (856) - Bjurum (854)
+
+            Lokal trafikföreskrift: Bro över Viskan vid Nyebro,
+            axeltryck 8 ton
+
+856 L Sunnvära (845) - Nyebro (855) - Syllinge (850)
+
+            Begränsad fordonshöjd: Vägport vid Nyebro 3,3 m
+
+857 Ås (854) – Ås k:a
+
+860 Veddige (41) - Kullagård (861) - Vallby - N Sällstorp (854)
+
+            Lokal trafikföreskrift: Broar över Viskan vid Kullagård,
+            axel/boggitryck 6/10 ton
+
+861 Kullagård (860) - Fageråkra (862) - Västra Götalands läns gräns
+            vid Älgaslätt (O 1503)
+
+862 Järlöv (41) - Fageråkra (861)
+
+864 Veddige (41) – Veddige jvgstn
+
+24
+                                                                    13 FS 2005:20
+
+865 Veddige (41) - Mölnekulla (906)                                 Bk 1 Bk 2 Bk 3
+            Mölnekulla (906) - Stuv (905)                           X
+
+            Lokal trafikföreskrift: Bro över Löftaån vid Stuv,                  X
+            axel/boggitryck 6/10 ton
+                                                                    X
+866 Derome (41) - Ås (854)
+
+870 Hyltebruk (871) - Färgaryd (873) - Holmen (874) - Höljeryd (880) - X
+            Vare (886) - S Unnaryd (876) - S Unnaryds k:a (876) - Hult (877) -
+            Jönköpings läns gräns vid Virhult (F 515)
+
+871 Kambo (26) - Hyltebruk (650, 870, 879) – Ekeryd (26)            X
+
+872 Sofieslätt (687) - Kerstinabo (650)                             X
+
+873 Skoga (650) - Nissaryd (879)                                    X
+
+874 Saraböke (687) - Holmen (870)                                   X
+
+875 Femsjö (650) - Bäck (687) - Sunnerskog (876)                    X
+
+876 Kronobergs läns gräns vid Yasjön (G 537) - Sunnerskog (875) -   X
+
+S Unnaryd (870, 876.01) - S Unnaryds k:a (870) - Åker (887) -
+
+Hässlehult (886) - Jälluntofta (888, 889) - Jönköpings läns gräns
+
+vid Gunnalt (F 542)
+
+876.01 S Unnaryd (876) – S Unnaryd (870)                            X
+
+877 Kronobergs läns gräns vid Önnekvarn (G 546) - S Sävsås (878) -  X
+
+Hult (870)
+
+878 S Sävsås (877) - Järanäs                                        X
+
+879 Hyltebruk (871) - Nissaryd (873) - Nyby (880)                   X
+
+880 Nyarp (26) - Nyby (879) - Långaryd (882, 882.01) - Höljeryd     X
+
+(881, 870)
+
+881 Höljeryd (880) - Yttersjöholm (882)                             X
+
+Belastning: Bro över Jällundens utlopp S Strömhult, BK2 vikter får
+ej överskridas
+
+                                                                                25
+13 FS 2005:20                                                                     Bk 1 Bk 2 Bk 3
+                                                                                  X
+882 Långaryd (880, 882.01) - Mogård (883) - Yttersjöholm (881) -
+            Käringanäs (884, 885) - Jönköpings läns gräns vid Vimmelstorp         X
+            (F 535)                                                               X
+                                                                                  X
+882.01 Långaryd (882) – Långaryd (880)                                            X
+883 Mogård (882) - Boarp (26)                                                     X
+884 Jönköpings läns gräns vid Käringanäs (F 541) - Käringanäs (882)               X
+885 Käringanäs (882) - Jönköpings läns gräns vid Staffansbo (F 543)
+886 Vare (870) - Hässlehult (876)                                                        X
+887 Åker (876) - Jönköpings läns gräns vid Ugglebo (F 516)                        X
+888 Jälluntofta (876, 889) - Jönköpings läns gräns vid Tottebo (F 547)
+889 Jälluntofta (876, 888) - Jönköpings läns gräns vid Stengårdshult              X
+                                                                                  X
+            (F 500)                                                               X
+900 Almedal (905) - Frillesås (845) - Frillesås strand                            X
+903 Åsa (939) - Hästholmen - Ölmanäs (904)
+904 Åsa (939) - Ölmanäs (903) - Gårda brygga                                             X
+905 Rågelund (Frillesås) (845, 939) - tpl Frillesås (E6) - Almedal (900)          X
+                                                                                  X
+            - Kyrkotorp (908) - Frillesås k:a (906) - Stuv (865) - Röstorp (916)  X
+906 Frillesås k:a (905) - Mölnekulla (865)
+908 Kyrkotorp (905) - Breared (910) - Gödatorp (916)                              X
+909 Rågelund (905) - Landa k:a (910)                                              X
+910 Rävsnäs (939) - Landa skola (913) - Landa k:a (909) - Breared                 X
+                                                                                  X
+            (908)
+911 Åsa (939) – (912) – Åsa (939, 903)
+912 Åsa (911) - Stockalid (913)
+913 Landa skola (910) - Stockalid (912) - By (939)
+915 Torpa (939) - Tom (916) - Limmanäs (915.01, 926)
+
+26
+                                                                      13 FS 2005:20
+
+915.01 Limmanäs (915) – Limmanäs (926)                                Bk 1 Bk 2 Bk 3
+                                                                      X
+
+916 Fjärås jvgstn (939, 925) - Duvehed (932, 926) - Tom (915) -       X
+
+Gällinge (919) - Gödatorp (908) - Röstorp (905) - Idala (938, 917)
+
+- Västra Götalands läns gräns vid Helsjön (O 1596) (-Horred)
+
+917 Idala (916, 938) – Idala k:a                                      X
+
+918 Gällinge (919) – Gällinge k:a                                     X
+
+919 Gällinge (916, 918) - Dugatorp (920) - Axtorp (920) - Förlanda    X
+
+(923) - Roppe (921) - Västra Götalands läns gräns vid Vågerse
+
+(O 1600)
+
+920 Dugatorp (919) - Stegared (938) - Axtorp (919)                    X
+
+921 Roppe (919) - Västra Götalands läns gräns vid Litserhult (O 1599) X
+
+923 Förlanda (919) - Ö Öxared (926)                                   X
+
+926 Duvehed (916) - Stenahusen (929) - Limmanäs (915, 931) -          X
+
+Ö Öxared (923) - Västra Götalands läns gräns vid Sjögärde
+
+(O 1602)
+
+927 Hanhals (939) - Stegatorp (928) - Hanhals holme                   X
+
+928 Stegatorp (927) - Hanhals k:a                                     X
+
+929 Stenahusen (926) - Fjärås bräcka (931)                            X
+
+Förbud mot transport av farligt gods på delen N 306–931: se V
+
+931 Limmanäs (926) - Fjärås bräcka (929) - Fjärås k:a (934)           X
+
+Förbud mot transport av farligt gods: se V
+
+932 Duvehed (916) - Fjärås (934) - Lekevallen (933) - Gödestad (936) - X
+            Gåsevadholm - Asslöv (974)
+
+933 Brogård (939) - Myrekulla - Lekevallen (932)                      X
+
+934 Josberg (939) - Fjärås (932) - Fjärås k:a (931, 935) - Stormhult  X
+
+(937) - Västra Götalands läns gräns vid Ögärdet (O 1609) (-Sätila)
+
+                                                                          27
+13 FS 2005:20
+
+935 Fjärås k:a (934) - Rossared - Hjälms bro (936)                         Bk 1 Bk 2 Bk 3
+                                                                           X
+
+936 Gödestad (932) - Hjälms bro (935) - Hjälm (974)                        X
+
+937 Stormhult (934) - Kärra (974)                                          X
+
+938 Idala (916) - Stockared (920)                                          X
+
+939 Rågelund (Frillesås) (845, 905) - Rågelund (909) - Rävsnäs (910)       X
+
+    - Åsa (911, 911, 903, 904) - By (913) - Torpa (915) - tpl Fjärås (E6)
+
+    - Fjärås jvgstn (916, 924) - Josberg (934) - Hanhals (927) - Brogård
+
+    (933) - Söderåleden (976)
+
+    Söderåleden (976) - Storgatan (E6.14, E6.15)                              X
+
+    Begränsad fordonshöjd: Vägport under järnvägen i Kungsbacka
+    4,0 m (förbifart anvisad)
+
+940 Tpl Kungsbacka Syd (E6, E6.14) - Onsala k:a (946) - Rösan (942) X
+            - Gottskär (941) - Gottskärs brygga
+
+941 Gottskär (940) - Draget                                                X
+
+942 Rösan (940, 943) - Rydet (945) - Mariedal (946) - Bäcken (948,         X
+
+    949) - Buera (965) - Gärdet (951) - Klasberg (948) - Vallda (950,
+
+    158)
+
+943 Rösan (942) - Runsås (944) - Vässingsö                                 X
+
+944 Runsås (943) - Röda Holme                                              X
+
+945 Rydet (942) - Orreviken                                                X
+
+946 Onsala k:a (940) - Mariedal (942) - Bassås (949) - Råö                 X
+
+948 Klasberg (942) - Knaberg (952) - Bäcken (942)                          X
+
+949 Bassås (946) - Bäcken (942)                                            X
+
+950 Vallda (942) - Sandö - Lerkil (951)                                    X
+
+951 Buera (Gärdet) (942) - Lerkil (950) - Lerkils brygga                   X
+
+952 Ysby (158) - Knaberg (948)                                             X
+
+28
+                                                                       13 FS 2005:20
+
+953 Underliden (955) - Hagryd (957) - Rönnaräcke (958, 958) -          Bk 1 Bk 2 Bk 3
+            Spårhaga (962) - Heden (963) - Lindåsmotet (158) - Västra  X
+            Götalands läns gräns vid Lindåsmotet
+
+954 Kyrkobyn (158) - Särö k:a (955)                                    X
+
+955 Kyrkobyn (956) - tpl Särö (158, 953) - Budskär (964) - Särö k:a    X
+
+(954) - Särö Västerskog
+
+956 Vallda (158) - Sandbäck (960)                                           X
+            Sandbäck (960) - Kyrkobyn (955, 158)                       X
+
+957 Hagryd (953) - Malevik                                             X
+
+958 Tpl Kullavik (158) - Rönnaräcke (953, 953) - Kyviks brygga         X
+
+959 Varlavägen i Kungsbacka (E6.14 - 960 - E6.15)                      X
+
+960 Sandbäck (956) - Blixered - Varla (959)                            X
+
+961 Västra Götalands läns gräns vid Lindåsmotet (O 517) - Västra       X
+
+Götalands läns gräns vid Hällesås (O 503)
+
+962 Spårhaga (953) - Västra Götalands läns gräns vid Spårhaga (O 560) X
+
+963 Heden (953) - Västra Götalands läns gräns vid Heden (O 500)        X
+
+964 Underliden (955) - Budskär                                         X
+
+965 Väg till badstrand vid Smarholmen (942)                            X
+
+970 Hede (E6.15) - Anneberg (980) - Västra Götalands läns gräns vid    X
+
+Lyckan (O 513)
+
+974 Tölö k:a (976) - Asslöv (932, 978) - Hjälm (936) - Allarängen      X
+
+(937) -Västra Götalands läns gräns vid Ubbhult (O1614)
+
+975 Hede (976) - Höglanda (978) - Anneberg (980)                       X
+
+976 Kungsbacka (939) - Tölö k:a (974) - Hede (975, 970, E6.15)         X
+
+(Söderåleden - Tölöleden)
+
+978 Asslöv (974) - Höglanda (979, 975)                                 X
+
+979 Höglanda (978) - Älvsåkers k:a (980)                               X
+
+980 Anneberg (970) - Anneberg (981, 975) - Älvsåkers k:a (979)         X
+
+- Ryared - Västra Götalands läns gräns vid Svinknipan (O 515)
+
+981 Anneberg (980) - Alafors - Västra Götalands läns gräns vid         X
+
+Lunnaliden (O 511)
+
+                                                                               29
+13 FS 2005:20
+
+III. Kommunala gator och vägar upplåtna för bärighetsklass 1 (BK1)
+Halmstad kommun
+
+Halmstad:                 Klastorpsvägen                  Slottsjordsvägen
+Byvägen                   Knäredsgatan                    Sofiebergsvägen, del
+Enslövsvägen              Kornhillsvägen                  av
+Fiskaregatan              Kristinebergsvägen              Sperlingsholmsvägen
+Flottiljvägen             Kristinehedsvägen               Stationsvägen
+Fogdegatan                Kungsvägen                      Strandgatan, del av
+Frösakullsvägen           Laholmsvägen                    Stuvaregatan
+Fyllebrovägen             Larsfridsvägen                  Stålverksgatan
+G:aTyösandsvägen          Margaretagatan, del av          Svetsaregatan
+Gjutaregatan, del av      Norra Infartsleden              Södra vägen
+Göteborgsvägen            Nya Tylösandsvägen              Timmermansleden
+Högelid                   Olofsdalsvägen                  Turbingatan
+Järnvägsleden             Prästvägen                      Viktoriagatan
+Karlsrovägen              Ryttarevägen, del av            Wrangelsgatan
+Kistingevägen             Sliparegatan                    Vågbrytaregatan
+Oljevägen                 Slottsgatan                     Växjövägen
+Västervallvägen
+                          Kungsbacka kommun               Varbergs kommun
+Oskarström:               Arendalsleden                   Almers väg (760)
+Björkallén                Transportgatan, inkl ind gator  Apelviksleden fram till Västkustbanan
+Blåklintsvägen, del av    Göteborgsvägen, del av          Apelviksvägen mellan Södra vägen och Släntstigen
+Brogatan                  Faktorvägen, inkl ind gator     Birger Svenssons väg (760)
+Fanérvägen, del av        Kraftvägen                      Föreningsgatan
+G:a Nissastigen           Tölöleden                       Getterövägen
+Sennanvägen               Hällingsjövägen                 Getterövägen (801)
+Vallbergs väg             Söderåleden                     Lindbergsvägen (804)
+Årniltsvägen              Varlavägen                      förutom på bron vid Göingagården (BK 2)
+Östra Infarten            Stora Bäcksleden                Magasinsgatan
+                          Energigatan, inkl ind gator     Nils Kreugers väg
+Falkenbergs kommun        Kabelgatan                      mellan Sanatorievägen och Kusthotellet
+Arvidstorpsvägen, del av  Lindaregatan                    Norra Hamnvägen
+Göteborgsvägen            Kungsgatan, del av              Ringvägen
+Holgersgatan              Säröleden                       Rosenfredsgatan (760)
+Industrigatan             Onsalavägen, del av             Sanatorievägen
+Kattegattsvägen           Inlagsleden                     Släntstigen
+Kristineslättsallén       Hantverksgatan                  Snidaregatan mellan Östra Vallgatan och Sveagatan
+Kvekatorpsvägen           Verkstadsgatan                  Stormhallsvägen
+Lasarettsvägen, del av    Lilla Verkstadsgatan            Strandbackavägen (740)
+Nygatan, del av           Nygatan, del av                 Sveagatan
+Peter Åbergs väg          Lantmannagatan                  Södra vägen
+Sanddynevägen             Varbergsvägen, del av           Södra vägen (760)
+Sandgatan, del av         Lilla Hantverksgatan            Trädlyckevägen
+Skomakarleden             Kungsparksvägen                 Trädlyckevägen (765)
+Skreavägen                Hallabäcksvägen                 Träslövsvägen
+Strandvägen, del av       Borgås Gårdsväg                 Värnamovägen (153)
+Varbergsvägen             Borgåsvägen                     Västkustvägen (41)
+Åkarevägen                Arendalsvägen, del av           Västkustvägen (760)
+                          Borgåsliden                     till avtagsväg (740) Strandbackavägen
+Lahoms kommun                                             Västkustvägen (844)
+Glänningeleden                                            Västra Vallgatan (760)
+Industrigatan                                             Äckregårdsvägen
+Kristianstadsvägen                                        Österleden
+Kullsgårdsvägen                                           Österleden (798)
+Lantmannagatan                                            Österängsvägen (798)
+Månstorpsvägen, del av                                    Östra Hamnvägen (800)
+Repslagaregatan                                           Östra Vallgatan
+Västerleden
+
+30
+                                                                                                 13 FS 2005:20
+
+IV. Lämpliga leder och gällande inskränkningar för tunga lastbilar och andra
+större fordon inom vissa tätorter
+
+            LAHOLM
+            Lämpliga leder för genomfartstrafik
+            585: Ängelholmsvägen - Lagavägen - Lantmannagatan
+
+            547: Glänningeleden - Repslagaregatan - Lantmannagatan
+
+            HALMSTAD
+            Lämpliga leder för genomfartstrafik
+            E6 (tpl Halmstad Syd) - Laholmsvägen - Wrangelsgatan - Norra Infartsleden -
+            Järnvägsleden - Slottsjordsvägen - Nya Tylösandsvägen
+
+            Växjövägen, delen Wrangelsgatan - E6 (tpl Halmstad Östra)
+
+            Vågbrytaregatan - Stålverksgatan - Stationsgatan - Sibiriegatan - Hamnen
+
+            Västervallvägen - Turbingatan - Hamnen
+
+            Vissa andra vägar och gator med inskränkningar
+
+            Fordonshöjd: Vägport under järnvägen och Stationsgatan på Laholmsvägen 3,5 m (förbifart anvisad)
+
+                Vägport under Wrangelsgatan på Norra vägen 4,0 m
+                Vägport under Wrangelsgatan på Laxövägen 2,6 m
+                Vägport under järnvägen på Frennarpsvägen 3,5 m
+
+            FALKENBERG
+            Lämpliga leder för genomfartstrafik
+            Väg 767
+            Infart till norra industriområdet via Industrivägen
+            Infart till södra industriområdet via Kristineslättsallén
+
+            Vissa andra vägar och gator med inskränkningar
+            Fordonshöjd: Vägport under järnvägen på Hamngatan 4,0 m
+
+                Vägport under järnvägen på Nygatan 4,0 m
+                Vägport under järnvägen på Strandvägen 4,0 m
+                Vägport under väg 767 på Lasarettsvägen 3,5 m
+                Vägport under väg 767 på Stafsinge Kyrkväg 2,5 m
+
+            Områdesvis gällande inskränkningar
+            Inom ett område som begränsas av i söder stambanan från Tegelbruksvägen till
+            Göteborgsvägen (767) i nordväst och norr av Göteborgsvägen (767) från
+            Sandgatan till Arvidstorpsvägen, Arvidstorpsvägen från Göteborgsvägen (767)
+            till Ingeldammsvägen, Ingeldammsvägen från Arvidstorpsvägen till
+            Klockaregatan, Klockaregatan från Ingeldammsvägen till Holgersgatan, i öster
+
+                                                                                                                31
+13 FS 2005:20
+            av Holgersgatan från Klockaregatan till Norra Ringvägen och härifrån en linje
+            söderut till Läroverksgatan, Läroverksgatan, Strandvägen från Läroverksgatan till
+            Tegelbruksvägen, Tegelbruksvägen från Strandvägen till stambanan (gränsgatorna
+            undantagna) får fordon eller fordonståg vars längd överstiger 10 meter inte föras.
+            Förbudet gäller ej fordon med tillstånd.
+            Följande fordon har tillstånd:
+            - varutransportfordon till/från området, dock får Tullbron inte passeras.
+
+            VARBERG
+            Lämpliga leder för genomfartstrafik
+            Apelviksrondellen - Södra vägen - Almers väg - Södra vägen - Ringvägen -
+            Träslövsvägen - tpl Påskberget (844)
+
+            Tpl Påskberget (844) - Träslövsvägen - Österängsvägen - Österleden - 153
+
+            (41, 153, 844) - Getterövägen - Östra Hamnvägen - färjeterminalen - hamnplanen
+
+            844 - Trädlyckevägen - Magasinsgatan - Västra Vallgatan - Birger Svenssons väg -
+            Getterövägen - 41, 153
+
+            844 - Trädlyckevägen - 798 (Österleden)
+
+            Vissa andra vägar och gator med inskränkningar
+            Fordonshöjd: Vägport under järnvägen på väg 760 söder om Varberg vid Jonstaka 4,3 m
+
+                Vägport under väg 844 på Engelbrektsgatan 3,4 m
+                Vägport under järnvägen på Ringvägen 3,8 m
+                Vägport under järnvägen på Sanatorievägen 3,8 m
+
+            KUNGSBACKA
+            Lämpliga leder för genomfartstrafik
+            Varbergsvägen - Söderåleden - Tölöleden - Arendalsleden
+            Varlavägen - Kungsgatan - Onsalavägen - Inlagsleden
+
+            Vissa andra vägar och gator med inskränkningar
+            Fordonshöjd: Vägport under järnvägen på väg 939, Varbergsvägen 4,0 m
+
+                Vägport under järnvägen på Nygatan 4,0 m
+
+32
+                                                                                                 13 FS 2005:20
+
+V Lokala trafikföreskrifter om farligt gods
+            Laholms kommun
+            Inom det område av Laholms kommun som anges med blå begränsningslinje på
+            kartbilaga 1 får märkningspliktiga fordon (orangefärgad skylt) med last som är farligt
+            gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4§
+            förordningen (1982:923) om transport av farligt gods, inte föras. Förbudet gäller dock
+            inte för följande vägar och gator inom området, vilka har angivits med röd färg på
+            kartbilagan, nämligen:
+
+            Väg 585 (Ängelholmsvägen/Lagavägen), Lantmannagatan och Sofieroleden.
+
+            Förbudet gäller inte heller för på- eller avlastning inom området.
+
+            Tillfällig uppställningsplats för fordon med last av farligt gods:
+            Kommunens centralförråd vid Kristianstadvägen.
+
+            Väg 507
+            Märkningspliktiga fordon (orangefärgad skylt) med last som är farligt gods enligt
+            föreskrifter som Statens Räddningsverk meddelat med stöd av 4 § förordningen
+            (1982:923) om transport av farligt gods, får inte föras på väg 507 mellan väg 24,
+            Våxtorp och Skåne läns gräns vid Koarp.
+
+            Föreskiften gäller endast för genomfartstrafik.
+
+            Halmstads kommun
+            Inom det område av Halmstads kommun som anges med röd begränsningslinje på
+            kartbilaga 1 får märknigspliktiga fordon (orangefärgad skylt) med last som är farligt
+            gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4 §
+            förordningen (1982:923) om transport av farligt gods, inte föras. Förbudet gäller dock
+            inte för följande vägar och gator inom området, vilka angivits med grön färg på
+            kartbilagan, nämligen
+
+            Laholmsvägen, Västervallvägen, Vågbrytargatan, Stålverksgatan, Stationsgatan,
+            delen söder om Stålverksgatan och Turbingatan.
+
+            Norra Infartsleden, Järnvägsleden, Slottsjordsvägen, Nya Tylösandsvägen, Gamla
+            Tylösandsvägen, Olofsdalsvägen och Kristinebergsvägen.
+
+            Förbudet gäller inte heller för på- eller avlastning inom området.
+
+            Hylte kommun
+            Inom det område av Hylte kommun som anges med blå begränsningslinje på
+            kartbilaga 1 får märknigspliktiga fordon (orangefärgad skylt) med last som är farligt
+            gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4 §
+            förordningen (1982:923) om transport av farligt gods, inte föras. Förbudet gäller dock
+            inte för följande vägar och gator inom området, vilka angivits med svart färg på
+            kartbilagan, nämligen
+            Väg 871 (Hässlehultsgatan) och väg 650 (Södra Industrigatan/Nyhemsgatan).
+            Väg 871 (Landerydsvägen/Brogatan) och väg 870 (Norra Industrigatan).
+            Förbudet gäller inte heller för på- eller avlastning inom området.
+
+                     Håkan Berner
+
+                                                                                                                33
+13 FS 2005:20
+
+            Falkenbergs kommun
+            Inom det område av Falkenbergs kommun som anges med röd begränsningslinje på
+            kartbilaga 1 får märknigspliktiga fordon (orangefärgad skylt) med last som är farligt
+            gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4 §
+            förordningen (1982:923) om transport av farligt gods, inte föras. Förbudet gäller
+            dock inte för följande vägar och gator inom området, vilka angivits med grön färg på
+            kartbilagan, nämligen
+
+            Industrivägen, Åkarevägen, Kvekatorpsvägen delen Åkarevägen - Hamnplanen,
+            Sanddynevägen delen Industrivägen - Nygatan, Nygatan delen Sanddynevägen -
+            Peter Åbergs väg, Peter Åbergs väg, Kattegattvägen och Kristineslättsallén.
+
+            Förbudet gäller inte heller för på- eller avlastning inom området.
+
+            Väg 712
+            Märkningspliktiga fordon (orangefärgad skylt) med last som är farligt gods enligt
+            föreskrifter som Statens Räddningsverk meddelat med stöd av 4 § förordningen
+            (1982:923) om transport av farligt gods får inte föras på väg 712 vid Falkenbergs
+            vattentäkt Kärreberg mellan gränsen för yttre skyddsområdet söder om vattentäkten
+            och gränsen för yttre skyddsområdet norr om vattentäkten.
+
+            Föreskiften gäller endast för genomfartstrafik.
+
+            Varbergs kommun
+            Inom det område av Varbergs kommun som anges med röd begränsningslinje på
+            kartbilaga 1 får märknigspliktiga fordon (orangefärgad skylt) med last som är farligt
+            gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4 §
+            förordningen (1982:923) om transport av farligt gods, inte föras. Förbudet gäller
+            dock inte för följande vägar och gator inom området, vilka angivits med grön färg på
+            kartbilagan, nämligen
+
+            Väg 41, väg 153, väg 801, väg 800 mellan väg 801 och cirka 100 meter norr om Otto
+            Torells gata (färjeterminalen) samt Västra Hamnvägen.
+
+            Förbudet gäller inte heller för på- eller avlastning inom området.
+
+            Upplysning
+            Uppställningsplats för fordon med last av farligt gods: kommunens centralförråd,
+            Kardanvägen 4.
+
+            Väg 815
+            Märkningspliktiga fordon (orangefärgad skylt) med last som är farligt gods enligt
+            föreskrifter som Statens Räddningsverk meddelat med stöd av 4 § förordningen
+            (1982:923) om transport av farligt gods, får inte föras på väg 815 mellan väg 820 i
+            Nösslinge och 2 100 meter väster därom.
+
+            Föreskiften gäller endast för genomfartstrafik.
+
+34
+                                                                    13 FS 2005:20
+
+Bo Johansson  Håkan Berner
+
+Kungsbacka kommun
+Inom det område av Kungsbacka kommun som anges med röd begränsningslinje på
+kartbilaga 1 får märknigspliktiga fordon (orangefärgad skylt) med last som är farligt
+gods enligt föreskrifter som Statens Räddningsverk meddelat med stöd av 4 §
+förordningen (1982:923) om transport av farligt gods, inte föras.
+
+Förbudet gäller inte heller för på- eller avlastning inom området.
+
+Väg 929
+Märkningspliktiga fordon (orangefärgad skylt) med last som är farligt gods enligt
+föreskrifter som Statens Räddningsverk meddelat med stöd av 4 § förordningen
+(1982:923) om transport av farligt gods, får inte föras på väg 929 mellan enskilda
+vägen N 306 U och väg 931, Fjärås bräcka.
+
+Föreskiften gäller endast för genomfartstrafik.
+
+Väg 931
+Märkningspliktiga fordon (orangefärgad skylt) med last som är farligt gods enligt
+föreskrifter som Statens Räddningsverk meddelat med stöd av 4 § förordningen
+(1982:923) om transport av farligt gods, får inte föras på väg 931 mellan väg 926,
+Limmanäs och väg 934, Fjärås kyrka.
+
+Föreskiften gäller endast för genomfartstrafik.
+
+Upplysning
+Rekommenderade vägar för transporter av farligt gods framgår av Väginformations-
+kartan som finns som bilaga till denna Sammanställning. Informationen finns även i
+Räddningsverkets publikation “Sverigeatlas 2004 - Rekommenderade färdvägar för
+transporter av farligt gods”. Denna atlas redovisar även rekommenderade uppställ-
+ningsplatser för transporter med farligt gods samt områden och vägar som är belagda
+med förbud mot dessa transporter. Den innehåller också en sammanställning över de
+lokala trafikföreskrifter som rör transporter med farligt gods.
+“Sverigeatlas 2004” kan beställas från Räddningsverket, Publikationsservice,
+telefon 054-13 57 10, telefax 054-13 56 05 eller via e-post publikationsservice@srv.se
+Beställningsnr: B20-174/04.
+
+                                                                                    35
+13 FS 2005:20                                                                        Bilaga A
+
+                                                    TABELL
+över högsta tillåtna bruttovikter vid olika axelavstånd på väg med BK 1
+
+Avstånd i meter       Högsta tillåtna           Avstånd i meter          Högsta tillåtna
+mellan fordonets      bruttovikt i ton          mellan fordonets         bruttovikt i ton
+eller fordonstågets   för fordonet eller        eller fordonstågets      för fordonet eller
+första och sista      fordonståget              första och sista         fordonståget
+axel                                            axel
+
+    Mindre än 1,0         11,5                  10,0 men inte 10,25 40
+
+    1,0 men inte 1,3 16                         10,25 men inte 10,5 41
+
+    1,3 men inte 1,8 18                         10,5 men inte 10,75 42
+
+    1,8 men inte 2,0 20                         10,75 men inte 11,0 43
+
+    2,0 men inte 2,6 21                         11,0 men inte 11,25 44
+
+    2,6 men inte 5,0 24                         11,25 men inte 11,5 45
+
+    5,0 men inte 5,2 25                         11,5 men inte 11,75 46
+
+    5,2 men inte 5,4 26                         11,75 men inte 12,0 47
+
+    5,4 men inte 5,6 27                         12,0 men inte 12,5 48
+
+    5,6 men inte 5,8 28                         12,5 men inte 13,0 49
+
+    5,8 men inte 6,0 29                         13,0 men inte 13,5 50
+
+    6,0 men inte 6,2 30                         13,5 men inte 14,0 51
+
+    6,2 men inte 6,4 31                         14,0 men inte 14,5 52
+
+    6,4 men inte 8,25 32                        14,5 men inte 15,0 53
+
+    8,25 men inte 8,5 33                        15,0 men inte 15,5 54
+
+    8,5 men inte 8,75 34                        15,5 men inte 16,0 55
+
+    8,75 men inte 9,0 35                        16,0 men inte 16,5 56
+
+    9,0 men inte 9,25 36                        16,5 men inte 17,0 57
+
+    9,25 men inte 9,5 37                        17,0 men inte 17,5 58
+
+    9,5 men inte 9,75 38                        17,5 men inte 18,0 59
+
+    9,75 men inte 10,0 39                       18,0 och större             60
+
+För en släpvagn eller för en dolly med tillkopplad påhängsvagn med ett minsta avstånd mellan
+första och sista axeln av 6,6 meter gäller dock följande.
+
+Avstånd i meter mellan släpvagnens första       Högsta tillåtna bruttovikt i ton för släpvagnen
+och sista axel eller mellan dollyns första och
+påhängsvagnens sista axel
+
+    6,6 men inte 6,8                                             33
+
+    6,8 men inte 7,0                                             34
+
+    7,0 men inte 7,2                                             35
+
+    7,2 och större                                               36
+
+Bruttovikten för ett motordrivet fordon får dock inte överstiga
+
+a. när fordonet har två axlar                                                        18 ton
+
+b. när fordonet har tre axlar                                                        25 ton
+
+c. när fordonet har tre axlar och drivaxeln är försedd med dubbelmonterade
+
+    hjul och luftfjädring eller likvärdig fjädring, eller om varje drivaxel är för-
+
+    sedd med dubbelmonterade hjul och vikten inte på någon axel överstiger 9,5 ton 26 ton
+
+d. ledbuss med tre axlar                                                             28 ton
+
+e. när fordonet har fyra eller flera axlar                                           31 ton
+
+f. när fordonet har fyra eller flera axlar och drivaxeln är försedd med dubbel-
+
+    monterade hjul och luftfjädring eller likvärdig fjädring, eller om varje driv-
+
+axel är försedd med dubbelmonterade hjul och vikten inte på någon av
+
+axlarna överstiger 9,5 ton                                                           32 ton
+
+36                                                                                           36
+                                                                                         Bilaga B
+
+                                          TABELL
+
+Avstånd i meter       Högsta tillåtna     Avstånd i meter      Högsta tillåtna
+mellan fordonets      bruttovikt i ton    mellan fordonets     bruttovikt i ton
+eller fordonstågets   för fordonet eller  eller fordonstågets  för fordonet eller
+första och sista      fordonståget        första och sista     fordonståget
+
+       Mindre än 2,0  16,0                10,6 men inte 10,8   32,02
+ 2,0 men inte 2,6     20,0                10,8 men inte 11,0   32,36
+ 2,6 men inte 4,8     22,0                11,0 men inte 11,2   32,7
+ 4,8 men inte 5,0     22,16               11,2 men inte 11,4   33,04
+ 5,0 men inte 5,2     22,5                11,4 men inte 13,4   38,0
+ 5,2 men inte 5,4     22,84               13,4 men inte 13,6   38,04
+ 5,4 men inte 5,6     23,18               13,6 men inte 13,8   38,56
+ 5,6 men inte 5,8     23,52               13,8 men inte 14,0   39,08
+ 5,8 men inte 6,0     23,86               14,0 men inte 14,2   39,6
+ 6,0 men inte 6,2     24,2                14,2 men inte 14,4   40,12
+ 6,2 men inte 6,4     24,54               14,4 men inte 14,6   40,64
+ 6,4 men inte 6,6     24,88               14,6 men inte 14,8   41,16
+ 6,6 men inte 6,8     25,22               14,8 men inte 15,0   41,68
+ 6,8 men inte 7,0     25,56               15,0 men inte 15,2   42,2
+ 7,0 men inte 7,2     25,9                15,2 men inte 15,4   42,72
+ 7,2 men inte 7,4     26,24               15,4 men inte 15,6   43,24
+ 7,4 men inte 7,6     26,58               15,6 men inte 15,8   43,76
+ 7,6 men inte 7,8     26,92               15,8 men inte 16,0   44,28
+ 7,8 men inte 8,0     27,26               16,0 men inte 16,2   44,8
+ 8,0 men inte 8,2     27,6                16,2 men inte 16,4   45,32
+ 8,2 men inte 8,4     27,94               16,4 men inte 16,6   45,84
+ 8,4 men inte 8,6     28,28               16,6 men inte 16,8   46,36
+ 8,6 men inte 8,8     28,62               16,8 men inte 17,0   46,88
+ 8,8 men inte 9,0     28,96               17,0 men inte 17,2   47,4
+ 9,0 men inte 9,2     29,3                17,2 men inte 17,4   47,92
+ 9,2 men inte 9,4     29,64               17,4 men inte 17,6   48,44
+ 9,4 men inte 9,6     29,98               17,6 men inte 17,8   48,96
+ 9,6 men inte 9,8     30,32               17,8 men inte 18,0   49,48
+ 9,8 men inte 10,0    30,66               18,0 men inte 18,2   50,0
+10,0 men inte 10,2    31,0                18,2 men inte 18,4   50,52
+10,2 men inte 10,4    31,34               18,4 men inte 18,5   51,04
+10,4 men inte 10,6    31,68               18,5 och större      51,4
+
+Bruttovikten för ett motordrivet fordon får inte överstiga 18 ton om det har två axlar.
+
+                                                                                         37
+13 FS 2005:20                                                            Bilaga C
+
+                                                    TABELL
+över högsta tillåtna bruttovikter vid olika axelavstånd på väg med BK 3
+
+Avstånd i meter      Högsta tillåtna     Avstånd i meter                 Högsta tillåtna
+mellan fordonets     bruttovikt i ton    mellan fordonets                bruttovikt i ton
+eller fordonstågets  för fordonet eller  eller fordonstågets             för fordonet eller
+första och sista     fordonståget        första och sista                fordonståget
+
+       Mindre än 2,0 12,0                12,0 men inte 12,4 25,0
+ 2,0 men inte 2,4 12,5                   12,4 men inte 12,8 25,5
+ 2,4 men inte 2,8 13,0                   12,8 men inte 13,2 26,0
+ 2,8 men inte 3,2 13,5                   13,2 men inte 13,6 26,5
+ 3,2 men inte 3,6 14,0                   13,6 men inte 14,0 27,0
+ 3,6 men inte 4,0 14,5                   14,0 men inte 14,4 27,5
+ 4,0 men inte 4,4 15,0                   14,4 men inte 14,8 28,0
+ 4,4 men inte 4,8 15,5                   14,8 men inte 15,2 28,5
+ 4,8 men inte 5,2 16,0                   15,2 men inte 15,6 29,0
+ 5,2 men inte 5,6 16,5                   15,6 men inte 16.0 29,5
+ 5,6 men inte 6,0 17,0                   16,0 men inte 16,4 30,0
+ 6,0 men inte 6,4 17,5                   16,4 men inte 16,8 30,5
+ 6,4 men inte 6,8 18,0                   16,8 men inte 17,2 31,0
+ 6,8 men inte 7,2 18,5                   17,2 men inte 17,6 31,5
+ 7,2 men inte 7,6 19,0                   17,6 men inte 18,0 32,0
+ 7,6 men inte 8,0 19,5                   18,0 men inte 18,4 32,5
+ 8,0 men inte 8,4 20,0                   18,4 men inte 18,8 33,0
+ 8,4 men inte 8,8 20,5                   18,8 men inte 19,2 33,5
+ 8,8 men inte 9,2 21,0                   19,2 men inte 19,6 34,0
+ 9,2 men inte 9,6 21,5                   19,6 men inte 20,0 34,5
+ 9,6 men inte 10,0 22,0                  20,0 men inte 20,4 35,0
+10,0 men inte 10,4 22,5                  20,4 men inte 20,8 35,5
+10,4 men inte 10,8 23,0                  20,8 men inte 21,2 36,0
+10,8 men inte 11,2 23,5                  21,2 men inte 21,6 36,5
+11,2 men inte 11,6 24,0                  21,6 men inte 22,0 37,0
+11,6 men inte 12,0 24,5
+
+Är axelavståndet 22,0 meter eller större utgör högsta tillåtna bruttovikten 37,5 ton med tillägg
+av 0,25 ton för varje 0,2 meter varmed axelavståndet överstiger 22,0 meter.
+
+38
+                                                                                    Bilaga D
+
+Förteckning över vägsträckor på allmänna vägar där kommun är väghållare
+
+Laholms Kommun
+
+516       Tpl Skottorp (E6, E20) - Skummeslövsstrand (522)
+
+521       delen Olestorp (24) - Kullgårdsvägen
+
+522       Kustvägen, Skummeslövsstrand (516) - tpl Laholm (E6, E20, 24)
+
+523       Trulstorp (24) - Västerleden - Ängelholmsvägen (585) - LP Hanssons väg
+
+          Glänningeleden (547)
+
+530       delen Lagavägen (585) - Danska vägen – Nybergs lid - Kristianstadsvägen -
+
+          Glänningeleden (547) - Såghuset (530.01)
+
+546       Lilla Tjärby (585) - Fridhemsvägen (546) - Lilla Tjärby IP
+
+547       Glänninge (24) - Glänningeleden - LP Hanssons väg (523) - Kristianstadsvägen
+
+          (530) - Repslagaregatan - Lantmannagatan - Laholms kraftstation (585)
+
+Halmstads kommun
+Oskarström
+
+635       delen Oskarström (Ängarna) -Sennanvägen - Brogatan (641)
+
+639       Hallingstorp (26) - G:a Nissastigen - Brogatan (641) - Oskarströms kyrka (640) -
+
+          Brandshult (678)
+
+640       Björkallén i Oskarström (26 - 639)
+
+641       delen G:a Nissastigen (639) - Brogatan - Sennanvägen (635) - Vallbergs väg (643) -
+
+          Årniltsvägen (ca 100 meter öster Fredsgatan)
+
+643       delen Årniltsvägen (641) - Vallbergs väg (ca 200 meter norr Möllevägen)
+
+Halmstad
+
+E6.04 Tpl Halmstad Syd (E6, E20, 117) - Laholmsvägen - Viktoriagatan - Slottsbron -
+            Slottsgatan - Rondellen (E6.06, 600)
+
+E6.05 delen Frennarpsvägen - Växjövägen - Enslövsvägen - Laholmsvägen (E6.04)
+
+E6.06 delen tpl Halmstad Nord (västra rampen) - N. Infartsleden - Järnvägsleden -
+            Fogdegatan (611) - Karlsrovägen (610) - Timmermansleden (E6.04, 600)
+
+566       Fyllebro (117) - Fyllebrovägen - Prästvägen - Snöstorps prästgård (567) - Vallås (25)
+
+594       delen N. Infartsleden (E6.06) - Sofiebergsvägen - Sperlingsholmsvägen - ca 100 m
+
+          väster bro under E6
+
+600       Rondellen (E6.04, E6.06) - Slottsjordsvägen - Nya Tylösandsvägen - Knebildstorp
+
+          (602) - Nya Tylösandsvägen - Karlstorp (602, 603) - Ringenäs (607)
+
+602       Knebildstorp (600) - G:a Tylösandsvägen - Kristinebergsvägen (604) -
+
+          Hovgård (605) - Karlstorp (600)
+
+603       Karlstorp (600) - Tylösands vägskäl
+
+604       G:a Tylösandsvägen (602) - Kristinebergsvägen - Korsväga (610)
+
+605       delen Hovgård (602) - Mjällby (606)
+
+610       delen Järnvägsleden (E6.06) - Karlsrovägen - Heagård (606)
+
+611       delen Järnvägsleden (E6.06) - Fogdegatan - Flottiljvägen - Vapnö (591)
+
+612       delen N. Infartsleden (E6.06) - Stålsberg (611)
+
+Falkenbergs kommun
+
+150       delen Falkenberg, Holgersgatan (154, 744) - Nygatan (735) - Brogatan (Tullbron) -
+
+          Strandvägen (696) - Halmstadvägen - tpl Ågård (767, södra rampen)
+
+154       delen Falkenberg, Sandgatan (744, 150) - Holgersgatan - Lasarettsvägen -
+
+          Varbergsvägen - Tångakrysset (767)
+
+                                                                                            39
+13 FS 2005:20
+
+689  delen Ringsegård (696) - Bobergs udde - Veka
+
+695  Skrea kyrka (767) - Ågård (150)
+
+696  Falkenberg (150) - Strandvägen - St. Hansagård - Ringsegård (689) - Skrea kyrka
+
+     (767)
+
+700  delen Falkenberg, Varbergsvägen (154) - Lasarettsvägen - Österleden - tpl
+
+     Tröingeberg (767) - Tröinge (729) - Vinbergs kyrkby (701)
+
+701  Korset (154) - Vinbergs kyrkby (700)
+
+735  delen Falkenberg (150) - Nygatan - Sanddynevägen - Agerörsvägen - Holmarör
+
+     (736)
+
+736  Skogstorp (767) - Holmarör (735)
+
+741  Skogstorp (736) - Olofsbäck (767)
+
+744  Falkenberg, Holgersgatan (150, 154) - Sandgatan - Bräckeviadukten (767)
+
+Varbergs kommun
+
+41   Cirkulationsplats Lassabacka (153, 760, 801, 844) - korsningen med Boråsjärnvägen
+
+153  Cirkulationsplats Lassabacka (41, 760, 801, 844) - Värnamovägen - tpl Varberg
+
+     Centrum (E6, västra rampen)
+
+760  Cirkulationsplats Lassabacka (41, 153, 801, 844) - Birger Svenssons väg -
+
+     Västra Vallgatan - Rosenfredsgatan - Södra vägen - Almers väg - Södra vägen -
+     Västkustvägen - cirkulationsplats Apelviken (844) - Nygård (740)
+
+740  Nygård (760) - Fiskehamnen i Träslövsläge
+
+765  Träslöv (798) - Trädlyckevägen - Hagadal
+
+798  Trafikplats Påskberget (844) - Träslövsvägen - Österängsvägen - Österleden -
+
+     Värnamovägen (153)
+
+800  Västra Vallgatan (760) - Norra Hamnvägen - Östra Hamnvägen - Getterövägen
+
+     (801)
+
+801  Cirkulationsplats Lassabacka (41, 153, 760, 844) - Östra Hamnvägen (800) - Västra
+
+     Hamnvägen - Getterön
+
+804  Cirkulationsplats Lindbergsvägen (153) - Lindbergsvägen - Trönninge (805)
+
+844  Cirkulationsplats Apelviken (760) - Västkustvägen - Träslövsvägen (798) -
+
+     cirkulationsplats Lassabacka (41, 153, 760, 801)
+
+Kungsbacka kommun
+
+E6.14 Tpl Kungsbacka Syd - Onsalavägen - Säröleden (158) - Kungsgatan -
+
+     Varlavägen (959) - Vallgatan - Storgatan (E6.15, 939)
+
+E6.15 delen Arendalsleden (959) - Hede (rondellen 970, 976) - Göteborgsvägen -
+            Storgatan (E6.14, 939)
+
+158  delen Onsalavägen (E6.14) - Säröleden - tpl Kungsbacka Centrum (E6, västra
+
+     rampen)
+
+939  delen Hammargårdsvägen - Varbergsvägen - Söderåleden (976) - Storgatan (E6.14,
+
+     E6.15)
+
+959  Kungsgatan (E6.14) - Varlavägen - Arendalsleden (E6.15)
+
+960  delen Gröningevägen öster E6 - St. Bäcksleden - Varlavägen (959)
+
+974  delen Tölö kyrka (976) - Asslöv (932, 978)
+
+975  delen Hede (976) - Höglandavägen - Tölögården
+
+976  Varbergsvägen (939) - Söderåleden - Hällingsjövägen (974) - Tölöleden -
+
+     Höglandavägen (975) - Hede (rondellen E6.15, 970)
+
+40
+Väg E6, E20                                                      Bilaga E
+
+             KNUTPUNKT        421 A 143         KNUTPUNKT        421 A 4
+                         VÄG  E6/E20/516                    VÄG  E6/E20/24/522
+                         TPL  SKOTTORP                      TPL  LAHOLM
+                         LÄN  (13) N                        LÄN  (13) N
+
+             KNUTPUNKT        423 A 100         KNUTPUNKT        423 A 92
+                         VÄG  E6/E6.04/E20/117              VÄG  E6/E6.05/E20/25
+                         TPL  HALMSTAD S                    TPL  HALMSTAD Ö
+                         LÄN  (13) N                        LÄN  (13) N
+
+                                                                 41
+Väg E6, E20                                    Bilaga E
+
+             KNUTPUNKT        423 A 90         KNUTPUNKT        423 A 129
+                         VÄG  E6/E6.06/E20/26              VÄG  E6(E20)/601
+                         TPL  HALMSTAD N                   TPL  KVIBILLE
+                         LÄN  (13) N                       LÄN  (13) N
+
+             2KNUTPUNKT 521 A 138              KNUTPUNKT        522 A 140
+                          VÄG E6(E20)/625                  VÄG  E6(E20)/659
+                           TPL GETINGE                     TPL  SLÖINGE
+                           LÄN (13) N                      LÄN  (13) N
+
+42
+Väg E6, E20                                                     Bilaga E
+
+             KNUTPUNKT        421 A 141        KNUTPUNKT        521 A 126
+                         VÄG  E6(E20)/601/767              VÄG  E6(E20)/150
+                         TPL  HEBERG                       TPL  FALKENBERG S
+                         LÄN  (13) N                       LÄN  (13) N
+
+             KNUTPUNKT        512 A 59         KNUTPUNKT        512 A 57
+                         VÄG  E6(E20)/154                  VÄG  E6(E20)/767
+                         TPL  FALKENBERG C                 TPL  MORUP
+                         LÄN  (13) N                       LÄN  (13) N
+
+                                                                43
+Väg E6, E20                                                 Bilaga E
+
+             KNUTPUNKT        514 A 125    KNUTPUNKT        514 A 124
+                         VÄG  E6(E20)/760              VÄG  E6/E20
+                         TPL  TVÅÅKER                  TPL  RASTPLATS HIMLE
+                         LÄN  (13) N                   LÄN  (13) N
+
+             KNUTPUNKT        514 A 123    KNUTPUNKT        514 A 122
+                         VÄG  E6/E20/153               VÄG  E6/E20/41
+                         TPL  VARBERG C                TPL  VARBERG N
+                         LÄN  (13) N                   LÄN  (13) N
+
+44
+Väg E6, E20                                                Bilaga E
+
+             KNUTPUNKT        612 A 115   KNUTPUNKT        612 A 114
+                         VÄG  E6/E20/850              VÄG  E6/E20/905
+                         TPL  VÄRÖ                    TPL  FRILLESÅS
+                         LÄN  (13) N                  LÄN  (13) N
+
+             KNUTPUNKT        612 A 110   KNUTPUNKT        614 A 130
+                         VÄG  E6/E20/939              VÄG  E6/E6.14/E20/940
+                         TPL  FJÄRÅS                  TPL  KUNGSBACKA S
+                         LÄN  (13) N                  LÄN  (13) N
+
+                                                                       45
+Väg E6, E20                                                  Bilaga E
+
+             KNUTPUNKT        613 A 118     KNUTPUNKT        614 A 123
+                         VÄG  E6/E20/158                VÄG  E6/E6.15/E20
+                         TPL  KUNGSBACKA C              TPL  KUNGSBAKA N
+                         LÄN  (13) N                    LÄN  (13) N
+
+46
+Trafikplatser, övriga vägar                   Bilaga E
+
+KNUTPUNKT        521 A 41    KNUTPUNKT        512 A 60
+            VÄG  150/767                 VÄG  700/767
+            TPL  ÅGÅRD                   TPL  TRÖINGEBERG
+            LÄN  (13) N                  LÄN  (13) N
+
+KNUTPUNKT        514 A 107   KNUTPUNKT        612 A 101
+            VÄG  844/765                 VÄG  845/850
+            TPL  PÅSKBERGET              TPL  VÄRÖBACKA
+            LÄN  (13) N                  LÄN  (13) N
+                 VARBERG
+
+                                              47
+Trafikplatser, övriga vägar                      Bilaga E
+
+                     KNUTPUNKT        613 A 117  KNUTPUNKT        613 A 81
+                                 VÄG  158/955                VÄG  158/958
+                                 TPL  SÄRÖ                   TPL  KULLAVIK
+                                 LÄN  (13) N                 LÄN  (13) N
+
+    KNUTPUNKT        613 A 82
+                VÄG  158/0-517/N-961/N-953
+                TPL  LINDÅSMOTET
+                LÄN  (13) N
+
+48
+Bilaga F
+
+ Kartbilaga 1
+
+          49
+                                                                                    Bilaga F
+
+                                                                                                                               Kartbilaga 1
+
+50
+Bilaga F
+
+ Kartbilaga 1
+
+          51
+                                                                                    Bilaga F
+
+                                                                                                                               Kartbilaga 1
+
+52
+                                                     Bilaga F
+
+                                                                                Kartbilaga 1
+
+Anvisning för farligt gods i Varbergs kommun
+
+                                                                          53
+                                                                                    Bilaga F
+
+                                                                                                                               Kartbilaga 1
+
+54
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+
+                                                                                                               55
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+
+56
+                                                                                                13 FS 2001:17
+
+.............................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+
+                                                                                                               57
+13 FS 2001:17
+
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+
+58
+13 FS 2001:17
+               59
+

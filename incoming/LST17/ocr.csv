@@ -1,0 +1,13 @@
+reg,text_file,pages,pages_ocr,mean_confidence,note
+17FS 1986:25,ocr/17FS-1986-25.txt,1,1,68.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1987:19,ocr/17FS-1987-19.txt,1,1,70.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1988:15,ocr/17FS-1988-15.txt,1,1,72.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1988:23,ocr/17FS-1988-23.txt,1,1,75.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1988:26,ocr/17FS-1988-26.txt,1,1,72.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1989:16,ocr/17FS-1989-16.txt,14,14,72.1,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1989:17,ocr/17FS-1989-17.txt,1,1,59.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1989:20,ocr/17FS-1989-20.txt,1,1,68.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1990:3,ocr/17FS-1990-3.txt,2,2,58.5,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1990:7,ocr/17FS-1990-7.txt,2,2,56.5,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1990:13,ocr/17FS-1990-13.txt,2,2,66.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+17FS 1990:25,ocr/17FS-1990-25.txt,1,1,62.0,Unverified Swedish machine OCR; compare against printed PDF before citation

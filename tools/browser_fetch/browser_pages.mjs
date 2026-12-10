@@ -206,7 +206,14 @@ try {
         }
         if (!done || done.state !== 'completed') { blocked.add(host); throw new Error('Chrome download did not complete; stopping host'); }
         const src = done.filePath || join(staging, done.guid);
-        if (!readFileSync(src).subarray(0, 5).equals(Buffer.from('%PDF-'))) {
+        const data = readFileSync(src);
+        if (data.length === 0) {
+          // Chrome reported a completed zero-byte file, not a challenge page.
+          // Record the broken document and do not retry that URL.
+          (record.downloadFailures ||= []).push({href:link.href,error:'empty PDF download'});
+          continue;
+        }
+        if (!data.subarray(0, 5).equals(Buffer.from('%PDF-'))) {
           blocked.add(host); throw new Error('Downloaded file is not a PDF; stopping host');
         }
         copyFileSync(src, output);
