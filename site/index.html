@@ -12,17 +12,24 @@
     } catch (e) { /* storage blocked: keep the defaults */ }
   </script>
   <style>
-    /* Layout: links and the two switches top right, a few lines of text, then the map. Under it an index of
-       sections beside the chosen section; the findings are grouped by collection and by the act they cite. */
+    /* Layout: links and the two switches top right, a few lines of text, four figures, then the map. Under it an
+       index of sections beside the chosen section; the findings are grouped by collection and by the act they
+       cite, 25 to a page. Structure comes from --rule and --rule-soft (low-opacity lines); --tint (a low-opacity
+       fill) is only behind the four figures. */
     :root {
       color-scheme: light;
       --bg: #ffffff;
       --ink: #111111;
       --muted: #4f5358;
-      --link: #1438c8;
-      --link-hover: #0a2070;
+      /* Blue for links, controls and focus rings: 5.8:1 on the page, 5.3:1 on a tinted box. The yellow is only a
+         thin line under the chosen section and language, never text; red marks findings and what is repealed. */
+      --link: #006aa7;
+      --link-hover: #004b78;
       --visited: #5b2a91;
-      --line: #d9dcdf;
+      --mark: #fecc02;
+      --rule: rgba(17, 17, 17, .13);
+      --rule-soft: rgba(17, 17, 17, .07);
+      --tint: rgba(17, 17, 17, .04);
       --field: #6b7178;
       --grey-fill: #d9dcdf;
       --grey-ink: #111111;
@@ -41,10 +48,12 @@
       --bg: #101214;
       --ink: #f3f3f3;
       --muted: #b4b9bf;
-      --link: #8db4ff;
-      --link-hover: #c3d8ff;
+      --link: #5cb3e6;   /* 8.1:1 on the page, 7.1:1 on a tinted box */
+      --link-hover: #a8d8f5;
       --visited: #c9a8f7;
-      --line: #33383e;
+      --rule: rgba(243, 243, 243, .16);
+      --rule-soft: rgba(243, 243, 243, .09);
+      --tint: rgba(255, 255, 255, .055);
       --field: #8b929a;
       --grey-fill: #3a3f45;
       --grey-ink: #ffffff;
@@ -55,7 +64,7 @@
       --strike: #f0604f;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; accent-color: var(--link); }
     body {
       margin: 0;
       background: var(--bg); color: var(--ink);
@@ -65,7 +74,7 @@
     a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .17em; }
     a:visited { color: var(--visited); }
     a:hover { color: var(--link-hover); text-decoration-thickness: 3px; }
-    :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
     .sr-only {
       position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
       overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
@@ -79,41 +88,49 @@
     /* Top row: links, language, theme */
     .top {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem;
-      padding-top: 1rem; font-size: .875rem;
+      padding: .75rem 0 .65rem; border-bottom: 1px solid var(--rule); font-size: .875rem;
     }
-    @media (min-width: 48rem) { .top { justify-content: flex-end; gap: .3rem 2rem; padding-top: 1.5rem; font-size: .9375rem; } }
+    @media (min-width: 48rem) { .top { justify-content: flex-end; gap: .3rem 2rem; padding: 1.25rem 0 1rem; font-size: .9375rem; } }
     .top nav { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
     @media (min-width: 48rem) { .top nav { gap: .2rem 1.4rem; } }
-    .top nav a, .top nav a:visited { color: var(--ink); }
+    .top nav a, .top nav a:visited { color: var(--link); }
     .top nav a:hover { color: var(--link-hover); }
     .tools { display: flex; align-items: center; gap: .15rem; }
     .tools button {
-      font: inherit; color: var(--ink); background: none; border: 0; border-radius: 0; margin: 0; cursor: pointer;
+      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; margin: 0; cursor: pointer;
       min-width: 1.75rem; min-height: 1.75rem; padding: .15rem .3rem;
       text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em;
     }
-    .tools button:hover { text-decoration-thickness: 3px; }
-    .tools button[aria-pressed="true"] { font-weight: 700; text-decoration: none; cursor: default; }
+    .tools button:hover { color: var(--link-hover); text-decoration-thickness: 3px; }
+    .tools button[aria-pressed="true"] { color: var(--ink); font-weight: 700; cursor: default; text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .32em; }
     .tools .theme { display: grid; place-items: center; width: 1.875rem; height: 1.875rem; padding: 0; margin-left: .35rem; text-decoration: none; }
     .tools .theme:hover { color: var(--link-hover); }
     .theme .sun, :root[data-theme="dark"] .theme .moon { display: none; }
     :root[data-theme="dark"] .theme .sun { display: block; }
 
-    /* Opening lines */
-    h1 { margin-top: 2.25rem; font-size: clamp(1.875rem, 1.1rem + 2.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
-    @media (min-width: 48rem) { h1 { margin-top: 3.25rem; } }
-    .lede { font-size: 1.1875rem; line-height: 1.3; margin-top: .6rem; max-width: 44rem; }
+    /* Opening lines, then four figures in light boxes: two by two on a phone, four across from 48rem */
+    h1 { margin-top: 2rem; font-size: clamp(1.875rem, 1.1rem + 2.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+    @media (min-width: 48rem) { h1 { margin-top: 3rem; } }
+    .lede { font-size: 1.1875rem; line-height: 1.3; margin-top: .75rem; max-width: 44rem; }
     @media (min-width: 48rem) { .lede { font-size: 1.375rem; } }
-    .facts { margin: .9rem 0 0; padding: 0; list-style: none; }
-    .facts li { display: inline; }
-    .facts li:not(:last-child) { white-space: nowrap; }
-    .facts li:not(:last-child)::after { content: "\00a0\00a0\00b7\00a0"; color: var(--muted); }
-    .facts b { font-variant-numeric: tabular-nums; }
-    .pilot { margin-top: .5rem; font-weight: 700; }
+    .facts {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem;
+      min-height: 11.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none;
+    }
+    .facts li { display: flex; flex-direction: column; padding: .9rem 1rem 1rem; background: var(--tint); }
+    .facts b { font-size: 2rem; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+    .facts span { margin-top: .45rem; font-size: .9375rem; line-height: 1.3; }
+    @media (min-width: 48rem) {
+      .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; min-height: 6.5rem; margin-top: 2rem; }
+      .facts li { padding: 1.1rem 1.25rem 1.2rem; }
+      .facts b { font-size: 2.5rem; }
+      .facts span { font-size: 1rem; }
+    }
 
     /* Legend */
-    #karta { margin-top: 1.75rem; }
-    .legend { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; margin: 0; padding: 0; list-style: none; font-size: .9375rem; }
+    #karta { margin-top: 2.25rem; }
+    @media (min-width: 48rem) { #karta { margin-top: 2.75rem; } }
+    .legend { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin: 0; padding: 0; list-style: none; font-size: .9375rem; }
     .legend li { display: grid; grid-template-columns: 1.375rem minmax(0, 1fr); column-gap: .5rem; align-items: start; }
     .sw {
       display: grid; place-items: center; width: 1.375rem; height: 1.375rem; margin-top: .05em;
@@ -126,7 +143,8 @@
     .est { background-image: repeating-linear-gradient(135deg, transparent 0 6px, var(--b-hatch) 6px 7.5px); }
 
     /* Treemap: flat boxes separated by gaps in the page colour */
-    .map { position: relative; min-height: 460px; margin-top: .75rem; }
+    .map { position: relative; min-height: 460px; margin-top: 1.1rem; }
+    .wait { font-size: .9375rem; color: var(--muted); }
     .grp { position: absolute; height: 26px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 1rem; font-weight: 700; line-height: 22px; }
     .box {
       position: absolute; margin: 0; padding: 3px 5px; overflow: hidden; cursor: pointer;
@@ -152,89 +170,148 @@
     .tip { position: fixed; z-index: 20; pointer-events: none; max-width: 18rem; background: var(--ink); color: var(--bg); padding: .4rem .6rem; font-size: .9375rem; line-height: 1.35; }
     .tip b { display: block; }
 
-    /* Under the map: a note on the areas, then the chosen collection */
-    .note { margin-top: .6rem; max-width: 50rem; font-size: .9375rem; color: var(--muted); }
-    #sel { margin-top: 1.25rem; min-height: 1.5em; }
+    /* Under the map: one small line on what it shows, then the collection picked in it */
+    .note { margin-top: .9rem; max-width: 50rem; font-size: .9375rem; color: var(--muted); }
+    #sel { margin-top: .6rem; max-width: 50rem; }
+    #sel:empty { margin: 0; }   /* stays in the layout: it is a live region */
 
-    /* Sections: an index of text links, beside the chosen section on wide screens and above it on narrow ones */
-    .below { margin-top: 2.25rem; padding-top: 1.75rem; border-top: 1px solid var(--line); scroll-margin-top: .5rem; }
-    .rail { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-bottom: 1.75rem; }
+    /* Sections: an index, one line per section with its count at the right; beside the chosen section on wide
+       screens and above it on narrow ones */
+    .below { margin-top: 2.5rem; scroll-margin-top: .5rem; }
+    .rail { margin-bottom: 2.25rem; border-top: 1px solid var(--rule); }
     .rail button {
-      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; margin: 0; padding: .3rem 0; cursor: pointer; text-align: left;
+      display: flex; justify-content: space-between; align-items: baseline; width: 100%;
+      font: inherit; color: var(--link); background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
+      margin: 0; padding: .7rem 0; cursor: pointer; text-align: left;
     }
     .rail button > span:first-child { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; }
     .rail button:hover { color: var(--link-hover); }
     .rail button:hover > span:first-child { text-decoration-thickness: 3px; }
     .rail button[aria-selected="true"] { color: var(--ink); font-weight: 700; cursor: default; }
-    .rail button[aria-selected="true"] > span:first-child { text-decoration: none; }
-    .rail .n { margin-left: .3rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+    .rail button[aria-selected="true"] > span:first-child { text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .32em; }
+    .rail .n { margin-left: 1rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
     @media (min-width: 64rem) {
-      .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; }
-      .rail { display: block; position: sticky; top: 1.25rem; margin: 0; }
-      .rail button { display: flex; justify-content: space-between; align-items: baseline; width: 100%; padding: .35rem 0; }
+      .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+      .rail { position: sticky; top: 1.25rem; margin: 0; border-top: 0; }
+      .rail button { padding: .55rem 0; }
+      .rail button:first-child { padding-top: .15rem; }
+      .rail button:last-child { border-bottom: 0; }
     }
     h2 { font-size: 1.625rem; }
-    .intro { margin-top: .5rem; max-width: 46rem; }
+    .intro { margin-top: .75rem; max-width: 46rem; }
     .panel { scroll-margin-top: 1rem; }
     .panel:focus-visible { outline-offset: 6px; }
 
-    /* Findings: search and two selects, then per collection the cited act struck through and one line per provision citing it */
-    .filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .75rem 1rem; margin-top: 1.4rem; }
+    /* Findings: search and two selects, then per collection one group per cited act, set apart by thin lines
+       only: the act struck through in a quiet colour, and under it (beside it on wide screens) one line per
+       provision citing it. 25 findings to a page, with the range above the list and the page numbers below. */
+    .filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin-top: 1.75rem; }
     .filters > :first-child { grid-column: 1 / -1; }
     @media (min-width: 40rem) {
       .filters { grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); }
       .filters > :first-child { grid-column: auto; }
     }
-    .filters label { display: block; margin-bottom: .2rem; font-size: .875rem; font-weight: 700; }
+    .filters label { display: block; margin-bottom: .3rem; font-size: .875rem; font-weight: 700; }
     .filters input, .filters select {
-      display: block; width: 100%; height: 2.5rem; margin: 0; padding: 0 .6rem;
+      display: block; width: 100%; height: 2.75rem; margin: 0; padding: 0 .7rem;
       font: 1rem/1.2 var(--sans); color: var(--ink); background-color: var(--bg);
       border: 1px solid var(--field); border-radius: 0;
     }
+    /* The selects get their own arrow, drawn with borders so it follows the theme, clear of the right edge */
+    .filters select { -webkit-appearance: none; appearance: none; padding-right: 2.5rem; text-overflow: ellipsis; }
+    .pick { position: relative; }
+    .pick::after {
+      content: ""; position: absolute; right: 1rem; bottom: 1.3rem; width: .5rem; height: .5rem;
+      border: solid var(--ink); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); pointer-events: none;
+    }
     .filters input::placeholder { color: var(--muted); opacity: 1; }
     .filters input:focus-visible, .filters select:focus-visible { outline-offset: 0; }
+    .listhead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.5rem; margin-top: 1.5rem; }
+    .count { font-size: .9375rem; color: var(--muted); font-variant-numeric: tabular-nums; scroll-margin-top: 1rem; }
+    .panel > .count { margin-top: 1.5rem; }
+    .count + .items { margin-top: .6rem; }
     .textbtn {
-      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; padding: 0; margin: .6rem 0 0; cursor: pointer;
+      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; padding: 0; margin: 0; cursor: pointer;
       text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em;
     }
     .textbtn:hover { color: var(--link-hover); text-decoration-thickness: 3px; }
-    .none { margin-top: 1.5rem; }
-    .coll { margin-top: 2.25rem; }
-    h3 { font-size: 1.25rem; }
-    .scope { margin-top: .2rem; max-width: 46rem; font-size: .9375rem; }
+    .none { margin-top: 2rem; }
+    .coll { margin-top: 3.25rem; }
+    .coll:first-child { margin-top: 2rem; }
+    h3 { font-size: 1.3125rem; }
+    .scope { margin-top: .4rem; max-width: 46rem; font-size: .9375rem; color: var(--muted); }
     .coll ul { margin: 0; padding: 0; list-style: none; }
-    .cite { margin-top: 1.2rem; }
+    .coll > ul { margin-top: 1.1rem; border-bottom: 1px solid var(--rule); }
+    .cite { min-width: 0; border-top: 1px solid var(--rule); }
+    .act { padding: .85rem 0 .2rem; }
+    /* Longhands: Safari drops a text-decoration shorthand that carries a thickness. */
+    .act s { color: var(--muted); text-decoration-line: line-through; text-decoration-color: var(--strike); text-decoration-thickness: 1.5px; }
+    .act .when { display: block; margin-top: .25rem; font-size: .875rem; color: var(--muted); }
+    .act .when b { font-weight: 400; }
+    .cite li + li { border-top: 1px solid var(--rule-soft); }
     @media (min-width: 48rem) {
-      .cite { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 2.25rem; }
+      .cite { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 2.5rem; }
+      .act { padding: .8rem 0 .9rem; }
     }
-    .act s { text-decoration: line-through var(--strike); text-decoration-thickness: max(2px, .11em); }
-    .act .when { display: block; font-size: .9375rem; color: var(--muted); }
-    .act .when b { color: var(--ink); }
-    .cite li { margin-top: .15rem; }
-    @media (min-width: 48rem) { .cite li + li { margin-top: .3rem; } .cite li:first-child { margin-top: 0; } }
-    .f > summary { list-style: none; cursor: pointer; }
+    .f > summary { display: block; padding: .6rem 0 .65rem; list-style: none; cursor: pointer; }
     .f > summary::-webkit-details-marker { display: none; }
+    .f > summary:focus-visible { outline-offset: -3px; }
+    .f .row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .f .what { min-width: 0; overflow-wrap: break-word; }
     .f .q { color: var(--muted); }
-    .f .more { color: var(--muted); font-size: .9375rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; white-space: nowrap; }
-    .f > summary:hover .more { color: var(--ink); text-decoration-thickness: 3px; }
+    .f .more { flex: none; color: var(--link); font-size: .9375rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; white-space: nowrap; }
+    .f > summary:hover .more { color: var(--link-hover); text-decoration-thickness: 3px; }
     .f .more .less, .f[open] .more .open { display: none; }
     .f[open] .more .less { display: inline; }
-    .f[open] { margin-bottom: .9rem; }
-    .f p { margin-top: .4rem; font-size: .9375rem; }
-    .f .src { color: var(--muted); }
+    .f[open] > summary { padding-bottom: .4rem; }
+    .f > p { font-size: .9375rem; max-width: 42rem; }
+    .f > p + p { margin-top: .5rem; }
+    .f > p:last-child { padding-bottom: 1rem; }
+    .f .src { color: var(--muted); font-size: .875rem; }
+    @media (min-width: 48rem) { .f > summary { padding: .8rem 0 .9rem; } }
+
+    /* Page numbers under a long list: 2.75rem squares, at most seven across on a phone (two arrows, five numbers) */
+    .pager { display: flex; align-items: center; justify-content: center; gap: .25rem; margin-top: 1.5rem; }
+    .pager button {
+      display: inline-flex; align-items: center; justify-content: center; gap: .55rem; flex: none;
+      min-width: 2.75rem; height: 2.75rem; margin: 0; padding: 0 .5rem;
+      font: inherit; font-variant-numeric: tabular-nums; color: var(--link); background: none; border: 0; border-radius: 0; cursor: pointer;
+    }
+    .pager button:hover:enabled { color: var(--link-hover); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .17em; }
+    .pager button[aria-current] { color: var(--bg); background: var(--link); font-weight: 700; text-decoration: none; cursor: default; }
+    .pager button:disabled { color: var(--muted); opacity: .45; cursor: default; }
+    .pager .gap { flex: none; min-width: 1.75rem; text-align: center; color: var(--muted); }
+    .pager .prev { margin-right: auto; }
+    .pager .next { margin-left: auto; }
+    .pager .prev::before, .pager .next::after {
+      content: ""; flex: none; width: .5rem; height: .5rem; border: solid currentColor; border-width: 0 0 1.5px 1.5px; transform: rotate(45deg);
+    }
+    .pager .next::after { border-width: 1.5px 1.5px 0 0; }
+    .pager .word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (min-width: 40rem) {
+      .pager { justify-content: flex-start; }
+      .pager .prev, .pager .next { margin: 0; padding: 0 .9rem 0 .7rem; }
+      .pager .next { padding: 0 .7rem 0 .9rem; }
+      .pager .word { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+    }
+    @media (forced-colors: active) { .pager button[aria-current] { outline: 2px solid; outline-offset: -2px; } }
 
     /* The other sections: side notes, every collection, method */
-    .items p, .steps li, .prose p { margin-top: .7rem; max-width: 46rem; }
-    .items, .cols { font-size: .9375rem; }
-    .cols p { margin-top: 1.1rem; max-width: 46rem; }
-    .cols ul { margin: .35rem 0 0; padding: 0; list-style: none; columns: 2 17rem; column-gap: 2rem; }
-    .cols li { break-inside: avoid; padding: .1rem 0; }
-    .steps { margin: .4rem 0 0; padding-left: 1.4rem; }
+    .items { margin-top: 1.5rem; max-width: 46rem; border-top: 1px solid var(--rule); font-size: .9375rem; }
+    .items p { padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+    .cols { font-size: .9375rem; }
+    .cols p { margin-top: 1.75rem; padding-top: 1rem; max-width: 46rem; border-top: 1px solid var(--rule); }
+    .cols ul { margin: .6rem 0 0; padding: 0; list-style: none; columns: 2 17rem; column-gap: 2rem; }
+    .cols li { break-inside: avoid; padding: .2rem 0; }
+    .steps { margin: 1rem 0 0; padding-left: 1.4rem; max-width: 46rem; }
+    .steps li { margin-top: .9rem; padding-left: .2rem; }
+    .prose { margin-top: 1.75rem; padding-top: .75rem; max-width: 46rem; border-top: 1px solid var(--rule); }
+    .prose p { margin-top: .9rem; }
 
     footer.wrap { margin-top: 4rem; }
-    .foot { padding: 1.5rem 0 3rem; border-top: 1px solid var(--line); font-size: .9375rem; color: var(--muted); }
+    .foot { padding: 1.75rem 0 3rem; border-top: 1px solid var(--rule); font-size: .9375rem; color: var(--muted); }
     .foot p { max-width: 50rem; }
-    .foot p + p { margin-top: .5rem; }
+    .foot p + p { margin-top: .75rem; }
   </style>
 </head>
 <body>
@@ -262,7 +339,6 @@
     <h1 data-t="title">Inaktuella hänvisningar i myndighetsföreskrifter</h1>
     <p class="lede" id="lede">En pilotgranskning av svenska myndigheters författningssamlingar.</p>
     <ul class="facts" id="facts" role="list" data-t-label="factsLabel"></ul>
-    <p class="pilot" role="note" data-t="pilot">Pilot – inte granskad av jurist.</p>
     <noscript><p>Sidan behöver JavaScript för att visa granskningens resultat. / This page needs JavaScript to show the results.</p></noscript>
   </header>
 
@@ -275,7 +351,7 @@
         <li data-status="not_checked"><span class="sw st-not_checked" aria-hidden="true"></span> <span><span data-t="statusNotChecked"></span> <span class="ln"></span></span></li>
         <li><span class="sw st-not_checked est" aria-hidden="true"></span> <span data-t="legendEstimate"></span></li>
       </ul>
-      <div class="map" id="treemap" role="group" aria-describedby="map-help" data-t-label="mapLabel"></div>
+      <div class="map" id="treemap" role="group" aria-describedby="map-help" data-t-label="mapLabel"><p class="wait" id="wait"></p></div>
       <p class="sr-only" id="map-help" data-t="mapHelp"></p>
       <p class="note" id="map-note"></p>
       <p id="sel" aria-live="polite"></p>
@@ -297,11 +373,15 @@
           <p class="intro"><span id="split"></span> <span id="caveat"></span></p>
           <form class="filters" id="filters" role="search" data-t-label="searchLabel">
             <div><label for="q" data-t="searchField"></label><input type="search" id="q" autocomplete="off" spellcheck="false"></div>
-            <div><label for="f-coll" data-t="collLabel"></label><select id="f-coll"></select></div>
-            <div><label for="f-cls" data-t="clsLabel"></label><select id="f-cls"></select></div>
+            <div class="pick"><label for="f-coll" data-t="collLabel"></label><select id="f-coll"></select></div>
+            <div class="pick"><label for="f-cls" data-t="clsLabel"></label><select id="f-cls"></select></div>
           </form>
-          <button type="button" class="textbtn" id="show-all" hidden></button>
+          <div class="listhead">
+            <p class="count" id="f-count" tabindex="-1" hidden></p>
+            <button type="button" class="textbtn" id="show-all" hidden></button>
+          </div>
           <div id="findings"></div>
+          <div id="f-pager"></div>
         </section>
         <section class="panel" id="felskrivningar" role="tabpanel" aria-labelledby="tab-felskrivningar" tabindex="0" hidden></section>
         <section class="panel" id="konsolidering" role="tabpanel" aria-labelledby="tab-konsolidering" tabindex="0" hidden></section>
@@ -313,7 +393,7 @@
 
   <footer class="wrap">
     <div class="foot">
-      <p data-t="footIndependent"></p>
+      <p id="foot-note"></p>
       <p id="foot-credits"></p>
       <p id="foot-source"></p>
     </div>
@@ -325,7 +405,9 @@
     // Every text the page shows, in both languages. An empty English value falls back to the Swedish one.
     // {name} is filled in by the script. Keys used through html() may contain <a> and <strong>; keep the tags
     // and their {…Url} placeholders when translating. numberWords is the words for 0–12, separated by "|".
-    // Reviewed English summary from the previous version, for whoever writes the English values:
+    // In v6 the "not reviewed by a lawyer" line left the top of the page:
+    // notReviewed says it in the footer, methodLimits says it in the method section, and methodEnd lost it.
+    // Reviewed English summary from an earlier version, for whoever writes the English values:
     //   "This pilot examines Swedish agency regulations for outdated references. Each published finding was
     //   checked against the printed text. Gustav Fredrikson's Lean framework establishes that the cited act or
     //   section is not in force according to the SFS data, not that the agency acted unlawfully. Most collections
@@ -337,7 +419,6 @@
         ledeLoading: "En pilotgranskning av svenska myndigheters författningssamlingar.",
         lede: "En pilotgranskning av {checked} svenska författningssamlingar hittade {found} hänvisningar till författningar eller paragrafer som inte gäller.",
         numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
-        pilot: "Pilot – inte granskad av jurist.",
         navLabel: "Länkar",
         navFindings: "Fynd",
         navReport: "Rapport",
@@ -347,9 +428,9 @@
         themeToLight: "Byt till ljust läge",
         factsLabel: "Granskningen i siffror",
         factRegs: "granskade föreskrifter",
-        factCitations: "hänvisningar",
+        factCitations: "lästa hänvisningar",
         factFindings: "bekräftade fynd",
-        factWithdrawn: "återkallade efter kontroll mot tryckt text",
+        factWithdrawn: "återkallade efter kontroll",
         loading: "Läser data…",
         loadError: "Kunde inte läsa in granskningens resultat: {error}",
 
@@ -362,7 +443,7 @@
         legendEstimate: "Snedstreckad: uppskattat antal (~)",
         mapLabel: "Karta över författningssamlingarna efter antal gällande grundförfattningar, oftast uppskattat",
         mapHelp: "Piltangenterna flyttar mellan rutorna. Enter eller mellanslag visar uppgifter om samlingen under kartan. Samma uppgifter finns i listan Alla samlingar längre ned.",
-        mapNote: "Ytan motsvarar antalet gällande grundförfattningar. Antalet är exakt för {exact}; övriga antal är grova uppskattningar, se <a href=\"#samlingar\">alla samlingar</a>. I HSLF-FS är endast Socialstyrelsens egna föreskrifter granskade.",
+        mapNote: "Rutans storlek visar ungefär hur många gällande föreskrifter samlingen har.",
         groupCentral: "Centrala samlingar och RFS",
         groupCounty: "Länsstyrelser",
         boxLabel: "{prefix}, {agency}, {count} författningar ({basis}), {status}",
@@ -385,8 +466,8 @@
         headAll: "{n} fynd",
         headIn: "{n} fynd i {coll}",
         headSome: "{n} av {total} fynd",
-        split: "{live} i författningar som rör pågående ordningar, {legacy} i författningar för ordningar som har upphört.",
-        caveat: "Bevisen i Lean visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan. Fynden finns också som <a href=\"{csvUrl}\">CSV-fil</a>.",
+        split: "{live} finns i bestämmelser som fortfarande tillämpas, {legacy} i föreskrifter som hör till en ordning som har upphört.",
+        caveat: "Bevisen i Lean visar att den författning eller paragraf som föreskriften hänvisar till inte gäller enligt SFS-data. De visar inte att myndigheten har brutit mot någon lag eller att föreskriften saknar rättsverkan. Fynden finns också som <a href=\"{csvUrl}\">CSV-fil</a>.",
         searchLabel: "Sök och filtrera fynden",
         searchField: "Sök",
         searchPlaceholder: "SFS-nummer, föreskrift eller ord",
@@ -399,6 +480,12 @@
         showAll: "Visa alla {n} fynd",
         noMatch: "Inga fynd matchar sökningen.",
         nFindings: "{n} fynd.",
+        nFindingsCont: "{n} fynd, fortsättning från föregående sida.",
+        showing: "Visar {from}–{to} av {total}",
+        pagerLabel: "Sidor",
+        pagerPrev: "Föregående",
+        pagerNext: "Nästa",
+        pagerPage: "Sida {n}",
         audited: "Granskat: {scope}",
         leanModule: "Lean-modul:",
         repealedOn: "upphävd {date}",
@@ -406,12 +493,12 @@
         noRepealDate: "inget upphävandedatum",
         regsCount: "{n} föreskrifter",
         refersTo: "– hänvisar till {words}",
-        legacyLine: "– avser en ordning som har upphört",
+        legacyLine: "– hör till en ordning som har upphört",
         more: "mer",
         less: "dölj",
         about: "om {id}",
-        srcAct: "Författning som hänvisningen avser: {act}.",
-        srcRepeal: "Upphävande: {act}.",
+        srcAct: "Hänvisar till: {act}.",
+        srcRepeal: "Upphävd genom: {act}.",
         srcPrinted: "Kontrollerat mot tryckt text: {doc}.",
 
         typosHeading: "{n} felskrivna SFS-nummer",
@@ -424,16 +511,18 @@
         exactMethod: "Exakt antal.",
 
         methodHeading: "Metod",
-        method1: "<strong>Hänvisningar.</strong> Fasta regler, inga språkmodeller, läste {citations} hänvisningar till lagar och förordningar i {regs} föreskrifter ur {checked} författningssamlingar.",
-        method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på Riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a>, med lydelse per 28 oktober 2026.",
+        method1: "<strong>Hänvisningar.</strong> Ett program med fasta regler, utan språkmodell, läste ut {citations} hänvisningar till lagar och förordningar ur {regs} föreskrifter i {checked} författningssamlingar.",
+        method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och visar vad som gällde den 28 oktober 2026.",
         method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
-        method4: "<strong>Bevis.</strong> Varje bekräftat fynd är skrivet som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons, återanvända oförändrade.",
+        method4: "<strong>Bevis.</strong> Varje bekräftat fynd är skrivet som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
         method5: "<strong>Tryckt text.</strong> Varje fynd jämfördes med den tryckta författningen. {withdrawn} återkallades vid den kontrollen; {found} finns i den tryckta texten och redovisas här.",
-        methodEnd: "Bevisen visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats; {unchecked} av {collections} samlingar är inte granskade. Mer står i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur resultaten återskapas.",
+        methodEnd: "Bevisen visar att den författning eller paragraf som föreskriften hänvisar till inte gäller enligt SFS-data. De visar inte att myndigheten har brutit mot någon lag eller att föreskriften saknar rättsverkan.",
+        methodLimits: "Fynden är inte juridiskt granskade, ingen myndighet har kontaktats och {unchecked} av {collections} samlingar är inte granskade. Mer finns i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur du återskapar resultaten.",
 
-        footIndependent: "Oberoende granskning, inte en myndighets webbplats. Ingen myndighet har kontaktats. Pilot – inte granskad av jurist.",
+        footIndependent: "Oberoende granskning, inte en myndighets webbplats. Ingen myndighet har kontaktats.",
+        notReviewed: "Inte juridiskt granskat.",
         footCredits: "Bevisen bygger på Gustav Fredriksons ramverk <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026. Kartidén kommer från <a href=\"{mapUrl}\">Harald Schillys karta över österrikisk lag</a>.",
-        footFetched: "Granskningen avser texter hämtade den {date}.",
+        footFetched: "Granskningen gäller texter som hämtades den {date}.",
         footSource: "Källkod, Lean-bevis och data för den här granskningen: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       },
       en: {
@@ -442,7 +531,6 @@
         ledeLoading: "A pilot audit of Swedish agencies' regulation collections.",
         lede: "A pilot audit of {checked} Swedish regulation collections found {found} references to acts or sections that are no longer in force.",
         numberWords: "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve",
-        pilot: "Pilot – not reviewed by a lawyer.",
         navLabel: "Links",
         navFindings: "Findings",
         navReport: "Report",
@@ -452,9 +540,9 @@
         themeToLight: "Switch to light mode",
         factsLabel: "The audit in numbers",
         factRegs: "regulations audited",
-        factCitations: "citations",
+        factCitations: "citations read",
         factFindings: "confirmed findings",
-        factWithdrawn: "withdrawn after the check against the printed text",
+        factWithdrawn: "withdrawn after checking",
         loading: "Loading data…",
         loadError: "Could not load the audit results: {error}",
 
@@ -467,7 +555,7 @@
         legendEstimate: "Hatched: estimated count (~)",
         mapLabel: "Map of the regulation collections by number of base regulations in force, mostly estimated",
         mapHelp: "The arrow keys move between the boxes. Enter or Space shows details of the collection below the map. The same details are in the list All collections further down.",
-        mapNote: "Each area shows the number of base regulations in force. The count is exact for {exact}; the other counts are rough estimates, see <a href=\"#samlingar\">all collections</a>. In HSLF-FS only Socialstyrelsen's own regulations were audited.",
+        mapNote: "The size of each box shows roughly how many regulations in force the collection has.",
         groupCentral: "Central collections and RFS",
         groupCounty: "County administrative boards",
         boxLabel: "{prefix}, {agency}, {count} regulations ({basis}), {status}",
@@ -490,8 +578,8 @@
         headAll: "{n} findings",
         headIn: "Findings in {coll}: {n}",
         headSome: "{n} of {total} findings",
-        split: "{live} in regulations for current schemes, {legacy} in regulations for schemes that have ended.",
-        caveat: "The Lean proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. The findings are also available as a <a href=\"{csvUrl}\">CSV file</a>.",
+        split: "{live} are in provisions that still apply, {legacy} in regulations for a scheme that has ended.",
+        caveat: "The Lean proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect. The findings are also available as a <a href=\"{csvUrl}\">CSV file</a>.",
         searchLabel: "Search and filter the findings",
         searchField: "Search",
         searchPlaceholder: "SFS number, regulation or word",
@@ -504,6 +592,12 @@
         showAll: "Show all {n} findings",
         noMatch: "No findings match the search.",
         nFindings: "Findings: {n}.",
+        nFindingsCont: "{n} findings, continued from the previous page.",
+        showing: "Showing {from}–{to} of {total}",
+        pagerLabel: "Pages",
+        pagerPrev: "Previous",
+        pagerNext: "Next",
+        pagerPage: "Page {n}",
         audited: "Audited: {scope}",
         leanModule: "Lean module:",
         repealedOn: "repealed {date}",
@@ -511,11 +605,11 @@
         noRepealDate: "no repeal date",
         regsCount: "regulations: {n}",
         refersTo: "– refers to {words}",
-        legacyLine: "– concerns a scheme that has ended",
+        legacyLine: "– belongs to a scheme that has ended",
         more: "more",
         less: "hide",
         about: "about {id}",
-        srcAct: "Cited act: {act}.",
+        srcAct: "Refers to: {act}.",
         srcRepeal: "Repealed by: {act}.",
         srcPrinted: "Checked against the printed text: {doc}.",
 
@@ -529,14 +623,16 @@
         exactMethod: "Exact count.",
 
         methodHeading: "Method",
-        method1: "<strong>Citations.</strong> Fixed rules, with no language model, read {citations} citations of acts and ordinances in {regs} regulations from {checked} regulation collections.",
-        method2: "<strong>Status.</strong> Each citation was looked up in the SFS structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from Riksdagen's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a>, with the text as in force on 28 October 2026.",
+        method1: "<strong>Citations.</strong> A program with fixed rules, and no language model, extracted {citations} citations of acts and ordinances from {regs} regulations in {checked} regulation collections.",
+        method2: "<strong>Status.</strong> Each citation was looked up in the structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from the Riksdag's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and shows what was in force on 28 October 2026.",
         method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
-        method4: "<strong>Proof.</strong> Each confirmed finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's, reused unchanged.",
+        method4: "<strong>Proof.</strong> Each confirmed finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's and are used here unchanged.",
         method5: "<strong>Printed text.</strong> Each finding was compared with the printed regulation. {withdrawn} were withdrawn at that check; {found} are in the printed text and are reported here.",
-        methodEnd: "The proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. No lawyer has reviewed the results and no agency has been contacted; {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
+        methodEnd: "The proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect.",
+        methodLimits: "The findings have not been legally reviewed, no agency has been contacted, and {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
 
-        footIndependent: "Independent audit, not an agency website. No agency has been contacted. Pilot – not reviewed by a lawyer.",
+        footIndependent: "Independent audit, not an agency website. No agency has been contacted.",
+        notReviewed: "Not legally reviewed.",
         footCredits: "The proofs build on Gustav Fredrikson's framework <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Data from the Swedish Code of Statutes (SFS) comes from Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and reflects the text in force on 28 October 2026. The map idea comes from <a href=\"{mapUrl}\">Harald Schilly's map of Austrian law</a>.",
         footFetched: "The audit covers texts fetched on {date}.",
         footSource: "Source code, Lean proofs and data for this audit: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
@@ -564,6 +660,10 @@
     let D = null;                 // {collections, findings, typos, diffs, s} once the data files are read
     let map = null;               // the treemap, built once
     const state = {q: "", coll: "", cls: "", picked: null, open: new Set(), error: ""};
+    // A list longer than PAGE rows is shown one page at a time; pageOf is the page each section is on.
+    const PAGE = 25;
+    const pageOf = {fynd: 1, felskrivningar: 1, konsolidering: 1};
+    const roomy = matchMedia("(min-width: 40rem)");   // room for the neighbouring page numbers and the words
     const remember = (key, value) => { try { localStorage.setItem("foreskrifter-" + key, value); } catch (e) { /* not stored */ } };
 
     // Texts. t() gives plain text; html() gives markup with the filled-in values escaped.
@@ -823,36 +923,37 @@
       $("theme").setAttribute("aria-label", toTheme);
       $("theme").title = toTheme;
       $("nav-report").href = LINKS.report[lang];
+      $("map-note").textContent = t("mapNote") + " " + t("selPrompt");
       $("caveat").innerHTML = html("caveat", {csvUrl: LINKS.csv});
+      $("foot-note").textContent = t("footIndependent") + " " + t("notReviewed");
       $("foot-credits").innerHTML = html("footCredits", {leanUrl: LINKS.lean, dataUrl: LINKS.data, mapUrl: LINKS.map});
       $("foot-source").innerHTML = (D ? html("footFetched", {date: day(D.s.date)}) + " " : "") + html("footSource", {repoUrl: REPO});
       if (!D) $("lede").textContent = t("ledeLoading");
       if (!D) $("h-fynd").textContent = t("tabFindings");
     }
 
-    // Opening lines, legend counts and the note under the map; every number comes from the data files.
+    // Opening lines and legend counts; every number comes from the data files.
     function opening() {
       const s = D.s, found = s.findings_live + s.findings_legacy;
       $("lede").textContent = t("lede", {checked: word(s.checked), found: num(found)});
-      const fact = (n, key) => h("li", h("b", num(n)), " " + t(key));
-      $("facts").replaceChildren(...[fact(s.regulations_checked, "factRegs"), fact(s.citations_read, "factCitations"),
-        fact(found, "factFindings"), fact(s.withdrawn_after_print_check, "factWithdrawn")].flatMap(li => [li, " "]));
+      const fact = (n, key) => h("li", h("b", num(n)), " ", h("span", t(key)));
+      $("facts").replaceChildren(fact(s.regulations_checked, "factRegs"), fact(s.citations_read, "factCitations"),
+        fact(found, "factFindings"), fact(s.withdrawn_after_print_check, "factWithdrawn"));
       for (const item of document.querySelectorAll("#legend [data-status]")) {
         const n = D.collections.filter(r => r.status === item.dataset.status).length;
         item.hidden = !n;
         item.querySelector(".ln").textContent = t("legendCount", {n: num(n)});
       }
-      const exact = D.collections.filter(r => r.in_force > 0 && !r.in_force_is_estimate).map(r => r.prefix);
-      $("map-note").innerHTML = html("mapNote", {exact: new Intl.ListFormat(LOCALE[lang], {type: "conjunction"}).format(exact)});
       const counts = [D.findings.length, D.typos.length, D.diffs.length, D.collections.length];
       document.querySelectorAll("#rail .n").forEach((el, i) => { el.textContent = num(counts[i]); });
     }
 
-    // The line under the map: the collection picked there.
+    // The line under the map: the collection picked there. Until the data is read the map says so.
     function picked() {
       const r = state.picked;
+      $("wait").textContent = D || state.error ? "" : t("loading");
       if (state.error) $("sel").textContent = t("loadError", {error: state.error});
-      else if (!r) $("sel").textContent = t(D ? "selPrompt" : "loading");
+      else if (!r) $("sel").textContent = "";
       else $("sel").replaceChildren(h("strong", r.prefix), " – ", data("span", r, "agency"),
         ". " + cap(t("actsCount", {count: count(r), basis: basis(r)})) + ". " +
         (r.findings ? t("selFindings", {n: num(r.findings)}) : statusText(r.status) + ".") + " ",
@@ -866,6 +967,51 @@
     }
     const when = r => r.repealed ? t(r.repealed_by ? "repealedOn" : "ceasedOn", {date: day(r.repealed)}) : t("noRepealDate");
     const leanLink = module => h("a", {href: leanUrl(module), rel: "noopener"}, h("code", module));
+
+    // One page of a list: the rows to show, and the range as text ("Visar 26–50 av 165") when there is more than one page.
+    function paginate(id, rows) {
+      const pages = Math.max(1, Math.ceil(rows.length / PAGE));
+      const page = pageOf[id] = Math.min(pageOf[id], pages);
+      const from = (page - 1) * PAGE, part = rows.slice(from, from + PAGE);
+      return {id, page, pages, from, rows: part, range: pages < 2 ? ""
+        : t("showing", {from: num(from + 1), to: num(from + part.length), total: num(rows.length)})};
+    }
+    // Previous, the page numbers, next: at most five numbers or "…" on a narrow screen and seven where there is
+    // room. Always the first and last page; near either end the pages next to it, otherwise the current page (with
+    // its neighbours where there is room); a longer run of pages in between becomes "…". Choosing a page redraws
+    // the section and moves focus and the view to the range line above the list.
+    function pager(p, redraw) {
+      if (p.pages < 2) return "";
+      const go = n => {
+        pageOf[p.id] = n;
+        redraw();
+        const top = $(p.id).querySelector(".count");
+        top.focus({preventScroll: true});
+        top.scrollIntoView({block: "start"});
+      };
+      const button = (spec, n, attrs, ...content) => {
+        const b = h("button" + spec, {type: "button", ...attrs}, ...content);
+        if (n < 1 || n > p.pages) b.disabled = true;
+        else if (n !== p.page) b.addEventListener("click", () => go(n));
+        return b;
+      };
+      const number = n => button("", n, {"aria-label": t("pagerPage", {n: num(n)}), ...(n === p.page ? {"aria-current": "page"} : {})}, num(n));
+      const near = roomy.matches ? 1 : 0, edge = 3 + 2 * near, shown = [];
+      for (let n = 1; n <= p.pages; n++) {
+        if (n === 1 || n === p.pages || Math.abs(n - p.page) <= near ||
+          (p.page < edge && n <= edge) || (p.page > p.pages - edge + 1 && n > p.pages - edge)) shown.push(n);
+      }
+      const items = [];
+      shown.forEach((n, i) => {
+        const skipped = i ? n - shown[i - 1] - 1 : 0;
+        if (skipped === 1) items.push(number(n - 1));
+        else if (skipped) items.push(h("span.gap", {"aria-hidden": "true"}, "…"));
+        items.push(number(n));
+      });
+      return h("nav.pager", {"aria-label": t("pagerLabel")},
+        button(".prev", p.page - 1, {}, h("span.word", t("pagerPrev"))), ...items,
+        button(".next", p.page + 1, {}, h("span.word", t("pagerNext"))));
+    }
 
     // The two selects; filled again when the language changes.
     function filters() {
@@ -881,9 +1027,10 @@
       $("q").value = state.q;
     }
 
-    // The findings that pass the search and the two selects. Under each collection: what is cited, struck through,
-    // and one line per provision that cites it. Findings that cite the same act with the same end date share a
-    // group; the full note and the proof open under the line.
+    // The findings that pass the search and the two selects, one page of them. Under each collection: one group per
+    // cited act, with the act struck through and one line per provision that cites it. Findings that cite the same
+    // act with the same end date share a group; the full note and the proof open under the line. A collection or
+    // a group cut by a page break goes on under the same heading on the next page.
     function findings() {
       const all = D.findings, byPrefix = new Map(D.collections.map(c => [c.prefix, c]));
       const terms = state.q.toLocaleLowerCase("sv").split(/\s+/).filter(Boolean);
@@ -898,7 +1045,6 @@
         : state.coll && !terms.length && !state.cls ? t("headIn", {n: num(rows.length), coll: state.coll})
         : t("headSome", {n: num(rows.length), total: num(all.length)});
       $("h-fynd").textContent = head;
-      if ($("f-status").textContent !== head) $("f-status").textContent = head;
       const old = rows.filter(r => r.class === "legacy").length;
       $("split").textContent = rows.length && !state.cls ? t("split", {live: num(rows.length - old), legacy: num(old)}) : "";
       $("show-all").hidden = !narrowed;
@@ -906,10 +1052,11 @@
 
       const line = (r, lead) => {
         const item = h("details.f",
-          h("summary", h("b", r.reg), " ", data("span", r, "provision"),
-            r.words !== lead.words ? h("span.q", " " + t("refersTo", {words: r.words})) : "",
-            r.class === "legacy" ? h("span.q", " " + t("legacyLine")) : "",
-            " ", h("span.more", h("span.open", t("more")), h("span.less", t("less")), h("span.sr-only", " " + t("about", {id: r.id})))),
+          h("summary", h("span.row",
+            h("span.what", h("b", r.reg), " ", data("span", r, "provision"),
+              r.words !== lead.words ? h("span.q", " " + t("refersTo", {words: r.words})) : "",
+              r.class === "legacy" ? h("span.q", " " + t("legacyLine")) : ""),
+            " ", h("span.more", h("span.open", t("more")), h("span.less", t("less")), h("span.sr-only", " " + t("about", {id: r.id}))))),
           data("p", r, "note"),
           h("p.src", r.id + ". " + t("srcAct", {act: txt(r, "cited_act")}) + " " +
             (r.repealed_by ? t("srcRepeal", {act: r.repealed_by}) + " " : "") +
@@ -918,7 +1065,8 @@
         item.addEventListener("toggle", () => { state.open[item.open ? "add" : "delete"](r.id); });
         return h("li", item);
       };
-      const group = set => {
+      // set is the whole group, shown the part of it on this page.
+      const group = (set, shown) => {
         // The heading quotes the wording most of the group uses; a line that words it differently says so.
         const uses = new Map();
         for (const r of set) uses.set(r.words, (uses.get(r.words) || 0) + 1);
@@ -927,11 +1075,12 @@
           h("p.act", h("s", lang === "sv" ? null : {lang: "sv"}, act(lead)),
             h("span.when", when(lead),
               new Set(set.map(r => r.reg)).size > 1 ? h("b", " · " + t("regsCount", {n: num(new Set(set.map(r => r.reg)).size)})) : "")),
-          h("ul", {role: "list"}, ...set.map(r => line(r, lead))));
+          h("ul", {role: "list"}, ...shown.map(r => line(r, lead))));
       };
-      const sections = [];
+      // Every finding in the order it is listed, with the collection (own) and group (set) it belongs to.
+      const listed = [];
       for (const name of new Set(rows.map(r => r.collection))) {
-        const own = rows.filter(r => r.collection === name), c = byPrefix.get(name);
+        const own = rows.filter(r => r.collection === name);
         const groups = new Map();
         for (const r of own) {
           const key = r.cited_act + "|" + r.repealed;
@@ -940,24 +1089,50 @@
         // Most cited first, then longest out of force; a finding without a date goes last.
         const ordered = [...groups.values()].sort((a, b) => b.length - a.length ||
           (a[0].repealed || "9").localeCompare(b[0].repealed || "9"));
-        const modules = [...new Set(all.filter(r => r.collection === name).map(r => r.lean_module))];
-        sections.push(h("section.coll",
-          h("h3", name, c ? " – " : "", c ? data("span", c, "agency") : ""),
-          h("p.scope", t("nFindings", {n: num(own.length)}) + " ",
-            (c && c.checked_scope ? t("audited", {scope: txt(c, "checked_scope")}) + " " : "") + t("leanModule") + " ", ...modules.flatMap((m, i) => [i ? ", " : "", leanLink(m)]), "."),
-          h("ul", {role: "list"}, ...ordered.map(group))));
+        for (const set of ordered) for (const r of set) listed.push({r, set, own});
       }
-      $("findings").replaceChildren(...(sections.length ? sections : [h("p.none", t("noMatch"))]));
+      const p = paginate("fynd", listed);
+      const status = head + (p.range ? ". " + p.range : "");
+      if ($("f-status").textContent !== status) $("f-status").textContent = status;
+      $("f-count").textContent = p.range;
+      $("f-count").hidden = !p.range;
+
+      const sections = [];
+      let coll = null, cite = null;   // the collection and the group being filled
+      for (const item of p.rows) {
+        if (!coll || coll.own !== item.own) { sections.push(coll = {own: item.own, cites: []}); cite = null; }
+        if (!cite || cite.set !== item.set) coll.cites.push(cite = {set: item.set, shown: []});
+        cite.shown.push(item.r);
+      }
+      const section = ({own, cites}, i) => {
+        const name = own[0].collection, c = byPrefix.get(name);
+        const modules = [...new Set(all.filter(r => r.collection === name).map(r => r.lean_module))];
+        // Only the first collection on a page can have started on the page before.
+        const goesOn = !i && p.from > 0 && listed[p.from - 1].own === own;
+        return h("section.coll",
+          h("h3", name, c ? " – " : "", c ? data("span", c, "agency") : ""),
+          goesOn ? h("p.scope", t("nFindingsCont", {n: num(own.length)}))
+            : h("p.scope", t("nFindings", {n: num(own.length)}) + " ",
+              (c && c.checked_scope ? t("audited", {scope: txt(c, "checked_scope")}) + " " : "") + t("leanModule") + " ", ...modules.flatMap((m, j) => [j ? ", " : "", leanLink(m)]), "."),
+          h("ul", {role: "list"}, ...cites.map(g => group(g.set, g.shown))));
+      };
+      $("findings").replaceChildren(...(sections.length ? sections.map(section) : [h("p.none", t("noMatch"))]));
+      $("f-pager").replaceChildren(pager(p, findings));
     }
 
     // The other sections: misprinted SFS numbers, consolidated versions, every collection by how it was counted, method.
     function others() {
       const s = D.s, found = s.findings_live + s.findings_legacy;
       const row = (r, ...more) => h("p", h("strong", r.reg), ", ", data("span", r, "provision"), ". ", data("span", r, "note"), ...more);
-      $("felskrivningar").replaceChildren(h("h2", t("typosHeading", {n: num(D.typos.length)})),
-        h("p.intro", t("typosNote")), h("div.items", ...D.typos.map(r => row(r))));
-      $("konsolidering").replaceChildren(h("h2", t("consHeading", {n: num(D.diffs.length)})),
-        h("p.intro", t("consNote")), h("div.items", ...D.diffs.map(r => row(r, " " + t("printedText", {doc: r.printed_doc})))));
+      // The range line and the page numbers only appear when a list has more than PAGE rows.
+      const list = (id, rows, heading, note, item) => {
+        const p = paginate(id, rows);
+        $(id).replaceChildren(h("h2", heading), h("p.intro", note), p.range ? h("p.count", {tabindex: "-1"}, p.range) : "",
+          h("div.items", ...p.rows.map(item)), pager(p, others));
+      };
+      list("felskrivningar", D.typos, t("typosHeading", {n: num(D.typos.length)}), t("typosNote"), r => row(r));
+      list("konsolidering", D.diffs, t("consHeading", {n: num(D.diffs.length)}), t("consNote"),
+        r => row(r, " " + t("printedText", {doc: r.printed_doc})));
 
       const methods = new Map();
       for (const r of D.collections) {
@@ -974,9 +1149,12 @@
         h("p.intro", t("collNote")), h("div.cols", ...body));
 
       const step = (key, vars) => { const li = h("li"); li.innerHTML = html(key, vars); return li; };
-      const end = h("p");
-      end.innerHTML = html("methodEnd", {unchecked: num(s.collections - s.checked), collections: num(s.collections),
-        reportUrl: LINKS.report[lang], reproduceUrl: LINKS.reproduce});
+      // Two closing paragraphs: what the proofs show, then what the audit leaves out.
+      const vars = {unchecked: num(s.collections - s.checked), collections: num(s.collections),
+        reportUrl: LINKS.report[lang], reproduceUrl: LINKS.reproduce};
+      const end = h("p"), limits = h("p");
+      end.innerHTML = html("methodEnd", vars);
+      limits.innerHTML = html("methodLimits", vars);
       $("metod").replaceChildren(h("h2", t("methodHeading")),
         h("ol.steps",
           step("method1", {citations: num(s.citations_read), regs: num(s.regulations_checked), checked: word(s.checked)}),
@@ -984,7 +1162,7 @@
           step("method3", {candidates: num(s.candidates)}),
           step("method4"),
           step("method5", {withdrawn: num(s.withdrawn_after_print_check), found: num(found)})),
-        h("div.prose", end));
+        h("div.prose", end, limits));
     }
 
     // Draw the whole page in the current language.
@@ -1054,15 +1232,18 @@
         chrome();
       });
       $("filters").addEventListener("submit", e => e.preventDefault());
-      $("q").addEventListener("input", () => { state.q = $("q").value; findings(); });
-      $("f-coll").addEventListener("change", () => { state.coll = $("f-coll").value; findings(); });
-      $("f-cls").addEventListener("change", () => { state.cls = $("f-cls").value; findings(); });
+      // A new search or filter starts on the first page.
+      const narrow = () => { pageOf.fynd = 1; findings(); };
+      $("q").addEventListener("input", () => { state.q = $("q").value; narrow(); });
+      $("f-coll").addEventListener("change", () => { state.coll = $("f-coll").value; narrow(); });
+      $("f-cls").addEventListener("change", () => { state.cls = $("f-cls").value; narrow(); });
       $("show-all").addEventListener("click", () => {
         state.q = state.coll = state.cls = "";
         filters();
-        findings();
+        narrow();
         $("q").focus();
       });
+      roomy.addEventListener("change", () => { if (D) { findings(); others(); } });
     }
 
     // A box in the map: say what it is under the map and narrow the findings to that collection.
@@ -1070,6 +1251,7 @@
       state.picked = r;
       state.coll = r.findings ? r.prefix : "";
       if (r.findings) { state.q = state.cls = ""; show("fynd"); }
+      pageOf.fynd = 1;
       picked();
       filters();
       findings();
