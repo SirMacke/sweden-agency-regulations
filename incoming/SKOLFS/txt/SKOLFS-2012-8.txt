@@ -1,0 +1,3424 @@
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Skolverkets föreskrifter                                                    SKOLFS 2012:8
+om betygskatalog för vuxenutbildning;
+                                                                            Utkom från trycket
+                                                                            den 21 mars 2012
+
+beslutade den 22 februari 2012.
+
+  Skolverket föreskriver följande med stöd av 4 kap. 26 § förordningen
+(2011:1108) om vuxenutbildning.
+
+Innehåll
+
+1 §  Dessa föreskrifter innehåller bestämmelser om hur betygskatalogen ska
+utformas. Bestämmelser om betygskatalog finns även i 4 kap. 11–12 §§ för-
+ordningen (2011:1108) om vuxenutbildning.
+
+Vilka skolformer som omfattas av föreskrifterna
+
+2 §  Föreskrifterna gäller för kommunal vuxenutbildning, särskild utbild-
+ning för vuxna och utbildning i svenska för invandrare.
+
+Hur betygskatalogen ska föras
+
+3 §  Betygskatalogen ska utformas så att den skyddas mot förlust och olov-
+lig ändring samt så att dokumentets äkthet över tiden kan säkerställas.
+
+4 §  Skolenheten ska ha rutiner för att säkerställa att samtliga beslut om
+betyg i betygskatalogen har fattats av den eller de som enligt 3 kap. 16 §
+skollagen (2010:800) ska besluta om betyg.
+
+5 §  Betygskatalogen ska föras löpande. Betygskatalogen får föras på papper
+eller elektroniskt.
+
+6 §  Beslut om betyg ska föras in i betygskatalogen i anslutning till att kur-
+sen har avslutats.
+
+  Betyg efter prövning ska föras in i betygskatalogen i anslutning till pröv-
+ningen.
+
+  Uppgifter i intyg ska föras in i betygskatalogen i anslutning till att intyget
+utfärdas.
+
+7 §  Den som beslutar om ett betyg ska datera uppgiften i betygskatalogen
+och förse uppgiften med sin egenhändiga signatur. Förs betygskatalogen
+elektroniskt får uppgiften istället signeras med en sådan avancerad elektro-
+
+                                                                                                                    1
+SKOLFS 2012:8 nisk signatur som avses i 2 § lagen (2000:832) om kvalificerade elektroniska
+                             signaturer.
+
+   Vad betygskatalogen ska innehålla
+
+   Identifieringsuppgifter
+
+   8 §  En betygskatalog ska innehålla
+     1. Statistiska centralbyråns skolenhetskod,
+     2. skolform och i förekommande fall nivå inom skolformen,
+     3. namn på huvudman, skolenhet och den kommun där skolenheten är
+
+   belägen,
+     4. namn på eleven och elevens personnummer, samt
+     5. namn och titel på den som har beslutat om betyg.
+
+   Uppgifter om beslut om betyg och intyg för kommunal vuxenutbildning
+
+   9 §  En betygskatalog i kommunal vuxenutbildning på grundläggande nivå
+   ska innehålla kursens namn, verksamhetspoäng, kurskod samt elevens betyg
+   efter genomgången kurs.
+
+     Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+   gen innehålla uppgifter om
+
+     1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+   genomgången delkurs, eller
+
+     2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+   i intyg på genomgången orienteringskurs.
+
+     I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 34 §
+   skollagen (2010:800) anges i betygskatalogen.
+
+     Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+   betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+     Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+   (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+     Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteck-
+   ning ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka
+   kurser som tagits med i slutbetyget.
+
+   10 §  En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+
+   innehålla kursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+
+   genomgången kurs.
+
+   Om eleven har genomgått delkurs, orienteringskurs eller individuell kurs
+
+   ska betygskatalogen innehålla uppgifter om
+
+   1. delkursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+
+   genomgången delkurs,
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+
+   i intyg på genomgången orienteringskurs, eller
+
+   3. individuella kursens namn, verksamhetspoäng, kurskod samt uppgif-
+
+   terna i intyg på genomgången individuell kurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 34 §
+
+   skollagen (2010:800) samt elevens betyg på gymnasiearbetet anges i betygs-
+
+   katalogen.
+
+2  Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.  SKOLFS 2012:8
+  Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteck-
+
+ning ska göras i betygskatalogen om en gymnasieexamen har utfärdats samt
+vilka kurser som tagits med i gymnasieexamen.
+
+Uppgifter om beslut om betyg och intyg för särskild utbildning för
+vuxna
+
+11 §  En betygskatalog i särskild utbildning för vuxna på grundläggande
+nivå ska innehålla kursens namn, kurskod samt elevens betyg efter genom-
+gången kurs.
+
+  Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+  1. delkursens namn, kurskod samt elevens betyg efter genomgången del-
+kurs, eller
+
+  2. orienteringskursens namn, kurskod samt uppgifterna i intyg på genom-
+gången orienteringskurs.
+
+  I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 23 §
+skollagen (2010:800) samt uppgifter i intyg som utfärdats för elever inom
+den del av särskild utbildning för vuxna som motsvarar träningsskolan enligt
+21 kap. 18 § skollagen anges i betygskatalogen.
+
+  Av 4 kap. 22 § förordningen (2011:1108) om vuxenutbildning framgår att
+en anteckning ska göras i betygskatalogen om ett slutbetyg har utfärdats samt
+vilka kurser som tagits med i slutbetyget.
+
+12 §  En betygskatalog i särskild utbildning för vuxna på gymnasial nivå
+ska innehålla kursens namn, kurskod samt elevens betyg efter genomgången
+kurs.
+
+  Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+  1. delkursens namn, kurskod samt elevens betyg efter genomgången del-
+kurs, eller
+
+  2. orienteringskursens namn, kurskod samt uppgifterna i intyg på genom-
+gången orienteringskurs.
+
+  I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 23 §
+skollagen (2010:800) anges i betygskatalogen.
+
+Uppgifter om beslut om betyg och intyg för utbildning i svenska för
+invandrare
+
+13 §  En betygskatalog för utbildning i svenska för invandrare ska innehålla
+kursens namn, kurskod samt elevens betyg efter genomgången kurs.
+
+  I förekommande fall ska uppgifter i intyg som utfärdats enligt 22 kap. 28 §
+skollagen (2010:800) anges i betygskatalogen.
+
+  Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+  Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                                                                                                                     3
+SKOLFS 2012:8  Rättelser och ändringar i betygskatalogen
+
+               14 §  Bestämmelser om rättelse av betyg och om ändring av uppenbart orik-
+               tiga betyg finns i 3 kap. 19–20 §§ skollagen (2010:800).
+
+                 Av bestämmelserna i 20 kap. 35 §, 21 kap. 24 § samt 22 kap. 29 § skol-
+               lagen framgår att vad som sägs i 3 kap. 19–20 §§ skollagen om rättelse och
+               ändring av betyg även är tillämpligt på intyg.
+
+                 Rättelser och ändringar ska anges i betygskatalogen. Om ett betyg eller
+               intyg rättas eller ändras ska såväl det gamla som det nya betyget och intyget
+               framgå. Rättelser och ändringar ska dateras och signeras på samma sätt som
+               anges i 7 §.
+
+                 Det ska framgå av betygskatalogen om det är en rättelse eller ändring som
+               är beslutad.
+
+                 1. Dessa föreskrifter träder i kraft den 1 juli 2012 och ska tillämpas från
+               detta datum om inte annat följer av övergångsbestämmelserna.
+
+                 2. Genom föreskrifterna upphävs
+                 – Skolverkets föreskrifter (SKOLFS 2008:80) om betygskatalog för kom-
+
+                    munal vuxenutbildning, och
+                 – Skolverkets föreskrifter (SKOLFS 2008:81) om betygskatalog för
+
+                    svenska för invandrare.
+                 3. För kurser, delkurser eller projektarbetet som påbörjats före den 1 juli
+               2012 ska de upphävda föreskrifterna fortsätta att gälla.
+
+               På Skolverkets vägnar
+
+               ANNA EKSTRÖM
+
+                                      Anna Sundborg
+
+4
+
+=== AMENDMENT SKOLFS 2012:88 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                     SKOLFS 2012:88
+om ändring i Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning;                                            Utkom från trycket
+                                                                                 den 5 september 2012
+
+beslutade den 9 juli 2012.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning
+
+  dels att 1, 11 och 12 §§ ska ha följande lydelse,
+  dels att det i föreskrifterna ska införas en ny paragraf, 15 §, samt en ny
+rubrik närmast före 15 § av följande lydelse,
+  dels att det i föreskrifterna ska införas två bilagor, bilaga 1 och bilaga 2,
+med följande lydelse.
+
+1 § Dessa föreskrifter innehåller bestämmelser dels om hur betygskatalo-
+gen ska utformas, dels om hur ett utdrag ur betygskatalogen ska utformas. I
+bilaga 1 och 2 regleras utformningen av utdrag ur betygskatalogen.
+
+  Bestämmelser om betygskatalog finns även i 4 kap. 11–12 §§ förordningen
+(2011:1108) om vuxenutbildning.
+
+11 § En betygskatalog i särskild utbildning för vuxna på grundläggande nivå
+ska innehålla kursens namn, kurskod samt elevens betyg efter genomgången
+kurs.
+
+  Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+  1. delkursens namn, kurskod samt elevens betyg efter genomgången del-
+kurs, eller
+
+  2. orienteringskursens namn, kurskod samt uppgifterna i intyg på genom-
+gången orienteringskurs.
+
+  I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 18,
+19 eller 23 § skollagen (2010:800) anges i betygskatalogen.
+
+  Av 4 kap. 22 § förordningen (2011:1108) om vuxenutbildning framgår att
+en anteckning ska göras i betygskatalogen om ett slutbetyg har utfärdats samt
+vilka kurser som tagits med i slutbetyget.
+
+12 § En betygskatalog i särskild utbildning för vuxna på gymnasial nivå
+ska innehålla kursens namn, kurskod samt elevens betyg efter genomgången
+kurs.
+
+  Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+                                                                                                                    1
+SKOLFS 2012:88    1. delkursens namn, kurskod samt elevens betyg efter genomgången del-
+                kurs, eller
+
+                  2. orienteringskursens namn, kurskod samt uppgifterna i intyg på genom-
+                gången orienteringskurs.
+
+                  I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 19
+                och 23 §§ skollagen (2010:800) anges i betygskatalogen.
+
+                Utdrag ur betygskatalogen
+
+                15 § Utdrag ur betygskatalogen från kommunal vuxenutbildning, särskild
+                utbildning för vuxna och utbildning i svenska för invandrare ska innehålla
+                de uppgifter som anges i bilaga 1 och vara utformade på det sätt som anges i
+                bilaga 2 till dessa föreskrifter.
+
+                   1. Dessa föreskrifter träder i kraft den 1 juli 2013 i fråga om 12 § tredje
+                stycket och i övrigt två veckor efter den dag då föreskrifterna enligt uppgift
+                på dem utkom från trycket.
+
+                  2. I stället för vad som sägs i 12 § tredje stycket gäller till utgången av juni
+                2013 följande: I förekommande fall ska uppgifter i intyg som utfärdats enligt
+                3 § förordningen (2012:488) om lokala kurser och betyg i särskild utbildning
+                för vuxna på gymnasial nivå och viss annan utbildning och 21 kap. 23 § skol-
+                lagen (2010:800) anges i betygskatalogen.
+
+                På Skolverkets vägnar
+
+                RAGNAR ELIASSON
+
+                                       Lisa Wikner
+
+2
+                                                                           Bilaga 1 SKOLFS 2012:88
+
+Uppgifter i utdrag ur betygskatalogen
+
+1. Dokumenthuvud
+Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokument-
+huvudet får innehålla huvudmannens eller skolenhetens logotyp på den plats
+som anges i bilaga 2.
+
+Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+och utformas enligt följande:
+
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• antal bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+2. Kolumner
+
+Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+A. Kolumn för kursnamn eller gymnasiearbete
+
+I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+nummerordning.
+
+  Gymnasiearbete ska redovisas efter kurserna. I kolumnen ska Gymnasie-
+arbete skrivas.
+
+  Redovisningen får inte innehålla blankrader.
+
+B. Kolumn för kurskod respektive kod för gymnasiearbete
+
+I kolumnen anges Skolverkets kurskod för kurs, delkurs eller kod för gym-
+nasiearbete. Om kursnamnet skrivs på fler än en rad ska kurskoden anges på
+den sista raden.
+
+                                                                                                                     3
+SKOLFS 2012:88 Om eleven har läst en specialiseringskurs eller kurs som kan läsas med
+                             olika innehåll ska Skolverkets kurskod med ett tillägg anges.
+
+   C. Kolumn för betyg
+
+   I denna kolumn ska betyg på respektive kurs, delkurs och gymnasiearbete
+   anges.
+
+     Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 29 § eller
+   22 kap. 23 § skollagen (2010:800) så ska det enligt 4 kap. 11 § förordningen
+   (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+     För kurser som inte betygssätts enligt 21 kap. 18 § skollagen eller 4 kap.
+   7 § förordningen om vuxenutbildning samt om en elev i särskild utbildning
+   för vuxna inte uppnått kraven för betyget E spärras betygskolumnen med
+   följande markering: ***.
+
+     Betygsbeteckningarna ska vänsterställas.
+     Kolumnen ska vara rastrerad.
+
+   D. Kolumn för gymnasiepoäng
+
+   I denna kolumn anges det för kommunal vuxenutbildning på gymnasial nivå
+   antalet fastställda gymnasiepoäng för varje kurs, delkurs eller gymnasiear-
+   bete.
+
+     Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+   E. Kolumn för markeringar
+   Om kursen är en delkurs ska kursen markeras med DK.
+
+   F. Kolumn för datum för betygssättning på kurs
+
+   I förekommande fall ska datum för när betyg satts anges för respektive kurs,
+   delkurs eller gymnasiearbete.
+
+     Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+   G. Kolumn för övriga upplysningar
+
+   I denna kolumn ska titel eller annan benämning på gymnasiearbetet anges.
+     Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+   3. Noteringar
+   Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+   Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+
+   • en beskrivning av delkursens innehåll och omfattning
+
+   • en beskrivning av den individuella kursens innehåll och omfattning
+
+   • en beskrivning av orienteringskursens innehåll och omfattning
+
+   • en beskrivning av innehållet i en specialiseringskurs eller kurs som kan
+
+   läsas med olika innehåll
+
+4  • en beskrivning av gymnasiearbetets innehåll.
+  Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till SKOLFS 2012:88
+utdraget.
+4. Underskrift
+Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signe-
+ra varje annan sida i utdraget och i förekommande fall bilaga till utdraget.
+Underskriften på sista sidan i utdraget ska ges ett namnförtydligande.
+5. Förklaringar
+Av utdraget ska följande förklaringar framgå:
+
+  Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta
+betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt
+resultat betecknas med F. Inom särskild utbildning för vuxna används inte
+beteckningen F. Betyg sätts inte på kurser inom särskild utbildning för vuxna
+som motsvarar träningsskolan. Betyg sätts inte på orienteringskurser eller
+individuella kurser. Endast betyget E och F kan sättas på gymnasiearbetet.
+För betyg satta före den 1 juli 2013 inom särskild utbildning för vuxna på
+gymnasial nivå används beteckningarna G eller VG.
+
+  Vidare ska det framgå vad som avses med de markeringar och förkort-
+ningar som används i utdraget.
+– – – Betyg har inte kunnat sättas
+*** Spärrmarkering
+DK Om kursen är en delkurs
+
+                                                                                                                     5
+             Bilaga 2                                                                                                                                                                                                       Bilaga 2
+
+SKOLFS 2012:88                                                                                                                                                                                   Plats för logotyp
+
+                   UTDRAG UR BETYGSKATALOGEN                                                                                                                                                     Sidnr (av antal sidor)
+
+                            Skolform:                                                                                                                                                            ( Antal bilagor         )
+
+                                                 Datum för utfärdande                                                                                                                            Skolenhetskod
+                                              .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+                                                 Huvudman och skolenhet                                                                                                                          Personnummer
+                                              .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+                                                Efternamn, tilltalsnamn
+
+   Kurs,           Kurskod Betyg  Gymnasie­              Markeringar                                                                                                                             Datum            Övriga
+                                  poäng (anges                                                                                                                                                   för betyg­       upplysningar
+   gymnasiearbete                 bara för kom­                                                                                                                                                  sättning
+                                  munal vuxen­
+                                  utbildning på
+                                  gymnasial
+                                  nivå)
+
+   Noteringar:
+
+   Rektorns underskrift
+
+   ....................................................
+   Rektorns namnförtydligande
+
+   ....................................................
+
+   Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt resultat
+
+   betecknas med F. Inom särskild utbildning för vuxna används inte beteckningen F. Betyg sätts inte på kurser inom särskild utbildning för vuxna som
+
+   motsvarar träningsskolan. Betyg sätts inte på orienteringskurser eller individuella kurser. Endast betyget E och F kan sättas på gymnasiearbetet. För
+
+   betyg satta före den 1 juli 2013 inom särskild utbildning för vuxna på gymnasial nivå används beteckningarna G eller VG. (Dessutom ska det framgå
+
+6  på det sätt som anges i avsnitt 5. Förklaringar i bilaga 1 till föreskrifterna vad som avses med de markeringar och förkortningar som används i utdrag
+   ur betygskatalogen.)
+
+=== AMENDMENT SKOLFS 2013:150 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                    SKOLFS 2013:150
+om ändring i Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning;                                           Utkom från trycket
+                                                                                den 11 oktober 2013
+
+beslutade den 18 september 2013.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning
+
+   dels att 10–12 §§ ska ha följande lydelse,
+   dels att bilaga 1 och 2 ska ha följande lydelse.
+
+10 § En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+innehålla kursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+genomgången kurs.
+
+   Om eleven har genomgått delkurs, orienteringskurs eller individuell kurs
+ska betygskatalogen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs,
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs, eller
+
+   3. individuella kursens namn, verksamhetspoäng, kurskod samt uppgif-
+terna i intyg på genomgången individuell kurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 34 §
+skollagen (2010:800) samt elevens betyg på gymnasiearbetet anges i betygs-
+katalogen.
+
+   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett be-
+tyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om en gymnasieexamen har utfärdats samt vilka
+kurser som tagits med i gymnasieexamen.
+
+11 § En betygskatalog i särskild utbildning för vuxna på grundläggande
+
+nivå ska innehålla kursens namn, verksamhetspoäng, kurskod samt elevens
+
+betyg efter genomgången kurs.
+
+Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+
+gen innehålla uppgifter om
+
+1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+
+genomgången delkurs, eller                                                      1
+SKOLFS 2013:150 2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+
+                             i intyg på genomgången orienteringskurs.
+                                I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 18,
+
+                             19 eller 23 § skollagen (2010:800) anges i betygskatalogen.
+                                Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+
+                             (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+                                Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+
+                             ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+                             som tagits med i slutbetyget.
+
+   12 § En betygskatalog i särskild utbildning för vuxna på gymnasial nivå ska
+   innehålla kursens namn, gymnasiesärskolepoäng, kurskod samt elevens betyg
+   efter genomgången kurs.
+
+      Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+   gen innehålla uppgifter om
+
+      1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+   genomgången delkurs, eller
+
+      2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+   i intyg på genomgången orienteringskurs.
+
+      I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 19
+   och 23 §§ skollagen (2010:800) samt elevens betyg på gymnasiesärskolearbe-
+   tet anges i betygskatalogen.
+
+      Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+   (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+      Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+   ska göras i betygskatalogen om ett gymnasiesärskolebevis har utfärdats samt
+   vilka kurser som tagits med i gymnasiesärskolebeviset.
+
+      Dessa föreskrifter träder i kraft den 1 november 2013 och tillämpas på ut-
+   bildning som påbörjats efter den 30 juni 2013.
+
+   På Skolverkets vägnar
+
+   ANNA EKSTRÖM
+
+                          Lisa Wikner
+
+2
+                                       Bilaga 1 SKOLFS 2013:150
+
+Uppgifter i utdrag ur betygskatalogen
+
+2. Kolumner
+
+Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+A. Kolumn för kursnamn, gymnasiearbete eller gymnasiesärskolearbete
+I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+nummerordning.
+
+   Gymnasiearbete respektive gymnasiesärskolearbete ska redovisas efter
+kurserna. I kolumnen ska Gymnasiearbete eller Gymnasiesärskolearbete skri-
+vas.
+
+   Redovisningen får inte innehålla blankrader.
+
+B. Kolumn för kurskod respektive kod för gymnasiearbete eller gymnasiesär-
+skolearbete
+I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för gymna-
+siearbete eller gymnasiesärskolearbete. Om kursnamnet skrivs på fler än en
+rad ska kurskoden anges på den sista raden.
+
+   Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg
+anges.
+
+C. Kolumn för betyg
+I denna kolumn ska betyg på respektive kurs, delkurs, gymnasiearbete och
+gymnasiesärskolearbete anges.
+
+   Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 29 §, 21 kap.
+20 b § eller 22 kap. 23 § skollagen (2010:800) så ska det enligt 4 kap. 11 §
+förordningen (2011:1108) om vuxenutbildning markeras med ett horisontellt
+streck.
+
+   För kurser som inte betygsätts enligt 21 kap. 18 § skollagen eller 4 kap. 7 §
+förordningen om vuxenutbildning samt om en elev i särskild utbildning för
+vuxna inte uppnått kraven för betyget E spärras betygskolumnen med föl-
+jande markering: ***.
+
+   Betygsbeteckningarna ska vänsterställas.
+   Kolumnen ska vara rastrerad.
+
+D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+anges antalet fastställda gymnasiepoäng för varje kurs eller gymnasiearbete.
+
+   För särskild utbildning för vuxna på gymnasial nivå ska det i denna kolumn
+anges antalet fastställda gymnasiesärskolepoäng för varje kurs eller gymna-
+siesärskolearbete.
+
+   Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+E. Kolumn för markeringar
+Om kursen är en delkurs ska kursen markeras med DK.
+
+                                                                                                                     3
+SKOLFS 2013:150 F. Kolumn för datum av betygssättning
+
+                             I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs,
+                             gymnasiearbete och gymnasiesärskolearbete.
+
+                                Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+                             G. Kolumn för övriga upplysningar
+                             I denna kolumn ska titel eller annan benämning på gymnasiearbetet eller
+                             gymnasiesärskolearbetet anges.
+
+                                Vid behov kan övriga upplysningar lämnas i denna kolumn.
+                             3. Noteringar
+                             Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+                             Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+                             • en beskrivning av delkursens innehåll och omfattning
+                             • en beskrivning av den individuella kursens innehåll och omfattning
+                             • en beskrivning av orienteringskursens innehåll och omfattning
+                             • en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+                                 med olika innehåll eller specialområdeskurs
+                             • en beskrivning av gymnasiearbetets innehåll
+                             • en beskrivning av gymnasiesärskolearbets innehåll.
+
+                                Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till ut-
+                             draget.
+                             4. Underskrift
+
+   4
+                                                                                                                       SKOLFS 2013:150
+
+                                                                                                                 Bilaga 2
+
+UTDRAG UR BETYGSKATALOGEN                                                             Plats för logotyp
+
+Skolform:                                                                             Sidnr (av antal sidor)
+
+Datum för utfärdande                                                                  ( Antal bilagor         )
+ ........................
+Huvudman och skolenhet                                                                Skolenhetskod
+ .........................................................
+                                                                                      Personnummer
+Efternamn, tilltalsnamn
+
+Kurs,         Kurskod,  Betyg  Gymnasie-              Markeringar Datum                                Övriga
+                               poäng,                                     för betygs-                  upplysningar
+gymnasiearbete, kod            gymnasie-                                  sättning
+                               särskole-
+gymnasiesär-                   poäng
+
+skolearbete
+
+Noteringar:
+
+Rektorns underskrift
+
+....................................................
+Rektorns namnförtydligande
+
+....................................................
+
+Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt
+
+resultat betecknas med F. Inom särskild utbildning för vuxna används inte beteckningen F. Betyg sätts inte på kurser inom särskild utbildning för vuxna
+
+som motsvarar träningsskolan. Betyg sätts inte på orienteringskurser eller individuella kurser. Endast betyget E eller F kan sättas på gymnasiearbetet.
+
+Endast betyget E kan sättas på gymnasiesärskolearbetet. För betyg satta före den 1 juli 2013 inom särskild utbildning för vuxna på gymnasial nivå
+
+används beteckningarna G eller VG. (Dessutom ska det framgå på det sätt som anges i avsnitt 5. Förklaringar i bilaga 1 till föreskrifterna vad som
+
+avses med de markeringar och förkortningar som används i utdrag ur betygskatalogen.)                                                                     5
+
+=== AMENDMENT SKOLFS 2014:22 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                     SKOLFS 2014:22
+om ändring i Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning;                                            Utkom från trycket
+                                                                                 den 9 maj 2014
+
+beslutade den 16 april 2014.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning att 7 och 8 §§ ska ha följande lydelse.
+
+7 § Den eller de som beslutar om ett betyg ska datera uppgiften i betygs-
+katalogen och förse uppgiften med egenhändig signatur. Förs betygskatalogen
+elektroniskt får uppgiften i stället signeras med en sådan avancerad elektro-
+nisk signatur som avses i 2 § lagen (2000:832) om kvalificerade elektroniska
+signaturer.
+
+8 § En betygskatalog ska innehålla
+   1. Statistiska centralbyråns skolenhetskod,
+   2. skolform och i förekommande fall nivå inom skolformen,
+   3. namn på huvudman, skolenhet och den kommun där skolenheten är belä-
+
+gen,
+   4. namn på eleven och elevens personnummer, samt
+   5. namn och titel på den eller de som har beslutat om betyg.
+
+   Dessa föreskrifter träder i kraft två veckor efter den dag då föreskrifterna
+enligt uppgift på dem utkom från trycket.
+
+På Skolverkets vägnar
+
+ANNA EKSTRÖM
+
+                              Anna Sundborg
+
+                                                                                 1
+Ansvarig utgivare: Jonas Nordström
+Redaktör: Ingela Byström
+Redaktionens adress: Skolverket, 106 20 Stockholm
+Telefon: 08-527 332 00
+Telefax: 08-24 44 20
+Prenumeration och separatexemplar:
+Fritzes kundservice, 106 47 Stockholm
+Telefon 08-598 191 90, orderfax 08-598 191 91
+E-post: order.fritzes@nj.se
+Internet: www.fritzes.se
+
+Elanders Sverige AB, 2014
+
+=== AMENDMENT SKOLFS 2016:52 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                      SKOLFS 2016:52
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                              Utkom från trycket
+vuxenutbildning;                                                                  den 15 juni 2016
+
+beslutade den 1 juni 2016.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning
+
+   dels att nuvarande 11–13 §§ ska betecknas 12, 13 och 11 §§,
+   dels att nya 11–13 §§ ska ha följande lydelse,
+   dels att 2, 9, 10, 14 och 15 §§ samt bilaga 1 till föreskrifterna ska ha föl-
+jande lydelse,
+   dels att rubriken närmast före nuvarande 13 § ska placeras närmast före nya
+11 § och ha följande lydelse.
+
+2 § Föreskrifterna gäller för kommunal vuxenutbildning och särskild utbild-
+ning för vuxna.
+
+   Det som sägs om huvudman i dessa föreskrifter gäller även för sådan
+utbildningsanordnare som enligt 5 eller 6 kap. förordningen (2011:1108) om
+vuxenutbildning anordnar utbildning motsvarande kommunal vuxenutbild-
+ning eller särskild utbildning för vuxna. Det som sägs om skolenhet i dessa
+föreskrifter gäller även sådan verksamhet där utbildning motsvarande kom-
+munal vuxenutbildning eller särskild utbildning för vuxna enligt 5 eller 6 kap.
+förordningen om vuxenutbildning bedrivs.
+
+   Med personnummer avses i dessa föreskrifter personnummer eller motsva-
+rande.
+
+9 § En betygskatalog i kommunal vuxenutbildning på grundläggande nivå
+ska innehålla kursens namn, verksamhetspoäng, kurskod samt elevens betyg
+efter genomgången kurs.
+
+   Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+skollagen (2010:800) anges i betygskatalogen.
+
+                                                                                                                     1
+SKOLFS 2016:52     Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+                betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+                (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                ska göras i betygskatalogen om en gymnasieexamen har utfärdats samt vilka
+                kurser som tagits med i gymnasieexamen.
+
+                10 §1 En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+                innehålla kursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+                genomgången kurs.
+
+                   Om eleven har genomgått delkurs, orienteringskurs eller individuell kurs
+                ska betygskatalogen innehålla uppgifter om
+
+                   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+                genomgången delkurs,
+
+                   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                i intyg på genomgången orienteringskurs, eller
+
+                   3. individuella kursens namn, verksamhetspoäng, kurskod samt uppgif-
+                terna i intyg på genomgången individuell kurs.
+
+                   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+                skollagen (2010:800) samt elevens betyg på gymnasiearbetet anges i
+                betygskatalogen.
+
+                   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+                betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+                (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                ska göras i betygskatalogen om en gymnasieexamen har utfärdats samt vilka
+                kurser som tagits med i gymnasieexamen.
+
+                Uppgifter om beslut om betyg och intyg för kommunal vuxenutbildning i
+                svenska för invandrare
+
+                11 § En betygskatalog för kommunal vuxenutbildning i svenska för invand-
+                rare ska innehålla kursens namn, kurskod samt elevens betyg efter genom-
+                gången kurs.
+
+                   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+                skollagen (2010:800) anges i betygskatalogen.
+
+                   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+                betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+                (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                12 §2 En betygskatalog i särskild utbildning för vuxna på grundläggande
+                nivå ska innehålla kursens namn, verksamhetspoäng, kurskod samt elevens
+                betyg efter genomgången kurs.
+
+                   Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo-
+                gen innehålla uppgifter om
+
+                1 Senaste lydelse SKOLFS 2013:150.
+                2 Senaste lydelse av förutvarande 11 § SKOLFS 2013:150.
+2
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter       SKOLFS 2016:52
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 18,
+19 eller 23 § skollagen (2010:800) anges i betygskatalogen.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+som tagits med i slutbetyget.
+
+13 §3 En betygskatalog i särskild utbildning för vuxna på gymnasial nivå
+ska innehålla kursens namn, gymnasiesärskolepoäng, kurskod samt elevens
+betyg efter genomgången kurs.
+
+   Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 19
+och 23 §§ skollagen (2010:800) samt elevens betyg på gymnasiesärskolearbe-
+tet anges i betygskatalogen.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om ett gymnasiesärskolebevis har utfärdats samt
+vilka kurser som tagits med i gymnasiesärskolebeviset.
+
+14 § Bestämmelser om rättelse av betyg och om ändring av uppenbart orik-
+tiga betyg finns i 3 kap. 19 och 20 §§ skollagen (2010:800).
+
+   Av bestämmelserna i 20 kap. 45 § och 21 kap. 24 § skollagen framgår att
+vad som sägs i 3 kap. 19 och 20 §§ skollagen om rättelse och ändring av betyg
+även är tillämpligt på intyg.
+
+   Rättelser och ändringar ska anges i betygskatalogen. Om ett betyg eller
+intyg rättas eller ändras ska såväl det gamla som det nya betyget och intyget
+framgå. Rättelser och ändringar ska dateras och signeras på samma sätt som
+anges i 7 §.
+
+   Det ska framgå av betygskatalogen om det är en rättelse eller ändring som
+är beslutad.
+
+15 §4 Utdrag ur betygskatalogen från kommunal vuxenutbildning och sär-
+skild utbildning för vuxna ska innehålla de uppgifter som anges i bilaga 1 och
+vara utformade på det sätt som anges i bilaga 2 till dessa föreskrifter.
+
+3 Senaste lydelse av förutvarande 12 § SKOLFS 2013:150.
+4 Senaste lydelse SKOLFS 2012:88.
+                                                                                3
+SKOLFS 2016:52
+
+                Dessa föreskrifter träder i kraft den 1 juli 2016.
+
+                På Skolverkets vägnar
+
+                ANNA EKSTRÖM
+
+                                       Alida Aspelund-Liljequist
+
+4
+                                       Bilaga 15 SKOLFS 2016:52
+
+Uppgifter i utdrag ur betygskatalogen
+
+2. Kolumner
+
+C. Kolumn för betyg
+I denna kolumn ska betyg på respektive kurs, delkurs, gymnasiearbete och
+gymnasiesärskolearbete anges.
+
+   Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § eller 21 kap.
+20 b § skollagen (2010:800) så ska det enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+   För kurser som inte betygssätts enligt 21 kap. 18 § skollagen eller 4 kap.
+7 § förordningen om vuxenutbildning samt om en elev i särskild utbildning
+för vuxna inte uppnått kraven för betyget E spärras betygskolumnen med föl-
+jande markering: ***.
+
+   Betygsbeteckningarna ska vänsterställas.
+   Kolumnen ska vara rastrerad.
+
+D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+
+3. Noteringar
+
+Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+• en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+
+   inte är en nationell delkurs
+• en beskrivning av den individuella kursens innehåll och omfattning
+• en beskrivning av orienteringskursens innehåll och omfattning
+• en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+   med olika innehåll eller specialområdeskurs
+• en beskrivning av gymnasiearbetets innehåll
+• en beskrivning av gymnasiesärskolearbetets innehåll.
+Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till utdra-
+get.
+
+4. Underskrift
+
+5 Senaste lydelse SKOLFS 2013:150.                                               5
+
+=== AMENDMENT SKOLFS 2018:7 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                       SKOLFS 2018:7
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                               Utkom från trycket
+vuxenutbildning;                                                                   den 4 juni 2018
+
+beslutade den 10 april 2018.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning
+
+   dels att 1, 7, 10, 13 och 15 §§ ska ha följande lydelse,
+   dels att det i föreskrifterna ska införas två nya bilagor, bilaga 3 och 4, av
+följande lydelse.
+
+1 §1 Dessa föreskrifter innehåller bestämmelser dels om hur betygskatalo-
+gen ska utformas, dels om hur ett utdrag ur betygskatalogen ska utformas. I
+bilagorna 1–4 regleras utformningen av utdrag ur betygskatalogen.
+
+   Bestämmelser om betygskatalog finns även i 4 kap. 11 och 12 §§ förord-
+ningen (2011:1108) om vuxenutbildning.
+
+7 §2 Den eller de som beslutar om ett betyg ska datera uppgiften i betygs-
+katalogen och förse uppgiften med egenhändig signatur. Om betygskatalogen
+förs elektroniskt får uppgiften i stället skrivas under elektroniskt. Det ska ske
+med en sådan avancerad elektronisk underskrift som avses i artikel 3 i
+Europaparlamentets och rådets förordning (EU) nr 910/2014 av den 23 juli
+2014 om elektronisk identifiering och betrodda tjänster för elektroniska trans-
+aktioner på den inre marknaden och om upphävande av direktiv 1999/93/EG,
+i den ursprungliga lydelsen.
+
+10 §3 En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+innehålla kursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+genomgången kurs.
+
+   Om eleven har genomgått delkurs, orienteringskurs, individuell kurs eller
+sammanhållen yrkesutbildning ska betygskatalogen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs,
+
+1 Senaste lydelse SKOLFS 2012:88.
+2 Senaste lydelse SKOLFS 2014:22.
+3 Senaste lydelse SKOLFS 2016:52.
+                                                                                   1
+SKOLFS 2018:7     2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+               i intyg på genomgången orienteringskurs,
+
+                  3. individuella kursens namn, verksamhetspoäng, kurskod samt uppgif-
+               terna i intyg på genomgången individuell kurs, eller
+
+                  4. den sammanhållna yrkesutbildningens namn, gymnasiepoäng samt kod
+               eller annan beteckning.
+
+                  I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+               skollagen (2010:800) samt elevens betyg på gymnasiearbetet anges i be-
+               tygskatalogen.
+
+                  Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett be-
+               tyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                  Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+               (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+               ska göras i betygskatalogen om en gymnasieexamen har utfärdats samt vilka
+               kurser som tagits med i gymnasieexamen.
+
+               13 §4 En betygskatalog i särskild utbildning för vuxna på gymnasial nivå
+               ska innehålla kursens namn, gymnasiesärskolepoäng, kurskod samt elevens
+               betyg efter genomgången kurs.
+
+                  Om eleven har genomgått delkurs, orienteringskurs eller sammanhållen
+               yrkesutbildning ska betygskatalogen innehålla uppgifter om
+
+                  1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+               genomgången delkurs,
+
+                  2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+               i intyg på genomgången orienteringskurs, eller
+
+                  3. den sammanhållna yrkesutbildningens namn, gymnasiesärskolepoäng
+               samt kod eller beteckning.
+
+                  I förekommande fall ska uppgifter i intyg som utfärdats enligt 21 kap. 19
+               och 23 §§ skollagen (2010:800) samt elevens betyg på gymnasiesärskolearbe-
+               tet anges i betygskatalogen.
+
+                  Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+               (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+               ska göras i betygskatalogen om ett gymnasiesärskolebevis har utfärdats samt
+               vilka kurser som tagits med i gymnasiesärskolebeviset.
+
+               15 §5 Utdrag ur betygskatalogen från kommunal vuxenutbildning och sär-
+               skild utbildning för vuxna ska innehålla de uppgifter som anges i bilaga 1 och
+               vara utformade på det sätt som anges i bilaga 2. Bilaga till utdrag ur betygs-
+               katalog om sammanhållen yrkesutbildning ska innehålla de uppgifter som an-
+               ges i bilaga 3 och vara utformad på det sätt som anges i bilaga 4.
+
+               Dessa föreskrifter träder i kraft den 1 juli 2018.
+
+               4 Paragrafen fick sin nuvarande beteckning genom SKOLFS 2016:52.
+               5 Senaste lydelse SKOLFS 2016:52.
+2
+På Skolverkets vägnar                SKOLFS 2018:7
+PETER FREDRIKSSON
+
+                       Eva Nordlund
+
+                                     3
+SKOLFS 2018:7  Bilaga 3
+
+               Uppgifter om sammanhållen yrkesutbildning i bilaga till utdrag
+               ur betygskatalogen
+
+               1. Dokumenthuvud
+
+               Bilagan till utdraget ur betygskatalogen om sammanhållen yrkesutbildning
+               ska innehålla ett dokumenthuvud. Dokumenthuvudet får innehålla huvud-
+               mannens eller skolenhetens logotyp på den plats som anges i bilaga 4.
+
+               Dokumenthuvudet på bilagans första sida ska innehålla följande uppgifter:
+               • dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur be-
+
+                  tygskatalogen
+               • skolform
+               • datum för utfärdande
+               • namn på huvudman och namn på skolenhet
+               • sidnumrering
+               • elevens efternamn, tilltalsnamn och personnummer
+               • Statistiska centralbyråns skolenhetskod.
+
+               Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+               • dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur be-
+
+                  tygskatalogen
+               • skolform
+               • datum för utfärdande
+               • namn på huvudman och namn på skolenhet
+               • sidnumrering
+               • elevens efternamn, tilltalsnamn och personnummer
+               • Statistiska centralbyråns skolenhetskod.
+
+               2. Beskrivning av vilket eller vilka yrkesområden utbildningen är
+               avsedd för
+
+               Bilagan ska innehålla ett fält för beskrivning av vilket eller vilka yrkesområ-
+               den som den sammanhållna yrkesutbildningen är avsedd för.
+
+                  I fältet ska dessutom den sammanhållna yrkesutbildningens kod eller be-
+               teckning anges.
+
+               3. Notering om utbildningen har genomförts som lärlingsutbildning
+
+               I fältet ska det anges om utbildningen har genomförts som lärlingsutbildning.
+
+               4. Kolumn för kursnamn
+
+               Bilagan ska innehålla en kolumn för kurs. I denna kolumn ska kurser och del-
+               kurser som ingår i den sammanhållna yrkesutbildningen som eleven har
+               genomgått redovisas i bokstavs- och eventuell nummerordning.
+
+4
+5. Kolumn för kurskod                                                            SKOLFS 2018:7
+
+Bilagan ska innehålla en kolumn för kurskod. I denna kolumn anges Skolver-
+kets kurskod för kurs eller delkurs. Om kursnamnet skrivs på fler än en rad
+ska kurskoden anges på den sista raden.
+
+   Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg an-
+ges.
+
+6. Beskrivning av kunskaper, förmågor och färdigheter
+
+Bilagan ska innehålla ett fält för beskrivning av kunskaper, förmågor och fär-
+digheter. I detta fält ska de kunskaper, förmågor och färdigheter som utbild-
+ningen syftar till att ge eleven i förhållande till nationella kurs- och ämnes-
+planer anges.
+
+7. Förklaring
+
+Bilagan ska innehålla en förklaring om att betyg på kurser i den samman-
+hållna yrkesutbildningen framgår av utdraget ur betygskatalogen.
+
+8. Underskrift
+
+Rektorn ska skriva under sista sidan i bilagan samt signera varje annan sida i
+bilagan. Underskriften på sista sidan i bilagan ska ges ett namnförtydligande.
+
+                                                                                 5
+SKOLFS 2018:7                                                                                                                         Bilaga 4
+
+         SAMMANHÅLLEN YRKESUTBILDNING                                                                               Plats för logotyp
+
+            bilaga till utdrag ur betygskatalogen
+            Skolform:...............................................................................
+
+                                                                                                      Sidnr ................................................
+                                                                                                      Datum för utfärdande: ...................
+
+Yrkesområde.........................................................................                  Kod...................................................
+Antal gymnasiepoäng/gymnasiesärskolepoäng ...............                                             Skolenhetskod ................................
+Huvudman och skolenhet....................................................
+
+Efternamn, tilltalsnamn                                                                               Personnummer
+
+............................................................................................... ..........................................................
+
+Utbildningen har utförts som lärlingsutbildning
+
+Ȟ Ja  Ȟ Nej
+
+Kurser i den sammanhållna yrkesutbildningen som eleven har genomgått                                                Kurskod
+
+Kunskaper, förmågor och färdigheter som utbildningen syftar till
+
+        Rektorns underskrift
+        ...............................................................................................
+        Rektors namnförtydligande
+        ...............................................................................................
+
+        Betyg på kurser i den sammanhållna yrkesutbildningen framgår av utdraget ur betygskatalogen.
+
+6
+Ansvarig utgivare: Anna Westerholm
+Redaktörer: Ingela Byström och Lena Nordqvist
+Redaktionens adress: Skolverket, 106 20 Stockholm
+Telefon: 08-527 332 00
+Telefax: 08-24 44 20
+Prenumeration och separatexemplar:
+Norstedts Juridik kundservice, 106 47 Stockholm
+Telefon 08-598 191 90
+E-post: kundservice@nj.se
+Internet: www.nj.se/offentligapublikationer
+
+Elanders Sverige AB, 2018
+
+=== AMENDMENT SKOLFS 2020:58 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                             SKOLFS 2020:58
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog                                         Utkom från trycket
+för vuxenutbildning;                                                     den 9 april 2020
+
+beslutade den 1 april 2020.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket att bilaga 3 och 4 till Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för vuxenutbildning ska ha följande
+lydelse.
+
+Dessa föreskrifter träder i kraft 15 maj 2020.
+
+På Skolverkets vägnar
+
+PETER FREDRIKSSON
+
+                             Lisa Ahlström
+
+                                                                         1
+SKOLFS 2020:58                                    Bilaga 31
+
+                Uppgifter om sammanhållen yrkesutbildning i bilaga till utdrag
+                ur betygskataloger
+
+                7. Förklaring
+                Bilagan ska innehålla en förklaring om att betyg på kurser i den samman-
+                hållna yrkesutbildningen framgår av ett eller flera utdrag ur en eller flera
+                betygskataloger.
+
+                8. Underskrift
+
+2               1 Senaste lydelse SKOLFS 2018:7.
+SAMMANHÅLLEN YRKESUTBILDNING                                                               Bilaga 42 SKOLFS 2020:58
+
+bilaga till utdrag ur betygskatalogen                                                     Plats för logotyp
+
+Skolform: ..............................................................................
+
+                                                                                          Sidnr ...............................................
+                                                                                          Datum för utfärdande: ...................
+
+Yrkesområde ........................................................................      Kod ..................................................
+Antal gymnasiepoäng/gymnasiesärskolepoäng ...............                                 Skolenhetskod ................................
+Huvudman och skolenhet ...................................................
+
+Efternamn, tilltalsnamn                                                                   Personnummer
+
+............................................................................................... .........................................................
+
+Utbildningen har utförts som lärlingsutbildning
+
+ Ja   Nej
+
+Kurser i den sammanhållna yrkesutbildningen som eleven har genomgått                                    Kurskod
+
+Kunskaper, förmågor och färdigheter som utbildningen syftar till
+
+Rektorns underskrift
+
+...............................................................................................
+Rektors namnförtydligande
+
+...............................................................................................
+Betyg på kurser i den sammanhållna yrkesutbildningen framgår av ett eller flera utdrag ur en eller flera
+betygskataloger.
+
+2 Senaste lydelse SKOLFS 2018:7.                                                                                                                           3
+
+=== AMENDMENT SKOLFS 2020:169 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                     SKOLFS 2020:169
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                             Utkom från trycket
+vuxenutbildning;                                                                 den 9 september 2020
+
+beslutade den 19 augusti 2020.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning
+
+   dels att rubriken närmast före 2 § ska utgå,
+   dels att 2 och 12–15 §§, rubriken närmast före 12 § samt bilaga 1 till före-
+skrifterna ska ha följande lydelse,
+   dels att rubriken närmast före 9 § ska lyda ”Uppgifter om beslut om betyg
+och intyg för kommunal vuxenutbildning på grundläggande och gymnasial
+nivå”.
+
+2 §1 Föreskrifterna gäller för kommunal vuxenutbildning.
+   Det som sägs om huvudman i dessa föreskrifter gäller även för sådan ut-
+
+bildningsanordnare som enligt 5 eller 6 kap. förordningen (2011:1108) om
+vuxenutbildning anordnar utbildning motsvarande kommunal vuxenutbild-
+ning. Det som sägs om skolenhet i dessa föreskrifter gäller även sådan verk-
+samhet där utbildning motsvarande kommunal vuxenutbildning enligt 5 eller
+6 kap. förordningen om vuxenutbildning bedrivs.
+
+   Med personnummer avses i dessa föreskrifter personnummer eller motsva-
+rande.
+
+Uppgifter om beslut om betyg och intyg för kommunal
+vuxenutbildning som särskild utbildning på grundläggande och
+gymnasial nivå
+
+12 §2 En betygskatalog i kommunal vuxenutbildning som särskild utbild-
+ning på grundläggande nivå ska innehålla kursens namn, verksamhetspoäng,
+kurskod samt elevens betyg efter genomgången kurs.
+
+   Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+1 Senaste lydelse SKOLFS 2016:52.
+2 Senaste lydelse SKOLFS 2016:52.
+                                                                                 1
+SKOLFS 2020:169 2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+
+                             i intyg på genomgången orienteringskurs.
+                                I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 35,
+
+                             36 eller 44 § skollagen (2010:800) anges i betygskatalogen.
+                                Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+
+                             (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+                                Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+
+                             ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+                             som tagits med i slutbetyget.
+
+                             13 §3 En betygskatalog i kommunal vuxenutbildning som särskild utbild-
+                             ning på gymnasial nivå ska innehålla kursens namn, gymnasiesärskolepoäng,
+                             kurskod samt elevens betyg efter genomgången kurs.
+
+                                Om eleven har genomgått delkurs, orienteringskurs eller sammanhållen
+                             yrkesutbildning ska betygskatalogen innehålla uppgifter om
+
+                                1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+                             genomgången delkurs,
+
+                                2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                             i intyg på genomgången orienteringskurs, eller
+
+                                3. den sammanhållna yrkesutbildningens namn, gymnasiesärskolepoäng
+                             samt kod eller beteckning.
+
+                                I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 36
+                             eller 44 §§ skollagen (2010:800) samt elevens betyg på gymnasiesärskolear-
+                             betet anges i betygskatalogen.
+
+                                Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen
+                             (2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+                                Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                             ska göras i betygskatalogen om ett gymnasiesärskolebevis har utfärdats samt
+                             vilka kurser som tagits med i gymnasiesärskolebeviset.
+
+                             14 §4 Bestämmelser om rättelse av betyg och om ändring av uppenbart orik-
+                             tiga betyg finns i 3 kap. 19 och 20 §§ skollagen (2010:800).
+
+                                Av bestämmelserna i 20 kap. 45 § skollagen framgår att vad som sägs i
+                             3 kap. 19 och 20 §§ skollagen om rättelse och ändring av betyg även är
+                             tillämpligt på intyg.
+
+                                Rättelser och ändringar ska anges i betygskatalogen. Om ett betyg eller in-
+                             tyg rättas eller ändras ska såväl det gamla som det nya betyget och intyget
+                             framgå. Rättelser och ändringar ska dateras och signeras på samma sätt som
+                             anges i 7 §.
+
+                                Det ska framgå av betygskatalogen om det är en rättelse eller ändring som
+                             är beslutad.
+
+                             15 §5 Utdrag ur betygskatalogen från kommunal vuxenutbildning ska inne-
+                             hålla de uppgifter som anges i bilaga 1 och vara utformade på det sätt som an-
+                             ges i bilaga 2. Bilaga till utdrag ur betygskatalog om sammanhållen yrkes-
+                             utbildning ska innehålla de uppgifter som anges i bilaga 3 och vara utformad
+                             på det sätt som anges i bilaga 4.
+
+   3 Senaste lydelse SKOLFS 2018:7.
+   4 Senaste lydelse SKOLFS 2016:52.
+   5 Senaste lydelse SKOLFS 2018:7.
+2
+                                                       SKOLFS 2020:169
+
+Dessa föreskrifter träder i kraft den 1 oktober 2020.
+
+På Skolverkets vägnar
+
+PETER FREDRIKSSON
+
+                       Anna Sundborg
+
+                                                       3
+SKOLFS 2020:169                                     Bilaga 16
+
+                 Uppgifter i utdrag ur betygskatalogen
+
+                 1. Dokumenthuvud
+
+                 Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokument-
+                 huvudet får innehålla huvudmannens eller skolenhetens logotyp på den plats
+                 som anges i bilaga 2.
+
+                 Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+                 och utformas enligt följande:
+
+                 • dokumentnamn: Utdrag ur betygskatalogen
+                 • skolform och i förekommande fall nivå inom skolformen
+                 • datum för utfärdande
+                 • namn på huvudman och namn på skolenhet
+                 • sidnumrering exkl. bilagor
+                 • antal bilagor
+                 • elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+                    mer ska vara rastrerat)
+                 • Statistiska centralbyråns skolenhetskod.
+
+                 Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+
+                 • dokumentnamn: Utdrag ur betygskatalogen
+                 • skolform och i förekommande fall nivå inom skolformen
+                 • datum för utfärdande
+                 • namn på huvudman och namn på skolenhet
+                 • sidnumrering exkl. bilagor
+                 • elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+                    mer ska vara rastrerat)
+                 • Statistiska centralbyråns skolenhetskod.
+
+                 2. Kolumner
+
+                 Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+                 A. Kolumn för kursnamn, gymnasiearbete eller gymnasiesärskolearbete
+
+                 I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+                 nummerordning.
+
+                    Gymnasiearbete respektive gymnasiesärskolearbete ska redovisas efter
+                 kurserna. I kolumnen ska Gymnasiearbete eller Gymnasiesärskolearbete skri-
+                 vas.
+
+                    Redovisningen får inte innehålla blankrader.
+
+4                6 Senaste lydelse SKOLFS 2016:52.
+B. Kolumn för kurskod respektive kod för gymnasiearbete eller                   SKOLFS 2020:169
+gymnasiesärskolearbete
+
+I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för gymna-
+siearbete eller gymnasiesärskolearbete. Om kursnamnet skrivs på fler än en
+rad ska kurskoden anges på den sista raden.
+
+   Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg an-
+ges.
+
+C. Kolumn för betyg
+
+I denna kolumn ska betyg på respektive kurs, delkurs, gymnasiearbete och
+gymnasiesärskolearbete anges.
+
+   Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § skollagen
+(2010:800) ska det enligt 4 kap. 11 § förordningen (2011:1108) om vuxenut-
+bildning markeras med ett horisontellt streck.
+
+   För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap.
+7 § förordningen om vuxenutbildning samt om en elev i kommunal vuxenut-
+bildning som särskild utbildning inte uppnått kraven för betyget E spärras be-
+tygskolumnen med följande markering: ***.
+
+   Betygsbeteckningarna ska vänsterställas.
+   Kolumnen ska vara rastrerad.
+
+D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+
+För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn an-
+ges antalet fastställda gymnasiepoäng för varje kurs eller gymnasiearbete.
+
+   För kommunal vuxenutbildning som särskild utbildning på gymnasial nivå
+ska det i denna kolumn anges antalet fastställda gymnasiesärskolepoäng för
+varje kurs eller gymnasiesärskolearbete.
+
+   Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+E. Kolumn för markeringar
+Om kursen är en delkurs ska kursen markeras med DK.
+
+F. Kolumn för datum av betygssättning
+
+I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs,
+gymnasiearbete och gymnasiesärskolearbete.
+
+   Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+G. Kolumn för övriga upplysningar
+
+I denna kolumn ska titel eller annan benämning på gymnasiearbetet eller
+gymnasiesärskolearbetet anges.
+
+   Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+                                                                                5
+SKOLFS 2020:169 3. Noteringar
+
+                             Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+                             Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+
+                             • en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+                                 inte är en nationell delkurs
+
+                             • en beskrivning av den individuella kursens innehåll och omfattning
+                             • en beskrivning av orienteringskursens innehåll och omfattning
+                             • en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+                                 med olika innehåll eller specialområdeskurs
+                             • en beskrivning av gymnasiearbetets innehåll
+                             • en beskrivning av gymnasiesärskolearbetets innehåll.
+
+                                Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till ut-
+                             draget.
+
+   4. Underskrift
+
+   Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+   varje annan sida i utdraget och i förekommande fall bilaga till utdraget. Un-
+   derskriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+   5. Förklaringar
+
+   Av utdraget ska följande förklaringar framgå:
+      Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta be-
+
+   tyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt resultat
+   betecknas med F. Inom kommunal vuxenutbildning som särskild utbildning
+   används inte beteckningen F. Betyg sätts inte på kurser inom kommunal vux-
+   enutbildning som särskild utbildning som motsvarar träningsskolan. Betyg
+   sätts inte på orienteringskurser eller individuella kurser. Endast betyget E och
+   F kan sättas på gymnasiearbetet. För betyg satta före den 1 juli 2013 inom sär-
+   skild utbildning för vuxna på gymnasial nivå används beteckningarna G eller
+   VG.
+
+      Vidare ska det framgå vad som avses med de markeringar och förkort-
+   ningar som används i utdraget.
+
+   –––  Betyg har inte kunnat sättas
+   ***  Spärrmarkering
+   DK   Om kursen är en delkurs
+
+6
+
+=== AMENDMENT SKOLFS 2021:30 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                       SKOLFS 2021:30
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                               Utkom från trycket
+vuxenutbildning;                                                                   den 18 juni 2021
+
+beslutade den 26 maj 2021.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föres­kriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning att 9, 10 och 13 §§ samt bilaga 1 och 2
+till föreskrifterna ska ha följande lydelse.
+
+9 §1  En betygskatalog i kommunal vuxenutbildning på grundläggande nivå
+ska innehålla kursens namn, verksamhetspoäng, kurskod samt elevens betyg
+efter genomgången kurs.
+
+   Om eleven har genomgått delkurs eller orienteringskurs ska betygskatalo­
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+skollagen (2010:800) anges i betygskatalogen.
+
+   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+om vuxenutbildning markeras med ett horisontellt streck.
+
+  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+som tagits med i slutbetyget.
+
+10 §2  En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+innehålla kursens namn, gymnasiepoäng, kurskod samt elevens betyg efter
+genomgången kurs.
+
+   Om eleven har genomgått delkurs, orienteringskurs, individuell kurs eller
+sammanhållen yrkesutbildning ska betygskatalogen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs,
+
+1 Senaste lydelse SKOLFS 2016:52.
+
+2 Senaste lydelse SKOLFS 2018:7.                                                   1
+SKOLFS 2021:30     2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                i intyg på genomgången orienteringskurs,
+
+                   3. individuella kursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                i intyg på genomgången individuell kurs, eller
+
+                   4. den sammanhållna yrkesutbildningens namn, gymnasiepoäng samt kod
+                eller annan beteckning.
+
+                   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+                skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i betygs­
+                katalogen.
+
+                   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+                betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+                om vuxenutbildning markeras med ett horisontellt streck.
+
+                  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                ska göras i betygskatalogen om ett examensbevis har utfärdats samt vilka kur­
+                ser som tagits med i examensbeviset.
+
+                13 §3  En betygskatalog i kommunal vuxenutbildning som särskild utbildning
+                på gymnasial nivå ska innehålla kursens namn, gymnasiesärskolepoäng,
+                kurskod samt elevens betyg efter genomgången kurs.
+
+                   Om eleven har genomgått delkurs, orienteringskurs eller sammanhållen
+                y­ rkesutbildning ska betygskatalogen innehålla uppgifter om
+
+                   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+                genomgången delkurs,
+
+                   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                i intyg på genomgången orienteringskurs, eller
+
+                   3. den sammanhållna yrkesutbildningens namn, gymnasiesärskolepoäng
+                samt kod eller beteckning.
+
+                   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 36
+                eller 44 § skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i
+                betygskatalogen.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+                om vuxenutbildning markeras med ett horisontellt streck.
+
+                  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                ska göras i betygskatalogen om ett komvuxbevis har utfärdats samt vilka kur­
+                ser som tagits med i komvuxbeviset.
+
+                   1. Dessa föreskrifter träder i kraft den 1 juli 2021.
+                   2. För utdrag ur betygskatalogen som avser gymnasiearbeten eller gymna­
+                siesärskolearbeten som har genomförts före ikraftträdandet gäller föreskrifter­
+                na i den äldre lydelsen.
+
+                På Skolverkets vägnar
+
+                PETER FREDRIKSSON
+
+                                                    Jan Lindblom
+
+2               3 Senaste lydelse SKOLFS 2020:169.
+                                                                          Bilaga 14 SKOLFS 2021:30
+
+Uppgifter i utdrag ur betygskatalogen
+
+1. Dokumenthuvud
+
+Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokument­
+huvudet får innehålla huvudmannens eller skolenhetens logotyp på den plats
+som anges i bilaga 2.
+
+Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+och utformas enligt följande:
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• antal bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum­
+
+  mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum­
+
+  mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+2. Kolumner
+
+Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+A. Kolumn för kursnamn och komvuxarbete
+
+I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+nummerordning.
+
+   Komvuxarbete ska redovisas efter kurserna. I kolumnen ska Komvuxarbete
+skrivas.
+
+   Redovisningen får inte innehålla blankrader.
+
+B. Kolumn för kurskod och kod för komvuxarbete
+
+I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för komvux­
+arbete. Om kursnamnet skrivs på fler än en rad ska kurskoden anges på den
+sista raden.
+
+4 Senaste lydelse SKOLFS 2020:169.  3
+SKOLFS 2021:30 Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+                            innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg an­
+
+                            ges.
+
+   C. Kolumn för betyg
+
+   I denna kolumn ska betyg på respektive kurs, delkurs och komvuxarbete an­
+   ges.
+
+      Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § skollagen
+   (2010:800) ska det enligt 4 kap. 11 § förordningen (2011:1108) om vuxen­
+   utbildning markeras med ett horisontellt streck.
+
+      För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap. 7 §
+   förordningen om vuxenutbildning samt om en elev i kommunal vuxenutbild­
+   ning som särskild utbildning inte uppnått kraven för betyget E spärras
+   b­ etygskolumnen med följande markering: ***.
+
+      Betygsbeteckningarna ska vänsterställas.
+      Kolumnen ska vara rastrerad.
+
+   D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+
+   För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+   anges antalet fastställda gymnasiepoäng för varje kurs eller komvuxarbete.
+
+      För kommunal vuxenutbildning som särskild utbildning på gymnasial nivå
+   ska det i denna kolumn anges antalet fastställda gymnasiesärskolepoäng för
+   varje kurs eller komvuxarbete.
+
+      Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+   E. Kolumn för markeringar
+   Om kursen är en delkurs ska kursen markeras med DK.
+
+   F. Kolumn för datum av betygssättning
+
+   I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs
+   och komvuxarbete.
+
+      Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+   G. Kolumn för övriga upplysningar
+
+   I denna kolumn ska titel eller annan benämning på komvuxarbetet anges.
+      Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+   3. Noteringar
+
+   Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+   Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+
+   • en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+
+   inte är en nationell delkurs
+
+   • en beskrivning av den individuella kursens innehåll och omfattning
+
+4  • en beskrivning av orienteringskursens innehåll och omfattning
+• en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas        SKOLFS 2021:30
+  med olika innehåll eller specialområdeskurs
+
+• en beskrivning av komvuxarbetets innehåll.
+   Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till ut­
+
+draget.
+
+4. Underskrift
+
+Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+varje annan sida i utdraget och i förekommande fall bilaga till utdraget.
+­Underskriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+5. Förklaringar
+
+Av utdraget ska följande förklaringar framgå:
+   Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta betyg
+
+betecknas med A och lägsta betyg med E. Betyg för icke godkänt resultat be­
+tecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom
+kommunal vuxenutbildning som särskild utbildning används inte beteckning­
+en F. Betyg sätts inte på kurser inom kommunal vuxenutbildning som särskild
+utbildning som motsvarar träningsskolan. Betyg sätts inte på orienteringskur­
+ser eller individuella kurser. För betyg satta före den 1 juli 2013 inom särskild
+utbildning för vuxna på gymnasial nivå används beteckningarna G eller VG.
+
+   Vidare ska det framgå vad som avses med de markeringar och förkortningar
+som används i utdraget.
+
+---  Betyg har inte kunnat sättas
+
+***  Spärrmarkering
+
+DK   Om kursen är en delkurs
+
+                                                                                   5
+                   Bilaga 3                                                                                                                                                                                                Bilaga 25
+
+SKOLFS 2021:30
+
+                             UTDRAG UR BETYGSKATALOGEN                                                                                                                                                    Plats för logotyp
+
+                             Skolform:                                                                                                                                                                    Sidnr (av antal sidor)
+
+                             Datum för utfärdande                                                                                                                                                         ( Antal bilagor         )
+                               .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+                             Huvudman och skolenhet                                                                                                                                                       Skolenhetskod
+                               .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+                                                                                                                                                                                                          Personnummer
+                             Efternamn, tilltalsnamn
+
+   Kurs,                     Kurskod, Betyg  Gymnasie-           Markeringar                                                                                                                              Datum för        Övriga
+   komvuxarbete              kod             poäng,
+                                             gymnasie-                                                                                                                                                    betygssättning upplysningar
+                                             särskole-
+                                             poäng
+
+   Noteringar:
+
+   Rektorns underskrift
+
+   ....................................................
+   Rektorns namnförtydligande
+
+   ....................................................
+
+   Betyg för godkända resultat betecknas med A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke
+   godkänt resultat betecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom kommunal vuxenutbildning som särskild
+   utbildning används inte beteckningen F. Betyg sätts inte på kurser inom kommunal vuxenutbildning som särskild utbildning som mot-
+   svarar träningsskolan. Betyg sätts inte på orienteringskurser eller individuella kurser. För betyg satta före den 1 juli 2013 inom särskild
+   utbildning för vuxna på gymnasial nivå används beteckningarna G eller VG.
+
+6                            5 Senaste lydelse SKOLFS 2013:150.
+
+=== AMENDMENT SKOLFS 2021:67 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                       SKOLFS 2021:67
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                               Utkom från trycket
+vuxenutbildning;                                                                   den 23 november 2021
+
+beslutade den 10 november 2021.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning att 12 och 13 §§ samt bilaga 1 och 2 till
+föreskrifterna ska ha följande lydelse.
+
+12 §1  En betygskatalog i kommunal vuxenutbildning som särskild utbild-
+ning på grundläggande nivå ska innehålla kursens namn, verksamhetspoäng,
+kurskod samt elevens betyg efter genomgången kurs.
+
+   Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo-
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 35,
+36 eller 44 § skollagen (2010:800) anges i betygskatalogen.
+
+   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+om vuxenutbildning markeras med ett horisontellt streck.
+
+   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+som tagits med i slutbetyget.
+
+13 §2  En betygskatalog i kommunal vuxenutbildning som särskild utbild-
+ning på gymnasial nivå ska innehålla kursens namn, gymnasiesärskolepoäng,
+kurskod samt elevens betyg efter genomgången kurs.
+
+   Om eleven har genomgått delkurs, orienteringskurs eller sammanhållen yr-
+kesutbildning ska betygskatalogen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs,
+
+1 Senaste lydelse SKOLFS 2020:169.
+
+2 Senaste lydelse SKOLFS 2021:30.                                                  1
+SKOLFS 2021:67     2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                i intyg på genomgången orienteringskurs, eller
+
+                   3. den sammanhållna yrkesutbildningens namn, gymnasiesärskolepoäng
+                samt kod eller beteckning.
+
+                   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 36
+                eller 44 § skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i
+                betygskatalogen.
+
+                   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+                betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+                   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+                om vuxenutbildning markeras med ett horisontellt streck.
+
+                   Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                ska göras i betygskatalogen om ett komvuxbevis har utfärdats samt vilka kur-
+                ser som tagits med i komvuxbeviset.
+
+                Dessa föreskrifter träder i kraft den 1 januari 2022.
+
+                På Skolverkets vägnar
+
+                PETER FREDRIKSSON
+
+                                       Anna Sundborg
+
+2
+                                                                           Bilaga 13 SKOLFS 2021:67
+
+Uppgifter i utdrag ur betygskatalogen
+
+1. Dokumenthuvud
+
+Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokumenthu-
+vudet får innehålla huvudmannens eller skolenhetens logotyp på den plats som
+anges i bilaga 2.
+
+Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+och utformas enligt följande:
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• antal bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+• Statistiska centralbyråns skolenhetskod.
+
+2. Kolumner
+
+Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+A. Kolumn för kursnamn och komvuxarbete
+I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+nummerordning.
+
+   Komvuxarbete ska redovisas efter kurserna. I kolumnen ska Komvuxarbete
+skrivas.
+
+   Redovisningen får inte innehålla blankrader.
+
+B. Kolumn för kurskod respektive kod för komvuxarbete
+I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för komvux-
+arbete. Om kursnamnet skrivs på fler än en rad ska kurskoden anges på den
+sista raden.
+
+   Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg ang-
+es.
+
+3 Senaste lydelse SKOLFS 2021:30.  3
+SKOLFS 2021:67  C. Kolumn för betyg
+                I denna kolumn ska betyg på respektive kurs, delkurs och komvuxarbete ang-
+                es.
+
+                   Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § skollagen
+                (2010:800) ska det enligt 4 kap. 11 § förordningen (2011:1108) om vuxenut-
+                bildning markeras med ett horisontellt streck.
+
+                   För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap. 7 §
+                förordningen om vuxenutbildning samt om en elev i kommunal vuxenutbild-
+                ning som särskild utbildning inte uppnått kraven för betyget E eller Godkänt
+                spärras betygskolumnen med följande markering: ***.
+
+                   Betygsbeteckningarna ska vänsterställas.
+                   Kolumnen ska vara rastrerad.
+
+                D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+                För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+                anges antalet fastställda gymnasiepoäng för varje kurs eller komvuxarbete.
+
+                   För kommunal vuxenutbildning som särskild utbildning på gymnasial nivå
+                ska det i denna kolumn anges antalet fastställda gymnasiesärskolepoäng för
+                varje kurs eller komvuxarbete.
+
+                   Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+                E. Kolumn för markeringar
+                Om kursen är en delkurs ska kursen markeras med DK.
+
+                F. Kolumn för datum av betygssättning
+                I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs
+                och komvuxarbete.
+
+                   Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+                G. Kolumn för övriga upplysningar
+                I denna kolumn ska titel eller annan benämning på komvuxarbetet anges.
+
+                   Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+                3. Noteringar
+
+                Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+                Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+                • en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+
+                    inte är en nationell delkurs
+                • en beskrivning av den individuella kursens innehåll och omfattning
+                • en beskrivning av orienteringskursens innehåll och omfattning
+                • en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+                    med olika innehåll eller specialområdeskurs
+                • en beskrivning av komvuxarbetets innehåll.
+                Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till utdraget.
+
+                            4. Underskrift
+
+                            Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+                            varje annan sida i utdraget och i förekommande fall bilaga till utdraget. Un-
+                            derskriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+4
+5. Förklaringar                                                                SKOLFS 2021:67
+
+Av utdraget ska följande förklaringar framgå:
+   Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial
+
+nivå och som särskild utbildning på gymnasial nivå betecknas med A, B, C, D
+eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke
+godkänt resultat inom kommunal vuxenutbildning på gymnasial nivå beteck-
+nas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom kommu-
+nal vuxenutbildning som särskild utbildning på gymnasial nivå används inte
+beteckningen F.
+
+   Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläg-
+gande nivå, som särskild utbildning på grundläggande nivå och i svenska för
+invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom
+kommunal vuxenutbildning på grundläggande nivå och i svenska för invand-
+rare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som sär-
+skild utbildning på grundläggande nivå används inte beteckningen Icke god-
+känt.
+
+   Betyg sätts inte på kurser inom kommunal vuxenutbildning som särskild
+utbildning som motsvarar träningsskolan. Betyg sätts inte på orienteringskur-
+ser eller individuella kurser.
+
+   För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på
+grundläggande nivå och i svenska för invandrare används beteckningarna A,
+B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal
+vuxenutbildning som särskild utbildning på grundläggande nivå användas be-
+teckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom
+särskild utbildning för vuxna på gymnasial nivå används beteckningarna G
+eller VG.
+
+   Vidare ska det framgå vad som avses med de markeringar och förkortningar
+som används i utdraget.
+
+--- Betyg har inte kunnat sättas
+
+*** Spärrmarkering
+
+DK Om kursen är en delkurs
+
+                                                                               5
+SKOLFS 2021:67                                                                                                                                                       Bilaga 24
+
+                                UTDRAG UR BETYGSKATALOGEN                                                                                 Plats för logotyp
+
+                                               Skolform:                                                                                  Sidnr (av antal sidor)
+
+                                                                                         Datum för utfärdande                             ( Antal bilagor         )
+                                                                               ........................
+                                                                                                                                          Skolenhetskod
+                                                                                         Huvudman och skolenhet
+                                                                               .........................................................
+
+   Kurs, komvux-         Kurskod,  Betyg  Gymnasie-      Markeringar Datum                                                                                 Övriga upp-
+   arbete                kod              poäng,                              för betygs-                                                                  lysningar
+                                          gymnasie-                           sättning
+                                          särskole-
+                                          poäng
+
+   Noteringar:
+
+   Rektorns underskrift
+
+   ....................................................
+
+   Rektorns namnförtydligande
+
+   ....................................................
+
+   Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial nivå och som särskild utbildning på gymnasial
+   nivå betecknas med A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt re-
+   sultat inom kommunal vuxenutbildning på gymnasial nivå betecknas med F. Endast betyget E och F kan sättas på komvux-
+   arbetet. Inom kommunal vuxenutbildning som särskild utbildning på gymnasial nivå används inte beteckningen F.
+
+   Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläggande nivå, som särskild utbildning på grundläg-
+   gande nivå och i svenska för invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom kommunal vuxenut-
+   bildning på grundläggande nivå och i svenska för invandrare betecknas med Icke godkänt. Inom kommunal vuxenutbildning
+   som särskild utbildning på grundläggande nivå används inte beteckningen Icke godkänt.
+
+   Betyg sätts inte på kurser inom kommunal vuxenutbildning som särskild utbildning som motsvarar träningsskolan. Betyg
+   sätts inte på orienteringskurser eller individuella kurser.
+
+   För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på grundläggande nivå och i svenska för invand-
+   rare används beteckningarna A, B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning
+   som särskild utbildning på grundläggande nivå användas beteckningarna A, B, C, D eller E. För betyg satta före den 1 juli
+   2013 inom särskild utbildning för vuxna på gymnasial nivå används beteckningarna G eller VG.
+
+6  4 Senaste lydelse SKOLFS 2021:30.
+
+=== AMENDMENT SKOLFS 2022:18 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                SKOLFS 2022:18
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                        Utkom från trycket
+vuxenutbildning;                                                            den 16 maj 2022
+
+beslutade den 26 april 2022.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+föres­kriver Skolverket att bilaga 1 till Skolverkets föreskrifter (SKOLFS
+2012:8) om betygskatalog för vuxenutbildning ska ha följande lydelse.
+
+Dessa föreskrifter träder i kraft den 1 juli 2022.
+
+På Skolverkets vägnar
+
+PETER FREDRIKSSON
+
+                              Anna Sundborg
+
+                                                                            1
+SKOLFS 2022:18                                     Bilaga 11
+
+                Uppgifter i utdrag ur betygskatalogen
+
+                1. Dokumenthuvud
+
+                Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokument­
+                huvudet får innehålla huvudmannens eller skolenhetens logotyp på den plats
+                som anges i bilaga 2.
+
+                Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+                och utformas enligt följande:
+
+                • dokumentnamn: Utdrag ur betygskatalogen
+                • skolform och i förekommande fall nivå inom skolformen
+                • datum för utfärdande
+                • namn på huvudman och namn på skolenhet
+                • sidnumrering exkl. bilagor
+                • antal bilagor
+                • elevens efternamn, tilltalsnamn och personnummer (fältet för person­
+
+                   nummer ska vara rastrerat)
+                • Statistiska centralbyråns skolenhetskod.
+
+                Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+
+                • dokumentnamn: Utdrag ur betygskatalogen
+                • skolform och i förekommande fall nivå inom skolformen
+                • datum för utfärdande
+                • namn på huvudman och namn på skolenhet
+                • sidnumrering exkl. bilagor
+                • elevens efternamn, tilltalsnamn och personnummer (fältet för person­
+
+                   nummer ska vara rastrerat)
+                • Statistiska centralbyråns skolenhetskod.
+
+                2. Kolumner
+
+                Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+                A. Kolumn för kursnamn och komvuxarbete
+                I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+                nummerordning.
+
+                   Komvuxarbete ska redovisas efter kurserna. I kolumnen ska Komvuxarbete
+                skrivas.
+
+                   Redovisningen får inte innehålla blankrader.
+
+                B. Kolumn för kurskod och kod för komvuxarbete
+                I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för komvux­
+                arbete. Om kursnamnet skrivs på fler än en rad ska kurskoden anges på den
+                sista raden.
+
+                   Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+                innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg
+                anges.
+
+2               1 Senaste lydelse SKOLFS 2021:67.
+C. Kolumn för betyg                                                                SKOLFS 2022:18
+I denna kolumn ska betyg på respektive kurs, delkurs och komvuxarbete anges.
+
+   Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § skollagen
+(2010:800) ska det enligt 4 kap. 11 § förordningen (2011:1108) om vuxen­
+utbildning markeras med ett horisontellt streck.
+
+   För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap. 7 §
+förordningen om vuxenutbildning samt om en elev i kommunal vuxenutbild­
+ning som särskild utbildning inte har uppfyllt betygskriterierna för betyget E
+eller Godkänt spärras betygskolumnen med följande markering: ***.
+
+   Betygsbeteckningarna ska vänsterställas.
+   Kolumnen ska vara rastrerad.
+
+D. Kolumn för gymnasiepoäng och gymnasiesärskolepoäng
+För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+anges antalet fastställda gymnasiepoäng för varje kurs eller komvuxarbete.
+
+   För kommunal vuxenutbildning som särskild utbildning på gymnasial nivå
+ska det i denna kolumn anges antalet fastställda gymnasiesärskolepoäng för
+varje kurs eller komvuxarbete.
+
+   Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+E. Kolumn för markeringar
+Om kursen är en delkurs ska kursen markeras med DK.
+
+F. Kolumn för datum av betygssättning
+I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs
+och komvuxarbete.
+
+   Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+G. Kolumn för övriga upplysningar
+I denna kolumn ska titel eller annan benämning på komvuxarbetet anges.
+
+   Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+3. Noteringar
+
+Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+
+• en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+   inte är en nationell delkurs
+
+• en beskrivning av den individuella kursens innehåll och omfattning
+• en beskrivning av orienteringskursens innehåll och omfattning
+• en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+   med olika innehåll eller specialområdeskurs
+• en beskrivning av komvuxarbetets innehåll.
+
+   Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till ut­
+draget.
+
+4. Underskrift
+
+Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+varje annan sida i utdraget och i förekommande fall bilaga till utdraget.
+Unders­ kriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+                                                                                                                         3
+SKOLFS 2022:18 5. Förklaringar
+
+                            Av utdraget ska följande förklaringar framgå:
+                               Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial
+
+                            nivå och som särskild utbildning på gymnasial nivå betecknas med A, B, C, D
+                            eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke
+                            godkänt resultat inom kommunal vuxenutbildning på gymnasial nivå beteck­
+                            nas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom kommu­
+                            nal vuxenutbildning som särskild utbildning på gymnasial nivå används inte
+                            beteckningen F.
+
+                               Betyg för godkänt resultat inom kommunal vuxenutbildning på grund­
+                            läggande nivå, som särskild utbildning på grundläggande nivå och i svenska
+                            för invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom
+                            kommunal vuxenutbildning på grundläggande nivå och i svenska för invand­
+                            rare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som
+                            särskild utbildning på grundläggande nivå används inte beteckningen Icke
+                            godkänt.
+
+                               Betyg sätts inte på kurser inom kommunal vuxenutbildning som särskild
+                            utbildning som motsvarar träningsskolan. Betyg sätts inte på orienterings­
+                            kurser eller individuella kurser.
+
+                               För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på
+                            grundläggande nivå och i svenska för invandrare används beteckningarna A,
+                            B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal
+                            vuxenutbildning som särskild utbildning på grundläggande nivå användas
+                            beteckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom
+                            särskild utbildning för vuxna på gymnasial nivå används beteckningarna G
+                            eller VG.
+
+                               Vidare ska det framgå vad som avses med de markeringar och förkortningar
+                            som används i utdraget.
+
+   ---  Betyg har inte kunnat sättas
+
+   ***  Spärrmarkering
+
+   DK   Om kursen är en delkurs
+
+4
+
+=== AMENDMENT SKOLFS 2023:119 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                         SKOLFS 2023:119
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                                 Utkom från trycket
+vuxenutbildning;                                                                     den 30 juni 2023
+
+beslutade den 9 juni 2023.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+f­öreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning att 8, 12 och 13 §§, rubriken närmast
+före 12 § samt bilagorna 1, 2, 3 och 4 till föreskrifterna ska ha följande lydelse.
+
+8 §1  En betygskatalog ska innehålla
+   1. Skolverkets skolenhetskod,
+   2. skolform och i förekommande fall nivå inom skolformen,
+   3. namn på huvudman, skolenhet och den kommun där skolenheten är belä­
+
+gen,
+   4. namn på eleven och elevens personnummer, samt
+   5. namn och titel på den eller de som har beslutat om betyg.
+
+Uppgifter om beslut om betyg och intyg för kommunal vuxenutbildning
+som anpassad utbildning på grundläggande och gymnasial nivå2
+
+12 §3  En betygskatalog i kommunal vuxenutbildning som anpassad utbild­
+ning på grundläggande nivå ska innehålla kursens namn, verksamhetsp­ oäng,
+kurskod samt elevens betyg efter genomgången kurs.
+
+   Om en elev har genomgått delkurs eller orienteringskurs ska betygskatalo­
+gen innehålla uppgifter om
+
+   1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+genomgången delkurs, eller
+
+   2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+i intyg på genomgången orienteringskurs.
+
+   I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 35,
+36 eller 44 § skollagen (2010:800) anges i betygskatalogen.
+
+   Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+1 Senaste lydelse SKOLFS 2014:22.
+
+2 Senaste lydelse SKOLFS 2020:169.
+
+3 Senaste lydelse SKOLFS 2021:67.                                                    1
+SKOLFS 2023:119 Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+                            om vuxenutbildning markeras med ett horisontellt streck.
+                               Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                            ska göras i betygskatalogen om ett slutbetyg har utfärdats samt vilka kurser
+                            som tagits med i slutbetyget.
+
+   13 §4  En betygskatalog i kommunal vuxenutbildning som anpassad utbild­
+   ning på gymnasial nivå ska innehålla kursens namn, gymnasiepoäng i anpassad
+   gymnasieskola, kurskod samt elevens betyg efter genomgången kurs.
+
+      Om eleven har genomgått delkurs, orienteringskurs eller sammanhållen
+   y­ rkesutbildning ska betygskatalogen innehålla uppgifter om
+
+      1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+   genomgången delkurs,
+
+      2. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+   i intyg på genomgången orienteringskurs, eller
+
+      3. den sammanhållna yrkesutbildningens namn, gymnasiepoäng i anpassad
+   gymnasieskola samt kod eller beteckning.
+
+      I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 36
+   eller 44 § skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i
+   betygskatalogen.
+
+      Betyg efter prövning ska framgå av betygskatalogen. Om eleven har ett
+   betyg i kursen sedan tidigare ska såväl det gamla som det nya betyget framgå.
+
+      Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+   om vuxenutbildning markeras med ett horisontellt streck.
+
+      Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+   ska göras i betygskatalogen om ett komvuxbevis har utfärdats samt vilka kur­
+   ser som tagits med i komvuxbeviset.
+
+   Dessa föreskrifter träder i kraft den 3 juli 2023.
+
+   På Skolverkets vägnar
+
+   PETER FREDRIKSSON
+
+                                      Helena Söderberg
+
+2  4 Senaste lydelse SKOLFS 2021:67.
+                                                                           Bilaga 15 SKOLFS 2023:119
+
+Uppgifter i utdrag ur betygskatalogen
+
+1. Dokumenthuvud
+
+Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokumenthu­
+vudet får innehålla huvudmannens eller skolenhetens logotyp på den plats som
+anges i bilaga 2.
+
+Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter
+och utformas enligt följande:
+
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• antal bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum­
+
+    mer ska vara rastrerat)
+• Skolverkets skolenhetskod.
+
+Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+
+• dokumentnamn: Utdrag ur betygskatalogen
+• skolform och i förekommande fall nivå inom skolformen
+• datum för utfärdande
+• namn på huvudman och namn på skolenhet
+• sidnumrering exkl. bilagor
+• elevens efternamn, tilltalsnamn och personnummer (fältet för personnum­
+
+    mer ska vara rastrerat)
+• Skolverkets skolenhetskod.
+
+2. Kolumner
+
+Utdraget ur betygskatalogen ska innehålla följande uppgifter:
+
+A. Kolumn för kursnamn och komvuxarbete
+I denna kolumn ska kurser och delkurser redovisas i bokstavs- och eventuell
+nummerordning.
+
+   Komvuxarbete ska redovisas efter kurserna. I kolumnen ska Komvuxarbete
+skrivas.
+
+   Redovisningen får inte innehålla blankrader.
+
+B. Kolumn för kurskod och kod för komvuxarbete
+I kolumnen anges Skolverkets kurskod för kurs, delkurs och kod för komvux­
+arbete. Om kursnamnet skrivs på fler än en rad ska kurskoden anges på den
+sista raden.
+
+5 Senaste lydelse SKOLFS 2022:18.  3
+SKOLFS 2023:119 Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+                            innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg an­
+                            ges.
+
+                            C. Kolumn för betyg
+                            I denna kolumn ska betyg på respektive kurs, delkurs och komvuxarbete an­
+                            ges.
+
+                               Om betyg inte har kunnat sättas på en kurs enligt 20 kap. 39 § skollagen
+                            (2010:800) ska det enligt 4 kap. 11 § förordningen (2011:1108) om vuxenut­
+                            bildning markeras med ett horisontellt streck.
+
+                               För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap. 7 §
+                            förordningen om vuxenutbildning samt om en elev i kommunal vuxenutbild­
+                            ning som anpassad utbildning inte har uppfyllt betygskriterierna för betyget E
+                            eller Godkänt spärras betygskolumnen med följande markering: ***
+
+                               Betygsbeteckningarna ska vänsterställas.
+                               Kolumnen ska vara rastrerad.
+
+                            D. Kolumn för gymnasiepoäng och gymnasiepoäng i anpassad gymnasieskola
+                            För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+                            anges antalet fastställda gymnasiepoäng för varje kurs eller komvuxarbete.
+
+                               För kommunal vuxenutbildning som anpassad utbildning på gymnasial nivå
+                            ska det i denna kolumn anges antalet fastställda gymnasiepoäng i anpassad
+                            gymnasieskola för varje kurs eller komvuxarbete.
+
+                               Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+                            E. Kolumn för markeringar
+                            Om kursen är en delkurs ska kursen markeras med DK.
+
+                            F. Kolumn för datum av betygssättning
+                            I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs
+                            och komvuxarbete.
+
+                               Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+                            G. Kolumn för övriga upplysningar
+                            I denna kolumn ska titel eller annan benämning på komvuxarbetet anges.
+
+                               Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+                            3. Noteringar
+
+                            Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+                            Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+
+                            • en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+                                inte är en nationell delkurs
+
+                            • en beskrivning av den individuella kursens innehåll och omfattning
+                            • en beskrivning av orienteringskursens innehåll och omfattning
+                            • en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+                                med olika innehåll eller specialområdeskurs
+                            • en beskrivning av komvuxarbetets innehåll
+4
+   Om utdraget ur betygskatalogen omfattar kurs D i kommunal vuxenutbild­           SKOLFS 2023:119
+ning i svenska för invandrare ska följande anges: Betyget från kommunal
+vuxenu­ tbildning i svenska för invandrare kurs D motsvarar nivå 2 i den natio­
+nella referensramen för kvalifikationer för livslångt lärande enligt förordning­
+en (2015:545) om referensram för kvalifikationer för livslångt lärande. För­
+ordningen innehåller bestämmelser om en nationell referensram för kvalifika­
+tioner för livslångt lärande. I Sveriges referensram för kvalifikationer för
+livslångt lärande (SeQF) placeras kvalifikationer på åtta nivåer där nivån an­
+ger hur avancerat kvalifikationernas innehåll är. I bilaga 2 till förordningen
+anges att kurs D i kommunal vuxenutbildning i svenska för invandrare mot­
+svarar nivå 2.
+
+   Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till utdra­
+get.
+
+4. Underskrift
+
+Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+varje annan sida i utdraget och i förekommande fall bilaga till utdraget.
+U­ nderskriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+5. Förklaringar
+
+Av utdraget ska följande förklaringar framgå:
+   Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial
+
+nivå och som anpassad utbildning på gymnasial nivå betecknas med A, B, C,
+D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för
+icke godkänt resultat inom kommunal vuxenutbildning på gymnasial nivå be­
+tecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom
+kommunal vuxenutbildning som anpassad utbildning på gymnasial nivå an­
+vänds inte beteckningen F.
+
+   Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläg­
+gande nivå, som anpassad utbildning på grundläggande nivå och i svenska för
+invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom
+kommunal vuxenutbildning på grundläggande nivå och i svenska för invand­
+rare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som an­
+passad utbildning på grundläggande nivå används inte beteckningen Icke god­
+känt.
+
+   Betyg sätts inte på kurser inom kommunal vuxenutbildning som anpassad
+utbildning på grundläggande nivå som motsvarar utbildning inom ämnesom­
+råden i anpassad grundskola. Betyg sätts inte på orienteringskurser eller indi­
+viduella kurser.
+
+   För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på
+grundläggande nivå och i svenska för invandrare används beteckningarna A,
+B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal
+vuxenutbildning som särskild utbildning på grundläggande nivå används be­
+teckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom
+särskild utbildning för vuxna på gymnasial nivå används beteckningarna G
+eller VG.
+
+                                                                                    5
+SKOLFS 2023:119 Vidare ska det framgå vad som avses med de markeringar och förkortningar
+                            som används i utdraget.
+                            – – – Betyg har inte kunnat sättas
+                            *** Spärrmarkering
+                            DK Om kursen är en delkurs
+
+6
+Bilaga 2                                                                                                Bilaga 26 SKOLFS 2023:119
+
+        UTDRAG UR BETYGSKATALOGEN                                               Plats för logotyp
+
+            Skolform:                                                           Sidnr (av antal sidor)
+
+                      Datum för utfärdande                                      ( Antal bilagor         )
+                     ........................
+                      Huvudman och skolenhet                                    Skolenhetskod
+                     .........................................................
+                      Efternamn, tilltalsnamn                                   Personnummer
+
+Kurs,         Kurskod, Betyg  Gymnasie-  Markeringar                            Datum            Övriga
+komvuxarbete  kod             poäng,                                            för betygs-      upplysningar
+                              gymnasie-                                         sättning
+                              poäng i
+                              anpassad
+                              gymnasie-
+                              skola
+
+Noteringar:
+
+Rektorns underskrift
+
+....................................................
+Rektorns namnförtydligande
+
+....................................................
+
+Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial nivå och som anpassad utbildning på gymnasial nivå betecknas med
+A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt resultat inom kommunal vuxenutbildning på
+gymnasial nivå betecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom kommunal vuxenutbildning som anpassad utbildning på
+gymnasial nivå används inte beteckningen F.
+
+Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläggande nivå, som anpassad utbildning på grundläggande nivå och i svenska
+för invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom kommunal vuxenutbildning på grundläggande nivå och i svenska för
+invandrare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som anpassad utbildning på grundläggande nivå används inte beteck-
+ningen Icke godkänt.
+
+Betyg sätts inte på kurser inom kommunal vuxenutbildning som anpassad utbildning på grundläggande nivå som motsvarar utbildning inom ämnes-
+områden i anpassad grundskola. Betyg sätts inte på orienteringskurser eller individuella kurser.
+
+För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på grundläggande nivå och i svenska för invandrare används beteck-
+ningarna A, B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning som särskild utbildning på grundläggande
+nivå används beteckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom särskild utbildning för vuxna på gymnasial nivå används
+beteckningarna G eller VG.
+
+6 Senaste lydelse SKOLFS 2021:67.                                                                                                                  7
+SKOLFS 2023:119                                     Bilaga 37
+
+                 Uppgifter om sammanhållen yrkesutbildning i bilaga till utdrag
+                 ur betygskatalogen
+
+                 1. Dokumenthuvud
+
+                 Bilagan till utdraget ur betygskatalogen om sammanhållen yrkesutbildning
+                 ska innehålla ett dokumenthuvud. Dokumenthuvudet får innehålla huvudman­
+                 nens eller skolenhetens logotyp på den plats som anges i bilaga 4.
+
+                 Dokumenthuvudet på bilagans första sida ska innehålla följande uppgifter:
+
+                 • dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur be­
+                     tygskatalogen
+
+                 • skolform
+                 • datum för utfärdande
+                 • namn på huvudman och namn på skolenhet
+                 • sidnumrering
+                 • elevens efternamn, tilltalsnamn och personnummer
+                 • Skolverkets skolenhetskod.
+
+                 Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+
+                 • dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur be­
+                     tygskatalogen
+
+                 • skolform
+                 • datum för utfärdande
+                 • namn på huvudman och namn på skolenhet
+                 • sidnumrering
+                 • elevens efternamn, tilltalsnamn och personnummer
+                 • Skolverkets skolenhetskod.
+
+                 2. Beskrivning av vilket eller vilka yrkesområden utbildningen
+                 är avsedd för
+                 –––––––––––––––––––––––––––––––––––––––––
+
+8                7 Senaste lydelse SKOLFS 2020:58.
+                                                                                                                                 Bilaga 48 SKOLFS 2023:119
+
+SAMMANHÅLLEN YRKESUTBILDNING                                                                                            Plats för logotyp
+
+bilaga till utdrag ur betygskatalogen
+
+Skolform ......................................................................................
+
+                                                                                                 Sidnr ...............
+
+Yrkesområde ...............................................................................      Datum för utfärdande..............................
+                                                                                                 Kod ............................................................
+Antal gymnasiepoäng/
+gymnasiepoäng i anpassad gymnasieskola................................
+
+Huvudman och skolenhet...........................................................                Skolenhetskod ..........................................
+
+Efternamn, tilltalsnamn                                                                      Personnummer
+
+...................................................................................................... ..........................................................................
+
+Utbildningen har genomförts som lärlingsutbildning
+Ja Nej
+
+Kurser i den sammanhållna yrkesutbildningen som eleven har genomgått                                                    Kurskod
+
+Kunskaper, förmågor och färdigheter som utbildningen syftar till
+
+Rektorns underskrift
+.......................................
+Rektorns namnförtydligande
+.......................................
+
+Betyg på kurser i den sammanhållna yrkesutbildningen framgår av ett eller flera utdrag ur en eller
+flera betygskataloger.
+
+8 Senaste lydelse SKOLFS 2020:58.                                                                                                                                                  9
+
+=== AMENDMENT SKOLFS 2024:682 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                       SKOLFS 2024:682
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                               Utkom från trycket
+vuxenutbildning;                                                                   den 29 januari 2025
+
+beslutade den 18 december 2024.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+samt punkt 6 och 7 i ikraftträdande- och övergångsbestämmelserna till förord-
+ningen (2023:655) om ändring i förordningen (2011:1108) om vuxenutbild-
+ning föreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS
+2012:8) om betygskatalog för vuxenutbildning att 1, 6, 10 och 13 §§ samt bi-
+laga 1–4 till föreskrifterna ska ha följande lydelse.
+
+Innehåll
+
+1 §1  Dessa föreskrifter innehåller bestämmelser dels om hur betygskatalogen
+ska utformas, dels om hur ett utdrag ur betygskatalogen ska utformas. I bilaga
+1–4 regleras utformningen av utdrag ur betygskatalogen.
+
+   Bestämmelser om betygskatalog finns även i 4 kap. 11–12 b §§ förordning-
+en (2011:1108) om vuxenutbildning och i punkt 6 och 7 i ikraftträdande- och
+övergångsbestämmelserna till förordningen (2023:655) om ändring i förord-
+ningen om vuxenutbildning.
+
+6 §2  Beslut om betyg ska föras in i betygskatalogen i anslutning till att
+kursen, delkursen, nivån eller delnivån i ämnet har avslutats.
+
+   Betyg efter prövning ska föras in i betygskatalogen i anslutning till pröv-
+ningen.
+
+   Uppgifter i intyg ska föras in i betygskatalogen i anslutning till att intyget
+utfärdas.
+
+10 §3  En betygskatalog i kommunal vuxenutbildning på gymnasial nivå ska
+innehålla kursen eller ämnets namn, nivån i ämnet, antal gymnasiepoäng som
+kursen eller nivån i ämnet omfattar, kurs- eller nivåkod samt elevens betyg
+efter genomgången kurs eller genomgången nivå i ett ämne.
+
+1 Senaste lydelse SKOLFS 2018:7.
+
+2 Senaste lydelse SKOLFS 2012:8.
+
+3 Senaste lydelse SKOLFS 2021:30.                                                  1
+SKOLFS 2024:682 Om eleven har genomgått delkurs, delnivå i ett ämne, orienteringskurs,
+                            i­ndividuell kurs eller sammanhållen yrkesutbildning ska betygskatalogen
+                            innehålla uppgifter om
+                               1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+                            genomgången delkurs,
+                               2. delnivåns namn, verksamhetspoäng, nivåkod samt elevens betyg efter
+                            genomgången delnivå i ett ämne,
+                               3. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                            i intyg på genomgången orienteringskurs,
+                               4. individuella kursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                            i intyg på genomgången individuell kurs, eller
+                               5. den sammanhållna yrkesutbildningens namn, gymnasiepoäng samt kod
+                            eller annan beteckning.
+                               I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 44 §
+                            skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i betygs­
+                            katalogen.
+                               Betyg efter prövning ska framgå av betygskatalogen. Om eleven sedan tidi-
+                            gare har ett betyg i kursen, delkursen eller på den nivå alternativt delnivå i
+                            ämnet som prövningen avser ska såväl det gamla som det nya betyget framgå.
+                               Om ett betyg på en nivå i ett ämne har ersatts av ett betyg på en högre nivå
+                            i ämnet enligt 20 kap. 35 a § skollagen ska det dokumenteras att betyget har
+                            ersatts. Såväl det nya som det ersatta betyget ska framgå.
+                               Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+                            om vuxenutbildning markeras med ett horisontellt streck.
+                               Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+                            ska göras i betygskatalogen om ett examensbevis har utfärdats samt bevisets
+                            innehåll.
+
+                            13 §4  En betygskatalog i kommunal vuxenutbildning som anpassad utbild­
+                            ning på gymnasial nivå ska innehålla kursen eller ämnets namn, nivån i ämnet,
+                            antal gymnasiepoäng i anpassad gymnasieskola som kursen eller nivån i
+                            ämnet omfattar, kurs- eller nivåkod samt elevens betyg efter genomgången
+                            kurs eller genomgången nivå i ett ämne.
+
+                               Om eleven har genomgått delkurs, delnivå i ett ämne, orienteringskurs eller
+                            sammanhållen yrkesutbildning ska betygskatalogen innehålla uppgifter om
+
+                               1. delkursens namn, verksamhetspoäng, kurskod samt elevens betyg efter
+                            genomgången delkurs,
+
+                               2. delnivåns namn, verksamhetspoäng, nivåkod samt elevens betyg efter
+                            genomgången delnivå,
+
+                               3. orienteringskursens namn, verksamhetspoäng, kurskod samt uppgifterna
+                            i intyg på genomgången orienteringskurs, eller
+
+                               4. den sammanhållna yrkesutbildningens namn, gymnasiepoäng i anpassad
+                            gymnasieskola samt kod eller annan beteckning.
+
+                               I förekommande fall ska uppgifter i intyg som utfärdats enligt 20 kap. 36
+                            eller 44 § skollagen (2010:800) samt elevens betyg på komvuxarbetet anges i
+                            betygskatalogen.
+
+2  4 Senaste lydelse SKOLFS 2023:119.
+   Betyg efter prövning ska framgå av betygskatalogen. Om eleven sedan              SKOLFS 2024:682
+tidigare har ett betyg i kursen, delkursen eller på den nivå alternativt delnivå i
+ämnet som prövningen avser ska såväl det gamla som det nya betyget framgå.
+
+   Om ett betyg på en nivå i ett ämne har ersatts av ett betyg på en högre nivå
+i ämnet enligt 20 kap. 35 a § skollagen (2010:800) ska det dokumenteras att
+betyget har ersatts. Såväl det nya som det ersatta betyget ska framgå.
+
+   Beslut om att inte sätta betyg ska enligt 4 kap. 11 § förordningen (2011:1108)
+om vuxenutbildning markeras med ett horisontellt streck.
+
+  Av 4 kap. 22 § förordningen om vuxenutbildning framgår att en anteckning
+ska göras i betygskatalogen om ett komvuxbevis har utfärdats samt komvux-
+bevisets innehåll.
+
+Dessa föreskrifter träder i kraft den 1 juli 2025.
+
+På Skolverkets vägnar
+
+JOAKIM MALMSTRÖM
+
+                       Alida Aspelund-Liljequist
+
+                                                                                    3
+SKOLFS 2024:682                                                                 Bilaga 15
+
+                 Uppgifter i utdrag ur betygskatalogen
+
+                 1. Dokumenthuvud
+
+                 Utdraget ur betygskatalogen ska innehålla ett dokumenthuvud. Dokument­
+                 huvudet får innehålla huvudmannens eller skolenhetens logotyp på den plats
+                 som anges i bilaga 2.
+
+                 Dokumenthuvudet på utdragets första sida ska innehålla följande uppgifter:
+                 – dokumentnamn: Utdrag ur betygskatalogen
+                 – skolform och skolformsdel
+                 – datum för utfärdande
+                 – namn på huvudman och namn på skolenhet
+                 – sidnumrering exklusive bilagor
+                 – antal bilagor
+                 – elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+                    mer ska vara rastrerat)
+                 – Skolverkets skolenhetskod.
+
+                 Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+                 – dokumentnamn: Utdrag ur betygskatalogen
+                 – skolform och skolformsdel
+                 – datum för utfärdande
+                 – namn på huvudman och namn på skolenhet
+                 – sidnumrering exklusive bilagor
+                 – elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+                    mer ska vara rastrerat)
+                 – Skolverkets skolenhetskod.
+
+                 2. Kolumner
+                 Utdraget ur betygskatalogen ska innehålla följande uppgifter.
+
+                 A. Kolumn för kursnamn, ämnesnamn och nivå i ämnet samt komvuxarbete
+                 I denna kolumn ska kurser och delkurser, ämne och nivåer eller delnivåer i
+                 ämnet redovisas i bokstavs- och eventuell nummerordning. Ämnesnamn och
+                 nivå i ämnet ska redovisas sammanhållet.
+
+                    Komvuxarbete ska redovisas efter kurserna och nivåerna i ämnena. I
+                 kolumnen ska Komvuxarbete skrivas.
+
+                    Redovisningen får inte innehålla blankrader.
+
+                 B. Kolumn för betyg
+                 I denna kolumn ska betyg på respektive kurs, delkurs, nivå eller delnivå i ett
+                 ämne och komvuxarbetet anges.
+
+4                5 Senaste lydelse SKOLFS 2023:119.
+   Om betyg inte har kunnat sättas på en kurs eller på en viss nivå i ett ämne     SKOLFS 2024:682
+enligt 20 kap. 39 § skollagen (2010:800) ska det enligt 4 kap. 11 § förordningen
+(2011:1108) om vuxenutbildning markeras med ett horisontellt streck.
+
+   För kurser som inte betygssätts enligt 20 kap. 35 § skollagen eller 4 kap. 7 §
+förordningen om vuxenutbildning samt om en elev i kommunal vuxenutbild-
+ning som anpassad utbildning inte har uppfyllt betygskriterierna för betyget E
+eller Godkänt spärras betygskolumnen med följande markering: ***
+
+   Betygsbeteckningarna ska vänsterställas.
+   Kolumnen ska vara rastrerad.
+
+C. Kolumn för gymnasiepoäng och gymnasiepoäng i anpassad
+gymnasieskola
+För kommunal vuxenutbildning på gymnasial nivå ska det i denna kolumn
+anges antalet fastställda gymnasiepoäng för varje kurs, delkurs, nivå eller del-
+nivå i ett ämne och komvuxarbetet.
+
+   För kommunal vuxenutbildning som anpassad utbildning på gymnasial nivå
+ska det i denna kolumn anges antalet fastställda gymnasiepoäng i anpassad
+gymnasieskola för varje kurs, delkurs, nivå eller delnivå i ämnet eller kom­
+vuxarbete.
+
+   Om poäng inte ska anges, spärras kolumnen med följande markering: ***.
+
+D. Kolumn för kurskod, nivåkod och kod för komvuxarbete
+I kolumnen anges Skolverkets kurskod för kurs eller delkurs, nivåkod för
+nivå- eller delnivå i ett ämne samt kod för komvuxarbete. Om kurs- eller
+ä­ mnesnamnet skrivs på fler än en rad ska kurs- eller nivåkoden anges på den
+sista raden.
+
+   Om eleven har läst en specialiseringskurs, en kurs som kan läsas med olika
+innehåll eller en specialområdeskurs, ska Skolverkets kurskod med ett tillägg
+anges.
+
+   Om eleven har läst en nivå i ett ämne som omfattas av en gemensam
+ämnesplan ska Skolverkets nivåkod med ett tillägg anges.
+
+E. Kolumn för markeringar
+Om kursen är en delkurs ska kursen markeras med DK.
+
+   Om ett betyg på en lägre nivå i ett ämne har ersatts av ett betyg på en högre
+nivå i ämnet ska det markeras med ER. Det ska även framgå vilket betyg och
+högst uppnådda nivå i ämnet som har ersatt den lägre nivån. Det betyget och
+den nivån anges inom parentes i anslutning till markeringen ER.
+
+F. Kolumn för datum av betygssättning
+I denna kolumn anges datum för när betyg satts för respektive kurs, delkurs,
+nivå eller delnivå i ett ämne och komvuxarbetet.
+
+   Om betyg inte sätts, ska kolumnen spärras med följande markering: ***.
+
+G. Kolumn för övriga upplysningar
+I denna kolumn ska titel eller annan benämning på komvuxarbetet anges.
+
+   Vid behov kan övriga upplysningar lämnas i denna kolumn.
+
+                                                                                                                         5
+SKOLFS 2024:682 3. Noteringar
+
+                            Utdrag ur betygskatalog ska innehålla ett fält för noteringar.
+
+                            Följande uppgifter ska anges i noteringsfältet eller i bilaga till utdraget:
+                            – en beskrivning av delkursens innehåll och omfattning i det fall delkursen
+
+                                inte är en nationell delkurs
+                            – en beskrivning av delnivåns innehåll och omfattning
+                            – en beskrivning av den individuella kursens innehåll och omfattning
+                            – en beskrivning av orienteringskursens innehåll och omfattning
+                            – en beskrivning av innehållet i en specialiseringskurs, kurs som kan läsas
+
+                                med olika innehåll eller specialområdeskurs
+                            – en beskrivning av innehållet i en nivå i ett ämne som kan läsas med olika
+
+                                innehåll
+                            – en beskrivning av komvuxarbetets innehåll.
+
+                            Om utdraget ur betygskatalogen omfattar kurs D i kommunal vuxenutbildning
+                            i svenska för invandrare ska följande anges: Betyget från kommunal vuxen­
+                            utbildning i svenska för invandrare kurs D motsvarar nivå 2 i den nationella
+                            referensramen för kvalifikationer för livslångt lärande enligt förordningen
+                            (2015:545) om referensram för kvalifikationer för livslångt lärande. Förord-
+                            ningen innehåller bestämmelser om en nationell referensram för kvalifikatio-
+                            ner för livslångt lärande. I Sveriges referensram för kvalifikationer för livs-
+                            långt lärande (SeQF) placeras kvalifikationer på åtta nivåer där nivån anger
+                            hur avancerat kvalifikationernas innehåll är. I bilaga 2 till förordningen anges
+                            att kurs D i kommunal vuxenutbildning i svenska för invandrare motsvarar
+                            nivå 2.
+
+                               Dessutom kan andra uppgifter anges i noteringsfältet eller i bilaga till utdra-
+                            get.
+
+   4. Underskrift
+
+   Rektorn ska skriva under sista sidan i utdrag ur betygskatalog samt signera
+   varje annan sida i utdraget och i förekommande fall bilaga till utdraget.
+   ­Under­skriften på sista sidan i utdraget ska ges ett namnförtydligande.
+
+   5. Förklaringar
+
+   Av utdraget ska följande förklaringar framgå.
+
+   Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial
+
+   nivå och som anpassad utbildning på gymnasial nivå betecknas med A, B, C,
+
+   D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för
+
+   icke godkänt resultat inom kommunal vuxenutbildning på gymnasial nivå
+
+   b­ etecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom
+
+   kommunal vuxenutbildning som anpassad utbildning på gymnasial nivå
+
+   a­ nvänds inte beteckningen F.
+
+   Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläg-
+
+   gande nivå, som anpassad utbildning på grundläggande nivå och i svenska för
+
+   invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom
+
+   kommunal vuxenutbildning på grundläggande nivå och i svenska för invand-
+
+6  rare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som
+­anpassad utbildning på grundläggande nivå används inte beteckningen Icke        SKOLFS 2024:682
+godkänt.
+
+   Betyg sätts inte på kurser inom kommunal vuxenutbildning som anpassad
+utbildning på grundläggande nivå som motsvarar utbildning inom ämnesom-
+råden i anpassad grundskola. Betyg sätts inte på orienteringskurser eller indi-
+viduella kurser.
+
+   För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på
+grundläggande nivå och i svenska för invandrare används beteckningarna A,
+B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal
+vuxenutbildning som särskild utbildning på grundläggande nivå används be-
+teckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom
+särskild utbildning för vuxna på gymnasial nivå används beteckningarna G
+eller VG.
+
+   Vidare ska det framgå vad som avses med de markeringar och förkortningar
+som används i utdraget.
+
+– Betyg har inte kunnat sättas enligt 20 kap. 39 § skollagen (2010:800).
+*** Spärrmarkering
+DK Kursen är en delkurs.
+ER (  )	Betyg på en lägre nivå i ett ämne har ersatts av ett betyg på en högre
+
+         nivå i ämnet. Vilket betyg och högst uppnådda nivå i ämnet som har
+         ersatt den lägre nivån anges i parentesen.
+
+                                                                                 7
+                            Bilaga 2                                                                                                                                                                                                                                        Bilaga 26
+
+SKOLFS 2024:682                                                                                                                                                                                                                                     Plats för logotyp
+
+                                UTDRAG UR BETYGSKATALOGEN                                                                                                                                                                                           Sidnr (av antal sidor)
+
+                                             Skolform:                                                                                                                                                                                              ( Antal bilagor         )
+
+                                                                                Datum för utfärdande                                                                                                                                                Skolenhetskod
+                                                                         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+                                                                                Huvudman och skolenhet                                                                                                                                              Personnummer
+                                                                         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+                                                                                Efternamn, tilltalsnamn
+
+   Kurs, del-      Betyg  Gymnasiepoäng,   Kurskod, nivå- Marke- Datum för Övriga
+   kurs, ämne             gymnasiepoäng i
+   och nivå eller         anpassad gymna-  kod, kod för ringar betygssätt- upplysningar
+   delnivå i              sieskola
+   ämnet, kom-                             komvuxarbete                                                                                                                                                                                             ning
+   vuxarbete
+
+   Noteringar
+
+   Rektorns underskrift
+
+   ....................................................
+   Rektorns namnförtydligande
+
+   ....................................................
+
+   Betyg för godkända resultat inom kommunal vuxenutbildning på gymnasial nivå och som anpassad utbildning på gymnasial nivå betecknas med
+   A, B, C, D eller E. Högsta betyg betecknas med A och lägsta betyg med E. Betyg för icke godkänt resultat inom kommunal vuxenutbildning på
+   gymnasial nivå betecknas med F. Endast betyget E och F kan sättas på komvuxarbetet. Inom kommunal vuxenutbildning som anpassad utbildning på
+   gymnasial nivå används inte beteckningen F.
+
+   Betyg för godkänt resultat inom kommunal vuxenutbildning på grundläggande nivå, som anpassad utbildning på grundläggande nivå och i svenska
+   för invandrare betecknas med Godkänt. Betyg för icke godkänt resultat inom kommunal vuxenutbildning på grundläggande nivå och i svenska för
+   invandrare betecknas med Icke godkänt. Inom kommunal vuxenutbildning som anpassad utbildning på grundläggande nivå används inte beteck-
+   ningen Icke godkänt.
+
+   Betyg sätts inte på kurser inom kommunal vuxenutbildning som anpassad utbildning på grundläggande nivå som motsvarar utbildning inom ämnes-
+   områden i anpassad grundskola. Betyg sätts inte på orienteringskurser eller individuella kurser.
+
+   För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning på grundläggande nivå och i svenska för invandrare används beteck-
+   ningarna A, B, C, D, E eller F. För betyg satta före den 1 januari 2022 inom kommunal vuxenutbildning som särskild utbildning på grundläggande
+   nivå används beteckningarna A, B, C, D eller E. För betyg satta före den 1 juli 2013 inom särskild utbildning för vuxna på gymnasial nivå används
+   beteckningarna G eller VG.
+
+8  6 Senaste lydelse SKOLFS 2023:119.
+                                                                          Bilaga 37 SKOLFS 2024:682
+
+Uppgifter om sammanhållen yrkesutbildning i bilaga till utdrag
+ur betygskatalogen
+
+1. Dokumenthuvud
+
+Bilagan till utdraget ur betygskatalogen om sammanhållen yrkesutbildning
+ska innehålla ett dokumenthuvud. Dokumenthuvudet får innehålla huvudman-
+nens eller skolenhetens logotyp på den plats som anges i bilaga 4.
+
+Dokumenthuvudet på bilagans första sida ska innehålla följande uppgifter:
+– dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur betygs­
+
+    katalogen
+– skolform och skolformsdel
+– datum för utfärdande
+– namn på huvudman och namn på skolenhet
+– sidnumrering
+– elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+– Skolverkets skolenhetskod.
+
+Övriga sidors dokumenthuvud ska innehålla följande uppgifter:
+– dokumentnamn: Sammanhållen yrkesutbildning – bilaga till utdrag ur betygs­
+
+    katalogen
+– skolform och skolformsdel
+– datum för utfärdande
+– namn på huvudman och namn på skolenhet
+– sidnumrering
+– elevens efternamn, tilltalsnamn och personnummer (fältet för personnum-
+
+    mer ska vara rastrerat)
+– Skolverkets skolenhetskod.
+
+2. Beskrivning av vilket eller vilka yrkesområden utbildningen är
+avsedd för
+
+Bilagan ska innehålla ett fält för beskrivning av vilket eller vilka yrkesområ-
+den som den sammanhållna yrkesutbildningen är avsedd för.
+
+   I fältet ska dessutom den sammanhållna yrkesutbildningens kod eller be-
+teckning anges.
+
+3. Notering om utbildningen har genomförts som lärlingsutbildning
+
+I fältet ska det anges om utbildningen har genomförts som lärlingsutbildning.
+
+7 Senaste lydelse SKOLFS 2023:119.  9
+SKOLFS 2024:682 4. Notering om utbildningen har varit utformad som en nationell
+                            sammanhållen yrkesutbildning
+                            I fältet ska det anges om utbildningen har varit utformad som en nationell
+                            sammanhållen yrkesutbildning.
+
+                            5. Kolumn för kursnamn, ämnesnamn och nivå i ämnet
+                            Bilagan ska innehålla en kolumn för kurser och nivåer i ämnen. I denna
+                            k­ olumn ska kurser, delkurser och ämnen och nivåer i dessa ämnen som ingår i
+                            den sammanhållna yrkesutbildningen som eleven har genomgått redovisas i
+                            bokstavs- och eventuell nummerordning.
+
+                            6. Kolumn för kurskod och nivåkod
+                            Bilagan ska innehålla en kolumn för kurskod och nivåkod. I denna kolumn
+                            anges Skolverkets kurskod för kurs eller delkurs respektive nivåkod för nivå
+                            eller delnivå i ett ämne. Om kurs- eller ämnesnamnet skrivs på fler än en rad
+                            ska kurs- eller nivåkoden anges på den sista raden.
+
+                               Om eleven har läst en specialiseringskurs, kurs som kan läsas med olika
+                            innehåll eller specialområdeskurs ska Skolverkets kurskod med ett tillägg
+                            a­ nges. Om eleven har läst en nivå i ett ämne som omfattas av en gemensam
+                            ämnesplan ska Skolverkets nivåkod med ett tillägg anges.
+
+                            7. Beskrivning av kunskaper, förmågor och färdigheter
+                            Bilagan ska innehålla ett fält för beskrivning av kunskaper, förmågor och fär-
+                            digheter. I detta fält ska de kunskaper, förmågor och färdigheter som utbild-
+                            ningen syftar till att ge eleven i förhållande till nationella kurs- och ämnespla-
+                            ner anges.
+
+                            8. Förklaring
+                            Bilagan ska innehålla en förklaring om att betyg på kurser eller på nivåer i
+                            ämnen i den sammanhållna yrkesutbildningen framgår av ett eller flera utdrag
+                            ur en eller flera betygskataloger.
+
+                            9. Underskrift
+                            Rektorn ska skriva under sista sidan i bilagan samt signera varje annan sida i
+                            bilagan. Underskriften på sista sidan i bilagan ska ges ett namnförtydligande.
+
+10
+                                                                                                           Bilaga 48 SKOLFS 2024:682
+
+SAMMANHÅLLEN YRKESUTBILDNING                                                                               Plats för logotyp
+
+bilaga till utdrag ur betygskatalogen
+
+Skolform ......................................................................................
+
+Yrkesområde ...............................................................................      Sidnr ...............
+                                                                                                 Datum för utfärdande..............................
+Antal gymnasiepoäng/
+gymnasiepoäng i anpassad gymnasieskola................................                           Kod ............................................................
+                                                                                                 Skolenhetskod ..........................................
+Huvudman och skolenhet...........................................................
+
+Efternamn, tilltalsnamn                                                                      Personnummer
+
+Utbildningen har genomförts som lärlingsutbildning                                                         Kurskod,
+Ja Nej                                                                                                   nivåkod
+Utbildningen har varit utformad som en nationell sammanhållen yrkesutbildning
+Ja Nej
+
+Kurser och nivåer i ämnen i den sammanhållna yrkesutbildningen som eleven har genomgått
+
+Kunskaper, förmågor och färdigheter som utbildningen syftar till
+
+Rektorns underskrift
+.......................................
+Rektorns namnförtydligande
+.......................................
+
+Betyg på kurser och nivåer i ämnen i den sammanhållna yrkesutbildningen framgår av ett eller flera utdrag ur en eller flera
+betygskataloger.
+
+8 Senaste lydelse SKOLFS 2023:119.                                                                                                                                 11
+
+=== AMENDMENT SKOLFS 2025:31 ===
+Statens skolverks
+författningssamling
+
+ISSN 1102-1950
+
+Föreskrifter                                                                       SKOLFS 2025:31
+om ändring i Skolverkets föreskrifter
+(SKOLFS 2012:8) om betygskatalog för                                               Utkom från trycket
+vuxenutbildning;                                                                   den 20 mars 2025
+
+beslutade den 12 mars 2025.
+
+   Med stöd av 4 kap. 26 § förordningen (2011:1108) om vuxenutbildning
+f­öreskriver Skolverket i fråga om Skolverkets föreskrifter (SKOLFS 2012:8)
+om betygskatalog för vuxenutbildning att 7 och 14 §§ ska ha följande lydelse.
+
+7 §1  Den eller de som beslutar om ett betyg ska datera uppgiften i betygs­
+katalogen och förse uppgiften med egenhändig signatur. Om betygskatalogen
+förs elektroniskt får uppgiften i stället skrivas under elektroniskt. Det ska ske
+med en sådan avancerad elektronisk underskrift som avses i artikel 3 i
+Europaparlamentets och rådets förordning (EU) nr 910/2014 av den 23 juli
+2014 om elektronisk identifiering och betrodda tjänster för elektroniska
+transaktioner på den inre marknaden och om upphävande av direktiv
+1999/93/EG, i den ursprungliga lydelsen.
+
+   En datering och en signatur enligt första stycket får omfatta flera uppgifter
+under förutsättning att det är tydligt vilka betygsuppgifter som dateringen och
+signaturen avser.
+
+14 §  Bestämmelser om rättelse av betyg och om ändring av uppenbart
+oriktiga betyg finns i 3 kap. 19 och 20 §§ skollagen (2010:800). Av
+bestämmelserna i 20 kap. 45 § skollagen framgår att vad som sägs i 3 kap. 19
+och 20 §§ skollagen om rättelse och ändring av betyg även är tillämpligt på
+intyg.
+
+   Rättelser och ändringar ska anges i betygskatalogen. Om ett betyg eller in­
+tyg rättas eller ändras ska såväl det gamla som det nya betyget och intyget
+framgå. Rättelser och ändringar ska dateras och signeras på samma sätt som
+anges i 7 § första stycket. En datering och en signatur av rättelser och ändring­
+ar får inte omfatta flera betygsuppgifter.
+
+   Det ska framgå av betygskatalogen om det är en rättelse eller ändring som
+är beslutad.
+
+Dessa föreskrifter träder i kraft den 15 april 2025.
+
+1 Senaste lydelse SKOLFS 2018:7.                                                   1
+SKOLFS 2025:31 På Skolverkets vägnar
+                            JOAKIM MALMSTRÖM
+
+                                              Anna Sundborg
+
+   Utgivare: Erik Janzon
+   Redaktörer: Ingela Byström och Lena Nordqvist
+   Redaktionens adress: Skolverket, Box 4002, 171 04 Solna
+   Telefon: 08-527 332 00
+   Prenumeration och separatexemplar:
+   Norstedts Juridik kundservice, 106 47 Stockholm
+   Telefon, kundservice 08-657 95 00
+   E-post: order@forlagssystem.se
+   Internet: www.nj.se/offentliga publikationer
+   Best.nr 83325-25-31
+
+2  Elanders Sverige AB, 2025
+

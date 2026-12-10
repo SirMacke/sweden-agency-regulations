@@ -28,6 +28,7 @@ let ws, send, sessionId;
 const results = [];
 const last = new Map();
 const downloads = new Map();
+let documentResponses = [];
 // A footer link to "Friendly Captcha" is not itself a challenge. Stop on
 // challenge instructions, interstitial titles, or explicit denial instead.
 const challenge = /request rejected|access denied|verify (that )?you are human|solve (the )?captcha|enter (the )?captcha|captcha challenge|what code is in the image|checking your browser|bot (check|detection|protection)|attention required|security check|är du en robot/i;
@@ -61,6 +62,10 @@ try {
     if (m.method === 'Browser.downloadWillBegin') downloads.set(m.params.guid, { ...m.params, state: 'inProgress' });
     if (m.method === 'Browser.downloadProgress' && downloads.has(m.params.guid))
       Object.assign(downloads.get(m.params.guid), m.params);
+    if (m.method === 'Network.responseReceived' && m.params.type === 'Document') {
+      const {url,status,mimeType} = m.params.response;
+      documentResponses.push({url,status,mimeType});
+    }
   };
   send = (method, params = {}, sid) => new Promise((res, rej) => {
     const id = next++;
@@ -71,6 +76,7 @@ try {
   const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
   ({ sessionId } = await send('Target.attachToTarget', { targetId, flatten: true }));
   await send('Page.enable', {}, sessionId);
+  await send('Network.enable', {}, sessionId);
   await send('Browser.setDownloadBehavior', { behavior: 'allowAndName', downloadPath: staging, eventsEnabled: true });
   const evaluate = async expression => {
     const r = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }, sessionId);
@@ -82,6 +88,7 @@ try {
     const host = new URL(job.url).host;
     const record = { url: job.url, downloads: [] };
     results.push(record);
+    documentResponses = [];
     try {
       if (blocked.has(host)) throw new Error('Previous browser request on this host was blocked');
       await pace(job.url);
@@ -162,14 +169,19 @@ try {
       for (const link of job.downloadLinks || []) {
         if (new URL(link.href).origin !== new URL(page.url).origin)
           throw new Error('Download link is not same-origin; inspect its host separately');
-        if (!page.links.some(a => a.href === link.href)) throw new Error('PDF URL not in ordinary page links');
+        // SKOLFS exposes its printed files through a public, script-backed PDF
+        // control rather than an ordinary href. Allow the explicit checklist
+        // URL on that origin, using Chrome's normal download action.
+        const publicSkolfs = link.knownPublic === true &&
+          /^https:\/\/skolfs\.skolverket\.se\/api\/document\/(GRUNDFORFATTNING|ANDRINGSFORFATTNING)\/\d{4}:\d+\/pdf$/.test(link.href);
+        if (!publicSkolfs && !page.links.some(a => a.href === link.href)) throw new Error('PDF URL not in ordinary page links');
         const name = basename(link.name);
         if (name !== link.name || !name.endsWith('.pdf')) throw new Error('Invalid filename');
         const output = join(staging, name);
         if (existsSync(output)) throw new Error(`Refusing to overwrite ${name}`);
         await pace(link.href);
         downloads.clear();
-        await evaluate(`(()=>{const a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a)throw Error('missing link');a.download=${JSON.stringify(name)};a.click()})()`);
+        await evaluate(`(()=>{let a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a&&${publicSkolfs}){a=document.createElement('a');a.href=${JSON.stringify(link.href)};document.body.append(a)}if(!a)throw Error('missing link');a.download=${JSON.stringify(name)};a.click()})()`);
         let done;
         for (let i = 0; i < 60; i++) {
           await sleep(500);
@@ -185,6 +197,7 @@ try {
         record.downloads.push({ href: link.href, local: output });
       }
     } catch (error) { record.error = error.message; }
+    record.documentResponses = documentResponses;
     writeFileSync(resultPath, JSON.stringify(results, null, 2));
     console.error(`${job.url}: ${record.error || `${record.links?.length || 0} links, ${record.downloads.length} downloads`}`);
   }
