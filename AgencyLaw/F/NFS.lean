@@ -47,11 +47,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-NFS-9", .danglingRef,
    ⟨"NFS", "NFS 2023:11", "3 §", "lagar 17d82d3, collected 2026-10-30; base-only", "https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-11.pdf"⟩,
    "3 kap. 1 b § avfallsförordningen (2020:614)", "2020:614",
-   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1b", "Hänvisningen avser 3 kap. 1 b § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas. (second review: class legacy)"⟩,
+   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1b", "Hänvisningen avser 3 kap. 1 b § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas."⟩,
   ⟨"P2-NFS-10", .danglingRef,
    ⟨"NFS", "NFS 2023:11", "4 §", "lagar 17d82d3, collected 2026-10-30; base-only", "https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-11.pdf"⟩,
    "3 kap. 1 a § avfallsförordningen (2020:614)", "2020:614",
-   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1a", "Hänvisningen avser 3 kap. 1 a § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas. (second review: class legacy)"⟩
+   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1a", "Hänvisningen avser 3 kap. 1 a § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas."⟩
 ]
 
 /-- Every finding in NFS holds: the words cite the act, and the SFS structure proves the fault. -/

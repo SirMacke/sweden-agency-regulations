@@ -12,13 +12,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **188 hänvisningar till lag som inte längre gäller**, i 93 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **119 i bestämmelser som fortfarande tillämpas** (66 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **69 i föreskrifter som hör till en ordning som har upphört** (27 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **13 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **206 hänvisningar till lag som inte längre gäller**, i 109 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **134 i bestämmelser som fortfarande tillämpas** (80 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **72 i föreskrifter som hör till en ordning som har upphört** (29 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **18 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -202,6 +202,7 @@ samlingarna hittades inga fynd.
 | Kriminalvården (KVFS) | 0 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
 | Konsumentverket (KOVFS) | 0 | 0 |
+| Transportstyrelsen (TSFS) | 15 | 3 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -326,6 +327,21 @@ samlingarna hittades inga fynd.
 | P2-FFS-14 | FFS 2019:7 | 1 kap. 3 § | 25 §§ förordningen (2007:1266) | 2025-01-01 | SFS 2024:1333 | Bestämmelsen hänvisar till 24–25 §§ förordningen (2007:1266), upphävd den 1 januari 2025 och ersatt av (2024:1333). |
 | P2-FFS-15 | FFS 2021:1 | 1 kap. 12 § | 2 kap. 1 § säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Bestämmelsen hänvisar till 2 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
 | P2-FFS-16 | FFS 2021:1 | 1 kap. 16 § | 7 kap. 1 § säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Bestämmelsen hänvisar till 7 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
+| P2-TSFS-3 | TSFS 2019:74 | 1 kap. 3 § | lagen (1966:742) | 2025-01-01 | SFS 2024:1082 | Definitionerna hänvisar till lagen (1966:742) om hotell- och pensionatrörelse. Den upphävdes 1 januari 2025 och ersattes av lagen (2024:1082). |
+| P2-TSFS-4 | TSFS 2018:2 | Allmänna råd till 7 § | förordningen (2007:1244) | 2024-05-06 | SFS 2024:183 | Rådet om konsekvensutredning hänvisar till förordningen (2007:1244), som upphävdes 6 maj 2024 och ersattes av förordningen (2024:183). |
+| P2-TSFS-5 | TSFS 2017:94 | 2 § | förordningen (2007:825) | 2017-11-01 | SFS 2017:868 | Definitionerna hänvisar till länsstyrelseinstruktionen (2007:825), som upphävdes 1 november 2017 och ersattes av förordningen (2017:868). |
+| P2-TSFS-6 | TSFS 2016:22 | 1 kap. 1 § | förordningen (1993:1067) | 2016-06-01 | SFS 2016:363 | Tillämpningsbestämmelsen hänvisar till den tidigare förordningen om elektromagnetisk kompatibilitet (1993:1067), upphävd 1 juni 2016 och ersatt med (2016:363). |
+| P2-TSFS-7 | TSFS 2016:22 | 1 kap. 5 § | sjukvårdslagen (1982:763) | 2017-04-01 | SFS 2017:30 | Definitionen av fordon för sjuka eller skadade hänvisar till 6 § hälso- och sjukvårdslagen (1982:763), upphävd 1 april 2017 och ersatt av lagen (2017:30). |
+| P2-TSFS-8 | TSFS 2013:63 | 7 kap. 5 § | 2 § förordningen (1993:1067) | 2016-06-01 | SFS 2016:363 | Definitionerna för elektromagnetisk kompatibilitet hänvisar till 2 § förordningen (1993:1067), upphävd 1 juni 2016 och ersatt med (2016:363). |
+| P2-TSFS-9 | TSFS 2012:89 | 6 § | förordning (2003:396) | 2022-06-03 | SFS 2022:511 | Bestämmelsen om tillstånd för radiosändare hänvisar till förordningen (2003:396) om elektronisk kommunikation, upphävd 3 juni 2022 och ersatt av (2022:511). |
+| P2-TSFS-10 | TSFS 2012:67 | 1 kap. 2 §; 4 kap. 7 § | förordningen (2007:237) | 2012-01-01 | SFS 2011:1533 | Definitionen av inre fart och ett villkor för elektroniska sjökort hänvisar till förordningen (2007:237) om behörigheter för sjöpersonal. Den upphävdes 1 januari 2012 och ersattes med (2011:1533). |
+| P2-TSFS-11 | TSFS 2012:28 | Allmänna råd till 7 § | förordningen (2007:1244) | 2024-05-06 | SFS 2024:183 | Rådet om konsekvensutredning hänvisar till förordningen (2007:1244), som upphävdes 6 maj 2024 och ersattes av förordningen (2024:183). |
+| P2-TSFS-12 | TSFS 2012:2 | 2 § | järnvägslagen (2004:519) | 2022-06-01 | SFS 2022:381 | Definitionerna hänvisar till järnvägslagen (2004:519). Den upphävdes 1 juni 2022 genom SFS 2022:381 och ersattes av järnvägsmarknadslagen (2022:365), järnvägstekniklagen (2022:366), järnvägssäkerhetslagen (2022:367) och lagen (2022:368) om nationella järnvägssystem. |
+| P2-TSFS-13 | TSFS 2011:91 | Bilaga 2 punkt 4 | förordningen (2000:338) | 2016-07-01 | SFS 2016:402 | Förbudet mot vissa arbetsuppgifter hänvisar till klass 1 eller 2 enligt förordningen (2000:338) om biocidprodukter, upphävd 1 juli 2016 genom förordningen (2016:402). Klassindelningen av biocidprodukter finns nu i 3 kap. 7 § förordningen (2014:425) om bekämpningsmedel. |
+| P2-TSFS-15 | TSFS 2011:2 | 4 kap. 12 § | 5 §§ förordningen (1993:1067) | 2016-06-01 | SFS 2016:363 | Krav för elektriska apparater på svenska fartyg hänvisar till 4 och 5 §§ förordningen (1993:1067), upphävd 1 juni 2016 och ersatt av (2016:363). |
+| P2-TSFS-16 | TSFS 2010:125 | 12 kap. 10 § | lagen (1994:451) | 2026-01-01 | SFS 2025:1053 | Bestämmelsen om verifierad nykterhet efter övervakning hänvisar till lagen (1994:451), upphävd 1 januari 2026 och ersatt av lagen (2025:1053) om verkställighet av fängelsestraff med elektronisk övervakning. Enligt övergångsbestämmelserna gäller den upphävda lagen fortfarande för straff som beslutats före den 1 januari 2026. |
+| P2-TSFS-17 | TSFS 2009:98 | Bilaga 1 regel 10 punkt 4.1.3 | förordningen (2002:187) | 2008-01-01 | SFS 2007:846 | Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen. |
+| P2-TSFS-18 | TSFS 2009:97 | Bilaga 1 regel 5 punkt 3 | förordningen (2002:187) | 2008-01-01 | SFS 2007:846 | Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -400,6 +416,9 @@ samlingarna hittades inga fynd.
 | P2-FFS-5 | FFS 2010:3 | 4 § lagen (1998:531) | 2011-01-01 | Bestämmelsen hänvisar till 6 kap. 4 § lagen (1998:531), som upphävdes den 1 januari 2011 och ersattes av patientsäkerhetslagen (2010:659). Föreskrifterna kompletterar den upphävda bestämmelsen och meddelades med stöd av 21 § förordningen (2007:1266), som också har upphävts. |
 | P2-FFS-10 | FFS 2018:8 | avfallsförordningen (2011:927) | 2020-08-01 | Bestämmelsen hänvisar till avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av (2020:614). Föreskrifterna meddelades med stöd av 72 § avfallsförordningen (2011:927) och avser avsteg från den förordningen. |
 | P2-FFS-11 | FFS 2018:8 | 42 §§ avfallsförordningen (2011:927) | 2020-08-01 | Bestämmelsen hänvisar till 36 och 42 §§ avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av (2020:614). Föreskrifterna meddelades med stöd av 72 § avfallsförordningen (2011:927) och avser avsteg från den förordningen. |
+| P2-TSFS-1 | TSFS 2020:92 | lagen (2016:915) | 2024-12-31 | Definitionerna hänvisar till lagen (2016:915), upphävd 31 december 2024 genom lagen (2024:960) om infrastruktur för alternativa drivmedel. Föreskrifterna bygger på den äldre regleringen. |
+| P2-TSFS-2 | TSFS 2020:92 | förordningen (2016:917) | 2024-06-30 | Definitionerna hänvisar till förordningen (2016:917), som även anges som bemyndigande. Den upphävdes 30 juni 2024 genom förordningen (2024:460) om infrastruktur för alternativa drivmedel. |
+| P2-TSFS-14 | TSFS 2011:73 | 13 § starkströmsförordningen (2009:22) | 2017-07-01 | Bestämmelsen återger ett avståndskrav som sägs framgå av 13 § starkströmsförordningen (2009:22). Den förordningen upphävdes 1 juli 2017 genom elsäkerhetsförordningen (2017:218), där motsvarande krav nu finns i 11 §. Föreskrifterna meddelades med stöd av 20 § starkströmsförordningen (2009:22). |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -418,6 +437,11 @@ samlingarna hittades inga fynd.
 | MIGRFS | MIGRFS 2026:6 | ingressen | Ingressen anger bemyndigande i 13 § medborgarskapsförordningen (2001:2018). Medborgarskapsförordningen har SFS-nummer 2001:218. |
 | PMFS | RPSFS 2000:28 | ingressen | Ingressen anger bemyndigande i 53 § jaktförordningen (1987:259). Jaktförordningen har SFS-nummer 1987:905; 1987:259 är jaktlagen. |
 | FFS | FFS 2019:7 | 2 kap. 4 § punkt 1 | I trycket anges föräldraledighetslagen (1955:584). Rätt SFS-nummer är 1995:584. |
+| TSFS | TSFS 2022:19 | 19 § 6 | Bestämmelsen anger barlastvattenförordningen (2012:79); rätt beteckning är (2017:74), som också används i 1 § och bilagan. |
+| TSFS | TSFS 2016:81 | Bilaga 2 punkt 5.1; bilaga 4 punkt 6.1; bilaga 5 punkt 5.1 | Lagen (2016:00) om marin utrustning anges vid rattmärkningen. Rätt SFS-nummer är (2016:768). |
+| TSFS | TSFS 2013:63 | 1 kap. 4 § | Förordningen om vägtrafikdefinitioner anges med nummer (2001:265). Rätt beteckning är (2001:651). |
+| TSFS | TSFS 2011:2 | 2 kap. 6 § | Brottsbalken anges som (1986:1104), vilket är den ändringslag som ändrade 16 kap. 15 §, inte balkens beteckning (1962:700). |
+| TSFS | TSFS 2010:4 | 2 kap. 6 § | Fordonsförordningen anges som (2009:2011). Rätt beteckning är (2009:211), som också anges i 2 kap. 5 §. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
