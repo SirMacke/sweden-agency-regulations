@@ -56,6 +56,12 @@ hand will cost more than the scan itself.
 3. **Next week:** the Claude split between this project and the math fleet will be decided with Max later. Don't
    plan around more than 15%.
 
+4. **Page review (later on 10 Dec):** the first design looked AI-made (colours, fonts, cards with coloured edges,
+   small bylines). It is being redone in one more Fable session, with GOV.UK design principles as inspiration and no
+   branding borrowed. Max won't review the Swedish wording himself: a second agent reviews it instead.
+5. **Going public:** "sure, once the design is done." Max sees the redone page first; the repo is made public and
+   GitHub Pages turned on after he okays it.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
@@ -68,3 +74,13 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
 Note for the public page: the field has about 70 near-identical repos and many withdrawn or artefact findings. Our
 main differentiators are the strict split between proved findings and unproved candidates, and the check of every
 published finding against the printed text. Keep both prominent on the page.
+
+## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
+
+- SirMacke starred GustavFredrikson/lean-swedish-law on 10 Dec.
+- Plan, target 10 Dec, after this repo is public: one short, plain GitHub issue on his repo. It asks for nothing
+  and says only: built on your kernel for föreskrifter, 33 findings checked against print, link. It must carry the
+  line "Prepared with help from Claude Code".
+- Before posting: read his CONTRIBUTING, templates and AI policy; Opus and Codex review the text; Max approves the
+  final wording.
+- Max's main thread drafts and posts it. This thread only tells the main thread when the repo is public.
