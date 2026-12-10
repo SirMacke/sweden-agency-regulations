@@ -70,8 +70,8 @@ hand will cost more than the scan itself.
    refinement noted by Max: more separation between the pipeline graphic and the map.
 8. **Phase 2 continues (10 Dec, ~14:00 CET):** after the Codex reset, continue with the remaining central
    collections in batches, then the county collections.
-9. **No lawyer review:** not affordable; skipped. The print check and the Opus second review stay the safeguards,
-   and the page keeps saying the findings are not legal advice.
+9. **No lawyer review:** not affordable; skipped. The print check and the Opus second review stay the safeguards.
+   Open point: the page and report don't yet say that the findings are not legal advice.
 10. **Blocked sites via Max's PC:** collections the VM can't reach (403, "Request Rejected", timeouts, JavaScript-only
    lists) are fetched by an agent on Max's PC through his Chrome, as an ordinary visitor; robots.txt still applies.
    Brief: `docs/pc-fetch-brief.md`; results come back on a `pc-fetch/<date>` branch under `incoming/`.
