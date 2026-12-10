@@ -1,0 +1,291 @@
+kommunkod,name,county,batch
+0114,Upplands Väsby,Stockholms län,M1
+0115,Vallentuna,Stockholms län,M1
+0117,Österåker,Stockholms län,M1
+0120,Värmdö,Stockholms län,M1
+0123,Järfälla,Stockholms län,M1
+0125,Ekerö,Stockholms län,M1
+0126,Huddinge,Stockholms län,M1
+0127,Botkyrka,Stockholms län,M1
+0128,Salem,Stockholms län,M1
+0136,Haninge,Stockholms län,M1
+0138,Tyresö,Stockholms län,M1
+0139,Upplands-Bro,Stockholms län,M1
+0140,Nykvarn,Stockholms län,M1
+0160,Täby,Stockholms län,M1
+0162,Danderyd,Stockholms län,M1
+0163,Sollentuna,Stockholms län,M1
+0180,Stockholm,Stockholms län,M0
+0181,Södertälje,Stockholms län,M1
+0182,Nacka,Stockholms län,M1
+0183,Sundbyberg,Stockholms län,M1
+0184,Solna,Stockholms län,M1
+0186,Lidingö,Stockholms län,M1
+0187,Vaxholm,Stockholms län,M1
+0188,Norrtälje,Stockholms län,M1
+0191,Sigtuna,Stockholms län,M1
+0192,Nynäshamn,Stockholms län,M1
+0305,Håbo,Uppsala län,M1
+0319,Älvkarleby,Uppsala län,M1
+0330,Knivsta,Uppsala län,M1
+0331,Heby,Uppsala län,M2
+0360,Tierp,Uppsala län,M2
+0380,Uppsala,Uppsala län,M0
+0381,Enköping,Uppsala län,M2
+0382,Östhammar,Uppsala län,M2
+0428,Vingåker,Södermanlands län,M2
+0461,Gnesta,Södermanlands län,M0
+0480,Nyköping,Södermanlands län,M2
+0481,Oxelösund,Södermanlands län,M2
+0482,Flen,Södermanlands län,M2
+0483,Katrineholm,Södermanlands län,M2
+0484,Eskilstuna,Södermanlands län,M2
+0486,Strängnäs,Södermanlands län,M2
+0488,Trosa,Södermanlands län,M2
+0509,Ödeshög,Östergötlands län,M2
+0512,Ydre,Östergötlands län,M0
+0513,Kinda,Östergötlands län,M2
+0560,Boxholm,Östergötlands län,M2
+0561,Åtvidaberg,Östergötlands län,M2
+0562,Finspång,Östergötlands län,M2
+0563,Valdemarsvik,Östergötlands län,M2
+0580,Linköping,Östergötlands län,M2
+0581,Norrköping,Östergötlands län,M2
+0582,Söderköping,Östergötlands län,M2
+0583,Motala,Östergötlands län,M2
+0584,Vadstena,Östergötlands län,M2
+0586,Mjölby,Östergötlands län,M2
+0604,Aneby,Jönköpings län,M2
+0617,Gnosjö,Jönköpings län,M2
+0642,Mullsjö,Jönköpings län,M2
+0643,Habo,Jönköpings län,M2
+0662,Gislaved,Jönköpings län,M3
+0665,Vaggeryd,Jönköpings län,M3
+0680,Jönköping,Jönköpings län,M3
+0682,Nässjö,Jönköpings län,M3
+0683,Värnamo,Jönköpings län,M3
+0684,Sävsjö,Jönköpings län,M3
+0685,Vetlanda,Jönköpings län,M3
+0686,Eksjö,Jönköpings län,M3
+0687,Tranås,Jönköpings län,M3
+0760,Uppvidinge,Kronobergs län,M3
+0761,Lessebo,Kronobergs län,M3
+0763,Tingsryd,Kronobergs län,M3
+0764,Alvesta,Kronobergs län,M3
+0765,Älmhult,Kronobergs län,M3
+0767,Markaryd,Kronobergs län,M3
+0780,Växjö,Kronobergs län,M3
+0781,Ljungby,Kronobergs län,M3
+0821,Högsby,Kalmar län,M3
+0834,Torsås,Kalmar län,M3
+0840,Mörbylånga,Kalmar län,M3
+0860,Hultsfred,Kalmar län,M3
+0861,Mönsterås,Kalmar län,M3
+0862,Emmaboda,Kalmar län,M3
+0880,Kalmar,Kalmar län,M3
+0881,Nybro,Kalmar län,M3
+0882,Oskarshamn,Kalmar län,M3
+0883,Västervik,Kalmar län,M3
+0884,Vimmerby,Kalmar län,M3
+0885,Borgholm,Kalmar län,M4
+0980,Gotland,Gotlands län,M4
+1060,Olofström,Blekinge län,M4
+1080,Karlskrona,Blekinge län,M4
+1081,Ronneby,Blekinge län,M4
+1082,Karlshamn,Blekinge län,M4
+1083,Sölvesborg,Blekinge län,M4
+1214,Svalöv,Skåne län,M4
+1230,Staffanstorp,Skåne län,M4
+1231,Burlöv,Skåne län,M4
+1233,Vellinge,Skåne län,M4
+1256,Östra Göinge,Skåne län,M4
+1257,Örkelljunga,Skåne län,M4
+1260,Bjuv,Skåne län,M4
+1261,Kävlinge,Skåne län,M4
+1262,Lomma,Skåne län,M4
+1263,Svedala,Skåne län,M4
+1264,Skurup,Skåne län,M4
+1265,Sjöbo,Skåne län,M4
+1266,Hörby,Skåne län,M4
+1267,Höör,Skåne län,M4
+1270,Tomelilla,Skåne län,M4
+1272,Bromölla,Skåne län,M4
+1273,Osby,Skåne län,M4
+1275,Perstorp,Skåne län,M4
+1276,Klippan,Skåne län,M4
+1277,Åstorp,Skåne län,M4
+1278,Båstad,Skåne län,M4
+1280,Malmö,Skåne län,M0
+1281,Lund,Skåne län,M5
+1282,Landskrona,Skåne län,M5
+1283,Helsingborg,Skåne län,M5
+1284,Höganäs,Skåne län,M5
+1285,Eslöv,Skåne län,M5
+1286,Ystad,Skåne län,M5
+1287,Trelleborg,Skåne län,M5
+1290,Kristianstad,Skåne län,M5
+1291,Simrishamn,Skåne län,M5
+1292,Ängelholm,Skåne län,M5
+1293,Hässleholm,Skåne län,M5
+1315,Hylte,Hallands län,M5
+1380,Halmstad,Hallands län,M5
+1381,Laholm,Hallands län,M5
+1382,Falkenberg,Hallands län,M5
+1383,Varberg,Hallands län,M5
+1384,Kungsbacka,Hallands län,M5
+1401,Härryda,Västra Götalands län,M5
+1402,Partille,Västra Götalands län,M5
+1407,Öckerö,Västra Götalands län,M5
+1415,Stenungsund,Västra Götalands län,M5
+1419,Tjörn,Västra Götalands län,M5
+1421,Orust,Västra Götalands län,M5
+1427,Sotenäs,Västra Götalands län,M5
+1430,Munkedal,Västra Götalands län,M5
+1435,Tanum,Västra Götalands län,M5
+1438,Dals-Ed,Västra Götalands län,M0
+1439,Färgelanda,Västra Götalands län,M5
+1440,Ale,Västra Götalands län,M5
+1441,Lerum,Västra Götalands län,M6
+1442,Vårgårda,Västra Götalands län,M6
+1443,Bollebygd,Västra Götalands län,M6
+1444,Grästorp,Västra Götalands län,M6
+1445,Essunga,Västra Götalands län,M6
+1446,Karlsborg,Västra Götalands län,M6
+1447,Gullspång,Västra Götalands län,M6
+1452,Tranemo,Västra Götalands län,M6
+1460,Bengtsfors,Västra Götalands län,M6
+1461,Mellerud,Västra Götalands län,M6
+1462,Lilla Edet,Västra Götalands län,M6
+1463,Mark,Västra Götalands län,M6
+1465,Svenljunga,Västra Götalands län,M6
+1466,Herrljunga,Västra Götalands län,M6
+1470,Vara,Västra Götalands län,M6
+1471,Götene,Västra Götalands län,M6
+1472,Tibro,Västra Götalands län,M6
+1473,Töreboda,Västra Götalands län,M6
+1480,Göteborg,Västra Götalands län,M0
+1481,Mölndal,Västra Götalands län,M6
+1482,Kungälv,Västra Götalands län,M6
+1484,Lysekil,Västra Götalands län,M6
+1485,Uddevalla,Västra Götalands län,M6
+1486,Strömstad,Västra Götalands län,M6
+1487,Vänersborg,Västra Götalands län,M6
+1488,Trollhättan,Västra Götalands län,M6
+1489,Alingsås,Västra Götalands län,M6
+1490,Borås,Västra Götalands län,M6
+1491,Ulricehamn,Västra Götalands län,M6
+1492,Åmål,Västra Götalands län,M7
+1493,Mariestad,Västra Götalands län,M7
+1494,Lidköping,Västra Götalands län,M7
+1495,Skara,Västra Götalands län,M7
+1496,Skövde,Västra Götalands län,M7
+1497,Hjo,Västra Götalands län,M7
+1498,Tidaholm,Västra Götalands län,M7
+1499,Falköping,Västra Götalands län,M7
+1715,Kil,Värmlands län,M7
+1730,Eda,Värmlands län,M7
+1737,Torsby,Värmlands län,M7
+1760,Storfors,Värmlands län,M7
+1761,Hammarö,Värmlands län,M7
+1762,Munkfors,Värmlands län,M7
+1763,Forshaga,Värmlands län,M7
+1764,Grums,Värmlands län,M7
+1765,Årjäng,Värmlands län,M7
+1766,Sunne,Värmlands län,M7
+1780,Karlstad,Värmlands län,M7
+1781,Kristinehamn,Värmlands län,M7
+1782,Filipstad,Värmlands län,M7
+1783,Hagfors,Värmlands län,M7
+1784,Arvika,Värmlands län,M7
+1785,Säffle,Värmlands län,M7
+1814,Lekeberg,Örebro län,M7
+1860,Laxå,Örebro län,M7
+1861,Hallsberg,Örebro län,M7
+1862,Degerfors,Örebro län,M7
+1863,Hällefors,Örebro län,M8
+1864,Ljusnarsberg,Örebro län,M8
+1880,Örebro,Örebro län,M8
+1881,Kumla,Örebro län,M8
+1882,Askersund,Örebro län,M8
+1883,Karlskoga,Örebro län,M8
+1884,Nora,Örebro län,M8
+1885,Lindesberg,Örebro län,M8
+1904,Skinnskatteberg,Västmanlands län,M8
+1907,Surahammar,Västmanlands län,M8
+1960,Kungsör,Västmanlands län,M8
+1961,Hallstahammar,Västmanlands län,M8
+1962,Norberg,Västmanlands län,M8
+1980,Västerås,Västmanlands län,M8
+1981,Sala,Västmanlands län,M8
+1982,Fagersta,Västmanlands län,M8
+1983,Köping,Västmanlands län,M8
+1984,Arboga,Västmanlands län,M8
+2021,Vansbro,Dalarnas län,M8
+2023,Malung-Sälen,Dalarnas län,M8
+2026,Gagnef,Dalarnas län,M8
+2029,Leksand,Dalarnas län,M8
+2031,Rättvik,Dalarnas län,M8
+2034,Orsa,Dalarnas län,M8
+2039,Älvdalen,Dalarnas län,M8
+2061,Smedjebacken,Dalarnas län,M8
+2062,Mora,Dalarnas län,M8
+2080,Falun,Dalarnas län,M8
+2081,Borlänge,Dalarnas län,M9
+2082,Säter,Dalarnas län,M9
+2083,Hedemora,Dalarnas län,M9
+2084,Avesta,Dalarnas län,M9
+2085,Ludvika,Dalarnas län,M9
+2101,Ockelbo,Gävleborgs län,M9
+2104,Hofors,Gävleborgs län,M9
+2121,Ovanåker,Gävleborgs län,M9
+2132,Nordanstig,Gävleborgs län,M9
+2161,Ljusdal,Gävleborgs län,M9
+2180,Gävle,Gävleborgs län,M9
+2181,Sandviken,Gävleborgs län,M9
+2182,Söderhamn,Gävleborgs län,M9
+2183,Bollnäs,Gävleborgs län,M9
+2184,Hudiksvall,Gävleborgs län,M9
+2260,Ånge,Västernorrlands län,M9
+2262,Timrå,Västernorrlands län,M9
+2280,Härnösand,Västernorrlands län,M9
+2281,Sundsvall,Västernorrlands län,M9
+2282,Kramfors,Västernorrlands län,M9
+2283,Sollefteå,Västernorrlands län,M9
+2284,Örnsköldsvik,Västernorrlands län,M9
+2303,Ragunda,Jämtlands län,M9
+2305,Bräcke,Jämtlands län,M9
+2309,Krokom,Jämtlands län,M9
+2313,Strömsund,Jämtlands län,M9
+2321,Åre,Jämtlands län,M9
+2326,Berg,Jämtlands län,M9
+2361,Härjedalen,Jämtlands län,M10
+2380,Östersund,Jämtlands län,M10
+2401,Nordmaling,Västerbottens län,M10
+2403,Bjurholm,Västerbottens län,M0
+2404,Vindeln,Västerbottens län,M10
+2409,Robertsfors,Västerbottens län,M10
+2417,Norsjö,Västerbottens län,M10
+2418,Malå,Västerbottens län,M10
+2421,Storuman,Västerbottens län,M10
+2422,Sorsele,Västerbottens län,M10
+2425,Dorotea,Västerbottens län,M10
+2460,Vännäs,Västerbottens län,M10
+2462,Vilhelmina,Västerbottens län,M10
+2463,Åsele,Västerbottens län,M10
+2480,Umeå,Västerbottens län,M0
+2481,Lycksele,Västerbottens län,M10
+2482,Skellefteå,Västerbottens län,M10
+2505,Arvidsjaur,Norrbottens län,M10
+2506,Arjeplog,Norrbottens län,M0
+2510,Jokkmokk,Norrbottens län,M10
+2513,Överkalix,Norrbottens län,M10
+2514,Kalix,Norrbottens län,M10
+2518,Övertorneå,Norrbottens län,M10
+2521,Pajala,Norrbottens län,M10
+2523,Gällivare,Norrbottens län,M10
+2560,Älvsbyn,Norrbottens län,M10
+2580,Luleå,Norrbottens län,M10
+2581,Piteå,Norrbottens län,M10
+2582,Boden,Norrbottens län,M10
+2583,Haparanda,Norrbottens län,M10
+2584,Kiruna,Norrbottens län,M10
