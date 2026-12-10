@@ -1,8 +1,8 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 76 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 77 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13 samt 15–16
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13 samt 15–17
 i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5, tolv i omgång 6,
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
@@ -15,13 +15,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **326 hänvisningar till lag som inte längre gäller**, i 194 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **237 i bestämmelser som fortfarande tillämpas** (154 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **89 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **44 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **387 hänvisningar till lag som inte längre gäller**, i 235 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **253 i bestämmelser som fortfarande tillämpas** (167 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **134 i föreskrifter som hör till en ordning som har upphört** (68 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **45 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -113,16 +113,17 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | KKVFS | Konkurrensverket | Alla tre gällande grundföreskrifter | konkurrensverket.se, tryckta texter hämtade i webbläsare |
 | PTSFS | Post- och telestyrelsen | Alla 31 gällande grundföreskrifter; PTSFS 2020:4 och 2021:1 lästes i konsoliderad lydelse | pts.se, texter hämtade i webbläsare |
 | BOLFS | Bolagsverket | Alla 12 gällande grundföreskrifter enligt förteckningen uppdaterad den 3 september 2025 samt sju ändringsförfattningar | bolagsverket.se, tryckta texter hämtade i webbläsare |
+| SJVFS | Statens jordbruksverk | 201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår. | jordbruksverket.se och jvdoc.sharepoint.com, tryckta texter hämtade i webbläsare |
 
-Sammanlagt 2 781 föreskrifter med 16 661 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327 respektive 163 i omgång 15–16) och 1 110 kandidater från skannern.
+Sammanlagt 2 982 föreskrifter med 18 177 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 respektive 1 516 i omgång 15–17) och 1 247 kandidater från skannern.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 112 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 249 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
-AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
-hämtning av de tryckta föreskrifterna. Jordbruksverket (SJVFS) har omkring 330 grundföreskrifter, och robots.txt på
-den server där PDF-filerna ligger tillåter inte hämtning. SKOLFS hoppades över eftersom det inte gick att fastställa
+AGVFS har ännu inte granskats. Där innehåller lagar bara metadata, och robots.txt tillåter inte
+hämtning av de tryckta föreskrifterna. Jordbruksverkets tryckta föreskrifter kunde i omgång 17 hämtas via webbläsare.
+SKOLFS hoppades över eftersom det inte gick att fastställa
 vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
 inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
@@ -162,7 +163,10 @@ inga fynd som gällande. Särskilda naturvårdsregister och lokala trafikföresk
    Codex även utlåtandet; Claude Opus kontrollerar osäkra fall, alla strykningar och alla frågor om hänvisningsregler
    (se [docs/review-verdict-brief.md](docs/review-verdict-brief.md)). I omgång 7–11
    behölls 68 fynd och 17 felskrivningar; elva hänvisningar styrdes om och fem kunde inte verifieras.
-   Ett ytterligare möjligt tryckfel i 03FS 2002:57 kunde inte kontrolleras i den tryckta texten.
+   Ett ytterligare möjligt tryckfel i 03FS 2002:57 kunde inte kontrolleras i den tryckta texten. I omgång 17
+   behölls 61 fynd och en felskrivning; 19 kandidater kunde inte verifieras på grund av ofullständigt
+   underlag om hänvisningsregler och fyra var avsiktliga hänvisningar till äldre stödåtaganden. Ytterligare
+   fyra OCR-baserade kandidater saknade positiv kontroll av tryckt text.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -237,6 +241,10 @@ lydelse den 10 december 2026.
 
 Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och inga i de granskade STAFS-texterna.
 
+Omgång 17 gav 61 fynd i SJVFS: 16 i bestämmelser som fortfarande tillämpas och 45 i föreskrifter för
+äldre ordningar, främst jordbruksstöd och EG:s äldre marknadsordningar. Ett felskrivet SFS-nummer
+redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverage.md](docs/collections/batch17-coverage.md).
+
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
@@ -277,6 +285,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Mediemyndigheten (MEMYFS) | 0 | 0 |
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
+| Statens jordbruksverk (SJVFS) | 16 | 45 |
 | Statens kulturråd (KRFS) | 0 | 0 |
 | Tillväxtverket (TVFS) | 0 | 4 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
@@ -558,6 +567,22 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-LST21-27 | 21FS 2008:4 | 2 § (definition av transport av farligt gods) | 1 § lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av transport av farligt gods hänvisar till 1 § lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 och ersatt av lagen (2006:263). Ingen uttrycklig omtolkning till ersättande lag i definitionen. Enligt länsstyrelsens regelförteckning per den 1 januari 2026; inga ändringar angivna. |
 | P2-LST21-28 | 21FS 2008:76 | 2 § (definition av brandfarliga vätskor) | 6 § i Förordning (1988:1145) | 2010-09-01 | SFS 2010:1075 | Definitionen av brandfarliga vätskor hänvisar till 6 § förordningen (1988:1145), upphävd 2010-09-01 genom 2010:1075. Ingen uttrycklig hänvisning till ersättande författning. Enligt länsstyrelsens regelförteckning per den 1 januari 2026; inga ändringar angivna. |
 | P2-LST21-29 | 21FS 2008:76 | 2 § (definition av farligt gods) | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av farligt gods hänvisar till lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 och ersatt av lagen (2006:263). Ingen uttrycklig omtolkning till ersättande lag i definitionen. Enligt länsstyrelsens regelförteckning per den 1 januari 2026; inga ändringar angivna. |
+| P2-SJVFS-48 | SJVFS 1994:23 | 2 § | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | I 2 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Utsädescertifiering är en fortsatt reglerad verksamhet, senast omtryckt 2025. |
+| P2-SJVFS-49 | SJVFS 1994:24 | 2 § | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | I 2 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Utsädescertifiering är en fortsatt reglerad verksamhet, senast omtryckt 2025. |
+| P2-SJVFS-55 | SJVFS 1995:90 | 1 och 2 §§ | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | I 1 och 2 §§ hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Certifiering av utsädespotatis är en fortsatt reglerad verksamhet, omtryckt 2020. |
+| P2-SJVFS-56 | SJVFS 1995:90 | 1 § | förordningen (2006:817) | 2022-07-01 | SFS 2022:795 | I 1 § hänvisas till Förordning (2006:817) om växtskydd m.m., som upphörde att gälla 2022-07-01 genom 2022:795. Certifiering av utsädespotatis är en fortsatt reglerad verksamhet, omtryckt 2020. |
+| P2-SJVFS-69 | SJVFS 1998:127 | 21 § | kungörelsen (1974:270) | 1995-01-01 | SFS 1994:1717 | I 21 § hänvisas till Kungörelse (1974:270) om kontroll vid införsel av livsmedel, som upphörde att gälla 1995-01-01 genom 1994:1717. Klassificering av slaktkroppar är en fortsatt reglerad verksamhet; den särskilda importkontrollhänvisningen är från en äldre ordning. |
+| P2-SJVFS-80 | SJVFS 2002:49 | 1 § | artskyddsförordningen (1998:179) | 2008-01-01 | SFS 2007:845 | I 1 § hänvisas till Artskyddsförordning (1998:179), som upphörde att gälla 2008-01-01 genom 2007:845. Saluföring av utsäde är en fortsatt reglerad verksamhet, omtryckt 2020. |
+| P2-SJVFS-81 | SJVFS 2002:49 | 4 § | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | I 4 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Saluföring av utsäde är en fortsatt reglerad verksamhet, omtryckt 2020. |
+| P2-SJVFS-115 | SJVFS 2009:66 | 3 § | växtskyddslagen (1972:318) | 2022-07-01 | SFS 2022:725 | I 3 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Godkännande och saluföring av bevarandesorter är en fortsatt reglerad verksamhet, omtryckt 2021. |
+| P2-SJVFS-121 | SJVFS 2012:25 | 4 § | 37 § djurskyddsförordningen (1988:539) | 2019-04-01 | SFS 2019:66 | I 4 § hänvisas till Djurskyddsförordning (1988:539), som upphörde att gälla 2019-04-01 genom 2019:66. Regler om offentlig förevisning anknyter till det alltjämt reglerade djurskyddsområdet. |
+| P2-SJVFS-122 | SJVFS 2013:14 | 8 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | I 8 § hänvisas till Socialtjänstlag (2001:453), som upphörde att gälla 2025-07-01 genom 2025:400. Fortsatta generella hygienföreskrifter; hänvisningen gäller dagverksamhet enligt socialtjänstlagen. |
+| P2-SJVFS-125 | SJVFS 2016:23 | 18 § | förordningen (1987:1179) | 2024-07-01 | SFS 2024:439 | I 18 § hänvisas till Förordning (1987:1179) om statsbidrag till företag som utför funktionstest av lantbrukssprutor, som upphörde att gälla 2024-07-01 genom 2024:439. Den allmänna regleringen av funktionstest består; hänvisningen till statsbidragsförordningen är inaktuell för nya stöd, men 2024:439 sparar redan beviljat stöd. |
+| P2-SJVFS-127 | SJVFS 2019:8 | 5 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | I 5 § hänvisas till Vapenlag (1996:67), som upphörde att gälla 2026-06-01 genom 2026:408. Aktuell regel om slakt och annan avlivning; det citerade vapenregelverket ersattes 2026. |
+| P2-SJVFS-128 | SJVFS 2019:8 | 5 § | vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | I 5 § hänvisas till Vapenförordning (1996:70), som upphörde att gälla 2026-06-01 genom 2026:409. Aktuell regel om slakt och annan avlivning; det citerade vapenregelverket ersattes 2026. |
+| P2-SJVFS-129 | SJVFS 2019:75 | 9 kap. 1 § | förordningen (2018:1939) | 2026-05-15 | SFS 2026:311 | I 9 kap. 1 § hänvisas till Förordning (2018:1939) om invasiva främmande arter, som upphörde att gälla 2026-05-15 genom 2026:311. Offentliga kontrollavgifter är en fortsatt reglerad verksamhet; nuvarande lydelse omtryckt 2025. |
+| P2-SJVFS-131 | SJVFS 2021:47 | 3 kap. 3 § | 8 kap. 28 § förordningen (2015:406) | 2023-01-01 | SFS 2022:1826 | I 3 kap. 3 § hänvisas till Förordning (2015:406) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2023-01-01 genom 2022:1826. Bestämmelsen hänvisar i presens till 8 kap. 28 § i upphävd förordning som grund för en aktuell definition; senare bestämmelser för stöd som beviljats före 2023 är inte generell omdirigering. |
+| P2-SJVFS-137 | SJVFS 2023:30 | 1 kap. 3 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | I 1 kap. 3 § hänvisas till Mervärdesskattelag (1994:200), som upphörde att gälla 2023-07-01 genom 2023:200. Avgifter på utsädesområdet; senaste omtryck 2026. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -652,6 +677,51 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-LST04-4 | 04FS 1994:19 | SFS 1994:577 | 2000-06-01 | Föreskriften avgränsar områden för landsbygdsstöd enligt förordningen (1994:577), upphävd 1 juni 2000. Äldre stödordning har ersatts; föreskriften upptagen i förteckningen per 2025-12-31. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 | P2-LST07-1 | 07FS 1994:28 | djurskyddsförordningen (1988:539) | 2019-04-01 | 3 § anger taxa för förprövning och besiktning enligt djurskyddsförordningen (1988:539), upphävd 1 april 2019. Ny djurskyddsförordning reglerar förprövning och avgiftsbemyndigande. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 | P2-TVFS-S1 | TVFS 2015:1 | lagen (2007:459) | 2025-08-01 | Omtrycket TVFS 2019:1 hänvisar till lagen (2007:459) om strukturfondspartnerskap, upphävd 2025-08-01 genom lagen (2025:680). Föreskrifterna avser programperioden 2014–2020. |
+| P2-SJVFS-28 | SJVFS 1991:5 | förordningen (1994:1715) | 2000-01-01 | I 22 c § hänvisas till Förordning (1994:1715) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2000-01-01 genom 1999:1148. 1990 års inkomst-, omställnings- och anläggningsstöd, i huvudsak för åren vid 1990-talets början. |
+| P2-SJVFS-30 | SJVFS 1991:5 | 3 § ädellövskogslagen (1984:119) | 1994-01-01 | I 26 § hänvisas till Ädellövskogslag (1984:119);, som upphörde att gälla 1994-01-01 genom 1993:553. 1990 års inkomst-, omställnings- och anläggningsstöd, i huvudsak för åren vid 1990-talets början. |
+| P2-SJVFS-50 | SJVFS 1994:206 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-51 | SJVFS 1994:219 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-52 | SJVFS 1994:229 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-53 | SJVFS 1995:10 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-54 | SJVFS 1995:51 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-57 | SJVFS 1996:128 | förordningen (1991:914) | 1995-01-01 | I 1 § hänvisas till Förordning (1991:914) om avgifter på vissa jordbruksprodukter m.m., som upphörde att gälla 1995-01-01 genom 1994:1715. Äldre avgifts- och återbäringsordning enligt 1991:914. |
+| P2-SJVFS-58 | SJVFS 1996:149 | förordningen (1994:1715) | 2000-01-01 | I 1 § hänvisas till Förordning (1994:1715) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2000-01-01 genom 1999:1148. Äldre kalvslaktbidrag enligt den dåvarande EG-marknadsordningen. |
+| P2-SJVFS-62 | SJVFS 1997:21 | förordningen (1997:22) | 2000-07-01 | I 1 § hänvisas till Förordning (1997:22) om stöd till skogliga åtgärder inom jordbruket, som upphörde att gälla 2000-07-01 genom 2000:577. Äldre bidrag till skogliga åtgärder enligt 1997:22. |
+| P2-SJVFS-63 | SJVFS 1997:21 | 4 § förordningen (1997:22) | 2000-07-01 | I 7 § hänvisas till Förordning (1997:22) om stöd till skogliga åtgärder inom jordbruket, som upphörde att gälla 2000-07-01 genom 2000:577. Äldre bidrag till skogliga åtgärder enligt 1997:22. |
+| P2-SJVFS-65 | SJVFS 1997:21 | 19 a - 19 c §§ naturvårdsförordningen (1976:484) | 1999-01-01 | I 13 § hänvisas till Naturvårdsförordning (1976:484), som upphörde att gälla 1999-01-01 genom 1998:1252. Äldre bidrag till skogliga åtgärder enligt 1997:22. |
+| P2-SJVFS-66 | SJVFS 1997:34 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-67 | SJVFS 1997:36 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-68 | SJVFS 1998:88 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-70 | SJVFS 2000:71 | förordningen (1998:579) | 2000-01-01 | I 1 § hänvisas till Förordning (1998:579) om vissa stöd från EG:s strukturfonder, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet. |
+| P2-SJVFS-71 | SJVFS 2000:71 | förordningen (1995:1325) | 2000-01-01 | I 1 § hänvisas till Förordning (1995:1325) med instruktion för beslutsgrupper, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet. |
+| P2-SJVFS-73 | SJVFS 2000:71 | förordningen (1999:1424) | 2007-03-01 | I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet. |
+| P2-SJVFS-74 | SJVFS 2000:102 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Tidsbegränsat agromonetärt kompensationsstöd för äldre bidragsår. |
+| P2-SJVFS-75 | SJVFS 2000:126 | förordningen (2000:577) | 2007-07-01 | I 1 § hänvisas till Förordning (2000:577) om stöd för miljö- och landsbygdsutvecklingsåtgärder, som upphörde att gälla 2007-07-01 genom 2007:481. Äldre landsbygdsutvecklingsåtgärder enligt 2000:577. |
+| P2-SJVFS-76 | SJVFS 2000:158 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Tidsbegränsat agromonetärt kompensationsstöd för äldre bidragsår. |
+| P2-SJVFS-77 | SJVFS 2001:34 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Tidsbegränsat agromonetärt kompensationsstöd för äldre bidragsår. |
+| P2-SJVFS-78 | SJVFS 2002:30 | förordningen (1999:1424) | 2007-03-01 | I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram enligt 1999:1424. |
+| P2-SJVFS-83 | SJVFS 2002:92 | förordningen (1997:1336) | 2000-07-01 | I 2 § hänvisas till Förordning (1997:1336) om miljöstöd, som upphörde att gälla 2000-07-01 genom 2000:577. Miljöstöd enligt den äldre stödordningen 1997:1336. |
+| P2-SJVFS-84 | SJVFS 2002:92 | förordning (1995:702) | 2009-02-05 | I 4 § hänvisas till Förordning (1995:702) om EG:s förordning om ekologiskt framställda produkter, som upphörde att gälla 2009-02-05 genom 2009:27. Miljöstöd enligt den äldre stödordningen 1997:1336. |
+| P2-SJVFS-86 | SJVFS 2002:95 | förordning (1995:702) | 2009-02-05 | I 1 kap. 2 § hänvisas till Förordning (1995:702) om EG:s förordning om ekologiskt framställda produkter, som upphörde att gälla 2009-02-05 genom 2009:27. Miljöstöd enligt den äldre stödordningen 2000:577. |
+| P2-SJVFS-88 | SJVFS 2002:95 | 40-47 §§ förordningen (2006:1010) | 2016-07-01 | I 1 kap. 4 § hänvisas till Förordning (2006:1010) om växtskyddsmedel som innehåller nematoder, insekter eller spindeldjur, som upphörde att gälla 2016-07-01 genom 2016:402. SJVFS 2010:48 ändrar endast 1 kap. 4 b §. |
+| P2-SJVFS-90 | SJVFS 2002:95 | förordningen (2000:577) | 2007-07-01 | I 1 kap. 13 § hänvisas till Förordning (2000:577) om stöd för miljö- och landsbygdsutvecklingsåtgärder, som upphörde att gälla 2007-07-01 genom 2007:481. Miljöstöd enligt den äldre stödordningen 2000:577. |
+| P2-SJVFS-92 | SJVFS 2004:35 | förordningen (1999:1148) | 2011-08-01 | I 1 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-98 | SJVFS 2007:42 | förordningen (1995:702) | 2009-02-05 | I 1 kap. 2 § hänvisas till Förordning (1995:702) om EG:s förordning om ekologiskt framställda produkter, som upphörde att gälla 2009-02-05 genom 2009:27. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-99 | SJVFS 2007:42 | 1 § växtskyddslagen (1972:318) | 2022-07-01 | I 1 kap. 2 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-100 | SJVFS 2007:42 | förordningen (2006:1010) | 2016-07-01 | I 1 kap. 2 och 5 §§ hänvisas till Förordning (2006:1010) om växtskyddsmedel som innehåller nematoder, insekter eller spindeldjur, som upphörde att gälla 2016-07-01 genom 2016:402. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-101 | SJVFS 2007:42 | 2 kap. 6 § förordning (2007:481) | 2015-07-15 | I 1 kap. 3 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-104 | SJVFS 2007:42 | förordning (2007:481) | 2015-07-15 | I 1 kap. 21 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-107 | SJVFS 2007:42 | förordning (2004:760) | 2015-01-01 | I 6 kap. 76 § hänvisas till Förordning (2004:760) om EU:s direktstöd för jordbrukare m.m., som upphörde att gälla 2015-01-01 genom 2014:1101. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-110 | SJVFS 2007:43 | förordningen (2007:481) | 2015-07-15 | I 1 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-111 | SJVFS 2007:43 | 1 kap. 4 § förordningen (2007:481) | 2015-07-15 | I 4 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-112 | SJVFS 2007:43 | 1 kap. 10-11 §§ förordningen (2007:481) | 2015-07-15 | I 4 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan. |
+| P2-SJVFS-113 | SJVFS 2008:29 | förordningen (2007:482) | se anm. | I 1 § hänvisas till Förordning (2007:482) om diversifierings- och övergångsstöd till sockerproducenter, som upphörde att gälla 2013-01-01. 2007:482 upphörde 2012-12-31 enligt sina övergångsbestämmelser; vissa återkravsregler m.m. fortsätter gälla. |
+| P2-SJVFS-114 | SJVFS 2008:29 | 1 kap. 4 § förordningen (2007:481) | 2015-07-15 | I 4 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Tidsbegränsad omstrukturering av sockerindustrin enligt 2007:482 och EG 320/2006. |
+| P2-SJVFS-118 | SJVFS 2010:70 | förordningen (1999:1148) | 2011-08-01 | I 2 § hänvisas till Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2011-08-01 genom 2011:926. Föreskriften kompletterar den äldre specifika EG-marknadsordningen och 1999:1148; verksamheten som sådan kan fortsätta enligt nya EU- och SFS-regler, men denna lydelse hör till den äldre ordningen. |
+| P2-SJVFS-119 | SJVFS 2012:17 | lagen (2007:1091) | 2017-01-01 | I Bilagor, ansökningsblanketter hänvisas till Lag (2007:1091) om offentlig upphandling, som upphörde att gälla 2017-01-01 genom 2016:1145. Äldre stödprogram för vattenbruk och fiske; upphandlingshänvisning i blankettens vägledning. |
+| P2-SJVFS-120 | SJVFS 2012:17 | lagen (2007:1092) | 2017-01-01 | I Bilagor, ansökningsblanketter hänvisas till Lag (2007:1092) om upphandling inom områdena vatten, energi, transporter och posttjänster, som upphörde att gälla 2017-01-01 genom 2016:1146. Äldre stödprogram för vattenbruk och fiske; upphandlingshänvisning i blankettens vägledning. |
+| P2-SJVFS-124 | SJVFS 2015:40 | förordningen (2015:610) | se anm. | I 1 § hänvisas till Förordning (2015:610) om en särskild åtgärd för att stödja jordbrukare inom sektorn för animalieproduktion, som upphörde att gälla 2017-01-01. SJVFS 2016:10 återger hela lydelsen; tidsbegränsad stödordning för utbetalningar 2015 och 2016. Lean-katalogens time_limits.csv anger upphörande 2017-01-01, men avslutsklausulen saknas i lokala lagtexten. |
+| P2-SJVFS-126 | SJVFS 2017:4 | förordningen (2016:1368) | se anm. | I 1 § hänvisas till Förordning (2016:1368) om extraordinärt anpassningsstöd till mjölkproducenter, som upphörde att gälla 2018-01-01. 2016:1368 upphörde vid utgången av 2017; äldre stöd sparas. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -670,6 +740,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | MIGRFS | MIGRFS 2026:6 | ingressen | Ingressen anger bemyndigande i 13 § medborgarskapsförordningen (2001:2018). Medborgarskapsförordningen har SFS-nummer 2001:218. |
 | PMFS | RPSFS 2000:28 | ingressen | Ingressen anger bemyndigande i 53 § jaktförordningen (1987:259). Jaktförordningen har SFS-nummer 1987:905; 1987:259 är jaktlagen. |
 | FFS | FFS 2019:7 | 2 kap. 4 § punkt 1 | I trycket anges föräldraledighetslagen (1955:584). Rätt SFS-nummer är 1995:584. |
+| SJVFS | SJVFS 2022:33 | 6 § | Tryckt SFS-nummer 2022:1822; rätt nummer 2022:1826. |
 | KVFS | KVFS 2020:2 | allmänna råd till 17 § | I de allmänna råden till 17 § i det tryckta omtrycket KVFS 2024:7 anges 1988:603 för lagen om verkställighet av sluten ungdomsvård. Rätt nummer är 1998:603. |
 | TSFS | TSFS 2022:19 | 19 § 6 | Bestämmelsen anger barlastvattenförordningen (2012:79); rätt beteckning är (2017:74), som också används i 1 § och bilagan. |
 | TSFS | TSFS 2016:81 | Bilaga 2 punkt 5.1; bilaga 4 punkt 6.1; bilaga 5 punkt 5.1 | Lagen (2016:00) om marin utrustning anges vid rattmärkningen. Rätt SFS-nummer är (2016:768). |
@@ -716,11 +787,11 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 76 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
+- 77 av 91 samlingar är granskade, vissa bara delvis. AGVFS och SKOLFS har ännu inte granskats (se ovan).
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
-  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–13 framgår av tabellen ovan. Länsstyrelsernas
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–17 framgår av tabellen ovan. Länsstyrelsernas
   regelförteckningar visar vilka föreskrifter som listades vid respektive tidpunkt, inte nödvändigtvis vilka som gäller i dag.
 - Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
   kontrollerades visuellt i den tryckta PDF:en.
@@ -759,7 +830,8 @@ var länsstyrelsernas samlingar: 286, 218, 60 respektive 149 föreskrifter (430,
 lagrumshänvisningar; 7, 105, 0 respektive 101 skannerkandidater). I omgång 11 granskades RFS och STAFS
 (73 föreskrifter, 401 lagrumshänvisningar, 12 kandidater). I omgång 12 granskades KKVFS och PTSFS
 (34 föreskrifter, 251 lagrumshänvisningar, en kandidat). I omgång 13 granskades BOLFS
-(12 föreskrifter, 81 lagrumshänvisningar, åtta skannerkandidater).
+(12 föreskrifter, 81 lagrumshänvisningar, åtta skannerkandidater). I omgång 17 granskades SJVFS
+(201 föreskrifter, 1 516 lagrumshänvisningar, 137 skannerkandidater).
 Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar

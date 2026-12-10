@@ -1,8 +1,8 @@
 # Phase 2 batch 17 — coverage, 2026-12-10
 
-| Collection | In force (scope) | Scanned | Citations | Candidates | Confirmed | Typos | Print yes/no/unclear |
-|---|---:|---:|---:|---:|---:|---:|---|
-| SJVFS | 201 | 201 | 1,516 | 137 | 88 (16 live, 72 legacy) | 1 | 85/0/4 |
+| Collection | In force (scope) | Scanned | Citations | Candidates | First-pass confirmed | Published findings | Typos | Print yes/no/unclear |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| SJVFS | 201 | 201 | 1,516 | 137 | 88 (16 live, 72 legacy) | 61 (16 live, 45 legacy) | 1 | 85/0/4 |
 
 ## Scope and completeness
 
@@ -25,6 +25,8 @@ The confirmed print checks use the exact printed issue supplied by Max, not a co
 
 Redirect questions: 1998:811 3 § (P2-SJVFS-64, old nature-conservation reference) and 2009:400 transition pt 2 (P2-SJVFS-79, -82, obsolete survey forms) expressly cover another regulation. 2007:845 pt 2 preserves old authorisations to make rules but does not redirect their substantive references. 2022:725 preserves decisions but has no general redirect. 2022:1826 preserves old awarded aid, not general redirects; review P2-SJVFS-131 (current definition using old 2015:406). 2024:439 preserves awarded aid; review P2-SJVFS-125. 2015:610 expiry is in Lean time_limits.csv, but the source expiry clause is missing in the local statute corpus. Numerous historical repealing acts lack their original transition wording in the local corpus; see the incomplete list in evidence.
 
+Final review: the binding [verdicts](../../data/pending/final_verdicts_batch17.csv) retain 61 findings and the typo. The 23 drops consist of 19 unverified and four historical rows (the four unclear OCR candidates were outside that review and remain unpublished). The nine earlier EC market instruments retain their legacy classification; P2-SJVFS-56 remains live. See [Opus check](../../data/pending/opus_check_batch17.md). For exact print-check matching, the imported provision labels distinguish the separate citations P2-SJVFS-38/39 and P2-SJVFS-111/112; the original review files and quotes are unchanged.
+
 ## Outputs
 
-Offline import `tools/fetch_sjvfs_browser.py` produces `work/SJVFS/docs.csv`, `txt/`, `issues.csv` (provenance map). Unchanged `tools/scan.py` and `tools/candidates.py`. Verification `data/verified/SJVFS.csv` (one row per candidate, candidate ordinal is the P2-SJVFS ID); print checks `data/pending/print_check_batch17.csv`; evidence `data/pending/evidence_batch17.md`. No shared findings/checked/site/report edits, no commits or Lean builds.
+Offline import `tools/fetch_sjvfs_browser.py` produces `work/SJVFS/docs.csv`, `txt/`, `issues.csv` (provenance map). Unchanged `tools/scan.py` and `tools/candidates.py`. Verification `data/verified/SJVFS.csv` (one row per candidate, candidate ordinal is the P2-SJVFS ID); print checks `data/pending/print_check_batch17.csv`; evidence `data/pending/evidence_batch17.md`. Following final review, the scanner archive, checked registry, positive findings, print checks, English notes, Lean proofs, reports and machine-readable exports were updated. The capped Lean build passed.

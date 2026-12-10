@@ -37,7 +37,7 @@ FFS,FFS,2,47,48,47 av 48 gällande föreskrifter från Försvarsmakten (FFS 1978
 MEMYFS,MEMYFS,2,7,7,Alla sju gällande grundföreskrifter.,2026-12-10,checked,,,,
 MDFFS,MDFFS,2,6,6,Alla sex gällande grundföreskrifter (MDFFS 2026:3 börjar gälla först 2027 och ingår inte).,2026-12-10,checked,,,,
 MTFS,MTFS,2,3,3,Alla tre gällande grundföreskrifter.,2026-12-10,checked,,,,
-SJVFS,SJVFS,2,0,,,,skipped,"Omkring 330 grundföreskrifter, och PDF-filerna ligger på en värd vars robots.txt inte tillåter hämtning.",,,
+SJVFS,SJVFS,2,201,201,201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår.,2026-12-10,checked,,Statens jordbruksverk (SJVFS),SJVFS,201 avgränsade grundförfattningar efter urval bland 328 olika beteckningar i avsnitt 2.1 i regelförteckningen; inte ett oberoende verifierat antal gällande grundförfattningar.
 KRFS,KRFS,2,11,11,"Alla elva grundföreskrifter i den gemensamma förteckningen (Kulturrådet, Konstnärsnämnden, MTM, Musikverket och Riksantikvarieämbetet).",2026-12-10,checked,,,,
 TVFS,TVFS,2,8,8,Alla åtta gällande grundföreskrifter (sju från Tillväxtverket och en från Svenska ESF-rådet).,2026-12-10,checked,,,,
 TPPVFS,TPPVFS,2,3,3,Alla tre gällande grundföreskrifter (TPPVFS 2024:1 och från föregångaren TRMFS 2017:1 och 2017:4).,2026-12-10,checked,,,,

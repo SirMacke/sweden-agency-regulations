@@ -667,12 +667,12 @@
     "name": "Författningssamling – Statens jordbruksverk",
     "agency": "Statens jordbruksverk",
     "kind": "central",
-    "in_force": 14,
+    "in_force": 201,
     "in_force_is_estimate": true,
-    "estimate_method": "Medianen (14) av positiva antal beteckningar på centrala listsidor. Ej granskad: Omkring 330 grundföreskrifter, och PDF-filerna ligger på en värd vars robots.txt inte tillåter hämtning.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Omkring 330 grundföreskrifter, och PDF-filerna ligger på en värd vars robots.txt inte tillåter hämtning.",
-    "findings": 0,
+    "estimate_method": " 201 avgränsade grundförfattningar efter urval bland 328 olika beteckningar i avsnitt 2.1 i regelförteckningen; inte ett oberoende verifierat antal gällande grundförfattningar.",
+    "status": "findings",
+    "checked_scope": "201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår.",
+    "findings": 61,
     "url": "https://jordbruksverket.se/om-jordbruksverket/forfattningar/om-forfattningssamlingen"
   },
   {

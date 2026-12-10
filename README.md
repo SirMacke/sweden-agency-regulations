@@ -5,11 +5,11 @@ longer in force, with every confirmed finding proved in Lean 4. Built on Gustav 
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-So far 76 of the 91 regulation collections have been checked (2,781 regulations, 16,661 citations). They contain
-**326 references to law that is no longer in force**, in 194 regulations. **237** of them are in provisions that
-still apply; the other 89 are in regulations for schemes that have ended. One example: Finansinspektionen's
+So far 77 of the 91 regulation collections have been checked (2,982 regulations, 18,177 citations). They contain
+**387 references to law that is no longer in force**, in 235 regulations. **253** of them are in provisions that
+still apply; the other 134 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
-repealed in 2018. The check also found 44 misprinted SFS numbers and 5 places where an agency's consolidated
+repealed in 2018. The check also found 45 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
 
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
@@ -44,9 +44,9 @@ contacted.
 
 | | Collections |
 |---|---|
-| Checked | 76, including 14 county boards (some only in part; see the "Alla samlingar" tab on the page) |
+| Checked | 77, including 14 county boards (some only in part; see the "Alla samlingar" tab on the page) |
 | Skipped | AGVFS (robots.txt disallows the printed regulations, and lagar has only metadata) |
-| Waiting for a browser | SKVFS, SJVFS, SKOLFS; the county boards 20, 23 and 25 (no list of regulations in force found from the server) |
+| Waiting for a browser | SKVFS, SKOLFS; the county boards 20, 23 and 25 (no list of regulations in force found from the server) |
 | No list online | the county boards 05, 09, 18 and 19 (not checked) |
 | Not yet checked | FRAFS and UBMFS (no register found), DMYFS and MTTAFS (from 2027) |
 
