@@ -1,0 +1,8 @@
+reg,text_file,pages,pages_ocr,mean_confidence,note
+XLK 1973:2,ocr/XLK-1973-2.txt,6,6,66.7,Unverified Swedish machine OCR; compare against printed PDF before citation
+XLK 1975:99,ocr/XLK-1975-99.txt,4,4,75.5,Unverified Swedish machine OCR; compare against printed PDF before citation
+21FS 1997:33,ocr/21FS-1997-33.txt,1,1,88.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+21FS 2010:8,ocr/21FS-2010-8.txt,2,2,62.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+21FS 2006:72,ocr/21FS-2006-72.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+21FS 2007:3,ocr/21FS-2007-3.txt,2,2,64.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+21FS 2008:77,ocr/21FS-2008-77.txt,2,2,56.0,Unverified Swedish machine OCR; compare against printed PDF before citation
