@@ -49,3 +49,14 @@ No host returned HTTP 403, 429 or 503, no robot disallow or bot challenge was re
 76 source-file selections (including the three duplicate Sigtuna attachments and image-only Värmdö harbour); 72 unique scannable files from 27 of 28 municipalities, including seven separately published substantive appendices. One additional PDF read visually. 224 actual municipal HTTP requests (robots, redirects, failures and source retrieval), excluding search-index discovery and two SCB roster requests. Sum of worker-task wall times is not elapsed time; it includes queuing/rate waits. No token or financial cost measurement. Current listing coverage gaps above mean totals are lower bounds, not full municipal counts.
 
 The original scan.py and candidates.py ran unchanged; named pass reused the pilot vocabulary and matching logic; four-digit numeric audit includes all plausible 1800–2026 numbers and status, including non-SFS series, case numbers and false matches. The additional Solna food-law references and missed Botkyrka two-column chapter match are separate from scanner output. Raw PDFium renderings, raw PDFs, scanner and candidate CSVs remain in work/kommun/. Data under data/kommun/ includes manifest_M1.csv, documents_M1.csv, dates_M1.csv (including date contexts where available; unknown not guessed), pdfs_M1.csv, requests_M1.csv, timings_M1.csv, candidate_keys_M1.csv, named_M1.csv, numeric_audit_M1.csv, print_check_M1.csv and per-municipality verified CSVs. Scope is first-pass only; second review required.
+
+## Follow-up retrieval attempt (2026-12-10, during M2)
+
+Re-inspected the cached HTML and all extracted anchors offline (zero new HTTP requests). No additional complete current regulation was found:
+
+- Lidingö: the cached diary page is a JavaScript shell; the cached city waste page links to a sorting guide, not the adopted regulations.
+- Vallentuna: the cached new waste page does not expose the regulation PDF; the two current order PDFs were already processed.
+- Sigtuna: cached statutory collection still exposes no direct current order text/PDF.
+- Sundbyberg: the cached general-order page remains a summary; the only regulation PDFs available in the cache are the already processed waste and market texts.
+
+The four gaps therefore stay open; the original M1 counts and verified rows are unchanged. No new candidate keys.
