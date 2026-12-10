@@ -111,9 +111,8 @@ published finding against the printed text. Keep both prominent on the page.
 - **Observation outside our scope (SFS itself):** point 2 of the transitional provisions to socialtjänstförordningen
   (2025:468) says it repeals "socialtjänstförordningen (2001:973)"; the repealed ordinance is 2001:937. Could be
   passed to Gustav (lean-swedish-law) or Regeringskansliet in Phase 3, with Max's OK.
-- **Scanner bug (batch 4):** `tools/scan.py` loses the chapter and the range start in references like
-  `2 kap. 18–36 §§`, and classifies some references in the ingress (the "with support of" preamble) as live. Fix
-  with a test before the next large collection.
+- **Scanner bug (batch 4):** fixed 10 Dec (`tools/test_scan.py`). Still open: a sentence-boundary issue that hid two
+  possible TSFS candidates, and four TSFS PDFs with partly garbled text extraction (see work/TSFS/REPORT.md).
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
