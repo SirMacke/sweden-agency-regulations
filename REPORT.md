@@ -62,10 +62,10 @@ gaps. Phase 2 continues with the same method on more collections.
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
 | Statens kulturråd (KRFS) | 0 | 0 |
-| Tillväxtverket (TVFS) | 0 | 3 |
+| Tillväxtverket (TVFS) | 0 | 4 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
-| Kriminalvården (KVFS) | 0 | 0 |
+| Kriminalvården (KVFS) | 1 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
 | Arbetsförmedlingen (AFFS) | 1 | 0 |
 | Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
@@ -74,11 +74,11 @@ gaps. Phase 2 continues with the same method on more collections.
 | Konsumentverket (KOVFS) | 0 | 0 |
 | Naturvårdsverket (NFS) | 8 | 2 |
 | Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
-| Försvarsmakten (FFS) | 8 | 4 |
-| Transportstyrelsen (TSFS) | 15 | 3 |
+| Försvarsmakten (FFS) | 10 | 4 |
+| Transportstyrelsen (TSFS) | 16 | 3 |
 | Valmyndigheten (VALFS) | 0 | 0 |
 | Vetenskapsrådet (VRFS) | 0 | 0 |
-| Riksarkivet (RA-FS) | 0 | 0 |
+| Riksarkivet (RA-FS) | 1 | 0 |
 | Sjöfartsverket (SJÖFS) | 1 | 0 |
 | Sametinget (STFS) | 0 | 0 |
 | Myndigheten för yrkeshögskolan (MYHFS) | 1 | 0 |
@@ -87,9 +87,20 @@ gaps. Phase 2 continues with the same method on more collections.
 | Patent- och registreringsverket (PRVFS) | 0 | 2 |
 | Domstolsverket (DVFS) | 1 | 0 |
 | Försäkringskassan (FKFS) | 0 | 0 |
-| Åklagarmyndigheten (ÅFS) | 7 | 0 |
+| Åklagarmyndigheten (ÅFS) | 10 | 0 |
 | Statens jordbruksverk (SJVFS) | 16 | 45 |
 | Skatteverket (SKVFS) | 2 | 16 |
+| Bolagsverket (BOLFS) | 4 | 0 |
+| Riksdagsförvaltningen (RFS) | 4 | 0 |
+| Swedac (STAFS) | 1 | 0 |
+| Länsstyrelsen i Stockholms län (01FS) | 1 | 0 |
+| Länsstyrelsen i Södermanlands län (04FS) | 2 | 1 |
+| Länsstyrelsen i Kronobergs län (07FS) | 0 | 1 |
+| Länsstyrelsen i Kalmar län (08FS) | 7 | 0 |
+| Länsstyrelsen i Västra Götalands län (14FS) | 2 | 2 |
+| Länsstyrelsen i Gävleborgs län (21FS) | 11 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 49 | 0 |
+| Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
