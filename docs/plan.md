@@ -71,10 +71,14 @@ hand will cost more than the scan itself.
 8. **Phase 2 continues (10 Dec, ~14:00 CET):** after the Codex reset, continue with the remaining central
    collections in batches, then the county collections.
 9. **No lawyer review:** not affordable; skipped. The print check and the Opus second review stay the safeguards.
-   Open point: the page and report don't yet say that the findings are not legal advice.
-10. **Blocked sites via Max's PC:** collections the VM can't reach (403, "Request Rejected", timeouts, JavaScript-only
-   lists) are fetched by an agent on Max's PC through his Chrome, as an ordinary visitor; robots.txt still applies.
-   Brief: `docs/pc-fetch-brief.md`; results come back on a `pc-fetch/<date>` branch under `incoming/`.
+   The page, README and REPORT already say no lawyer has reviewed the results; release notes say it too from v0.5.0.
+10. **Blocked sites:** first use the MIT-licensed lagar corpus (github.com/jacksonmafra-umain/lagar, collected
+   29–30 Oct 2026; credit it in README/REPORT) as the text source for collections we can't fetch; scanned PDFs
+   without a text layer are gaps. Every finding is still print-checked against the official PDF; if that PDF host
+   blocks the server, the finding waits in the browser queue instead of being published. What neither we nor lagar
+   have goes in `docs/browser-queue.md`; Max's main thread fetches it in his Chrome and pushes a
+   `browser-fetch/<date>` branch for this thread to merge.
+11. **Claude budget:** stays near the logged stop point (~70%); bulk work on Codex (35% of its weekly limit).
 
 ## Backlog (ideas only, not started)
 
