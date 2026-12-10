@@ -5,11 +5,11 @@ longer in force, with every confirmed finding proved in Lean 4. Built on Gustav 
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-So far 57 of the 91 regulation collections have been checked (1,759 regulations, 13,834 citations). They contain
-**231 references to law that is no longer in force**, in 126 regulations. **147** of them are in provisions that
-still apply; the other 84 are in regulations for schemes that have ended. One example: Finansinspektionen's
+So far 73 of the 91 regulation collections have been checked (2,545 regulations, 15,775 citations). They contain
+**299 references to law that is no longer in force**, in 179 regulations. **211** of them are in provisions that
+still apply; the other 88 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
-repealed in 2018. The check also found 19 misprinted SFS numbers and 5 places where an agency's consolidated
+repealed in 2018. The check also found 36 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
 
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
@@ -25,7 +25,8 @@ contacted.
 2. **Scan.** Fixed rules, no language model, find every SFS citation and look it up in lean-swedish-law's structure
    of the statute book.
 3. **Verify.** An AI agent reads each candidate in context and drops quotations, transitional clauses and
-   references that a later act redirects. Since Phase 2, a second AI model reviews every confirmed finding.
+   references that a later act redirects. Since Phase 2, a second review checks every confirmed finding: from batch 7 a fresh Codex agent gives the
+   verdict, and Claude Opus checks the uncertain items, every drop and every redirect question.
 4. **Print check.** Each finding is checked against the official printed regulation. Only matches are published.
 5. **Proof.** Each finding becomes Lean code, and the Lean kernel checks it.
 
@@ -43,10 +44,10 @@ contacted.
 
 | | Collections |
 |---|---|
-| Checked | 57 (some only in part; see the "Alla samlingar" tab on the page) |
+| Checked | 73, including 14 county boards (some only in part; see the "Alla samlingar" tab on the page) |
 | Skipped | 3: AGVFS and SJVFS (robots.txt disallows the printed regulations), SKOLFS (in-force status not established) |
-| Waiting for a browser | SKVFS, KKVFS, PTSFS, BOLFS |
-| Not yet checked | the 21 county collections (in progress) and the rest |
+| Waiting for a browser | SKVFS, KKVFS, PTSFS, BOLFS; the county boards 05, 09, 18, 19, 20, 23 and 25 (no list of regulations in force found from the server) |
+| Not yet checked | FRAFS and UBMFS (no register found), DMYFS and MTTAFS (from 2027) |
 
 ## What is in it
 

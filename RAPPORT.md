@@ -1,10 +1,12 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 57 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 73 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de sex första
-omgångarna i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5 och tolv i omgång 6).
-TSFS granskades mellan omgång 5 och 6.
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–11
+i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5, tolv i omgång 6,
+tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10 och två i omgång 11). TSFS granskades mellan
+omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
+ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstexter har inte alltid kunnat hämtas.
 Fas 2 fortsätter med samma metod på fler samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så
 återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
@@ -13,13 +15,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **231 hänvisningar till lag som inte längre gäller**, i 126 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **147 i bestämmelser som fortfarande tillämpas** (89 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **84 i föreskrifter som hör till en ordning som har upphört** (37 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **19 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **299 hänvisningar till lag som inte längre gäller**, i 179 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **211 i bestämmelser som fortfarande tillämpas** (139 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **88 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **36 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 9. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 9, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 92, 24FS 3, RFS 6, STAFS 6. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -33,7 +35,7 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 
 ## Vad som granskades
 
-| Samling | Myndighet | Gällande grundförfattningar med text | Varifrån |
+| Samling | Myndighet | Granskade grundförfattningar med text | Varifrån |
 |---|---|---|---|
 | BFS | Boverket | 50 | Boverkets öppna API och PDF:er på rinfo.boverket.se |
 | FFFS | Finansinspektionen | 69 (av 132 gällande; 49 rena upphävanden och 14 rena allmänna råd utelämnade) | fi.se, konsoliderade versioner där de täcker senaste ändringen |
@@ -92,19 +94,41 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | DVFS | Domstolsverket | 51 | lagar, avgränsning efter myndighetens regelförteckning enligt 18 c § (februari 2026) |
 | FKFS | Försäkringskassan | 146 (föregångaren RFFS ingår inte) | lagar, avgränsning efter myndighetens regelförteckning enligt 18 c § (februari 2026) |
 | ÅFS | Åklagarmyndigheten | 22 | aklagare.se |
+| 01FS | Länsstyrelsen i Stockholms län | 32 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Ändringar 2025–2026 har sökts. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 12FS | Länsstyrelsen i Skåne län | 15 av 59 identifierade grundförfattningar (11FS och 12FS) i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 14FS | Länsstyrelsen i Västra Götalands län | 239 grundförfattningar i regelförteckningen per den 31 december 2025 efter avdrag för senare upphävanden enligt registret; en ändringsförfattning (14FS 2005:95) kunde inte läsas. | lansstyrelsen.se, tryckta författningar och regelförteckning och senare register i XLSX-format |
+| 03FS | Länsstyrelsen i Uppsala län | 46 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 04FS | Länsstyrelsen i Södermanlands län | 50 av 53 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 176 naturvårdsbeslut utelämnades. Två ändringstexter saknas. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 06FS | Länsstyrelsen i Jönköpings län | 51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 07FS | Länsstyrelsen i Kronobergs län | 12 av 15 grundförfattningar i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 08FS | Länsstyrelsen i Kalmars län | 59 av 147 grundförfattningar i regelförteckningen per den 31 december 2025, inklusive äldre beteckningar. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 10FS | Länsstyrelsen i Blekinge län | 13 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; ett naturvårdsbeslut utelämnades. Vissa årsvisa regler avser 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 13FS | Länsstyrelsen i Hallands län | 12 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 17FS | Länsstyrelsen i Värmlands län | 35 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 21FS | Länsstyrelsen i Gävleborgs län | 23 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; en ändringstext saknas. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 22FS | Länsstyrelsen i Västernorrlands län | 112 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024; ändringar 2025–2026 har sökts. Fem granskade grundförfattningar saknar fullständig ändringstext. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 24FS | Länsstyrelsen i Västerbottens län | 14 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; publiceringar till och med oktober 2026 har granskats, senare arkiv inte fullständigt tillgängligt. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| RFS | Riksdagsförvaltningen | 36 av 37 grundförfattningar i registret per den 1 oktober 2026; RFS 1988:1 finns bara som bild och kunde inte läsas. | riksdagen.se, tryckta och konsoliderade texter; en text från lagar |
+| STAFS | Swedac | Alla 37 gällande grundföreskrifter; två ändringar som träder i kraft först 2027 utelämnade. | regelverk.swedac.se, ändringsförfattningar och textversioner |
 
-Sammanlagt 1 759 föreskrifter med 13 834 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398 och
-1 758 i omgång 1–6 av fas 2; samt 2 158 i TSFS) och 739 granskade kandidater. I omgångarna 5 och 6 användes
-textsamlingen lagar för de samlingar där servern inte kunde läsa myndighetens webbplats (se Källor och tack).
+Sammanlagt 2 545 föreskrifter med 15 775 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402 och 401 i omgång 1–11 av fas 2; samt 2 158 i TSFS) och 964 kandidater från skannern.
+Dessutom granskades en manuellt identifierad kandidat i 04FS (965 kandidater i resultatfilerna). I omgångarna 5–6
+och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverket (SJVFS) har omkring 330 grundföreskrifter, och robots.txt på
 den server där PDF-filerna ligger tillåter inte hämtning. SKOLFS hoppades över eftersom det inte gick att fastställa
 vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS, KKVFS,
 PTSFS och BOLFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
+För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
+inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
-annars grundförfattningen följd av alla ändringsförfattningar.
+annars grundförfattningen följd av tillgängliga ändringsförfattningar. För länssamlingarna är underlaget
+avgränsat till den senast funna regelförteckningen; dess datum och kända luckor anges i tabellen och i
+[docs/collections/](docs/collections/). Där förteckningen är äldre än ungefär två år (06FS, 13FS) publiceras
+inga fynd som gällande. Särskilda naturvårdsregister och lokala trafikföreskrifter i STFS/RDT har inte granskats.
 
 ## Metod
 
@@ -131,7 +155,11 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    granskningen av TSFS behölls samtliga fynd och felskrivningar. Från omgång 6 sammanställer Codex källunderlag
    för varje fynd och felskrivning, och Claude Opus avgör vad som ska behållas, tas bort eller klassas om (se
    [docs/review-evidence-brief.md](docs/review-evidence-brief.md)). I omgång 6 sorterades 10 av 36 poster bort
-   vid den granskningen, och åtta flyttades till föreskrifter för en ordning som har upphört.
+   vid den granskningen, och åtta flyttades till föreskrifter för en ordning som har upphört. Från omgång 7 ger
+   Codex även utlåtandet; Claude Opus kontrollerar osäkra fall, alla strykningar och alla frågor om hänvisningsregler
+   (se [docs/review-verdict-brief.md](docs/review-verdict-brief.md)). I omgång 7–11
+   behölls 68 fynd och 17 felskrivningar; elva hänvisningar styrdes om och fem kunde inte verifieras.
+   Ett ytterligare möjligt tryckfel i 03FS 2002:57 kunde inte kontrolleras i den tryckta texten.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -197,6 +225,16 @@ konsoliderade versionen av ÅFS 2013:3 (P2-AAFS-3): i den tryckta ändringen ÅF
 ersatts. Ett möjligt fynd i RA-FS 2009:1, 1 kap. 12 §, väntar på kontroll mot den tryckta PDF-filen och publiceras
 inte än.
 
+I omgång 7–10 granskades fjorton länssamlingar, ofta delvis. Omgång 7 gav fem fynd och en felskrivning;
+omgång 8 elva fynd och nio felskrivningar. Omgång 9 gav inga fynd i de granskade texterna. Omgång 10 gav
+48 fynd och sju felskrivningar. Av fynden i 22FS gäller flertalet äldre hänvisningar i skyddsföreskrifter
+för vattentäkter: till förordningen (1961:568) om brandfarliga varor eller äldre miljöskyddsförordningar.
+Regelförteckningens datum står i varje anmärkning; ändringar 2025–2026 har sökts i de två år gamla
+förteckningarnas samlingar. Det innebär inte att samtliga granskade föreskrifter har verifierad gällande
+lydelse den 10 december 2026.
+
+Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och inga i de granskade STAFS-texterna.
+
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
@@ -257,6 +295,22 @@ inte än.
 | Domstolsverket (DVFS) | 1 | 0 |
 | Försäkringskassan (FKFS) | 0 | 0 |
 | Åklagarmyndigheten (ÅFS) | 7 | 0 |
+| Länsstyrelsen i Stockholms län (01FS) | 1 | 0 |
+| Länsstyrelsen i Skåne län (12FS) | 0 | 0 |
+| Länsstyrelsen i Västra Götalands län (14FS) | 2 | 2 |
+| Länsstyrelsen i Uppsala län (03FS) | 0 | 0 |
+| Länsstyrelsen i Södermanlands län (04FS) | 2 | 1 |
+| Länsstyrelsen i Jönköpings län (06FS) | 0 | 0 |
+| Länsstyrelsen i Kronobergs län (07FS) | 0 | 1 |
+| Länsstyrelsen i Kalmars län (08FS) | 7 | 0 |
+| Länsstyrelsen i Blekinge län (10FS) | 0 | 0 |
+| Länsstyrelsen i Hallands län (13FS) | 0 | 0 |
+| Länsstyrelsen i Värmlands län (17FS) | 0 | 0 |
+| Länsstyrelsen i Gävleborgs län (21FS) | 0 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 47 | 0 |
+| Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
+| Riksdagsförvaltningen (RFS) | 4 | 0 |
+| Swedac (STAFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -409,6 +463,70 @@ inte än.
 | P2-AAFS-6 | ÅFS 2019:3 | 1 § | 3 § lagen (2008:322) | 2024-11-07 | SFS 2024:745 | Hänvisningen till 3 § lagen (2008:322) avser en lag upphävd den 7 november 2024. |
 | P2-AAFS-8 | ÅFS 2023:7 | 11 kap. 1 § | lagen (1963:193) | 2026-07-01 | SFS 2026:786 | Hänvisningen till lagen (1963:193) i lydelsen enligt ÅFS 2025:4 avser en lag upphävd den 1 juli 2026. |
 | P2-AAFS-9 | ÅFS 2023:7 | 11 kap. 2 § | 5 a § förordningen (1963:194) | 2026-07-01 | SFS 2026:797 | Hänvisningen till 5 a § förordningen (1963:194) i lydelsen enligt ÅFS 2025:4 avser en förordning upphävd den 1 juli 2026. |
+| P2-LST01-1 | 01FS 2024:33 | 11 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 11 § i ordningsföreskrifterna för Bromma Stockholm Airport hänvisar till vapenlagen (1996:67), som upphävdes den 1 juni 2026 genom den nya vapenlagen (2026:408). Inget ändrings- eller upphävandebeslut om föreskriften återfanns i länsstyrelsens årslistor för 2025 eller 2026. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST14-3 | 14FS 2019:30 | 2 § | 3 § lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | 2 § avgränsar tillåtet vattenområde genom hänvisning till 3 § lagen (1966:374) om Sveriges sjöterritorium. Lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST14-4 | 14FS 2024:24 | 9 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 9 § i ordningsföreskrifterna för Göteborg Landvetter Airport hänvisar till vapenlagen (1996:67), som upphävdes den 1 juni 2026 genom vapenlagen (2026:408). Inget senare ändrings- eller upphävandebeslut anges i länsstyrelsens register. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST04-1 | 04FS 1980:35 | 3 § a | förordningen (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § a hänvisar till förordningen (1961:568) om brandfarliga varor, upphävd 1 juli 1989. Den ersattes av 1988:1145, i sin tur ersatt 2010 av 2010:1075; hänvisningsregeln 1988:1145 omfattar enbart andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST04-2 | 04FS 1988:11 | 3 § a | förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § a hänvisar till förordningen (1961:568) om brandfarliga varor, upphävd 1 juli 1989. Den ersattes av 1988:1145, i sin tur ersatt 2010 av 2010:1075; hänvisningsregeln 1988:1145 omfattar enbart andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-1 | 08FS 2003:73 | Tillsyn | förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-2 | 08FS 2002:65 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-3 | 08FS 2002:26 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-4 | 08FS 2001:3 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-5 | 08FS 2001:2 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-6 | 08FS 2000:73 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST08-7 | 08FS 1999:87 | Tillsyn | Förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Avsnittet Tillsyn hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, bilaga A18, upphävd 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). Tillsynen över länsstyrelsens vattenskyddsområden regleras numera i 2 kap. 8 §. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST22-1 | 22FS 1980:27 | 3 § | förordningen (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-2 | 22FS 1980:29 | 3 § | förordningen (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-3 | 22FS 1980:30 | 3 § | förordningen (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-4 | 22FS 1981:4 | 3 § | förordningen (1961:568) | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-7 | 22FS 1982:13 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-8 | 22FS 1986:3 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-9 | 22FS 1986:3 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-10 | 22FS 1986:12 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-11 | 22FS 1986:12 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-12 | 22FS 1988:5 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-13 | 22FS 1988:5 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-14 | 22FS 1988:12 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-15 | 22FS 1988:12 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-16 | 22FS 1988:13 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-17 | 22FS 1988:13 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-18 | 22FS 1988:14 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-19 | 22FS 1988:14 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-20 | 22FS 1988:16 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-21 | 22FS 1988:16 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-22 | 22FS 1988:24 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-23 | 22FS 1988:25 | 6 § | SFS 1981:574 | 1989-07-01 | SFS 1989:364 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1981:574), upphävd 1989-07-01 genom 1989:364. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-24 | 22FS 1990:10 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-25 | 22FS 1990:10 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-26 | 22FS 1990:5 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-27 | 22FS 1990:5 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-28 | 22FS 1990:6 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-29 | 22FS 1990:6 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-30 | 22FS 1990:4 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-31 | 22FS 1990:4 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-32 | 22FS 1990:3 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-33 | 22FS 1990:3 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-34 | 22FS 1990:7 | 3 § | SFS 1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-35 | 22FS 1990:7 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-36 | 22FS 1990:37 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-37 | 22FS 1990:39 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-38 | 22FS 1990:47 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-39 | 22FS 1990:50 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-40 | 22FS 1990:51 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-42 | 22FS 1991:3 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-43 | 22FS 1991:4 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-45 | 22FS 1991:6 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-46 | 22FS 1991:7 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-49 | 22FS 1994:21 | 2 § | 2 § lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av farligt gods hänvisar till 2 § lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 genom 2006:263. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-51 | 22FS 1994:22 | 2 § | 2 § lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av farligt gods hänvisar till 2 § lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 genom 2006:263. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-53 | 22FS 1994:24 | 2 § | 2 § lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av farligt gods hänvisar till 2 § lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 genom 2006:263. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-55 | 22FS 1996:81 | 2 § | 2 § lagen (1982:821) | 2006-07-01 | SFS 2006:263 | Definitionen av farligt gods hänvisar till 2 § lagen (1982:821) om transport av farligt gods, upphävd 2006-07-01 genom 2006:263. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST22-56 | 22FS 2005:79 | 2 § | 3 § lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | 2 § hänvisar till 3 § lagen (1966:374) om Sveriges sjöterritorium. Lagen upphävdes 2018-03-01 och ersattes av 2017:1272. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-LST24-1 | 24FS 2006:64 | 2 § | 3 § lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | 2 § hänvisar till 3 § lagen (1966:374) om Sveriges sjöterritorium. Lagen upphävdes 2018-03-01 och ersattes av 2017:1272. Enligt länsstyrelsens regelförteckning per den 31 december 2025; publiceringar till och med oktober 2026 har granskats. |
+| P2-RFS-1 | RFS 2016:4 | 8 kap. 2 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | Bestämmelsen om kompensation för ingående mervärdesskatt hänvisar till mervärdesskattelagen (1994:200), som upphävdes den 1 juli 2023 genom mervärdesskattelagen (2023:200). |
+| P2-RFS-2 | RFS 2016:4 | 10 kap. 1 § | 1 § Förordningen (2006:1097) | 2017-03-31 | SFS 2017:170 | Bestämmelsen anger att förordningen (2006:1097) om statliga myndigheters betalningar och medelsförvaltning ska gälla i tillämpliga delar. Den förordningen upphävdes den 31 mars 2017 genom förordningen (2017:170). Paragrafnumret i scannerträffen avser föreskriftens egen paragraf; hänvisningen gäller hela den upphävda förordningen. |
+| P2-RFS-3 | RFS 2016:6 | 2 kap. 21 § | lagen (2006:128) | 2019-04-01 | SFS 2019:109 | Bestämmelsen hänvisar till lagen (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter, som upphävdes den 1 april 2019 genom lagen (2019:109) med samma titel. |
+| P2-RFS-4 | RFS 2019:1 | 4 kap. 9 § | förordningen (2007:1266) | 2025-01-01 | SFS 2024:1333 | I lydelsen enligt RFS 2022:2 hänvisar bestämmelsen till förordningen (2007:1266) med instruktion för Försvarsmakten, som upphävdes den 1 januari 2025 och ersattes av förordningen (2024:1333). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -498,6 +616,10 @@ inte än.
 | P2-TFS-11 | TFS 2015:5 | 17 § lagen (2014:1437) | 2025-01-01 | Hänvisningen till 17 § lagen (2014:1437) avser en upphävd lag. |
 | P2-PRVFS-1 | PRVFS 2008:4 | 2 a § patentkungörelsen (1967:838) | 2025-01-01 | Tillämpningsbestämmelsen hänvisar till 2 a § patentkungörelsen (1967:838), upphävd den 1 januari 2025. Föreskrifterna meddelades med stöd av samma paragraf och gäller bara ansökningar enligt den. |
 | P2-PRVFS-2 | PRVFS 2008:4 | 10 § tredje stycket förvaltningslagen (1986:223) | 2018-07-01 | Hänvisningen till 10 § tredje stycket förvaltningslagen (1986:223) avser en lag upphävd den 1 juli 2018. Föreskrifterna meddelades med stöd av 2 a § patentkungörelsen (1967:838), som upphävdes den 1 januari 2025. |
+| P2-LST14-1 | 14FS 2013:67 | 48 § lotterilagen (1994:1000) | 2019-01-01 | I 1 § anges att föreskriften gäller avgifter för tillsyn enligt 48 § lotterilagen (1994:1000). Lotterilagen upphävdes den 1 januari 2019 då spellagen (2018:1138) trädde i kraft. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST14-2 | 14FS 2013:67 | 8 a § lotteriförordningen (1994:1451) | 2019-01-01 | 2 § hänvisar till 8 a § lotteriförordningen (1994:1451) för betalningsansvar för länsstyrelsens avgifter. Förordningen upphävdes den 1 januari 2019 och ersattes av spelförordningen (2018:1475). Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST04-4 | 04FS 1994:19 | SFS 1994:577 | 2000-06-01 | Föreskriften avgränsar områden för landsbygdsstöd enligt förordningen (1994:577), upphävd 1 juni 2000. Äldre stödordning har ersatts; föreskriften upptagen i förteckningen per 2025-12-31. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-LST07-1 | 07FS 1994:28 | djurskyddsförordningen (1988:539) | 2019-04-01 | 3 § anger taxa för förprövning och besiktning enligt djurskyddsförordningen (1988:539), upphävd 1 april 2019. Ny djurskyddsförordning reglerar förprövning och avgiftsbemyndigande. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -522,6 +644,23 @@ inte än.
 | TSFS | TSFS 2011:2 | 2 kap. 6 § | Brottsbalken anges som (1986:1104), vilket är den ändringslag som ändrade 16 kap. 15 §, inte balkens beteckning (1962:700). |
 | TSFS | TSFS 2010:4 | 2 kap. 6 § | Fordonsförordningen anges som (2009:2011). Rätt beteckning är (2009:211), som också anges i 2 kap. 5 §. |
 | SJOFS | SJÖFS 2004:25 | 4 § | Definitionen av vägfärja anger väglagen (1971:498). Rätt SFS-nummer är 1971:948. TSFS 2014:108, 2018:69 och 2026:29 ändrar endast 1 §. |
+| LST14 | 14FS 2001:122 | ingressen/enda bestämmelsen | I den tryckta föreskriften står sjötrafikförordningen (1998:300), men den korrekta beteckningen är sjötrafikförordningen (1986:300), som också anges i länsstyrelsens regelförteckning. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| LST03 | 03FS 2001:2 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:4 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:6 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:7 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:8 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:9 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:10 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST03 | 03FS 2001:11 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
+| LST04 | 04FS 2020:2 | ingressen | Ingressen i 04FS 2020:2 och 04FS 2022:4 anger 47 § jaktförordningen (1987:90). Rätt nummer är 1987:905; 1987:90 är en ändringslag till lagen om allemanssparande. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| LST22 | 22FS 2000:150 | ingressen | Tryckt ingress anger terrängkörningslagen (1978:1313); rätt nummer är 1975:1313. Det angivna numret är inte en basförfattning i SFS-indexet. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST22 | 22FS 1988:24 | 3 § | Paragrafen anger 1984:196 två gånger, som grundnummer respektive omtryck. SFS 1984:196 är ändring och omtryck av 1961:568, inte grundförordningens nummer. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST22 | 22FS 1988:25 | 3 § | Paragrafen anger 1984:196 två gånger, som grundnummer respektive omtryck. SFS 1984:196 är ändring och omtryck av 1961:568, inte grundförordningens nummer. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST22 | 22FS 2007:10 | ingressen | Miljöbalken anges som 1998:809; det är en ändringslag till brottsbalken. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST22 | 22FS 2009:8 | ingressen | Miljöbalken anges som 1998:809; det är en ändringslag till brottsbalken. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST22 | 22FS 2024:1 | Undantag från föreskrifterna | Väglagen anges som 1971:1948. Rätt nummer är 1971:948; det tryckta numret saknas i SFS-indexet. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| LST24 | 24FS 2011:10 | Beslut och Gällande bestämmelser | Miljöbalken anges som 1998:888 både under Beslut och Gällande bestämmelser; 1998:888 är en ändringsförordning till instruktionen för Sjöfartsverket. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2025; publiceringar till och med oktober 2026 har granskats. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -537,11 +676,12 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 57 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
+- 73 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
-  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5 och 6 framgår av tabellen ovan.
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–11 framgår av tabellen ovan. Länsstyrelsernas
+  regelförteckningar visar vilka föreskrifter som listades vid respektive tidpunkt, inte nödvändigtvis vilka som gäller i dag.
 - Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
   kontrollerades visuellt i den tryckta PDF:en.
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
@@ -574,7 +714,10 @@ Fas 2, omgång 3 (åtta samlingar, 71 föreskrifter, 352 lagrumshänvisningar, 7
 på samma sätt. Fas 2, omgång 4 (sju samlingar, 40 föreskrifter, 361 lagrumshänvisningar, 23 kandidater) kördes den
 10 december 2026. Samma dag granskades i omgång 5 tio samlingar (196 föreskrifter, 1 398 lagrumshänvisningar,
 74 kandidater) och därefter TSFS (324 föreskrifter, 2 158 lagrumshänvisningar, 37 kandidater). I omgång 6
-granskades tolv samlingar (395 föreskrifter, 1 758 lagrumshänvisningar, 151 kandidater).
+granskades tolv samlingar (395 föreskrifter, 1 758 lagrumshänvisningar, 151 kandidater). Omgång 7–10
+var länsstyrelsernas samlingar: 286, 218, 60 respektive 149 föreskrifter (430, 485, 223 respektive 402
+lagrumshänvisningar; 7, 105, 0 respektive 101 skannerkandidater). I omgång 11 granskades RFS och STAFS
+(73 föreskrifter, 401 lagrumshänvisningar, 12 kandidater).
 Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar

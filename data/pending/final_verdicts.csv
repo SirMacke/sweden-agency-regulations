@@ -1,0 +1,102 @@
+batch,id,coll,reg,prov,cited_sfs,verdict,status,cls,decided_by
+7,P2-LST01-1,LST01,01FS 2024:33,11 §,1996:67,keep,confirmed,live,opus override
+7,TYPO-14FS 2001:122,LST14,14FS 2001:122,ingressen/enda bestämmelsen,1998:300,keep,typo,,codex
+7,P2-LST14-1,LST14,14FS 2013:67,1 §,1994:1000,keep,confirmed,legacy,codex
+7,P2-LST14-2,LST14,14FS 2013:67,2 §,1994:1451,keep,confirmed,legacy,codex
+7,P2-LST14-3,LST14,14FS 2019:30,2 §,1966:374,keep,confirmed,live,codex
+7,P2-LST14-4,LST14,14FS 2024:24,9 §,1996:67,keep,confirmed,live,codex
+8,TYPO-03FS 2001:2,LST03,03FS 2001:2,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:4,LST03,03FS 2001:4,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:6,LST03,03FS 2001:6,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:7,LST03,03FS 2001:7,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:8,LST03,03FS 2001:8,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:9,LST03,03FS 2001:9,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:10,LST03,03FS 2001:10,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,TYPO-03FS 2001:11,LST03,03FS 2001:11,definitioner (Täktverksamhet),1964:622,keep,typo,,opus override
+8,P2-LST04-1,LST04,04FS 1980:35,3 § a,1961:568,keep,confirmed,live,codex
+8,P2-LST04-2,LST04,04FS 1988:11,3 § a,1961:568,keep,confirmed,live,codex
+8,P2-LST04-3,LST04,04FS 1989:22,straffbestämmelsen,1940:358,drop,unverified,,codex
+8,P2-LST04-4,LST04,04FS 1994:19,ingressen/områdesbestämmelserna,1994:577,keep,confirmed,legacy,codex
+8,TYPO-04FS 2020:2,LST04,04FS 2020:2,ingressen,1987:90,keep,typo,,codex
+8,P2-LST07-1,LST07,07FS 1994:28,3 §,1988:539,keep,confirmed,legacy,codex
+8,P2-LST08-1,LST08,08FS 2003:73,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-2,LST08,08FS 2002:65,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-3,LST08,08FS 2002:26,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-4,LST08,08FS 2001:3,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-5,LST08,08FS 2001:2,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-6,LST08,08FS 2000:73,Tillsyn,1998:900,keep,confirmed,live,codex
+8,P2-LST08-7,LST08,08FS 1999:87,Tillsyn,1998:900,keep,confirmed,live,codex
+10,P2-LST21-1,LST21,21FS 2022:9,Definitioner,2011:927,drop,redirected,,codex
+10,P2-LST21-2,LST21,21FS 2022:10,Definitioner,2011:927,drop,redirected,,codex
+10,P2-LST21-3,LST21,21FS 2022:11,Definitioner,2011:927,drop,redirected,,codex
+10,P2-LST21-4,LST21,21FS 2024:17,Definitioner,2011:927,drop,redirected,,codex
+10,P2-LST21-5,LST21,21FS 2024:18,Definitioner,2011:927,drop,redirected,,codex
+10,P2-LST21-6,LST21,21FS 2025:5,Definitioner,2011:927,drop,redirected,,codex
+10,TYPO-22FS 2000:150,LST22,22FS 2000:150,ingressen,1978:1313,keep,typo,,opus override
+10,P2-LST22-1,LST22,22FS 1980:27,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-2,LST22,22FS 1980:29,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-3,LST22,22FS 1980:30,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-4,LST22,22FS 1981:4,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-5,LST22,22FS 1982:10,3 §,1961:568,drop,unverified,,codex
+10,P2-LST22-6,LST22,22FS 1982:10,6 §,1981:574,drop,unverified,,codex
+10,P2-LST22-7,LST22,22FS 1982:13,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-8,LST22,22FS 1986:3,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-9,LST22,22FS 1986:3,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-10,LST22,22FS 1986:12,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-11,LST22,22FS 1986:12,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-12,LST22,22FS 1988:5,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-13,LST22,22FS 1988:5,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-14,LST22,22FS 1988:12,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-15,LST22,22FS 1988:12,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-16,LST22,22FS 1988:13,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-17,LST22,22FS 1988:13,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-18,LST22,22FS 1988:14,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-19,LST22,22FS 1988:14,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-20,LST22,22FS 1988:16,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-21,LST22,22FS 1988:16,6 §,1981:574,keep,confirmed,live,opus override
+10,TYPO-22FS 1988:24,LST22,22FS 1988:24,3 §,1984:196,keep,typo,,opus override
+10,P2-LST22-22,LST22,22FS 1988:24,6 §,1981:574,keep,confirmed,live,opus override
+10,TYPO-22FS 1988:25,LST22,22FS 1988:25,3 §,1984:196,keep,typo,,opus override
+10,P2-LST22-23,LST22,22FS 1988:25,6 §,1981:574,keep,confirmed,live,opus override
+10,P2-LST22-24,LST22,22FS 1990:10,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-25,LST22,22FS 1990:10,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-26,LST22,22FS 1990:5,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-27,LST22,22FS 1990:5,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-28,LST22,22FS 1990:6,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-29,LST22,22FS 1990:6,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-30,LST22,22FS 1990:4,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-31,LST22,22FS 1990:4,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-32,LST22,22FS 1990:3,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-33,LST22,22FS 1990:3,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-34,LST22,22FS 1990:7,3 §,1961:568,keep,confirmed,live,opus override
+10,P2-LST22-35,LST22,22FS 1990:7,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-36,LST22,22FS 1990:37,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-37,LST22,22FS 1990:39,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-38,LST22,22FS 1990:47,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-39,LST22,22FS 1990:50,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-40,LST22,22FS 1990:51,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-41,LST22,22FS 1990:53,6 §,1989:364,drop,unverified,,codex
+10,P2-LST22-42,LST22,22FS 1991:3,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-43,LST22,22FS 1991:4,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-44,LST22,22FS 1991:5,6 §,1989:364,drop,unverified,,codex
+10,P2-LST22-45,LST22,22FS 1991:6,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-46,LST22,22FS 1991:7,6 §,1989:364,keep,confirmed,live,opus override
+10,P2-LST22-47,LST22,22FS 1992:16,"2 § a, inre skyddszon",1985:426,drop,redirected,,codex
+10,P2-LST22-48,LST22,22FS 1994:21,2 §,1985:426,drop,redirected,,codex
+10,P2-LST22-49,LST22,22FS 1994:21,2 §,1982:821,keep,confirmed,live,opus override
+10,P2-LST22-50,LST22,22FS 1994:22,2 §,1985:426,drop,redirected,,codex
+10,P2-LST22-51,LST22,22FS 1994:22,2 §,1982:821,keep,confirmed,live,opus override
+10,P2-LST22-52,LST22,22FS 1994:24,2 §,1985:426,drop,redirected,,codex
+10,P2-LST22-53,LST22,22FS 1994:24,2 §,1982:821,keep,confirmed,live,opus override
+10,P2-LST22-54,LST22,22FS 1996:81,2 §,1985:426,drop,redirected,,codex
+10,P2-LST22-55,LST22,22FS 1996:81,2 §,1982:821,keep,confirmed,live,opus override
+10,P2-LST22-56,LST22,22FS 2005:79,2 §,1966:374,keep,confirmed,live,opus override
+10,TYPO-22FS 2007:10,LST22,22FS 2007:10,ingressen,1998:809,keep,typo,,opus override
+10,TYPO-22FS 2009:8,LST22,22FS 2009:8,ingressen,1998:809,keep,typo,,opus override
+10,TYPO-22FS 2024:1,LST22,22FS 2024:1,Undantag från föreskrifterna,1971:1948,keep,typo,,opus override
+10,P2-LST24-1,LST24,24FS 2006:64,2 §,1966:374,keep,confirmed,live,opus override
+10,TYPO-24FS 2011:10,LST24,24FS 2011:10,Beslut och Gällande bestämmelser,1998:888,keep,typo,,opus override
+11,P2-RFS-1,RFS,RFS 2016:4,8 kap. 2 §,1994:200,keep,confirmed,live,codex
+11,P2-RFS-2,RFS,RFS 2016:4,10 kap. 1 §,2006:1097,keep,confirmed,live,codex
+11,P2-RFS-3,RFS,RFS 2016:6,2 kap. 21 §,2006:128,keep,confirmed,live,codex
+11,P2-RFS-4,RFS,RFS 2019:1,4 kap. 9 §,2007:1266,keep,confirmed,live,codex
