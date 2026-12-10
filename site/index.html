@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Hänvisningar till upphävd lag – pilotgranskning</title>
+  <title>Inaktuella hänvisningar i myndighetsföreskrifter – pilotgranskning</title>
   <style>
     /* Layout: a few lines of text, the counts as bars, then the map; under it one line per finding,
        grouped by the act it cites. No rules, boxes or tables. */
@@ -213,10 +213,10 @@
 </head>
 <body>
   <header class="wrap">
-    <h1>Föreskrifter som hänvisar till upphävd lag</h1>
+    <h1>Inaktuella hänvisningar i myndighetsföreskrifter</h1>
     <p class="lede" id="lede">En pilotgranskning av svenska myndigheters författningssamlingar.</p>
     <p class="pilot" role="note"><strong>Pilot – inte granskad av jurist.</strong> Oberoende granskning, inte en myndighets webbplats.</p>
-    <noscript><p>Sidan behöver JavaScript för att läsa pilotdata.</p></noscript>
+    <noscript><p>Sidan behöver JavaScript för att visa granskningens resultat.</p></noscript>
   </header>
 
   <main class="wrap">
@@ -234,20 +234,20 @@
         <li><span class="sw st-not_checked est" aria-hidden="true"></span> <span>Snedstreckad: uppskattat antal (~)</span></li>
       </ul>
       <div class="map" id="treemap" role="group" aria-describedby="map-help"
-           aria-label="Karta över författningssamlingarna efter uppskattat antal gällande författningar"></div>
-      <p class="sr-only" id="map-help">Piltangenterna flyttar mellan rutorna. Enter eller mellanslag visar samlingens fynd under kartan. Samma uppgifter finns i listan Alla samlingar längre ned.</p>
-      <p class="note">Ytan visar antal gällande grundförfattningar. Bara <span id="exact">BFS och FFFS</span> är räknade exakt;
-        övriga är grova uppskattningar, se <a href="#samlingar" id="to-all">alla samlingar</a>.
+           aria-label="Karta över författningssamlingarna efter antal gällande grundförfattningar, oftast uppskattat"></div>
+      <p class="sr-only" id="map-help">Piltangenterna flyttar mellan rutorna. Enter eller mellanslag visar uppgifter om samlingen under kartan. Samma uppgifter finns i listan Alla samlingar längre ned.</p>
+      <p class="note">Ytan motsvarar antalet gällande grundförfattningar. Antalet är exakt för <span id="exact">BFS och FFFS</span>;
+        övriga antal är grova uppskattningar, se <a href="#samlingar" id="to-all">alla samlingar</a>.
         I HSLF-FS är endast Socialstyrelsens egna föreskrifter granskade.</p>
       <p id="sel" aria-live="polite">Läser data…</p>
     </section>
 
     <section id="fynd" aria-labelledby="h-fynd">
       <h2 id="h-fynd">Fynd</h2>
-      <p class="intro"><span id="split"></span> Bevisen visar hänvisningar till något som inte gäller, inte att bestämmelsen saknar rättsverkan.</p>
+      <p class="intro"><span id="split"></span> Bevisen i Lean visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan.</p>
       <button type="button" class="textbtn" id="show-all" hidden></button>
       <figure class="years">
-        <figcaption><strong>År då den hänvisade författningen upphörde att gälla</strong> <span id="years-note"></span></figcaption>
+        <figcaption><strong>År då den författning eller paragraf som hänvisningen avser upphörde att gälla</strong> <span id="years-note"></span></figcaption>
         <div id="years-plot"></div>
       </figure>
       <div id="findings"></div>
@@ -263,11 +263,11 @@
   <footer class="wrap" id="kallor">
     <p id="method">Bevisen bygger på Gustav Fredriksons ramverk
       <a id="lean-link" href="https://github.com/GustavFredrikson/lean-swedish-law">lean-swedish-law</a> (CC0).</p>
-    <p>SFS-data från Sveriges riksdag via <a id="data-link" href="https://github.com/lexifina/sweden-law">lexifina/sweden-law</a>.
+    <p>Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a id="data-link" href="https://github.com/lexifina/sweden-law">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026.
       Kartidén kommer från <a id="map-link" href="https://dev.harald.schil.ly/austrian-law-lean/karte.html">Harald Schillys karta över österrikisk lag</a>.</p>
     <p><span id="asof"></span> Ingen myndighet har kontaktats. Pilot – inte granskad av jurist.</p>
-    <p lang="en">In English: this pilot audits Swedish agency regulations for references to law that is no longer in force.
-      Each finding is formally proved with Gustav Fredrikson's Lean framework and checked against the printed regulation.
+    <p lang="en">In English: this pilot examines Swedish agency regulations for outdated references.
+      Each published finding was checked against the printed text. Gustav Fredrikson's Lean framework establishes that the cited act or section is not in force according to the SFS data, not that the agency acted unlawfully.
       Most collections remain unaudited, and no lawyer has reviewed the results.</p>
   </footer>
 
@@ -412,7 +412,7 @@
       function showTip(r, e) {
         tipAt(e, h("b", r.prefix + " – " + r.agency),
           count(r) + " författningar" + (r.in_force_is_estimate ? " (uppskattning)" : " (exakt antal)"),
-          h("br"), statusLine(r) + (r.findings ? " fynd" : ""));
+          h("br"), statusLine(r) + (r.findings ? " i granskningen" : ""));
       }
 
       function select(r) {
@@ -496,9 +496,9 @@
     function summary(s) {
       const found = s.findings_live + s.findings_legacy;
       $("lede").textContent = "En pilotgranskning av " + word(s.checked) + " svenska författningssamlingar hittade " +
-        sv(found) + " hänvisningar till lag som inte gäller.";
+        sv(found) + " hänvisningar till författningar eller paragrafer som inte gäller.";
       pipeline(s, found);
-      $("asof").textContent = "Uppgifterna avser " + day(s.date) + ".";
+      $("asof").textContent = "Granskningen avser texter hämtade den " + day(s.date) + ".";
       $("lean-link").href = s.links["lean-swedish-law"];
       $("data-link").href = s.links["lexifina/sweden-law"];
       $("map-link").href = s.links.harald_schilly_map;
@@ -512,7 +512,7 @@
       const step = (n, label, ...bar) => h("li",
         h("span", h("b.num", sv(n)), " ", h("span.lab", ...label)),
         h("span.track", {"aria-hidden": "true"}, h("span.bar", ...bar)));
-      const read = step(s.citations_read, ["hänvisningar lästa i " + sv(s.regulations_checked) + " föreskrifter"],
+      const read = step(s.citations_read, ["hänvisningar i " + sv(s.regulations_checked) + " granskade föreskrifter"],
         seg("cand", s.candidates, s.citations_read), h("i.read"));
       const sliver = (s.candidates / s.citations_read * 100).toFixed(2);
       read.lastElementChild.append(
@@ -521,8 +521,8 @@
         h("span.zl", "förstorat nedan"));
       $("pipe").append(read,
         step(s.candidates, ["kandidater, lästa i sitt sammanhang"], seg("cand", 1, 1)),
-        step(proved, ["bevisade i Lean"], seg("proved", proved, s.candidates)),
-        step(found, ["kvar efter kontroll mot tryckt text", h("span.sr-only", " (" + sv(gone) + " återkallade)")],
+        step(proved, ["med bevis i Lean"], seg("proved", proved, s.candidates)),
+        step(found, ["publicerade fynd efter kontroll mot tryckt text", h("span.sr-only", " (" + sv(gone) + " återkallade)")],
           seg("found", found, s.candidates), seg("gone", gone, s.candidates), h("span.gl", sv(gone) + " återkallade")));
     }
 
@@ -531,7 +531,7 @@
       const m = r.cited_act.match(/\((\d{4}:\d+)\)(.*)$/);
       return m && r.words.endsWith("(" + m[1] + ")") ? r.words + m[2] : r.words;
     }
-    const when = r => r.repealed ? (r.repealed_by ? "upphävd " : "upphörd ") + day(r.repealed) : "inget upphävandedatum";
+    const when = r => r.repealed ? (r.repealed_by ? "upphävd " : "upphörde att gälla vid utgången av ") + day(r.repealed) : "inget upphävandedatum";
 
     // Under each collection: what is cited, struck through, and one line per provision that cites it.
     // Findings that cite the same act with the same end date share a group; the full note opens under the line.
@@ -542,11 +542,11 @@
         const item = h("details.f",
           h("summary", h("b", r.reg), " " + r.provision,
             r.words !== lead.words ? h("span.q", " – hänvisar till " + r.words) : null,
-            r.class === "legacy" ? h("span.q", " – gäller en upphörd ordning") : null,
+            r.class === "legacy" ? h("span.q", " – avser en ordning som har upphört") : null,
             "\u00a0", h("span.more", h("span.open", "mer"), h("span.less", "dölj"), h("span.sr-only", " om " + r.id))),
           h("p", r.note_sv),
-          h("p.src", r.id + ". Hänvisad författning: " + r.cited_act + ". " +
-            (r.repealed_by ? "Upphävd genom " + r.repealed_by + ". " : "") +
+          h("p.src", r.id + ". Författning som hänvisningen avser: " + r.cited_act + ". " +
+            (r.repealed_by ? "Upphävande: " + r.repealed_by + ". " : "") +
             "Kontrollerat mot tryckt text: " + r.printed_doc + ". Lean-modul: ", h("code", r.lean_module), "."));
         if (!r.repealed) item.open = true;  // no end date to state: the note has to explain
         items.set(r, item);
@@ -581,7 +581,7 @@
       }
       const split = set => {
         const old = set.filter(r => r.class === "legacy").length;
-        return sv(set.length - old) + " i tillämpade bestämmelser, " + sv(old) + " i upphörda ordningar.";
+        return sv(set.length - old) + " i författningar som rör pågående ordningar, " + sv(old) + " i författningar för ordningar som har upphört.";
       };
       $("show-all").textContent = "Visa alla " + sv(rows.length) + " fynd";
       // Show one collection, or all of them; returns the findings now listed.
@@ -627,7 +627,7 @@
         const base = 20 + tallest * pitch, height = base + 22;
         const years = [...stacks.keys()].sort((a, b) => a - b);
         const root = svg("svg", {width, height, viewBox: "0 0 " + width + " " + height, role: "img",
-          "aria-label": "Antal fynd per år då den hänvisade författningen upphörde att gälla: " +
+          "aria-label": "Antal fynd per år då den författning eller paragraf som hänvisningen avser upphörde att gälla: " +
             years.map(y => y + ": " + stacks.get(y).length).join(", ") + "."});
         root.append(svg("line", {x1: 0, x2: width, y1: base + .5, y2: base + .5}));
         for (let y = first; y <= last; y++) {
@@ -647,9 +647,9 @@
         plot.replaceChildren(root);
         const oldest = set.filter(r => r.repealed).map(r => r.repealed).sort()[0];
         const undated = set.filter(r => !r.repealed).length;
-        $("years-note").textContent = "En ruta per fynd." + (oldest ? " Äldst: " + oldest.slice(0, 4) + ", " +
+        $("years-note").textContent = "En ruta per fynd med känt upphävande- eller upphörandedatum." + (oldest ? " Äldst: " + oldest.slice(0, 4) + ", " +
           Math.floor((new Date(asOf) - new Date(oldest)) / 31557600000) + " år före granskningen." : "") +
-          (undated ? " " + (undated === 1 ? "Ett" : sv(undated)) + " fynd saknar datum." : "");
+          (undated ? " " + (undated === 1 ? "Ett" : sv(undated)) + " fynd saknar sådant datum." : "");
       }
       new ResizeObserver(draw).observe(plot);
       return next => { set = next; draw(); };
@@ -672,7 +672,7 @@
       fill("felskrivningar", sv(data.typos.length) + " felskrivna SFS-nummer",
         h("p", "Felskrivningarna är inte bevisade i Lean."),
         ...data.typos.map(r => h("p", h("strong", r.reg), ", " + r.provision + ". " + r.note_sv)));
-      fill("konsolidering", sv(data.consolidation_diffs.length) + " konsoliderade versioner som avviker från tryckt text",
+      fill("konsolidering", sv(data.consolidation_diffs.length) + " avvikelser mellan konsoliderad version och tryckt text",
         h("p", "Avvikelserna är inte bevisade i Lean."),
         ...data.consolidation_diffs.map(r => h("p", h("strong", r.reg), ", " + r.provision + ". " + r.note_sv +
           " Tryckt text: " + r.printed_doc + ".")));
@@ -687,7 +687,7 @@
           r.url ? h("a", {href: r.url, rel: "noopener"}, r.agency) : r.agency, ", " + count(r) +
           (r.status === "not_checked" ? "" : ". " + statusText[r.status] + (r.findings ? ": " + r.findings : ""))))));
       }
-      fill("samlingar", "Alla " + sv(collections.length) + " samlingar och hur storleken är uppskattad", ...body);
+      fill("samlingar", "Alla " + sv(collections.length) + " samlingar – så har antalen tagits fram", ...body);
       $("to-all").addEventListener("click", () => { $("samlingar").open = true; });
       if (location.hash.length > 1) {
         const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
@@ -708,7 +708,7 @@
       const show = name => chart(list.show(name));
       $("show-all").addEventListener("click", () => show(""));
       show("");
-      $("sel").textContent = "Tryck på en ruta i kartan för att se samlingens fynd.";
+      $("sel").textContent = "Tryck på en ruta i kartan för att se uppgifter om samlingen.";
       treemap(collections, r => selection(r, show));
       for (const item of document.querySelectorAll("#legend [data-status]")) {
         const n = collections.filter(r => r.status === item.dataset.status).length;
@@ -721,7 +721,7 @@
       folds(data, collections);
     }
     main().catch(err => {
-      $("sel").textContent = "Kunde inte läsa pilotdata: " + err.message;
+      $("sel").textContent = "Kunde inte läsa in granskningens resultat: " + err.message;
       console.error(err);
     });
   </script>
