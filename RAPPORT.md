@@ -11,13 +11,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **161 hänvisningar till lag som inte längre gäller**, i 75 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **101 i bestämmelser som fortfarande tillämpas** (54 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **60 i föreskrifter som hör till en ordning som har upphört** (21 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **165 hänvisningar till lag som inte längre gäller**, i 78 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **102 i bestämmelser som fortfarande tillämpas** (55 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **63 i föreskrifter som hör till en ordning som har upphört** (23 föreskrifter). Här är frågan snarare om föreskriften behövs.
 - **12 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -166,6 +166,13 @@ inga fynd.
 | Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
 | Statens institutionsstyrelse (SiSFS) | 1 | 0 |
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
+| Mediemyndigheten (MEMYFS) | 0 | 0 |
+| Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
+| Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
+| Statens kulturråd (KRFS) | 0 | 0 |
+| Tillväxtverket (TVFS) | 0 | 3 |
+| Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
+| Upphandlingsmyndigheten (UFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -272,6 +279,7 @@ inga fynd.
 | P2-PMFS-75 | RPSFS 2000:57 | 6 kap. 2 § | 7 kap. 10 § körkortsförordningen (1998:980) | se anm. |  | 6 kap. 2 § gäller anmälan till Vägverket enligt 7 kap. 10 § körkortsförordningen (1998:980). Den paragrafen upphävdes den 1 januari 2010 genom förordningen (2009:1369). |
 | P2-KFS-1 | KFS 2020:1 | 4 § | förordning (2007:1244) | 2024-05-06 | SFS 2024:183 | 4 § hänvisar till förordningen (2007:1244) om konsekvensutredning vid regelgivning. Den upphävdes den 6 maj 2024 och ersattes av förordningen (2024:183) om konsekvensutredningar. Övergångsbestämmelserna gäller endast tidigare tillsatta kommittéer och särskilda utredare. |
 | P2-SISFS-1 | SiSUVFS 2024:1 | 1 § | socialtjänstförordningen (2001:937) | 2025-07-01 | SFS 2025:468 | 1 § anger socialtjänstförordningen (2001:937) som en av de författningar som föreskrifterna kompletterar. Den förordningen ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468); 1 § ändrades inte genom SiSUVFS 2024:2 eller 2025:1. |
+| P2-TPPVFS-1 | TRMFS 2017:1 | 4 kap. 13 § | säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | 4 kap. 13 § hänvisar till säkerhetsskyddslagen (1996:627). Lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -337,6 +345,9 @@ inga fynd.
 | P2-PMFS-72 | RPSFS 2000:59 | 2 kap. 7 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 2 kap. 1 § gäller intyg om godkännande av förvärv av skjutvapen i ett annat EU-land enligt 2 kap. 7 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
 | P2-PMFS-73 | RPSFS 2000:59 | 6 kap. 1 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 3 kap. 1 § gäller ansökan om tillstånd att föra över skjutvapen enligt 6 kap. 1 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
 | P2-PMFS-74 | RPSFS 2000:59 | 6 kap. 4 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 3 kap. 2 § gäller ansökan om generellt tillstånd för vapenhandlare enligt 6 kap. 4 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-TVFS-1 | TVFS 2015:1 | kommunallagen (1991:900) | 2018-01-01 | 7 § i omtrycket TVFS 2019:1 hänvisar till revisor enligt 9 kap. kommunallagen (1991:900). Lagen ersattes den 1 januari 2018 av kommunallagen (2017:725); föreskrifterna avser programperioden 2014–2020. |
+| P2-TVFS-2 | TVFS 2016:1 | 1 kap. 9 § lagen (2007:1091) | 2017-01-01 | Det allmänna rådet hänvisar till upphandlingsprinciperna i 1 kap. 9 § lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020. |
+| P2-TVFS-3 | TVFS 2016:1 | lagen (2007:1091) | 2017-01-01 | Det allmänna rådet om upphandlingsunderlag hänvisar till lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
