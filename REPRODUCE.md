@@ -195,4 +195,7 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
 Steps 4 and 5 involve judgement. A re-run with other agents or people may reach different conclusions on borderline
 candidates; the published findings are the ones in `data/findings.csv` as committed.
 
+Releases: each change to the published numbers is tagged and released on GitHub (see README, "Releases"). To
+reproduce a published state, check out its tag, e.g. `git checkout v0.1.0`, and follow section A.
+
 Licence: the code and results are MIT ([LICENSE](LICENSE)); lean-swedish-law is CC0.
