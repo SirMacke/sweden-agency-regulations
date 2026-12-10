@@ -79,6 +79,12 @@ hand will cost more than the scan itself.
    have goes in `docs/browser-queue.md`; Max's main thread fetches it in his Chrome and pushes a
    `browser-fetch/<date>` branch for this thread to merge.
 11. **Claude budget:** stays near the logged stop point (~70%); bulk work on Codex (35% of its weekly limit).
+12. **Releases (Max, 10 Dec):** too many versions. No release per batch; findings go to `main` and the page
+   without one. Next release at a real milestone (end of Phase 2) or at most once a week, summarising all batches
+   since. Existing releases stay. See README, "Releases".
+13. **Page v6 (Max, 10 Dec):** stat grid (2×2 on phone), no "Pilot – inte granskad av jurist" line in the hero (a
+   plain first-person caveat in the method section and footer instead), roomier grouped findings list, consistent
+   spacing. One Fable 5.2 pass on branch `design/v6`; deploy only after Max's OK on the composite.
 
 ## Backlog (ideas only, not started)
 

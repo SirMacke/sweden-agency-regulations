@@ -31,11 +31,12 @@ Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-chec
 
 ## Releases
 
-Each change to the published numbers gets a GitHub release with a tag (v0.1.0 is the pilot, v0.2.0 Phase 2
-batch 1, v0.3.0 Phase 2 batch 2, v0.4.0 Phase 2 batch 3). A new batch of
-findings is a minor release (v0.2.0, ...); a correction is a patch release (v0.2.1, ...). The notes have a short
-"what changed" table, and when a correction lowers a number the notes say so plainly. The notes are kept in
-`docs/releases/` and published with `gh release create <tag> --title "<tag> – <name>" --notes-file docs/releases/<tag>.md`.
+Releases mark milestones, not batches. v0.1.0 is the pilot; v0.2.0, v0.3.0 and v0.4.0 are Phase 2 batches 1–3.
+From 10 Dec 2026, new findings go to `main` and the page without a release; the next release comes at the end of
+Phase 2, or at most once a week with a summary of all batches since the last one. A correction that lowers a
+published number may get a patch release. The notes have a short "what changed" table, say plainly when a number
+went down, and say that no lawyer has reviewed the findings. They are kept in `docs/releases/` and published with
+`gh release create <tag> --title "<tag> – <name>" --notes-file docs/releases/<tag>.md`.
 
 ## Licens / License
 
