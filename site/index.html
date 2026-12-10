@@ -361,8 +361,7 @@
     // Every text the page shows, in both languages. An empty English value falls back to the Swedish one.
     // {name} is filled in by the script. Keys used through html() may contain <a> and <strong>; keep the tags
     // and their {…Url} placeholders when translating. numberWords is the words for 0–12, separated by "|".
-    // Lines marked EN-TODO have a Swedish value that changed in v6 (or are new, with the Swedish as a placeholder);
-    // their English is still to be written. In v6 the "not reviewed by a lawyer" line left the top of the page:
+    // In v6 the "not reviewed by a lawyer" line left the top of the page:
     // notReviewed says it in the footer, methodLimits says it in the method section, and methodEnd lost it.
     // Reviewed English summary from an earlier version, for whoever writes the English values:
     //   "This pilot examines Swedish agency regulations for outdated references. Each published finding was
@@ -491,9 +490,9 @@
         themeToLight: "Switch to light mode",
         factsLabel: "The audit in numbers",
         factRegs: "regulations audited",
-        factCitations: "citations", // EN-TODO: factCitations
+        factCitations: "citations read",
         factFindings: "confirmed findings",
-        factWithdrawn: "withdrawn after the check against the printed text", // EN-TODO: factWithdrawn
+        factWithdrawn: "withdrawn after checking",
         loading: "Loading data…",
         loadError: "Could not load the audit results: {error}",
 
@@ -506,7 +505,7 @@
         legendEstimate: "Hatched: estimated count (~)",
         mapLabel: "Map of the regulation collections by number of base regulations in force, mostly estimated",
         mapHelp: "The arrow keys move between the boxes. Enter or Space shows details of the collection below the map. The same details are in the list All collections further down.",
-        mapNote: "Each area shows the number of base regulations in force. The count is exact for {exact}; the other counts are rough estimates, see <a href=\"#samlingar\">all collections</a>. In HSLF-FS only Socialstyrelsen's own regulations were audited.", // EN-TODO: mapNote
+        mapNote: "The size of each box shows how many base regulations the collection has in force. The count is exact for {exact}; for the others it is a rough estimate, see <a href=\"#samlingar\">all collections</a>. In HSLF-FS only Socialstyrelsen's own regulations were audited.",
         groupCentral: "Central collections and RFS",
         groupCounty: "County administrative boards",
         boxLabel: "{prefix}, {agency}, {count} regulations ({basis}), {status}",
@@ -529,8 +528,8 @@
         headAll: "{n} findings",
         headIn: "Findings in {coll}: {n}",
         headSome: "{n} of {total} findings",
-        split: "{live} in regulations for current schemes, {legacy} in regulations for schemes that have ended.", // EN-TODO: split
-        caveat: "The Lean proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. The findings are also available as a <a href=\"{csvUrl}\">CSV file</a>.", // EN-TODO: caveat
+        split: "{live} are in provisions that still apply, {legacy} in regulations for a scheme that has ended.",
+        caveat: "The Lean proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect. The findings are also available as a <a href=\"{csvUrl}\">CSV file</a>.",
         searchLabel: "Search and filter the findings",
         searchField: "Search",
         searchPlaceholder: "SFS number, regulation or word",
@@ -550,12 +549,12 @@
         noRepealDate: "no repeal date",
         regsCount: "regulations: {n}",
         refersTo: "– refers to {words}",
-        legacyLine: "– concerns a scheme that has ended", // EN-TODO: legacyLine
+        legacyLine: "– belongs to a scheme that has ended",
         more: "more",
         less: "hide",
         about: "about {id}",
-        srcAct: "Cited act: {act}.", // EN-TODO: srcAct
-        srcRepeal: "Repealed by: {act}.", // EN-TODO: srcRepeal
+        srcAct: "Refers to: {act}.",
+        srcRepeal: "Repealed by: {act}.",
         srcPrinted: "Checked against the printed text: {doc}.",
 
         typosHeading: "{n} misprinted SFS numbers",
@@ -568,18 +567,18 @@
         exactMethod: "Exact count.",
 
         methodHeading: "Method",
-        method1: "<strong>Citations.</strong> Fixed rules, with no language model, read {citations} citations of acts and ordinances in {regs} regulations from {checked} regulation collections.", // EN-TODO: method1
-        method2: "<strong>Status.</strong> Each citation was looked up in the SFS structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from Riksdagen's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a>, with the text as in force on 28 October 2026.", // EN-TODO: method2
+        method1: "<strong>Citations.</strong> A program with fixed rules, and no language model, extracted {citations} citations of acts and ordinances from {regs} regulations in {checked} regulation collections.",
+        method2: "<strong>Status.</strong> Each citation was looked up in the structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from the Riksdag's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and shows what was in force on 28 October 2026.",
         method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
-        method4: "<strong>Proof.</strong> Each confirmed finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's, reused unchanged.", // EN-TODO: method4
+        method4: "<strong>Proof.</strong> Each confirmed finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's and are used here unchanged.",
         method5: "<strong>Printed text.</strong> Each finding was compared with the printed regulation. {withdrawn} were withdrawn at that check; {found} are in the printed text and are reported here.",
-        methodEnd: "The proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. No lawyer has reviewed the results and no agency has been contacted; {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.", // EN-TODO: methodEnd
-        methodLimits: "Fynden är inte juridiskt granskade, ingen myndighet har kontaktats och {unchecked} av {collections} samlingar är inte granskade. Mer finns i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur du återskapar resultaten.", // EN-TODO: methodLimits (new key, Swedish placeholder)
+        methodEnd: "The proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect.",
+        methodLimits: "The findings have not been legally reviewed, no agency has been contacted, and {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
 
-        footIndependent: "Independent audit, not an agency website. No agency has been contacted. Pilot – not reviewed by a lawyer.", // EN-TODO: footIndependent
-        notReviewed: "Inte juridiskt granskat.", // EN-TODO: notReviewed (new key, Swedish placeholder)
+        footIndependent: "Independent audit, not an agency website. No agency has been contacted.",
+        notReviewed: "Not legally reviewed.",
         footCredits: "The proofs build on Gustav Fredrikson's framework <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Data from the Swedish Code of Statutes (SFS) comes from Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and reflects the text in force on 28 October 2026. The map idea comes from <a href=\"{mapUrl}\">Harald Schilly's map of Austrian law</a>.",
-        footFetched: "The audit covers texts fetched on {date}.", // EN-TODO: footFetched
+        footFetched: "The audit covers texts fetched on {date}.",
         footSource: "Source code, Lean proofs and data for this audit: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       }
     };
