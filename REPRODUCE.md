@@ -108,6 +108,31 @@ written with Phase 2 files in `data/verified/` and `work/` that are not all in g
 With only the Phase 1 data, `results/summary.json` has `published_findings: 33`, `candidates_total: 78` and
 `candidates_not_published: 45`.
 
+### Municipal data preview (separate from the agency results)
+
+```sh
+python3 -I tools/build_kommun_data.py --laws ../sweden-law/laws.csv
+```
+
+This offline build uses the SFS index, the law catalogue (including `data/amendments.csv` for removed provisions),
+the SCB municipality registry and all available `data/kommun/final_verdicts_M<n>.csv`. Only kept, confirmed live
+findings and kept typos with positive PDF print checks are exported. M0 uses the inputs in `data/kommun_pilot/`;
+subsequent batches use `data/kommun/verified/` and `manifest_M<n>.csv`, `documents_M<n>.csv`,
+`print_check_M<n>.csv` in `data/kommun/`. For each completed batch prepare `publication_M<n>.csv`
+with `id,kap,par,list_only,quote,note_sv,note_en`: chapter/section disambiguate equal keys, the quote
+can be taken from the print check, and the two concise notes reflect the final review (typo notes are generated).
+An optional `repealed_by` column supplies the reviewed amending SFS for a removed provision of an act still
+in force if the verification's `replaced_by` does not identify it; leave blank if the provision never existed.
+Coverage uses the successful documents and `metrics_M<n>.csv` if available (municipality, documents, citations,
+and optionally blocked=yes/no); otherwise citation counts come from `work/kommun/<municipality>/citations.csv`
+and blocked sites from the browser queue. Archive metrics with future batches for offline reproducibility.
+
+Outputs: `data/kommun/findings.csv`, `typos.csv`, and persistent `ids.csv` (keep existing mappings even if a
+finding is later withdrawn), plus the preview `build/kommun.json`. No site files or Lean files are changed.
+M0: 8 municipalities checked, 2 blocked at the time of the pilot, 27 documents, 340 scanner citations,
+19 live findings (14 operative, 5 information-list only), 4 typos, 3 held and 1 historical. The held and
+historical rows contribute only to counts. See `data/kommun/opus_check_M0.md`.
+
 ## B. Re-run the whole pipeline
 
 Per collection `C` (Phase 1: `BFS`, `FFFS`, `SOS`). Fetching follows the rules in AGENTS.md: robots.txt, at most one
