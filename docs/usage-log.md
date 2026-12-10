@@ -26,6 +26,7 @@ Wall-clock comes from shell timestamps. The workspace was created at 19:35:11 UT
 | 2026-12-09 20:48:34 | 63% | VM meter | no newer line at 20:57 |
 | 2026-12-09 23:33:37 | 63% | VM meter | after Phase 1; the meter did not move (1% resolution), so confirm on T3 |
 | 2026-12-09 23:44:08 | 64% | VM meter | after printed-text check (Codex), cap work and HSL fix |
+| 2026-12-09 23:54:14 | 64% | VM meter | still the latest line at 00:05 UTC 10 Dec, after the Fable session: the meter has not sampled since; confirm on T3 |
 
 The VM meter is unreliable at the moment. Its readings are still logged, but a jump or drop of more than 3 points
 between two reads is treated as suspect. The T3 Limits page is the reference.
@@ -41,3 +42,8 @@ reasoning effort high.
 | Date | Task | Notes |
 |---|---|---|
 | 2026-12-10 | check all 42 findings and 5 typos against the printed PDFs -> `data/verified/print_check.csv` | delegated via T3 `delegate_task`; 47 rows: 36 yes, 11 no (10 findings withdrawn); lead spot-checked FFFS 2024:8 |
+| 2026-12-10 | public page data (`site/data/*.json`, `tools/build_site_data.py`), plain draft page, `tools/screenshot.py`; SOS-25 print check | delegated via T3 `delegate_task`; Codex allowance raised to 35% of its weekly limit (Max, 10 Dec) |
+
+## Public page design
+
+One Claude Fable 5.2 session (high effort), look and layout of `site/index.html` only, on 2026-12-10 (Max's rule: UI work only by Fable, one session). Data unchanged from Codex. Run: about 6.5 min, 125k tokens, 16 tool calls. Review images: `docs/review/site-2026-12-10-{light,dark}.png` (top 1,900 px of desktop and phone).
