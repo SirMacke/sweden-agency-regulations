@@ -943,9 +943,9 @@
     "in_force": 91,
     "in_force_is_estimate": false,
     "estimate_method": "",
-    "status": "checked_clean",
-    "checked_scope": "23 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; en ändringstext saknas.",
-    "findings": 0,
+    "status": "findings",
+    "checked_scope": "86 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; sju lästa med maskinell OCR. Fem saknar text och en ändringstext har återfunnits med OCR men inte arbetats in i den tidigare lästa grundtexten. Publiceringar till och med 21FS 2026:14 har granskats.",
+    "findings": 11,
     "url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1100,7 +1100,7 @@
     "in_force_is_estimate": false,
     "estimate_method": "",
     "status": "findings",
-    "checked_scope": "14 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; publiceringar till och med oktober 2026 har granskats, senare arkiv inte fullständigt tillgängligt.",
+    "checked_scope": "38 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 14 lästa med maskinell OCR. En saknar text och tre ändringstexter saknas. Publiceringar till och med oktober 2026 har granskats; 24FS 2026:55 ändrar inte någon grundförfattning i listan, senare arkiv inte fullständigt tillgängligt.",
     "findings": 1,
     "url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html"
   },
