@@ -26,3 +26,30 @@ requests require a readable, permissive robots.txt; the script stops direct
 requests to an origin after a rejection. Supply a `local` path on documents
 and amendments downloaded in Chrome, and use `--local-only` to avoid any direct
 requests. See the script docstring for manifest structure. No PDFs are committed.
+
+For the SKOLFS public printed-file API, checklist URLs may set `knownPublic`
+on `downloadLinks` with the ordinary same-origin site as the job URL. For
+SKVFS, a detail-page job with `reg` and `downloadPrinted` selects only an
+unambiguous exact issue-number PDF link. Empty completed downloads are
+recorded as broken files, not retried; nonempty non-PDF or challenge stops
+the host.
+
+`prepare_checklist.py SKOLFS|SKVFS staging-dir` builds local extraction
+manifests from the checked-in checklists; `--make-jobs` generates browser jobs
+instead. SKVFS additionally requires `--listing-capture` and, for the result,
+`--detail-results`. The SKVFS listing captured in run 2 matched 408 of 413
+issues; no further requests were made after the WAF rejection.
+
+`prepare_county.py LSTxx staging-dir capture.json ...` joins observed archive
+PDF filenames to gap CSV issue numbers. `--download` fetches only permissible
+direct PDFs; `--make-browser-jobs` prepares ordinary observed-link downloads
+for the remaining matches. `fetch_printed.py` with `--local-only` then extracts
+the manifest in staging-dir/LSTxx. Gap-fill bases are not a new in-force list.
+
+For image-only PDFs, `ocr_scans.py LSTxx staging-dir runtime-dir` uses local
+PDFium (pypdfium2/Pillow) rendering at 300 DPI and Tesseract.js Swedish OCR.
+Install `tesseract.js` and `@tesseract.js-data/swe` into a temporary runtime
+directory (`npm install --prefix runtime-dir --ignore-scripts --no-audit
+--no-fund tesseract.js @tesseract.js-data/swe`). No PDF images are uploaded.
+OCR text and confidence metadata are separate `ocr/` and `ocr.csv` evidence,
+not trusted `docs.csv` texts or independent verification of printed wording.

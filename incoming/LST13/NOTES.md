@@ -9,3 +9,5 @@ Image-only: 13FS 2002:22, 13FS 2002:23, 13FS 2002:52, 13FS 2005:57, 13FS 2007:41
 Missing/failed parts: 20 (see printed-status.csv or gap-status.csv where supplied). Incomplete readable parts retained separately in partial/.
 
 The 2021–2026 annual pages were reviewed; no later 18 c list found (2020-12-31 remains latest located). Of 89 gap rows (88 not found plus 2006:38), 71 links mapped and 69 PDFs downloaded; 2006:38 now has a working replacement URL. 2011:9 and 2018:18 yielded empty downloads. 18 older URLs remain unlocated. The printed 13 FS 2004:60 header was confirmed visually despite imperfect OCR text.
+
+All 13 image-only PDFs also have local Swedish OCR evidence (71 pages); ocr.csv and ocr/ are unverified machine transcriptions, not printed text in docs.csv.

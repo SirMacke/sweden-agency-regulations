@@ -80,7 +80,7 @@ def main():
         candidates = dict(links.get(issue_key(reg), {}))
         if len(candidates) > 1:
             # An explicitly named information sheet is not the printed issue.
-            without_info = {url: name for url, name in candidates.items() if not re.search(r"information|informationsblad", name, re.I)}
+            without_info = {url: name for url, name in candidates.items() if not re.search(r"information|informationsblad|kar[t]?bilaga|kartbilagor|\bBilaga\s+\d+\s+till\b", name, re.I)}
             if without_info:
                 candidates = without_info
         known = row["url_or_title"] if row["url_or_title"].startswith("https://") else ""
@@ -91,6 +91,13 @@ def main():
             chosen = known
         elif known and not candidates:
             chosen = known
+        elif candidates and len(set(candidates.values())) == 1:
+            # The same named issue appears twice in the public folder.
+            chosen = next(iter(candidates))
+        elif candidates:
+            named = [url for url, name in candidates.items() if re.search(r"länsstyrelsens", name, re.I)]
+            if len(named) == 1:
+                chosen = named[0]
         state = "ambiguous links" if candidates else "URL not located"
         local = stage / (re.sub(r"[^\w.-]+", "-", reg) + ".pdf")
         if chosen:

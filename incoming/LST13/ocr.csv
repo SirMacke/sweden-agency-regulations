@@ -1,0 +1,14 @@
+reg,text_file,pages,pages_ocr,mean_confidence,note
+13FS 2002:22,ocr/13FS-2002-22.txt,1,1,88.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2002:23,ocr/13FS-2002-23.txt,1,1,91.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2002:52,ocr/13FS-2002-52.txt,1,1,88.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2005:57,ocr/13FS-2005-57.txt,3,3,87.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2007:41,ocr/13FS-2007-41.txt,4,4,92.2,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2009:86,ocr/13FS-2009-86.txt,10,10,67.7,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2010:2,ocr/13FS-2010-2.txt,10,10,74.8,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2012:5,ocr/13FS-2012-5.txt,10,10,90.2,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2012:10,ocr/13FS-2012-10.txt,3,3,89.3,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2013:4,ocr/13FS-2013-4.txt,4,4,58.8,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2015:10,ocr/13FS-2015-10.txt,10,10,77.1,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2016:1,ocr/13FS-2016-1.txt,10,10,79.4,Unverified Swedish machine OCR; compare against printed PDF before citation
+13FS 2016:9,ocr/13FS-2016-9.txt,4,4,78.8,Unverified Swedish machine OCR; compare against printed PDF before citation
