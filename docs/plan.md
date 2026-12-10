@@ -145,6 +145,9 @@ published finding against the printed text. Keep both prominent on the page.
   and second review yielded seven findings (six live, one legacy) and three typos, with the rest unpublished. Four TSFS PDFs still have partly garbled text.
 - **RFS 1983:1 appendix:** whether the notice has independent normative effect remains open; no findings published.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
+- **SKVFS (batch 18, partial):** P2-SKVFS-17 (legacy) is ready but held for the next SKVFS batch; nine items need
+  printed originals (only HTML web text so far); SKVFS 2026:16 must be checked before items 10 and 18; scanner gap
+  in SKVFS 2006:21 § 2. See data/pending/opus_check_batch18.md.
 - **KBVFS 2026:1:** 23 § repeats the reference to 1981:1057 and enters into force 1 Jan 2027; check and publish as a new finding then.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
