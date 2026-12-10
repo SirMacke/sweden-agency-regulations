@@ -71,3 +71,11 @@ One Claude Fable 5.2 session (high effort), look and layout of `site/index.html`
 VM meter: 66% at 00:55 UTC, 67% at 01:26, 02:38 and 03:00 UTC 10 Dec (Phase 1 baseline 63%; checkpoint at about 70%).
 
 Codex weekly meter (from local Codex session logs): 95% at 00:41, 97% at 02:01, 99% at 03:40 local (02:40 UTC) 10 Dec; resets 07:47 UTC 10 Dec. Phase 2 paused after batch 3 because Codex was spent.
+| 2026-12-10 | batch 4: 10 central collections | Codex gpt-6.2-sol (high) | 7 checked, 3 skipped; 4 findings |
+| 2026-12-10 | batch 4 second review; English notes | Claude Opus (high) | all 4 kept |
+| 2026-12-10 | batch 4 report numbers | Codex | |
+| 2026-12-10 | page v6 | Claude Fable 5.2 (high), 1 session | English by Claude Opus; draft PR #1 |
+| 2026-12-10 | batch 5: 11 collections with lagar text | Codex gpt-6.2-sol (high) | 196 regs, 34 confirmed + 2 typos, 26 print yes; not yet published |
+| 2026-12-10 | scanner fix + TSFS | Codex gpt-6.2-sol (high) | started 13:45 UTC |
+
+VM meter 13:00 UTC 69%, 13:30 UTC 71% (past the ~70% checkpoint; Claude work paused pending Max). Codex weekly meter 4% at 13:30 UTC (reset 07:47 UTC).
