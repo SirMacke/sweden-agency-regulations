@@ -1,0 +1,11 @@
+municipality,documents,citations,scanner_candidates,extra_candidates,confirmed_live,confirmed_legacy,redirected,typos,historical,printed,named,requests,fetch_extract_seconds
+arjeplog,0,0,0,0,0,0,0,0,0,0,0,3,1.9
+bjurholm,3,80,12,0,9,0,0,2,1,12,22,6,19.8
+dalsed,3,19,3,0,3,0,0,0,0,3,15,6,9.2
+gnesta,3,30,1,0,1,0,0,0,0,1,30,7,17.1
+goteborg,0,0,0,0,0,0,0,0,0,0,0,6,5.7
+malmo,4,26,2,0,2,0,0,0,0,2,16,7,13.4
+stockholm,4,47,1,1,1,0,0,1,0,2,33,7,35.2
+umea,4,56,1,0,1,0,0,0,0,1,33,8,30.6
+uppsala,4,42,1,0,0,0,0,1,0,1,36,14,37.2
+ydre,2,40,4,1,5,0,0,0,0,5,22,6,17.5
