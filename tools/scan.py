@@ -16,7 +16,8 @@ Verdicts (against build/sfs_index.json, i.e. lean-swedish-law's Lean structure, 
   inactive      the paragraph exists and "har upphävts"           -> Evidence.inactive
   noArt         the act is in force but has no such paragraph     -> Evidence.noArt
   unknown       the act is not in the index or its status is unknown
-Context: 'hist' when the sentence speaks of repeal, entry into force, earlier wording or transition; 'live'
+Context: 'hist' when the sentence speaks of repeal, entry into force, earlier wording, transition or the opening
+legal basis at the time the regulation was issued; 'live'
 otherwise. Only live non-ok rows are candidates.
 
 Usage: python3 -I tools/scan.py build/sfs_index.json work/BFS/docs.csv > work/BFS/citations.csv
@@ -34,7 +35,8 @@ NAMED = {"brottsbalken": "1962:700", "rättegångsbalken": "1942:740", "föräld
 LAWWORD = r"(?:lag|lagen|lagens|förordning|förordningen|förordningens|balken|kungörelse|kungörelsen|stadgan|ordningen|formen|instruktion|instruktionen)"
 NUM = re.compile(r"(?P<pre>[\wåäöÅÄÖ\-]+(?:\s+[\wåäöÅÄÖ\-,]+){0,12}?)\s*\((?P<sfs>\d{4}:\d{1,4})(?:,\s?[A-ZÅÄÖ][\wÅÄÖåäö\-]{1,12})?\)|\bSFS\s+(?P<sfs2>\d{4}:\d{1,4})")
 NAMEDRE = re.compile(r"\b(" + "|".join(NAMED) + r")\b")
-PARA = re.compile(r"(?:(?P<kap>\d+\s?[a-z]?)\s?kap\.\s?)?(?P<par>\d+\s?[a-z]?)\s?§§?"
+PARA = re.compile(r"(?:(?P<kap>\d+\s?[a-z]?)\s?kap\.\s?)?(?P<par>\d+\s?[a-z]?)"
+                  r"(?:\s*[-–—]\s*\d+\s?[a-z]?)?\s?§§?"
                   r"(?:\s(?:första|andra|tredje|fjärde|femte|sjätte|sjunde|åttonde|nionde|tionde)\s(?:stycket|meningen)"
                   r"(?:\s(?:\d+|[a-z]\)))?)?(?:\s(?:punkt|p\.)\s?\d+)?\s(?:i\s)?$")
 HIST = re.compile(r"upphävs|upphävas|upphäves|upphör att gälla|ska upphöra|skall upphöra|träder i kraft|trätt i kraft|"
@@ -43,6 +45,11 @@ HIST = re.compile(r"upphävs|upphävas|upphäves|upphör att gälla|ska upphöra
 SKIPPRE = re.compile(r"(?:föreskrifter|allmänna råd|råd|[A-ZÅÄÖ]{2,}[A-ZÅÄÖ\-]*FS)\s*(?:och allmänna råd\s*)?$", re.I)
 CLOSING = re.compile(r"(?:Denna författning träder i kraft|Dessa föreskrifter träder i kraft|Övergångsbestämmelser|"
                      r"Ikraftträdande- och övergångsbestämmelser)", re.I)
+# A wrapped legal-basis citation can itself start a line with "1 § lagen".
+# A provision starts with a capitalized sentence (possibly after a footnote).
+FIRST_SECTION = re.compile(r"(?m)^\s*1\s*§(?!§)\d*\s*(?=[A-ZÅÄÖ])")
+LEGAL_BASIS = re.compile(r"\bmed\s+stöd\s+av\b", re.I)
+ISSUING = re.compile(r"\bföreskriver(?:\d+)?\b", re.I)
 
 def key(sfs):
     y, n = sfs.split(":")
@@ -91,6 +98,7 @@ for d in csv.DictReader(open(docs_csv, encoding="utf-8")):
     text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", raw)
     text = re.sub(r"[ \t\r\f\v]+", " ", re.sub(r"\s*\n\s*", "\n", text))
     flat = text.replace("\n", " ")
+    first_section = FIRST_SECTION.search(text)
     hits = []
     for m in NUM.finditer(flat):
         sfs = m.group("sfs") or m.group("sfs2")
@@ -112,7 +120,9 @@ for d in csv.DictReader(open(docs_csv, encoding="utf-8")):
         start = max(0, a - 80) + pm.start() if pm else a
         verdict, k, extra = check(sfs, kap, par)
         sent = sentence(flat, start, b)
-        ctx = "hist" if HIST.search(sent) else "live"
+        ingress = (first_section is not None and b <= first_section.start()
+                   and LEGAL_BASIS.search(sent) and ISSUING.search(sent))
+        ctx = "hist" if HIST.search(sent) or ingress else "live"
         act = idx.get(k) or {}
         w.writerow([d["reg"], d["text_kind"], d["version_note"], a, flat[start:b], sfs, kap or "", par or "", verdict,
                     k, act.get("module", ""), act.get("ci", ""), "" if extra is None else extra, ctx, sent[:600],
