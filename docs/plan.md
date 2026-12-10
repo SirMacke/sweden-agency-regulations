@@ -120,6 +120,12 @@ hand will cost more than the scan itself.
    request per minute, a manual check first that the earlier block has lifted, stop for good at the first rejection,
    and not in a week when Max files anything with Skatteverket. No VPN, no switching browsers or clearing cookies to
    get around a block. This thread hands the main thread the list of remaining items with detail-page URLs.
+21. **Municipalities, all 290 (Max, 10 Dec, D1–D4 after the pilot summary):** D1 check all 290 municipalities in
+   batches of about 30, same scope and pipeline as the pilot, each batch with a Codex second review and an Opus check
+   of the hard cases; Phase 2 browser rows keep priority. D2 municipal findings get a separate section on the site,
+   published only after second review; the section is UI work (Fable, composite image, Max's OK before deploy).
+   D3 Göteborg and Arjeplog go to the browser queue (rows 24–25). D4 Skatteverket's HTML web text is not print
+   evidence; the nine SKVFS items that rest on it stay unpublished. Brief: [`docs/municipal-brief.md`](municipal-brief.md).
 
 ## Backlog (ideas only, not started)
 
@@ -132,7 +138,7 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
   Nobody else does this, and it reuses our fetched texts.
 - **Later candidates (not decided; municipalities come first, item 19):** (1) the bemyndigande check, (2) references
   to repealed EU law.
-- **Municipal pilot (item 19):** after the pilot summary, Max decides whether to cover all 290 municipalities.
+- **Municipalities (item 21):** all 290 in batches of about 30; site section after second review (UI by Fable).
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
 - **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
