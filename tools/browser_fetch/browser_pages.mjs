@@ -28,7 +28,9 @@ let ws, send, sessionId;
 const results = [];
 const last = new Map();
 const downloads = new Map();
-const challenge = /request rejected|access denied|verify (that )?you are human|captcha|checking your browser|bot (check|detection|protection)|attention required|security check|är du en robot/i;
+// A footer link to "Friendly Captcha" is not itself a challenge. Stop on
+// challenge instructions, interstitial titles, or explicit denial instead.
+const challenge = /request rejected|access denied|verify (that )?you are human|solve (the )?captcha|enter (the )?captcha|captcha challenge|what code is in the image|checking your browser|bot (check|detection|protection)|attention required|security check|är du en robot/i;
 const blocked = new Set();
 
 async function pace(url) {
@@ -75,6 +77,7 @@ try {
     if (r.exceptionDetails) throw new Error('Page evaluation failed');
     return r.result.value;
   };
+  const capture = () => evaluate(`({url:location.href,title:document.title,ready:document.readyState,text:document.body?.innerText || '',main:document.querySelector('main')?.innerText || '',links:[...document.querySelectorAll('a[href]')].map(a=>({text:a.innerText,href:a.href,parent:a.parentElement?.innerText || '',context:a.closest('li,tr')?.innerText || ''})),inputs:[...document.querySelectorAll('input[type=text],input[type=search],input[type=checkbox]')].map(e=>({id:e.id,name:e.name,type:e.type,placeholder:e.placeholder,aria:e.getAttribute('aria-label'),labels:[...(e.labels||[])].map(l=>l.innerText),checked:e.checked})),buttons:[...document.querySelectorAll('button')].map(e=>({id:e.id,text:e.innerText.trim(),aria:e.getAttribute('aria-label')}))})`);
   for (const job of jobs) {
     const host = new URL(job.url).host;
     const record = { url: job.url, downloads: [] };
@@ -88,7 +91,7 @@ try {
       for (let i = 0; i < 30; i++) {
         await sleep(500);
         try {
-          page = await evaluate(`({url:location.href,title:document.title,ready:document.readyState,text:document.body?.innerText || '',main:document.querySelector('main')?.innerText || '',links:[...document.querySelectorAll('a[href]')].map(a=>({text:a.innerText,href:a.href,context:a.closest('li,tr')?.innerText || ''}))})`);
+          page = await capture();
           if (page.ready === 'complete' && page.url !== 'about:blank' && (page.title || page.text)) break;
         } catch { /* page is navigating */ }
       }
@@ -96,6 +99,65 @@ try {
       Object.assign(record, page);
       if (challenge.test(page.title + '\n' + page.text.slice(0, 4000))) {
         blocked.add(host); throw new Error('Browser page shows possible bot challenge or access denial; stopping host');
+      }
+      if (page.buttons.some(b=>b.text==='Godkänn nödvändiga kakor')) {
+        await evaluate(`(()=>{const b=[...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='Godkänn nödvändiga kakor');if(b)b.click()})()`);
+        await sleep(500);
+        page = await capture();
+        Object.assign(record,page);
+      }
+      if (job.openFolders) {
+        if (new URL(page.url).hostname !== 'www.lansstyrelsen.se') throw new Error('Unexpected folder-list host');
+        record.folders = [];
+        for (const name of job.openFolders) {
+          await pace(job.url);
+          const label = name + ', öppna mapp';
+          const clicked = await evaluate(`(()=>{const buttons=[...document.querySelectorAll('button')].filter(b=>b.getAttribute('aria-label')===${JSON.stringify(label)});if(buttons.length!==1)return false;buttons[0].click();return true})()`);
+          if (!clicked) throw new Error(`Folder control not found: ${name}`);
+          await sleep(1700);
+          page = await capture();
+          record.folders.push({name,main:page.main,links:page.links});
+          Object.assign(record,page);
+          if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Folder returned possible challenge; stopping host'); }
+        }
+      }
+      if (job.search) {
+        // Only the observed public SKOLFS search control, never account/login forms.
+        if (!new URL(page.url).hostname.endsWith('skolverket.se') || !/^\d{4}:\d+$/.test(job.search))
+          throw new Error('Unrecognised public search job');
+        record.search = job.search;
+        await pace(job.url);
+        const search = await evaluate(`(()=>{const inputs=[...document.querySelectorAll('input[id^="digi-form-input-search-"]')];const buttons=[...document.querySelectorAll('button[id^="digi-button-"]')].filter(b=>b.innerText.trim()==='Sök');if(inputs.length!==1||buttons.length!==1)return 'not unique';const input=inputs[0];input.focus();Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,${JSON.stringify(job.search)});input.dispatchEvent(new Event('input',{bubbles:true}));input.dispatchEvent(new Event('change',{bubbles:true}));buttons[0].click();return 'search submitted'})()`);
+        if (search !== 'search submitted') throw new Error('Observed public search controls not found');
+        const before = page.main;
+        for (let i = 0; i < 20; i++) {
+          await sleep(500);
+          page = await capture();
+          if (page.main !== before && page.main.includes(job.search) && page.links.some(a=>a.text.includes(job.search))) break;
+        }
+        Object.assign(record, page);
+        if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Search returned possible challenge; stopping host'); }
+        if (job.filterCurrent) {
+          record.unfiltered = { main: page.main, links: page.links };
+          await pace(job.url);
+          const clicked = await evaluate(`(()=>{const checks=[...document.querySelectorAll('input[type=checkbox]')].filter(e=>[...(e.labels||[])].some(l=>l.innerText.trim()==='Gällande'));if(checks.length!==1)return false;if(!checks[0].checked)checks[0].click();return true})()`);
+          if (!clicked) throw new Error('Gällande filter not found');
+          await sleep(1800);
+          page = await capture();
+          Object.assign(record, page);
+          if (!page.inputs.some(e=>e.checked && e.labels.includes('Gällande'))) throw new Error('Gällande filter not applied');
+          if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Filter returned possible challenge; stopping host'); }
+        }
+        if (job.nextPage) {
+          record.firstPage = { main: page.main, links: page.links };
+          await pace(job.url);
+          const clicked = await evaluate(`(()=>{const buttons=[...document.querySelectorAll('button')].filter(b=>b.innerText.trim()==='Nästa'&&!b.disabled);if(buttons.length!==1)return false;buttons[0].click();return true})()`);
+          if (!clicked) throw new Error('Next search results page control not found');
+          await sleep(1800);
+          page=await capture();
+          Object.assign(record,page);
+          if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Next page returned possible challenge; stopping host'); }
+        }
       }
       for (const link of job.downloadLinks || []) {
         if (new URL(link.href).origin !== new URL(page.url).origin)
