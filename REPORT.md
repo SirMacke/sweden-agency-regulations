@@ -1,31 +1,32 @@
-# References to repealed law in Swedish agency regulations: a pilot of 45 collections
+# References to repealed law in Swedish agency regulations: a pilot of 57 collections
 
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the page or the data, and no agency has been contacted.
 
-It covers Phase 1 (three collections, texts fetched on 9 December 2026) and Phase 2 batches 1–5 (eight
-collections each in batches 1–3, seven in batch 4 and ten in batch 5), followed by TSFS. Phase 2 continues with the
-same method on more collections.
+It covers Phase 1 (three collections, texts fetched on 9 December 2026) and Phase 2 batches 1–6 (eight
+collections each in batches 1–3, seven in batch 4, ten in batch 5 and twelve in batch 6), with TSFS checked
+between batches 5 and 6. Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **206 references to SFS law that is no longer in force**, in 109 regulations. Each was checked against the current
+- **231 references to SFS law that is no longer in force**, in 126 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **134 are in provisions that still apply** (80 regulations). These are editorial errors that the agency can fix
+  - **147 are in provisions that still apply** (89 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **72 are in regulations that serve a scheme or act that has ended** (29 regulations). Here the question is
+  - **84 are in regulations that serve a scheme or act that has ended** (37 regulations). Here the question is
     rather whether the regulation is still needed.
-- **18 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **19 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
-- **4 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
+- **5 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   published Phase 2 finding was withdrawn.
-- Candidates reviewed: 588 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
+- Candidates reviewed: 739 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
   HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0,
   IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16,
   TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, AFFS 1, ELSÄK-FS 0, SIFS 1, TRVFS 3, KOVFS 2, NFS 15, SvKFS 2, FFS 30,
-  TSFS 37). Unpublished candidates include transitional provisions, provisions already amended, references
+  TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10,
+  FKFS 40, ÅFS 9). Unpublished candidates include transitional provisions, provisions already amended, references
   redirected by a rule in SFS, law that enters into force after 28 October 2026 and items still awaiting
   verification.
 
@@ -76,6 +77,18 @@ same method on more collections.
 | Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
 | Försvarsmakten (FFS) | 8 | 4 |
 | Transportstyrelsen (TSFS) | 15 | 3 |
+| Valmyndigheten (VALFS) | 0 | 0 |
+| Vetenskapsrådet (VRFS) | 0 | 0 |
+| Riksarkivet (RA-FS) | 0 | 0 |
+| Sjöfartsverket (SJÖFS) | 1 | 0 |
+| Sametinget (STFS) | 0 | 0 |
+| Myndigheten för yrkeshögskolan (MYHFS) | 1 | 0 |
+| Livsmedelsverket (LIVSFS) | 0 | 6 |
+| Tullverket (TFS) | 3 | 4 |
+| Patent- och registreringsverket (PRVFS) | 0 | 2 |
+| Domstolsverket (DVFS) | 1 | 0 |
+| Försäkringskassan (FKFS) | 0 | 0 |
+| Åklagarmyndigheten (ÅFS) | 7 | 0 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
@@ -117,6 +130,11 @@ not fetch the printed PDFs. They are listed for browser fetching in [docs/browse
 
 The Transportstyrelsen collection (TSFS) was checked next, with 18 findings (15 in provisions that still apply
 and three in regulations for schemes that have ended) and five misprints. All were checked against the printed PDF.
+
+Batch 6 published 25 findings (13 in provisions that still apply and twelve in regulations for schemes that have
+ended), and one misprint in SJÖFS 2004:25. It also found a consolidation difference in ÅFS 2013:3 (P2-AAFS-3):
+the printed amendment ÅFS 2019:1 had already replaced the reference. The potential finding in RA-FS 2009:1,
+1 kap. 12 §, awaits the printed PDF and is not published.
 
 Some examples:
 
@@ -186,16 +204,30 @@ amendment.
 | SvKFS | Affärsverket svenska kraftnät | 4 | lagar |
 | FFS | Försvarsmakten | 47 of 48 (FFS 1978:51 exists only as an image) | lagar |
 | TSFS | Transportstyrelsen | 324 (all in force; 188 consolidated versions, 136 unamended) | transportstyrelsen.se |
+| VALFS | Valmyndigheten | 2 (in reprints VALFS 2026:2 and 2024:1) | val.se |
+| VRFS | Vetenskapsrådet | 3, including Etikprövningsmyndigheten's regulations | vr.se |
+| RA-FS | Riksarkivet | 18 | lagar |
+| SJÖFS | Sjöfartsverket | 40 | sjofartsverket.se |
+| STFS | Sametinget | 12 | lagar |
+| MYHFS | Myndigheten för yrkeshögskolan | 21 | myh.se |
+| LIVSFS | Livsmedelsverket | 43, including the older SLVFS series | livsmedelsverket.se |
+| TFS | Tullverket | 24 | lagar |
+| PRVFS | Patent- och registreringsverket | 13 | prv.se |
+| DVFS | Domstolsverket | 51 | lagar, filtered by the agency's 18 c § register (February 2026) |
+| FKFS | Försäkringskassan | 146 (the older RFFS series is not included) | lagar, filtered by the agency's 18 c § register (February 2026) |
+| ÅFS | Åklagarmyndigheten | 22 | aklagare.se |
 
-1,364 regulations in all, with 12,076 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361 and
-1,398 in Phase 2 batches 1–5; and 2,158 in TSFS). The text read is the current wording: the agency's consolidated
-version if it covers the latest amendment, otherwise the base regulation followed by every amending regulation.
-Texts were fetched from agency sites on 9 December 2026 (Phase 1) and 10 December 2026 (Phase 2). Batch 5 used
+1,759 regulations in all, with 13,834 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
+1,398 and 1,758 in Phase 2 batches 1–6; and 2,158 in TSFS). The text read is the current wording: the agency's
+consolidated version if it covers the latest amendment, otherwise the base regulation followed by every amending
+regulation.
+Texts were fetched from agency sites on 9 December 2026 (Phase 1) and 10 December 2026 (Phase 2). Batches 5 and 6 used
 the lagar text collection where agency sites could not be read from the server (see Sources and credit).
 
 AGVFS and SJVFS are still skipped. For AGVFS, lagar has only metadata and robots.txt disallows fetching the
 printed regulations. Jordbruksverket (SJVFS) has about 330 base regulations, and the PDF host's robots.txt
-disallows fetching them. SKVFS, KKVFS, PTSFS and BOLFS await browser fetching (see
+disallows fetching them. SKOLFS was also skipped because in-force status could not be established; 11 regulations
+with potential findings await browser checks. SKVFS, KKVFS, PTSFS and BOLFS await browser fetching (see
 [docs/browser-queue.md](docs/browser-queue.md)).
 
 ## Method
@@ -211,7 +243,7 @@ disallows fetching them. SKVFS, KKVFS, PTSFS and BOLFS await browser fetching (s
    after 28 October 2026 were set aside. So were references that a redirect rule in SFS points to the new law. For
    example, KBMFS 2003:3 sets an annual allowance from the price base amount under lagen (1962:381) om allmän
    försäkring, but 1 kap. 7 § and 2 kap. 4 § of lagen (2010:111) redirect such references to
-   socialförsäkringsbalken. In Phase 2 a second reviewer (Claude Opus) read every finding Codex had confirmed. In
+   socialförsäkringsbalken. In Phase 2 a second reviewer (Claude Opus) has reviewed every finding Codex confirmed. In
    batch 1 it kept all 43 findings and the misprint except KBMFS 2003:3, and it rewrote the notes. In batch 2 it kept
    all 84 findings. It moved 31 PMFS findings to regulations for a scheme that has ended (see Summary), and it
    reported the misprint in CSNFS 2001:1 as a difference between the consolidated and the printed text instead. In
@@ -219,7 +251,9 @@ disallows fetching them. SKVFS, KKVFS, PTSFS and BOLFS await browser fetching (s
    In batch 5 two candidates were dropped: the reference in FFS 1996:16 is redirected by the price-base-amount
    provisions of lagen (2010:111), and the provision in FFS 2010:2 was already reworded by FFS 2010:8. Five findings were moved
    to the category of regulations for a scheme that has ended. The second review of TSFS kept all findings and
-   misprints.
+   misprints. From batch 6, Codex prepares an evidence file with sources for each item and Claude Opus decides
+   whether to keep, drop or reclassify it (see [docs/review-evidence-brief.md](docs/review-evidence-brief.md)). In
+   batch 6 this review dropped 10 of 36 items and reclassified eight from live to legacy.
 4. **Printed text.** Each finding was compared with the printed regulation: the base regulation, or the amending
    regulation that gave the provision its current wording. Only findings found in the printed text are published.
 5. **Proof.** Each published finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain
@@ -239,7 +273,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 206 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
+All 231 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
 withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -253,12 +287,12 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** 45 collections out of 91, some only partially. AGVFS and SJVFS were skipped (see above), and in the
-  shared HSLF-FS only Socialstyrelsen's own regulations were checked. Each finding needs to be read by someone at
-  the agency before it is corrected.
+- **A pilot.** 57 collections out of 91, some only partially. AGVFS, SJVFS and SKOLFS were skipped (see above), and in
+  the shared HSLF-FS only Socialstyrelsen's own regulations were checked. Each finding needs to be read by someone
+  at the agency before it is corrected.
 - **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
   2001:10 have no linked PDF, and the amendment history of STEMFS 2018:5 and 2019:1 could not be fetched. In
-  KFS 1991:10 and 1996:3 parts of the text are unreadable because of the font encoding. The batch 5 gaps are
+  KFS 1991:10 and 1996:3 parts of the text are unreadable because of the font encoding. The gaps in batches 5 and 6 are
   listed in the table above.
 - **SiSUVFS 2024:1 was read in the consolidated version.** The printed regulation exists only as an image. The
   finding in 1 § was checked by eye in the printed PDF.
@@ -266,18 +300,18 @@ is not the intended act, and a consolidation difference is about which text is r
   is not read.
 - **Paragraph references** are checked only when the chapter is written directly before the act.
 - **Consolidated versions vs the printed text.** The scan read consolidated versions where they existed. Published
-  findings were checked against print, but there may be other differences between the two versions beyond the four
+  findings were checked against print, but there may be other differences between the two versions beyond the five
   reported.
 - **Snapshot dates.** The SFS structure is the text in force on 28 October 2026. Law changed after that date can
   give both missed and false findings; the false ones were removed in the review.
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (206 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (231 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
-- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first five
+- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first six
   batches and TSFS.
   Time and usage per phase: `docs/usage-log.md`.
 
@@ -293,7 +327,8 @@ för arbetslöshetsförsäkringen, Integritetsskyddsmyndigheten, Kommerskollegiu
 Riksgäldskontoret, Sveriges geologiska undersökning, Statens institutionsstyrelse, Universitets- och
 högskolerådet, Mediemyndigheten, Myndigheten för digital förvaltning, Myndigheten för tillväxtpolitiska utvärderingar
 och analyser, Statens kulturråd, Tillväxtverket, Svenska ESF-rådet, Totalförsvarets plikt- och prövningsverk,
-Upphandlingsmyndigheten and Transportstyrelsen.
+Upphandlingsmyndigheten, Transportstyrelsen, Valmyndigheten, Vetenskapsrådet, Sjöfartsverket, Myndigheten för
+yrkeshögskolan, Livsmedelsverket, Patent- och registreringsverket and Åklagarmyndigheten.
 For collections whose agency sites the server could not read, the regulation text came from
 [lagar](https://github.com/jacksonmafra-umain/lagar) (MIT licence, commit `17d82d3`, collected 29–30 October 2026).
 Scanned PDFs without a text layer are gaps in coverage. Every published finding was checked against the official

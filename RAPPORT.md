@@ -1,9 +1,10 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 45 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 57 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de fem första
-omgångarna i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4 och tio i omgång 5), samt TSFS.
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de sex första
+omgångarna i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5 och tolv i omgång 6).
+TSFS granskades mellan omgång 5 och 6.
 Fas 2 fortsätter med samma metod på fler samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så
 återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
@@ -79,15 +80,28 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | SvKFS | Affärsverket svenska kraftnät | 4 | lagar |
 | FFS | Försvarsmakten | 47 av 48 (FFS 1978:51 finns bara som bild) | lagar |
 | TSFS | Transportstyrelsen | 324 (alla gällande grundföreskrifter; 188 i konsoliderad version, 136 utan ändringar) | transportstyrelsen.se |
+| VALFS | Valmyndigheten | 2 (i omtrycken VALFS 2026:2 och 2024:1) | val.se |
+| VRFS | Vetenskapsrådet | 3, inklusive Etikprövningsmyndighetens föreskrifter | vr.se |
+| RA-FS | Riksarkivet | 18 | lagar |
+| SJÖFS | Sjöfartsverket | 40 | sjofartsverket.se |
+| STFS | Sametinget | 12 | lagar |
+| MYHFS | Myndigheten för yrkeshögskolan | 21 | myh.se |
+| LIVSFS | Livsmedelsverket | 43, inklusive föregångaren SLVFS | livsmedelsverket.se |
+| TFS | Tullverket | 24 | lagar |
+| PRVFS | Patent- och registreringsverket | 13 | prv.se |
+| DVFS | Domstolsverket | 51 | lagar, avgränsning efter myndighetens regelförteckning enligt 18 c § (februari 2026) |
+| FKFS | Försäkringskassan | 146 (föregångaren RFFS ingår inte) | lagar, avgränsning efter myndighetens regelförteckning enligt 18 c § (februari 2026) |
+| ÅFS | Åklagarmyndigheten | 22 | aklagare.se |
 
-Sammanlagt 1 364 föreskrifter med 12 076 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361 och 1 398 i
-omgång 1–5 av fas 2; samt 2 158 i TSFS) och 588 granskade kandidater. I omgång 5 användes textsamlingen lagar
-för de samlingar där servern inte kunde läsa myndighetens webbplats (se Källor och tack).
+Sammanlagt 1 759 föreskrifter med 13 834 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398 och
+1 758 i omgång 1–6 av fas 2; samt 2 158 i TSFS) och 739 granskade kandidater. I omgångarna 5 och 6 användes
+textsamlingen lagar för de samlingar där servern inte kunde läsa myndighetens webbplats (se Källor och tack).
 
 AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverket (SJVFS) har omkring 330 grundföreskrifter, och robots.txt på
-den server där PDF-filerna ligger tillåter inte hämtning. SKVFS, KKVFS, PTSFS och BOLFS väntar på hämtning med
-webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
+den server där PDF-filerna ligger tillåter inte hämtning. SKOLFS hoppades över eftersom det inte gick att fastställa
+vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS, KKVFS,
+PTSFS och BOLFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
 annars grundförfattningen följd av alla ändringsförfattningar.
@@ -106,7 +120,7 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    Detsamma gäller hänvisningar som en hänvisningsregel i SFS styr om till den nya lagen. Exempel: KBMFS 2003:3
    räknar arvodet utifrån prisbasbeloppet enligt lagen (1962:381) om allmän försäkring, men 1 kap. 7 § och
    2 kap. 4 § lagen (2010:111) om införande av socialförsäkringsbalken styr om hänvisningen till
-   socialförsäkringsbalken. I fas 2 läste en andra granskare (Claude Opus) alla fynd som Codex hade bekräftat. I
+   socialförsäkringsbalken. I fas 2 har en andra granskare (Claude Opus) granskat alla fynd som Codex bekräftat. I
    omgång 1 behölls alla 43 fynd och det felskrivna numret utom KBMFS 2003:3, och anmärkningarna skrevs om. I
    omgång 2 behölls alla 84 fynd. 31 fynd i PMFS flyttades till föreskrifter för en ordning som har upphört (se
    Fynd), och det felskrivna numret i CSNFS 2001:1 redovisas i stället som en avvikelse mellan konsoliderad och
@@ -114,7 +128,10 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    hänvisningar till den gamla. I omgång 5 sorterades två kandidater bort: hänvisningen i FFS 1996:16 styrs om
    genom reglerna om prisbasbelopp i lagen (2010:111), och bestämmelsen i FFS 2010:2 hade redan fått ny lydelse
    genom FFS 2010:8. Fem fynd flyttades till föreskrifter för en ordning som har upphört. Vid den andra
-   granskningen av TSFS behölls samtliga fynd och felskrivningar.
+   granskningen av TSFS behölls samtliga fynd och felskrivningar. Från omgång 6 sammanställer Codex källunderlag
+   för varje fynd och felskrivning, och Claude Opus avgör vad som ska behållas, tas bort eller klassas om (se
+   [docs/review-evidence-brief.md](docs/review-evidence-brief.md)). I omgång 6 sorterades 10 av 36 poster bort
+   vid den granskningen, och åtta flyttades till föreskrifter för en ordning som har upphört.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -173,6 +190,12 @@ Servern kunde inte hämta de tryckta PDF-filerna. De finns i kön för hämtning
 Därefter granskades Transportstyrelsens författningssamling (TSFS). Granskningen gav 18 fynd, varav 15 i
 bestämmelser som fortfarande tillämpas och tre i föreskrifter för en ordning som har upphört, samt fem
 felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
+
+I omgång 6 publicerades 25 fynd, varav 13 i bestämmelser som fortfarande tillämpas och tolv i föreskrifter för en
+ordning som har upphört, samt ett felskrivet SFS-nummer i SJÖFS 2004:25. Dessutom upptäcktes en avvikelse i den
+konsoliderade versionen av ÅFS 2013:3 (P2-AAFS-3): i den tryckta ändringen ÅFS 2019:1 hade hänvisningen redan
+ersatts. Ett möjligt fynd i RA-FS 2009:1, 1 kap. 12 §, väntar på kontroll mot den tryckta PDF-filen och publiceras
+inte än.
 
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
@@ -514,18 +537,18 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 45 av 91 samlingar är granskade, vissa bara delvis. AGVFS och SJVFS har ännu inte granskats (se ovan).
+- 57 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
-  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgång 5 framgår av tabellen ovan.
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5 och 6 framgår av tabellen ovan.
 - Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
   kontrollerades visuellt i den tryckta PDF:en.
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
 - Paragrafhänvisningar kontrolleras bara när kapitlet står utskrivet direkt före lagen.
 - Konsoliderade versioner är inte officiella. Alla redovisade fynd har kontrollerats mot den tryckta
   författningen, men texten lästes ofta i den konsoliderade versionen. Det kan finnas fler avvikelser mellan
-  versionerna än de fyra som redovisas ovan.
+  versionerna än de fem som redovisas ovan.
 - Kandidater som inte redovisas som fynd finns i `results/candidates.jsonl`. Ingen av dem räknas som fynd, inte
   heller de som har granskats.
 - SFS-strukturen avser lydelsen 28 oktober 2026. Lagar som ändrats därefter kan ge både missade och falska fynd.
@@ -550,7 +573,8 @@ den andra granskningen.
 Fas 2, omgång 3 (åtta samlingar, 71 föreskrifter, 352 lagrumshänvisningar, 7 kandidater) kördes den 10 december 2026
 på samma sätt. Fas 2, omgång 4 (sju samlingar, 40 föreskrifter, 361 lagrumshänvisningar, 23 kandidater) kördes den
 10 december 2026. Samma dag granskades i omgång 5 tio samlingar (196 föreskrifter, 1 398 lagrumshänvisningar,
-74 kandidater) och därefter TSFS (324 föreskrifter, 2 158 lagrumshänvisningar, 37 kandidater).
+74 kandidater) och därefter TSFS (324 föreskrifter, 2 158 lagrumshänvisningar, 37 kandidater). I omgång 6
+granskades tolv samlingar (395 föreskrifter, 1 758 lagrumshänvisningar, 151 kandidater).
 Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
@@ -568,7 +592,8 @@ Migrationsverket, Polismyndigheten, Inspektionen för arbetslöshetsförsäkring
 Kommerskollegium, Revisorsinspektionen, Riksgäldskontoret, Sveriges geologiska undersökning, Statens
 institutionsstyrelse, Universitets- och högskolerådet, Mediemyndigheten, Myndigheten för digital förvaltning,
 Myndigheten för tillväxtpolitiska utvärderingar och analyser, Statens kulturråd, Tillväxtverket, Svenska ESF-rådet,
-Totalförsvarets plikt- och prövningsverk, Upphandlingsmyndigheten och Transportstyrelsen.
+Totalförsvarets plikt- och prövningsverk, Upphandlingsmyndigheten, Transportstyrelsen, Valmyndigheten, Vetenskapsrådet,
+Sjöfartsverket, Myndigheten för yrkeshögskolan, Livsmedelsverket, Patent- och registreringsverket och Åklagarmyndigheten.
 För de samlingar där servern inte kunde läsa myndighetens webbplats användes författningstexter från
 [lagar](https://github.com/jacksonmafra-umain/lagar) (MIT-licens, commit `17d82d3`, insamlad 29–30 oktober 2026).
 Skannade PDF-filer utan textlager innebär luckor i granskningen. Alla publicerade fynd har kontrollerats mot den

@@ -6,8 +6,9 @@ collections: Boverket (BFS), Finansinspektionen (FFFS) and Socialstyrelsen (SOSF
 added eight more: AFS, MCFFS, SSMFS, KIFS, SKSFS, HVMFS, EIFS and KFMFS. Batch 2 added LMFS, KAMFS, PFS, SCB-FS,
 CSNFS, STEMFS, MIGRFS and PMFS, batch 3 IAFFS, IMYFS, KFS, RIFS, RGKFS, SGU-FS, SiSFS and UHRFS, and batch 4
 MEMYFS, MDFFS, MTFS, KRFS, TVFS, TPPVFS and UFS. Batch 5 added KVFS, KBVFS, AFFS, ELSÄK-FS, SIFS, TRVFS, KOVFS,
-NFS, SvKFS and FFS, followed by TSFS. It is a pilot: no lawyer has reviewed the page or the data, and no agency
-has been contacted.
+NFS, SvKFS and FFS, followed by TSFS. Batch 6 added VALFS, VRFS, RA-FS, SJÖFS, STFS, MYHFS, LIVSFS, TFS,
+PRVFS, DVFS, FKFS and ÅFS. It is a pilot: no lawyer has reviewed the page or the data, and no agency has been
+contacted.
 
 **Built on Gustav Fredrikson's [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).** Its Lean
 kernel and its structure of the SFS statute book are used unchanged (Lake dependency `SweLaw`, pinned at commit
@@ -19,17 +20,19 @@ kernel and its structure of the SFS statute book are used unchanged (Lake depend
 - [results/](results/): published findings and unpublished candidates, machine-readable
 - Site: https://sirmacke.github.io/sweden-agency-regulations/ (built from `site/` by `.github/workflows/pages.yml`)
 
-Status: Phase 2 batch 5 done, 10 December 2026. 45 of 91 collections checked: 1,364 regulations,
-12,076 citations, 588 candidates. There are 206 references to SFS law no longer in force in 109 regulations
-(134 in provisions that still apply, across 80 regulations; 72 in 29 regulations for schemes that have ended),
+Status: Phase 2 batch 6 done, 10 December 2026. 57 of 91 collections checked: 1,759 regulations,
+13,834 citations, 739 candidates. There are 231 references to SFS law no longer in force in 126 regulations
+(147 in provisions that still apply, across 89 regulations; 84 in 37 regulations for schemes that have ended),
 each checked against the current and the printed text and proved in Lean (`AgencyLaw/`).
-There are also 18 misprinted SFS numbers and 4 places where an agency's consolidated
+There are also 19 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed text. 10 Phase 1 findings were withdrawn after the printed-text check
-(`data/verified/print_check.csv`); no published Phase 2 finding was withdrawn. Batch 5 used text from the lagar
-corpus where agency sites could not be read from the server; coverage is partial where readable text is missing.
-Ten potential findings, including one misprint, await printed PDFs and are not published. AGVFS and SJVFS are
-still skipped because robots.txt disallows fetching their printed regulations. SKVFS, KKVFS, PTSFS and BOLFS
-await browser fetching (see [docs/browser-queue.md](docs/browser-queue.md)). Phase 2 continues with more collections.
+(`data/verified/print_check.csv`); no published Phase 2 finding was withdrawn. Batches 5 and 6 used text from the
+lagar corpus where agency sites could not be read from the server; coverage is partial where readable text is missing.
+Eleven potential findings, including one misprint and the reference in RA-FS 2009:1, await printed PDFs and are
+not published. AGVFS and SJVFS are still skipped because robots.txt disallows fetching their printed regulations.
+SKOLFS was skipped because in-force status could not be established; 11 regulations await browser checks.
+SKVFS, KKVFS, PTSFS and BOLFS also await browser fetching (see [docs/browser-queue.md](docs/browser-queue.md)).
+Phase 2 continues with more collections.
 
 Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
