@@ -126,11 +126,10 @@ published finding against the printed text. Keep both prominent on the page.
 - **Observation outside our scope (SFS itself):** point 2 of the transitional provisions to socialtjänstförordningen
   (2025:468) says it repeals "socialtjänstförordningen (2001:973)"; the repealed ordinance is 2001:937. Could be
   passed to Gustav (lean-swedish-law) or Regeringskansliet in Phase 3, with Max's OK.
-- **Scanner bug (batch 4):** fixed 10 Dec (`tools/test_scan.py`). Still open: a sentence-boundary issue that hid two
-  possible TSFS candidates, and four TSFS PDFs with partly garbled text extraction (see work/TSFS/REPORT.md).
-- **Missed TSFS misprint (second review, 10 Dec):** TSFS 2012:67 3 kap. 1 a § and 4 kap. 11 a § (added by TSFS
-  2012:114) cite "förordningen (2011:1553) om behörigheter för sjöpersonal"; the intended act is 2011:1533. The scanner
-  didn't flag it (2011:1553 is an act in force). Needs a print check before it can be published.
+- **Scanner gaps (D2, fixed 10 Dec):** sentence-context fallback, number/title mismatch (catches TSFS 2012:67's
+  "2011:1553", print-checked in TSFS 2012:114) and bare "SFS 1976:725" references. The rerun over 73 collections gave
+  89 new candidates (`data/pending/scanfix_candidates.csv`, `data/pending/scanfix_report.md`); they need the normal
+  verification, print check and second review before publishing. Four TSFS PDFs still have partly garbled text.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
