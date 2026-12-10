@@ -11,7 +11,7 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | # | Collection | URLs | Needed | Put files in | Status |
 |---|---|---|---|---|---|
 | 1 | SKVFS (Skatteverket) | listing https://www4.skatteverket.se/rattsligvagledning/115.html?year=Alla (WAF "Request Rejected" to servers) | listing of SKVFS in force + printed PDF of each, with in-force amendments | `incoming/SKVFS/` | blocked: annual register obtained; all-years listing timed out (browser-fetch/2026-12-11) |
-| 2 | KKVFS (Konkurrensverket) | https://www.konkurrensverket.se/om-oss/forfattningssamling/ (403 to servers) | listing in force + printed PDFs | `incoming/KKVFS/` | open |
+| 2 | KKVFS (Konkurrensverket) | https://www.konkurrensverket.se/om-oss/forfattningssamling/ (403 to servers) | listing in force + printed PDFs | `incoming/KKVFS/` | done (browser-fetch/2026-12-11) |
 | 3 | PTSFS (Post- och telestyrelsen) | https://pts.se/regelbibliotek/ (Radware bot check) | listing in force + printed PDFs | `incoming/PTSFS/` | open |
 | 4 | BOLFS (Bolagsverket) | https://bolagsverket.se/omoss/varverksamhet/styrochplaneringsdokument/bolagsverketsforeskrifterbolfs.2161.html (bot check) | listing in force + printed PDFs | `incoming/BOLFS/` | open |
 | 5 | SJVFS (Jordbruksverket) | https://jordbruksverket.se/om-jordbruksverket/forfattningar/om-forfattningssamlingen; PDFs on jvdoc.sharepoint.com, whose robots.txt disallows every path; ~341 base regulations | listing in force + printed PDFs; Max (10 Dec): every collection eventually, this one later through the browser on his PC, after the collections the server can do | `incoming/SJVFS/` | later |

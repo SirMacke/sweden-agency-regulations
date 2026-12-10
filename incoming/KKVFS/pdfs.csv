@@ -1,2 +1,5 @@
 reg,file_role,source_url,sha256,bytes
 KKVFS 2025:1,base,https://www.konkurrensverket.se/globalassets/dokument/om-oss/forfattningssamling/kkvfs_2025-1.pdf,3e4ce44a13e408bcfec2c94f2ac02fac6119872d78f12ccaee0ab495fabd3b1f,367863
+KKVFS 2020:1,base,https://www.konkurrensverket.se/globalassets/dokument/om-oss/forfattningssamling/kkvfs_2020-1.pdf,f3645385632800de986e1fbf6bdde99dc09b9d51a5c90b1d0e3e80c4acad710e,172024
+KKVFS 2020:2,base,https://www.konkurrensverket.se/globalassets/dokument/om-oss/forfattningssamling/kkvfs_2020-2.pdf,e742e6f88018586720c7035f69df422d35d7547a598966b8ecca3edb6804d194,127408
+KKVFS 2020:2,KKVFS 2020:3,https://www.konkurrensverket.se/globalassets/dokument/om-oss/forfattningssamling/kkvfs_2020-3.pdf,8661cab587ecd9bfdde9da9f660ff61b488f174c10fb3b8c480b4915d0420f33,145992
