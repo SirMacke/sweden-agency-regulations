@@ -12,13 +12,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **206 hänvisningar till lag som inte längre gäller**, i 109 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **134 i bestämmelser som fortfarande tillämpas** (80 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **72 i föreskrifter som hör till en ordning som har upphört** (29 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **18 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
-- **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
+- **231 hänvisningar till lag som inte längre gäller**, i 126 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **147 i bestämmelser som fortfarande tillämpas** (89 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **84 i föreskrifter som hör till en ordning som har upphört** (37 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **19 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 9. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -222,6 +222,18 @@ felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 | Kustbevakningen (KBVFS) | 0 | 0 |
 | Konsumentverket (KOVFS) | 0 | 0 |
 | Transportstyrelsen (TSFS) | 15 | 3 |
+| Valmyndigheten (VALFS) | 0 | 0 |
+| Vetenskapsrådet (VRFS) | 0 | 0 |
+| Riksarkivet (RA-FS) | 0 | 0 |
+| Sjöfartsverket (SJÖFS) | 1 | 0 |
+| Sametinget (STFS) | 0 | 0 |
+| Myndigheten för yrkeshögskolan (MYHFS) | 1 | 0 |
+| Livsmedelsverket (LIVSFS) | 0 | 6 |
+| Tullverket (TFS) | 3 | 4 |
+| Patent- och registreringsverket (PRVFS) | 0 | 2 |
+| Domstolsverket (DVFS) | 1 | 0 |
+| Försäkringskassan (FKFS) | 0 | 0 |
+| Åklagarmyndigheten (ÅFS) | 7 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -361,6 +373,19 @@ felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 | P2-TSFS-16 | TSFS 2010:125 | 12 kap. 10 § | lagen (1994:451) | 2026-01-01 | SFS 2025:1053 | Bestämmelsen om verifierad nykterhet efter övervakning hänvisar till lagen (1994:451), upphävd 1 januari 2026 och ersatt av lagen (2025:1053) om verkställighet av fängelsestraff med elektronisk övervakning. Enligt övergångsbestämmelserna gäller den upphävda lagen fortfarande för straff som beslutats före den 1 januari 2026. |
 | P2-TSFS-17 | TSFS 2009:98 | Bilaga 1 regel 10 punkt 4.1.3 | förordningen (2002:187) | 2008-01-01 | SFS 2007:846 | Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen. |
 | P2-TSFS-18 | TSFS 2009:97 | Bilaga 1 regel 5 punkt 3 | förordningen (2002:187) | 2008-01-01 | SFS 2007:846 | Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen. |
+| P2-SJOFS-30 | SJÖFS 2007:14 | 3 § | lagen (1992:1119) | 2011-08-01 | SFS 2011:791 | Definitionen hänvisar till lagen (1992:1119) om teknisk kontroll. Senare ändringar av 3 § redovisar oförändrade delar med streck; denna definition har inte ändrats. |
+| P2-MYHFS-1 | MYHFS 2022:3 | 2 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | Definitionen av socialpedagog hänvisar till 6 kap. socialtjänstlagen (2001:453), vilken upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400). |
+| P2-TFS-1 | TFS 2005:20 | 4 § | 30 § lagen (2000:1225) | se anm. |  | Hänvisningen till 30 § lagen (2000:1225) om straff för smuggling avser en paragraf upphävd genom SFS 2024:739. |
+| P2-TFS-15 | TFS 2018:2 | 2 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Hänvisningen avser vapenlagen (1996:67), upphävd den 1 juni 2026. |
+| P2-TFS-16 | TFS 2018:2 | 2 § | 1 kap. 1 § första stycket vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | Hänvisningen avser vapenförordningen (1996:70), upphävd den 1 juni 2026. |
+| P2-DVFS-2 | DVFS 2022:2 | 4 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | Vid beräkning av årsinkomst hänvisas till socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025. |
+| P2-AAFS-1 | ÅFS 2013:3 | 1 § | 14 § lagen (1996:95) | 2025-06-10 | SFS 2025:327 | Hänvisningen till 14 § lagen (1996:95) om vissa internationella sanktioner avser en lag upphävd den 10 juni 2025. |
+| P2-AAFS-2 | ÅFS 2013:3 | 1 § | 3 § lagen (2008:322) | 2024-11-07 | SFS 2024:745 | Hänvisningen till 3 § lagen (2008:322) avser en lag upphävd den 7 november 2024. |
+| P2-AAFS-4 | ÅFS 2013:3 | bilagan, punkt 27 | 2 § lagen (2003:148) | 2022-07-01 | SFS 2022:666 | I bilagan hänvisas till 2 § lagen (2003:148) om straff för terroristbrott, upphävd den 1 juli 2022. |
+| P2-AAFS-5 | ÅFS 2014:16 | allmänna råd till 20 a § | 3 § förordningen (2014:1103) | 2023-01-01 | SFS 2022:1719 | Hänvisningen till 3 § förordningen (2014:1103) avser en förordning upphävd den 1 januari 2023. |
+| P2-AAFS-6 | ÅFS 2019:3 | 1 § | 3 § lagen (2008:322) | 2024-11-07 | SFS 2024:745 | Hänvisningen till 3 § lagen (2008:322) avser en lag upphävd den 7 november 2024. |
+| P2-AAFS-8 | ÅFS 2023:7 | 11 kap. 1 § | lagen (1963:193) | 2026-07-01 | SFS 2026:786 | Hänvisningen till lagen (1963:193) i lydelsen enligt ÅFS 2025:4 avser en lag upphävd den 1 juli 2026. |
+| P2-AAFS-9 | ÅFS 2023:7 | 11 kap. 2 § | 5 a § förordningen (1963:194) | 2026-07-01 | SFS 2026:797 | Hänvisningen till 5 a § förordningen (1963:194) i lydelsen enligt ÅFS 2025:4 avser en förordning upphävd den 1 juli 2026. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -438,6 +463,18 @@ felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 | P2-TSFS-1 | TSFS 2020:92 | lagen (2016:915) | 2024-12-31 | Definitionerna hänvisar till lagen (2016:915), upphävd 31 december 2024 genom lagen (2024:960) om infrastruktur för alternativa drivmedel. Föreskrifterna bygger på den äldre regleringen. |
 | P2-TSFS-2 | TSFS 2020:92 | förordningen (2016:917) | 2024-06-30 | Definitionerna hänvisar till förordningen (2016:917), som även anges som bemyndigande. Den upphävdes 30 juni 2024 genom förordningen (2024:460) om infrastruktur för alternativa drivmedel. |
 | P2-TSFS-14 | TSFS 2011:73 | 13 § starkströmsförordningen (2009:22) | 2017-07-01 | Bestämmelsen återger ett avståndskrav som sägs framgå av 13 § starkströmsförordningen (2009:22). Den förordningen upphävdes 1 juli 2017 genom elsäkerhetsförordningen (2017:218), där motsvarande krav nu finns i 11 §. Föreskrifterna meddelades med stöd av 20 § starkströmsförordningen (2009:22). |
+| P2-LIVSFS-1 | LIVSFS 2003:11 | 7 § livsmedelslagen (1971:511) | 2006-07-01 | Bestämmelserna i bilagan anges gälla som livsmedelsstandard enligt 7 § livsmedelslagen (1971:511), upphävd 2006. LIVSFS 2014:12 ändrade endast 3 §. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-LIVSFS-2 | LIVSFS 2003:13 | 7 § livsmedelslagen (1971:511) | 2006-07-01 | Omtrycket LIVSFS 2004:26 hänvisar till 7 § livsmedelslagen (1971:511), upphävd 2006. LIVSFS 2014:13 ändrade endast 3 §. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-LIVSFS-4 | LIVSFS 2003:39 | 7 § livsmedelslagen (1971:511) | 2006-07-01 | Bestämmelserna i 3 och 4 §§ anges gälla som livsmedelsstandard enligt 7 § livsmedelslagen (1971:511), upphävd 2006. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-LIVSFS-6 | LIVSFS 2005:11 | 7 § Livsmedelslagen (1971:511) | 2006-07-01 | Bestämmelserna om cider anges gälla som livsmedelsstandard enligt 7 § livsmedelslagen (1971:511), upphävd 2006. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-LIVSFS-12 | LIVSFS 2005:7 | livsmedelslagen (1971:511) | 2006-07-01 | Vid epidemiologiska utredningar hänvisas till livsmedelslagen (1971:511), upphävd den 1 juli 2006. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-LIVSFS-13 | SLVFS 2000:22 | 7 § livsmedelslagen (1971:511) | 2006-07-01 | Föreskriften hänvisar till 7 § livsmedelslagen (1971:511), upphävd 2006. LIVSFS 2014:9 ändrar 3 § och inför 3 a §; 1 § oförändrad. Föreskrifterna meddelades med stöd av livsmedelsförordningen (1971:807), som också upphävdes 2006. |
+| P2-TFS-8 | TFS 2015:5 | lagen (2014:1437) | 2025-01-01 | Föreskriften kompletterar lagen (2014:1437), upphävd den 1 januari 2025. |
+| P2-TFS-9 | TFS 2015:5 | förordningen (2015:17) | 2025-01-01 | Föreskriften kompletterar förordningen (2015:17), upphävd den 1 januari 2025. |
+| P2-TFS-10 | TFS 2015:5 | 3 §§ lagen (2014:1437) | 2025-01-01 | Hänvisningen till 3 § lagen (2014:1437) avser en upphävd lag. |
+| P2-TFS-11 | TFS 2015:5 | 17 § lagen (2014:1437) | 2025-01-01 | Hänvisningen till 17 § lagen (2014:1437) avser en upphävd lag. |
+| P2-PRVFS-1 | PRVFS 2008:4 | 2 a § patentkungörelsen (1967:838) | 2025-01-01 | Tillämpningsbestämmelsen hänvisar till 2 a § patentkungörelsen (1967:838), upphävd den 1 januari 2025. Föreskrifterna meddelades med stöd av samma paragraf och gäller bara ansökningar enligt den. |
+| P2-PRVFS-2 | PRVFS 2008:4 | 10 § tredje stycket förvaltningslagen (1986:223) | 2018-07-01 | Hänvisningen till 10 § tredje stycket förvaltningslagen (1986:223) avser en lag upphävd den 1 juli 2018. Föreskrifterna meddelades med stöd av 2 a § patentkungörelsen (1967:838), som upphävdes den 1 januari 2025. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -461,6 +498,7 @@ felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 | TSFS | TSFS 2013:63 | 1 kap. 4 § | Förordningen om vägtrafikdefinitioner anges med nummer (2001:265). Rätt beteckning är (2001:651). |
 | TSFS | TSFS 2011:2 | 2 kap. 6 § | Brottsbalken anges som (1986:1104), vilket är den ändringslag som ändrade 16 kap. 15 §, inte balkens beteckning (1962:700). |
 | TSFS | TSFS 2010:4 | 2 kap. 6 § | Fordonsförordningen anges som (2009:2011). Rätt beteckning är (2009:211), som också anges i 2 kap. 5 §. |
+| SJOFS | SJÖFS 2004:25 | 4 § | Definitionen av vägfärja anger väglagen (1971:498). Rätt SFS-nummer är 1971:948. TSFS 2014:108, 2018:69 och 2026:29 ändrar endast 1 §. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -470,6 +508,7 @@ felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 | SOS-13 | SOSFS 2009:31 | HSLF-FS 2017:35 / HSLF-FS 2022:51 | Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade versionen på webben har kvar den gamla hänvisningen. |
 | TYPO-SOSFS 2009:31 | SOSFS 2009:31 | SOSFS 2011:16 | SOSFS 2011:16 rättade det felskrivna numret "(2002:11)" i 6 kap. 4 § till 2002:297. Den konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan 2023 (se SOS-14 och SOS-15). |
 | TYPO-CSNFS 2001:1 | CSNFS 2001:1 | CSNFS 2018:2 | Den konsoliderade versionen (t.o.m. CSNFS 2025:4) anger studiestödsförordningen (2000:665) i inledningen till de allmänna råden till 3 kap. 23 § första stycket 2 i 12 kap. Den tryckta ändringsförfattningen CSNFS 2018:2 anger det rätta numret 2000:655. |
+| P2-AAFS-3 | ÅFS 2013:3 | ÅFS 2019:1 | Den tryckta ändringen ÅFS 2019:1 gav de allmänna råden till 6 § en hänvisning till 2 § lagen (2018:1250) om tillgodoräknande av tid för frihetsberövande. Den konsoliderade versionen av ÅFS 2013:3 har kvar den äldre hänvisningen till 19 a § lagen (1974:202). |
 
 Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med data i `data/findings.csv`.
 

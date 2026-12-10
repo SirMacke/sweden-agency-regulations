@@ -93,12 +93,15 @@ CONSOLIDATION_NOTES = {
     "TYPO-CSNFS 2001:1": "Den konsoliderade versionen (t.o.m. CSNFS 2025:4) anger studiestödsförordningen (2000:665) i "
               "inledningen till de allmänna råden till 3 kap. 23 § första stycket 2 i 12 kap. Den tryckta "
               "ändringsförfattningen CSNFS 2018:2 anger det rätta numret 2000:655.",
+    "P2-AAFS-3": "Den tryckta ändringen ÅFS 2019:1 gav de allmänna råden till 6 § en hänvisning till 2 § lagen "
+              "(2018:1250) om tillgodoräknande av tid för frihetsberövande. Den konsoliderade versionen av ÅFS 2013:3 har "
+              "kvar den äldre hänvisningen till 19 a § lagen (1974:202).",
 }
 
 
 def consolidation_diffs(collections, prints):
     dirs = {c["dir"] for c in collections}
-    for id_, coll in (("FFFS-2", "FFFS"), ("SOS-13", "SOS"), ("TYPO-SOSFS 2009:31", "SOS"), ("TYPO-CSNFS 2001:1", "CSNFS")):
+    for id_, coll in (("FFFS-2", "FFFS"), ("SOS-13", "SOS"), ("TYPO-SOSFS 2009:31", "SOS"), ("TYPO-CSNFS 2001:1", "CSNFS"), ("P2-AAFS-3", "AAFS")):
         if coll in dirs:
             p = prints[id_]
             if p["found"] != "no":
