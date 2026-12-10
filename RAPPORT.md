@@ -2,6 +2,12 @@
 
 Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats.
 
+Resultaten nedan är från pilotens första fas (tre samlingar, texter hämtade den 9 december 2026). En andra fas, med
+samma metod på fler samlingar, pågår; dess resultat ingår inte här ännu. Kort version på engelska:
+[REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md). Maskinläsbara resultat:
+[results/](results/). Arbetet bygger på Gustav Fredriksons
+[lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
+
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
@@ -48,6 +54,9 @@ annars grundförfattningen följd av alla ändringsförfattningar.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
+5. **Tryckt text.** Varje fynd jämfördes med den tryckta författningen: grundförfattningen eller den
+   ändringsförfattning som gav bestämmelsen dess nuvarande lydelse. Bara fynd som finns i den tryckta texten
+   redovisas som fynd.
 
 Ett bevis visar att hänvisningen pekar på något som inte gäller. Det visar inte att bestämmelsen saknar
 rättsverkan. Övergångsregler eller allmänna hänvisningsregler kan ge den verkan ändå, och sådana fall anges i
@@ -130,8 +139,11 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
 - Paragrafhänvisningar kontrolleras bara när kapitlet står utskrivet direkt före lagen.
-- Konsoliderade versioner är inte officiella. Fynden bör kontrolleras mot den tryckta författningen innan de
-  används.
+- Konsoliderade versioner är inte officiella. Alla redovisade fynd har kontrollerats mot den tryckta
+  författningen, men texten lästes ofta i den konsoliderade versionen. Det kan finnas fler avvikelser mellan
+  versionerna än de tre som redovisas ovan.
+- Kandidater som inte redovisas som fynd finns i `results/candidates.jsonl`. Ingen av dem räknas som fynd, inte
+  heller de som har granskats.
 - SFS-strukturen avser lydelsen 28 oktober 2026. Lagar som ändrats därefter kan ge både missade och falska fynd.
   De senare sorterades bort vid granskningen.
 

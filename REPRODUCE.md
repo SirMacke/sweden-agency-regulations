@@ -1,0 +1,165 @@
+# Reproduce
+
+There are two levels:
+
+- **A. Rebuild from the committed data.** Regenerates the Lean files, the proofs, the report tables, the site data
+  and `results/` from `data/`. Deterministic and offline apart from the clones. This is how to check the published
+  results.
+- **B. Re-run the whole pipeline** from the agencies' websites. Fetching gives today's texts, not those of
+  9 December 2026, and two steps are done by agents reading documents, not by scripts. Expect differences.
+
+## Requirements
+
+- git and a Unix shell.
+- Lean via [elan](https://github.com/leanprover/elan). `lean-toolchain` pins `leanprover/lean4:v4.35.0`; elan
+  installs it on the first `lake` call. The only Lake dependency is `SweLaw`
+  ([lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), CC0), pinned in `lakefile.toml` and
+  `lake-manifest.json` at `7f2ef8aff53571d3ad2522aa53cec388c7ca513a`. No Mathlib.
+- Python 3.10 or later (tested with 3.13.5). The scan, Lean generation, report and export scripts use the standard
+  library only. The fetch scripts need `pypdf` (and `cryptography` for encrypted PDFs). `tools/screenshot.py`, used
+  only for page review, needs `playwright` and `pillow`.
+
+```sh
+curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+
+git clone https://github.com/SirMacke/sweden-agency-regulations foreskrifter
+git clone https://github.com/GustavFredrikson/lean-swedish-law
+git -C lean-swedish-law checkout 7f2ef8aff53571d3ad2522aa53cec388c7ca513a
+git clone https://github.com/lexifina/sweden-law
+git -C sweden-law checkout 773972bb09c2e21aa5a7f0007faaa77df7db064c
+
+cd foreskrifter
+python3 -m venv .venv
+.venv/bin/pip install pypdf==7.3.1 cryptography==51.0.1      # only for level B (fetching)
+```
+
+The two source commits are also recorded in `SOURCE_COMMIT`. lean-swedish-law at `7f2ef8a` was itself built from
+sweden-law `773972bb09`.
+
+## The SFS index
+
+`tools/sfs_index.py` reads lean-swedish-law's generated Lean files (`SweLaw/S`) and writes the structure the scanner
+and the Lean generator share: every act with its catalogue position and status, and every paragraph with its status.
+
+```sh
+mkdir -p build
+python3 -I tools/sfs_index.py ../lean-swedish-law > build/sfs_index.json
+# stderr: 11437 acts, 102278 paragraphs
+```
+
+`build/` and `work/` are not in git.
+
+## A. Rebuild from the committed data
+
+```sh
+python3 -I tools/gen_lean.py build/sfs_index.json data/findings.csv AgencyLaw/F
+MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build
+python3 -I tools/report_tables.py
+python3 -I tools/build_site_data.py
+python3 -I tools/export_results.py --sweden-law ../sweden-law
+git status
+```
+
+- `gen_lean.py` writes `AgencyLaw/F/{BFS,FFFS,SOS}.lean` and `AgencyLaw.lean` from the rows of `data/findings.csv`
+  with `status=confirmed`. Each finding's evidence is rebuilt from the index.
+- `lake build` fetches SweLaw into `.lake/packages`, then checks every proof: in each collection's module,
+  `findings_ok` (every finding holds) and `count`, plus the negative tests in `AgencyLaw/Test.lean` on a small stub
+  catalogue. The first run also compiles the SweLaw modules the findings import. Run one build at a time, always with
+  this cap (16 GB of address space, 30 minutes; see "Rules for agents working here" in README.md). If it hits the
+  cap or the timeout, stop and report; do not raise it. CI runs the same command (`.github/workflows/lean.yml`).
+- `report_tables.py` rewrites the generated parts of `RAPPORT.md` (between `<!-- FINDINGS-SUMMARY -->`,
+  `<!-- FINDINGS-TABLE -->` and the next section) from `data/findings.csv` and `data/verified/`.
+- `build_site_data.py` writes `site/data/*.json`.
+- `export_results.py` writes:
+  - `results/findings.csv`: the published findings, that is rows of `data/findings.csv` with `status=confirmed`
+    **and** `found=yes` in `data/verified/print_check.csv`. These are the findings Lean proves.
+  - `results/candidates.jsonl`: every other scanner candidate or verification row, with its status. None of these is
+    a finding.
+  - `results/summary.json`: the counts, with the Phase 1 counts in a separate `phase1` block.
+  - `SOURCE_COMMIT`: the lean-swedish-law commit (from `lake-manifest.json`), the checked-out commit of the sweden-law
+    clone given by `--sweden-law` (default `~/src/sweden-law`; it must be a git clone), and the retrieval dates per
+    collection from `data/citations/*-docs.csv` and, where present, `work/*/docs.csv`.
+
+All four Python steps are deterministic, and on a clean clone `git status` should show no changes. One exception
+while Phase 2 is under way: the committed `results/candidates.jsonl`, `results/summary.json` and `SOURCE_COMMIT` were
+written with Phase 2 files in `data/verified/` and `work/` that are not all in git yet, so these three can differ.
+`results/findings.csv` and the `phase1` block of `results/summary.json` do not.
+
+### Expected counts
+
+| What | Count | Where |
+|---|---|---|
+| Regulations read | 220 (BFS 50, FFFS 69, Socialstyrelsen 101) | `data/citations/*-docs.csv` (`SOS-docs.csv` also lists 3 not yet in force) |
+| Citations read by the scanner | 3,538 (BFS 465, FFFS 2,098, SOS 975) | `data/citations/{BFS,FFFS,SOS}.csv` |
+| Candidates | 78 (BFS 19, FFFS 31, SOS 28) | `data/verified/*-candidates.csv`; `phase1.candidates_total` |
+| Published findings, proved | 33: 30 live, 3 legacy (BFS 3, FFFS 6, SOS 24) | `results/findings.csv`; `count` theorems in `AgencyLaw/F/` |
+| Withdrawn after the printed-text check | 10 | `status=withdrawn` in `data/findings.csv` |
+| Printed-text check, Phase 1 rows | 48: 37 yes, 11 no | `data/verified/print_check.csv` (ids without `P2-`) |
+| Misprinted SFS numbers | 6 (not proved) | RAPPORT.md |
+| Consolidated version differs from print | 3 (not proved) | RAPPORT.md |
+
+With only the Phase 1 data, `results/summary.json` has `published_findings: 33`, `candidates_total: 78` and
+`candidates_not_published: 45`.
+
+## B. Re-run the whole pipeline
+
+Per collection `C` (Phase 1: `BFS`, `FFFS`, `SOS`). Fetching follows the rules in README.md: robots.txt, at most one
+request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawler/0.1)`.
+
+1. **Fetch** the current texts into `work/C/` (`docs.csv`, `raw/`, `txt/`). Downloads are cached in `work/C/raw/`.
+
+   ```sh
+   .venv/bin/python -I tools/fetch_bfs.py --today 2026-12-09     # also: --refresh-lists
+   .venv/bin/python -I tools/fetch_fffs.py                       # optional: --limit N; uses today's date
+   .venv/bin/python -I tools/fetch_sos.py                        # snapshot date 2026-12-09 is fixed in the script
+   ```
+
+   `tools/fetch_sos.py` writes to the hard-coded path `/home/t3/foreskrifter/work/SOS`. Change `ROOT` at the top of
+   the script if the clone is elsewhere. Phase 2 adds one `tools/fetch_<coll>.py` per collection, following
+   `docs/phase2-brief.md` and `docs/fetch-brief.md`.
+
+2. **Scan** for citations and check each one against the index:
+
+   ```sh
+   python3 -I tools/scan.py build/sfs_index.json work/C/docs.csv > work/C/citations.csv
+   ```
+
+3. **Candidates**: live citations whose verdict is not `ok`, with lean-swedish-law's redirect rule if it has one:
+
+   ```sh
+   python3 -I tools/candidates.py work/C/citations.csv ../lean-swedish-law/results/redirects.csv > work/C/candidates.csv
+   ```
+
+   The committed copies from 9 December 2026 are `data/citations/C-docs.csv`, `data/citations/C.csv` and
+   `data/verified/C-candidates.csv`. With the 9 December texts in `work/`, steps 2 and 3 reproduce them byte for byte.
+
+4. **Verify (manual, done by agents).** Each candidate is read in context and given a status (`confirmed`,
+   `superseded`, `historical`, `not_yet`, `misread`, `typo`) as described in `docs/verify-brief.md`, written to
+   `work/C/verified.csv` and copied to `data/verified/C.csv`. In Phase 1, FFFS and SOS were verified by AI agents;
+   BFS was checked by hand without a per-candidate file. No script does this step.
+
+5. **Print check (manual, done by an agent).** Each `confirmed` and `typo` row is looked up in the printed PDF that
+   gives the provision its current wording, as described in `docs/print-check-brief.md`, and recorded in
+   `data/verified/print_check.csv` (`found` = `yes`, `no` or `unclear`). No script does this step either. Only
+   `found=yes` is published: `export_results.py` keeps a confirmed finding without it out of `results/findings.csv`
+   (status `confirmed_without_positive_print_check`), and `build_site_data.py` stops with an error.
+
+6. **Add findings** to `data/findings.csv`:
+
+   ```sh
+   python3 -I tools/import_verified.py C > build/spec_C.txt
+   python3 -I tools/add_findings.py build/spec_C.txt ../sweden-law/laws.csv
+   ```
+
+   `import_verified.py` reads `work/C/verified.csv`; `add_findings.py` reads `work/C/citations.csv`, skips ids already
+   in `data/findings.csv` and appends the rest with `status=confirmed`. The Phase 1 spec files (including the
+   hand-written BFS spec and the later SOS-25) were not committed; `data/findings.csv` is the record. In Phase 1 the
+   print check came after this step, so the 10 findings it ruled out were kept in `data/findings.csv` with
+   `status=withdrawn`, set by hand.
+
+7. **Generate the Lean files, build and export**: level A above.
+
+Steps 4 and 5 involve judgement. A re-run with other agents or people may reach different conclusions on borderline
+candidates; the published findings are the ones in `data/findings.csv` as committed.
+
+Licence: the code and results are MIT ([LICENSE](LICENSE)); lean-swedish-law is CC0.

@@ -1,22 +1,35 @@
 # sweden-agency-regulations
 
-Audit of Swedish agency regulations (myndighetsföreskrifter) for references to repealed or expired SFS law,
-in the spirit of the "Law in Lean" projects. This repository holds **Phase 0**: prior-work check, inventory of
-the collections, a feasibility sample and a pilot proposal. Nothing here has been reviewed by a lawyer, and
-no agency has been contacted.
+This repository checks Swedish agency regulations (myndighetsföreskrifter) for references to SFS acts and
+paragraphs that are no longer in force, and proves each confirmed finding in Lean 4. The pilot covered three
+collections: Boverket (BFS), Finansinspektionen (FFFS) and Socialstyrelsen (SOSFS and HSLF-FS). It is a pilot:
+no lawyer has reviewed the results, and no agency has been contacted.
 
-Status: Phase 1 pilot done, 9 December 2026. Results are in **[RAPPORT.md](RAPPORT.md)** (Swedish). There are
-33 references to SFS law no longer in force in Boverket, Finansinspektionen and Socialstyrelsen regulations, each
-checked against the current and the printed text and proved in Lean (`AgencyLaw/`, built on lean-swedish-law's
-kernel). There are also 6 misprinted SFS numbers and 3 places where an agency's consolidated version differs from
-the printed text. 10 earlier findings were withdrawn after the printed-text check (`data/verified/print_check.csv`).
+**Built on Gustav Fredrikson's [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).** Its Lean
+kernel and its structure of the SFS statute book are used unchanged (Lake dependency `SweLaw`, pinned at commit
+`7f2ef8a`). This repository adds the agency-regulation layer on top.
 
-Phase 1 pipeline (re-runnable): `tools/fetch_{bfs,fffs,sos}.py` (current texts into `work/`), `tools/sfs_index.py`
-(SFS structure from lean-swedish-law's Lean files), `tools/scan.py` and `tools/candidates.py` (citations and
-candidates), verification by agents per `docs/verify-brief.md` (`data/verified/`), `tools/import_verified.py` and
-`tools/add_findings.py` (`data/findings.csv`), `tools/gen_lean.py` (`AgencyLaw/F/*.lean`), `lake build` (proofs), and
-`tools/report_tables.py` (report tables). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
+- [RAPPORT.md](RAPPORT.md): the report (svenska)
+- [REPORT.md](REPORT.md): short version in English
+- [REPRODUCE.md](REPRODUCE.md): how to get the same results from a fresh clone
+- [results/](results/): published findings and unpublished candidates, machine-readable
+- Site: https://sirmacke.github.io/sweden-agency-regulations/ (not yet published)
+
+Status: Phase 1 pilot done, 9 December 2026. There are 33 references to SFS law no longer in force in Boverket,
+Finansinspektionen and Socialstyrelsen regulations, each checked against the current and the printed text and
+proved in Lean (`AgencyLaw/`). There are also 6 misprinted SFS numbers and 3 places where an agency's consolidated
+version differs from the printed text. 10 earlier findings were withdrawn after the printed-text check
+(`data/verified/print_check.csv`). Phase 2 (more collections, same pipeline) is under way; none of its results are
+in the report or among the published findings yet.
+
+Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
+
+## Licens / License
+
+- The code and the results in this repository are under the MIT licence (see [LICENSE](LICENSE)).
+- The regulation texts are public documents and are not covered by copyright (1 kap. 9 § upphovsrättslagen).
+- The dependency lean-swedish-law by Gustav Fredrikson is CC0.
 
 ## Rules for agents working here
 
