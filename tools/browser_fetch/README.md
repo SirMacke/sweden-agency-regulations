@@ -53,3 +53,12 @@ directory (`npm install --prefix runtime-dir --ignore-scripts --no-audit
 --no-fund tesseract.js @tesseract.js-data/swe`). No PDF images are uploaded.
 OCR text and confidence metadata are separate `ocr/` and `ocr.csv` evidence,
 not trusted `docs.csv` texts or independent verification of printed wording.
+
+For SJVFS, `sjvfsPages: 7` follows the visible Next link of the public search
+results. `prepare_sjvfs.py` records the catalog and selects printed issues
+from it, without inventing SharePoint URLs. Its generated `viewerDownload`
+jobs navigate to the exact public link; the ordinary Chrome PDF reader's
+visible Download button saves the original document. No direct SharePoint
+requests, sign-ins, private APIs, or challenge workarounds are used. The
+June 18 c register and the current-search catalog are separate evidence;
+an amendment without a printed reprint is retained but not a full base text.

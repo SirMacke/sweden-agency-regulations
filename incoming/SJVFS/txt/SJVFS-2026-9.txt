@@ -1,0 +1,218 @@
+       Statens jordbruksverks                                                                                           SJVFS 2026:9
+       författningssamling
+                                                                                                                        Utkom från trycket
+            ISSN 1102–0970                                                                                              den 20 mars 2026
+
+         Statens jordbruksverks föreskrifter om statistisk
+         undersökning av strukturen i jordbruket;
+
+           beslutade den 19 mars 2026.
+
+               Statens jordbruksverk föreskriver, med stöd av 15 § förordningen
+           (2001:100) om den officiella statistiken, följande.
+
+           1 § Sverige ska år 2026 genomföra en statistisk undersökning om
+           jordbruksföretagens struktur. Det framgår av artikel 5 i Europaparlamentets
+           och rådets förordning (EU) 2018/1091 av den 18 juli 2018 om integrerad
+           statistik över jordbruksföretag och om upphävande av förordningarna (EG)
+           nr 1166/2008 och (EU) nr 1337/2011.1
+
+               Sverige ska år 2026 genomföra en statistisk undersökning om antalet
+           lantbruksdjur. Det framgår av artikel 5 i Europaparlamentets och rådets
+           förordning (EU) nr 2022/2379 av den 23 november 2022 om statistik över
+           insatsvaror och produktion i jordbruket, om ändring av kommissionens
+           förordning (EG) nr 617/2008 och om upphävande av Europaparlamentets
+           och rådets förordningar (EG) nr 1165/2008, (EG) nr 543/2009 och (EG) nr
+           1185/2009 samt rådets direktiv 96/16/EG.2
+
+               Lämnade uppgifter används även i det statistiska lantbruksregistret
+           utifrån vilket officiell statistik i Sverige rörande jordbrukets struktur
+           framställs.
+
+           2 § Skyldigheten för näringsidkare att lämna uppgifter framgår av
+           7 § lagen (2001:99) om den officiella statistiken.
+
+               Bestämmelser om sekretess för lämnade uppgifter finns i
+           24 kap. 8 § offentlighets- och sekretesslagen (2009:400).
+
+           3 § Uppgifter till den statistiska undersökningen av strukturen i jordbruket
+           ska lämnas till Jordbruksverket av näringsidkare som uppfyller något av
+           följande villkor:
+
+               1. Brukar sammanlagt minst 2,1 ha åkermark.
+               2. Brukar sammanlagt minst 5,0 ha jordbruksmark.
+               3. Driver trädgårdsodling omfattande minst 2 500 m² frilandsareal.
+               4. Driver trädgårdsodling omfattande minst 200 m² växthusyta.
+
+                 1 EUT L 200, 7.8.2018 s. 1, ELI: http://data.europa.eu/eli/reg/2018/1091/oj(Celex 32018R1091).
+                 2 EUT L 315, 7.12.2022 s. 1, ELI: http://data.europa.eu/eli/reg/2022/2379/oj (Celex 32022R2379).
+
+                                                                                                                     1
+Godkänd 2026-03-19 av Olof Johansson
+SJVFS 2026:9
+
+   5. Har en djurbesättning som någon gång från och med den 1 januari
+2026 till och med den 1 juni 2026 omfattar minst 10 nötkreatur, minst 10
+suggor, minst 50 grisar, minst 20 får och lamm, eller minst 1 000 fjäderfän.
+
+4 § En näringsidkare ska lämna de uppgifter som framgår av bilagan till
+dessa föreskrifter.
+
+5 § Uppgifterna ska lämnas på begäran och avse näringsidkarens
+förhållanden under perioden juni 2025–maj 2026 om inte annat anges i
+bilagan.
+
+6 § Uppgifterna ska ha kommit in till Jordbruksverket senast den 28 juni
+2026.
+
+7 § Om det finns särskilda skäl kan Statens jordbruksverk besluta att
+uppgifterna får lämnas vid ett senare tillfälle.
+
+    1. Dessa föreskrifter träder i kraft den 19 april 2026
+    2. Föreskrifterna upphör att gälla den 25 juni 2027.
+
+OLOF JOHANSSON
+
+                                                    Anders Grönvall
+                                                    (Statistikenheten)
+
+                                                 2
+Godkänd 2026-03-19 av Olof Johansson
+                                                                                                            SJVFS 2026:9
+                                                                                                                       Bilaga
+
+                                                                         Uppgifter som ska lämnas av näringsidkare
+
+            Bilaga
+            Uppgifter som ska lämnas av näringsidkare
+
+             Uppgifter om driftsledaren
+                 1. Vem som är driftsledare på jordbruket
+                 2. Driftsledarens kön
+                 3. Driftsledarens födelseår
+                 4. Årtal när personen blev driftsledare
+                 5. Arbetstimmar i jordbruksverksamheten inklusive trädgårdsodling
+                 6. Driftsledarens högsta lantbruksutbildning
+                 7. Om driftsledaren har gått någon yrkesinriktad fortbildning
+
+             Arealer
+                 1. Brukade arealer åkermark, hektar
+                 2. Arrenderad åkermark, hektar
+                 3. Brukade arealer betesmark, hektar
+                 4. Arrenderad betesmark, hektar
+                 4. Ägd skogsmark, hektar
+                 5. Övrig mark, hektar
+                 6. Trädgårdsodling på frilandsareal utan tunnel, hektar
+                 7. Trädgårdsodling på frilandsareal med tunnel, hektar
+                 8. Växthusyta med odling, kvadratmeter
+                 9. Kundnummer enligt den samlade ansökan om jordbrukarstöd för 2026
+
+             Certifierad ekologisk produktion
+                 1. Kundnummer hos kontrollorgan
+                 2. Bedriver jordbruket även konventionell växtodling?
+                 3. Bedriver jordbruket även konventionell djurhållning?
+
+             Bevattning av jordbruksmark
+                 1. Har jordbruket tillgång till utrustning för bevattning?
+                 2. Hur stora arealer jordbruksmark som kan bevattnas, hektar
+                 3. Hur stora arealer jordbruksmark som har bevattnats under 2026, hektar
+
+             Djur
+                 1. Anläggningsnummer, nötkreatur
+                 2. Anläggningsnummer, gris
+                 3. Grisar:
+                  3. Galtar, antal
+                  4. Suggor, första gången dräktiga (gyltor), antal
+                  5. Övriga betäckta suggor, antal
+
+                                                                                                                             3
+Godkänd 2026-03-19 av Olof Johansson
+                                         SJVFS 2026:9
+                                         Bilaga
+                                         Uppgifter som ska lämnas av näringsidkare
+
+                                        6. Ännu ej betäckta gyltor (gyltämnen), antal
+                                        7. Övriga suggor, antal
+                                        8. Slaktgrisar 110 kg och däröver, antal
+                                        9. Slaktgrisar mellan 80 och 109 kg, antal
+                                        10. Slaktgrisar mellan 50 och 79 kg, antal
+                                        11. Grisar mellan 20 och 49 kg, antal
+                                        12. Smågrisar under 20 kg (inklusive diande), antal
+                                        13. Slaktgrisar under en normal uppfödningsomgång (20 kg och däröver),
+
+                                             antal
+                                       4. Anläggningsnummer, får
+                                       5. Får och lamm:
+                                        14. Tackor, 1 år eller äldre, antal
+                                        15. Baggar, 1 år eller äldre, antal
+                                        16. Lamm, yngre än 1 år, antal
+                                        17. Varav lamm, födda under undersökningsåret, antal
+                                       6. Anläggningsnummer, fjäderfän
+                                       7. Fjäderfän:
+                                        18. Höns för äggproduktion, 20 veckor eller äldre, antal
+                                        19. Höns för produktion av slaktkycklingar, 20 veckor eller äldre, antal
+                                        20. Kycklingar avsedda för äggproduktion (unghöns), antal
+                                        21. Slaktkycklingar, antal
+                                        22. Höns under normal uppfödningsomgång, antal
+                                        23. Slaktkycklingar under normal uppfödningsomgång, antal
+                                       8. Kalkoner, antal
+                                       9. Anläggningsnummer, häst
+                                       10. Hästar på jordbruksföretaget, antal
+
+                                   Gödselhantering
+                                       1. Gödselslag som uppstått och lagrats på jordbruket,
+                                       2. Andra organiska gödselmedel som använts på jordbruket
+                                       3. Utförsel av gödsel från jordbruket
+                                       4. Införsel av stallgödsel till jordbruket
+
+                                   Riskbedömning av arbetsplatsen
+                                       1. Har det gjorts en riskbedömning på arbetsplatsen för att minska de fysiska
+
+                                   skadorna i jordbruket?
+                                       2. Om ja, har detta sammanställts i ett skriftligt dokument?
+
+                                   Kombinationsverksamhet
+                                       1. Kombinationsverksamheter
+                                       2. Hur stor del av jordbrukets totala omsättning kommer från
+                                       kombinationsverksamheten?
+
+                                         4
+
+Godkänd 2026-03-19 av Olof Johansson
+                                                                                                            SJVFS 2026:9
+                                                                                                                       Bilaga
+
+                                                                         Uppgifter som ska lämnas av näringsidkare
+
+             Sysselsättning
+                 1. Jordbrukare och familjemedlemmar
+                  24. Kön
+                  25. Födelseår
+                  26. Är personen även driftsledare?
+                  27. Arbetstimmar i jordbruksverksamheten inklusive trädgårdsodling
+                  28. Inkomstbringande kombinationsverksamhet som i föregående fråga
+                      (kombinationsverksamhet)
+                  29. Annan inkomstbringande sysselsättning på eller utanför jordbruket, t.ex.
+                      skogsbruk eller lönearbete
+                 2. Övriga stadigvarande sysselsatta
+                  30. Kön
+                  31. Födelseår
+                  32. Arbetstimmar i jordbruksverksamheten inklusive trädgårdsodling
+                  33. Inkomstbringande kombinationsverksamhet som i föregående fråga
+                      (Kombinationsverksamhet)
+                  34. Annan inkomstbringande sysselsättning på eller utanför jordbruket
+                 3. Tillfälligt sysselsatta i jordbruket
+                  35. Antal män
+                  36. Antal kvinnor
+                  37. Totalt antal arbetstimmar eller totalt antal arbetsdagar
+                 4. Inhyrd personal
+                  38. Antal personer
+                  39. Totalt antal arbetstimmar eller totalt antal arbetsdagar
+
+                                                                                                                             5
+Godkänd 2026-03-19 av Olof Johansson
+                                      Östertälje Tryckeri AB, Skarpnäck, 2026
+                                                                                 6
+
+Godkänd 2026-03-19 av Olof Johansson
+

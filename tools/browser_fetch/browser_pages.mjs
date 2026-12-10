@@ -93,8 +93,70 @@ try {
     try {
       if (blocked.has(host)) throw new Error('Previous browser request on this host was blocked');
       await pace(job.url);
+      downloads.clear();
       const nav = await send('Page.navigate', { url: job.url }, sessionId);
+      if (job.viewerDownload && nav.isDownload) {
+        const name=basename(job.viewerDownload);
+        if(name!==job.viewerDownload||!name.endsWith('.pdf')||existsSync(join(staging,name)))throw new Error('Invalid or existing navigation download filename');
+        let done;
+        for(let i=0;i<60;i++){await sleep(500);done=[...downloads.values()].find(d=>d.state==='completed'||d.state==='canceled');if(done)break;}
+        if(!done||done.state!=='completed'){blocked.add(host);throw new Error('Navigation download did not complete; stopping host');}
+        const src=done.filePath||join(staging,done.guid);
+        if(!readFileSync(src).subarray(0,5).equals(Buffer.from('%PDF-'))){blocked.add(host);throw new Error('Navigation download was not PDF; stopping host');}
+        copyFileSync(src,join(staging,name));
+        record.downloads.push({href:job.url,local:join(staging,name)});
+        record.documentResponses=documentResponses;
+        writeFileSync(resultPath,JSON.stringify(results,null,2));
+        continue;
+      }
       if (nav.errorText) throw new Error(nav.errorText);
+      if (job.inspectPdfViewer || job.viewerDownload) {
+        await sleep(2500);
+        record.frames = await send('Page.getFrameTree', {}, sessionId);
+        record.targets = await send('Target.getTargets');
+        if (job.viewerDownload) {
+          // The public SharePoint link visibly opens Chrome's built-in PDF
+          // reader rather than starting a file download. Use the reader's
+          // ordinary Download button, never its private network APIs.
+          if (!/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url)) throw new Error('Unrecognised public PDF URL');
+          if (record.frames.frameTree.frame.mimeType !== 'application/pdf') {
+            const observed = await capture().catch(()=>null);
+            if (observed) Object.assign(record,observed);
+            if (documentResponses.some(r=>r.status===404) && !challenge.test(observed?.title+'\n'+observed?.text)) throw new Error('Public PDF link returned 404');
+            blocked.add(host);
+            throw new Error('Public PDF link did not open a PDF viewer; stopping host');
+          }
+          const frame = record.targets.targetInfos.find(t=>t.type==='iframe' && t.parentId===targetId && t.url==='chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html');
+          if (!frame) throw new Error('Chrome PDF viewer frame not found');
+          const {sessionId: viewer} = await send('Target.attachToTarget', {targetId:frame.targetId,flatten:true});
+          const name = basename(job.viewerDownload);
+          if (name !== job.viewerDownload || !name.endsWith('.pdf')) throw new Error('Invalid PDF viewer filename');
+          const output = join(staging, name);
+          if (existsSync(output)) throw new Error(`Refusing to overwrite ${name}`);
+          const traversal = `(()=>{const all=[];const visit=r=>{for(const e of r.querySelectorAll('*')){all.push(e);if(e.shadowRoot)visit(e.shadowRoot)}};visit(document);return all;})()`;
+          const controls = await send('Runtime.evaluate', {expression:`${traversal}.filter(e=>e.id==='download'||/^(Download|Save|Ladda ned|Hämta)( PDF)?$/i.test(e.getAttribute('aria-label')||e.title||'')).map(e=>({tag:e.tagName,id:e.id,aria:e.getAttribute('aria-label'),title:e.title,visible:!!e.getClientRects().length}))`,returnByValue:true}, viewer);
+          record.viewerControls = controls.result.value;
+          await pace(job.url);
+          downloads.clear();
+          const clicked = await send('Runtime.evaluate', {expression:`(()=>{const a=${traversal}.filter(e=>e.tagName==='CR-ICON-BUTTON'&&e.id==='save'&&e.getAttribute('aria-label')==='Download'&&e.getClientRects().length);if(a.length!==1)return false;a[0].click();return true})()`,returnByValue:true}, viewer);
+          if (!clicked.result.value) throw new Error('Visible PDF viewer Download button not uniquely located');
+          let done;
+          for (let i=0;i<60;i++) {
+            await sleep(500);
+            done = [...downloads.values()].find(d=>d.state==='completed'||d.state==='canceled');
+            if(done)break;
+          }
+          if (!done || done.state!=='completed') {blocked.add(host);throw new Error('PDF viewer download did not complete; stopping host');}
+          const src=done.filePath||join(staging,done.guid);
+          if (!readFileSync(src).subarray(0,5).equals(Buffer.from('%PDF-'))) {blocked.add(host);throw new Error('Viewer download was not a PDF; stopping host');}
+          copyFileSync(src,output);
+          record.downloads.push({href:job.url,local:output});
+          record.documentResponses = documentResponses;
+          writeFileSync(resultPath,JSON.stringify(results,null,2));
+          console.error(`${job.url}: PDF viewer download successful`);
+          continue;
+        }
+      }
       let page;
       for (let i = 0; i < 30; i++) {
         await sleep(500);
@@ -167,6 +229,27 @@ try {
           if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Next page returned possible challenge; stopping host'); }
         }
       }
+      if (job.sjvfsPages) {
+        if (new URL(page.url).hostname !== 'jordbruksverket.se' || new URL(page.url).pathname !== '/om-jordbruksverket/forfattningar')
+          throw new Error('Unrecognised SJVFS public search page');
+        record.pages = [{number:1, main:page.main, links:page.links}];
+        for (let number = 2; number <= job.sjvfsPages; number++) {
+          await pace(job.url);
+          const first = page.links.find(a=>a.href.includes('jvdoc.sharepoint.com')&&a.href.includes('download=1'))?.href;
+          const clicked = await evaluate(`(()=>{const links=[...document.querySelectorAll('a[href]')].filter(a=>a.innerText.trim()==='Nästa');if(!links.length)return false;links[0].click();return true})()`);
+          if (!clicked) throw new Error('SJVFS pagination control unavailable');
+          for (let i=0;i<30;i++) {
+            await sleep(500);
+            page=await capture();
+            const nextFirst=page.links.find(a=>a.href.includes('jvdoc.sharepoint.com')&&a.href.includes('download=1'))?.href;
+            if(nextFirst && nextFirst!==first) break;
+          }
+          if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('SJVFS pagination returned possible challenge'); }
+          if (page.links.find(a=>a.href.includes('jvdoc.sharepoint.com')&&a.href.includes('download=1'))?.href===first) throw new Error('SJVFS page did not advance');
+          record.pages.push({number, main:page.main, links:page.links});
+        }
+        Object.assign(record,page);
+      }
       const linksToDownload = [...(job.downloadLinks || [])];
       if (job.downloadPrinted) {
         if (new URL(page.url).hostname !== 'www4.skatteverket.se' || !/^(RSFS|SKVFS) \d{4}:\d+$/.test(job.reg))
@@ -183,7 +266,9 @@ try {
         else record.printedMissing = hrefs.length ? 'ambiguous exact printed PDF links' : 'no exact printed PDF link';
       }
       for (const link of linksToDownload) {
-        if (new URL(link.href).origin !== new URL(page.url).origin)
+        const externalSJVFS = link.externalPublic === true && new URL(page.url).hostname === 'jordbruksverket.se' &&
+          /^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(link.href);
+        if (new URL(link.href).origin !== new URL(page.url).origin && !externalSJVFS)
           throw new Error('Download link is not same-origin; inspect its host separately');
         // SKOLFS exposes its printed files through a public, script-backed PDF
         // control rather than an ordinary href. Allow the explicit checklist
@@ -197,7 +282,7 @@ try {
         if (existsSync(output)) throw new Error(`Refusing to overwrite ${name}`);
         await pace(link.href);
         downloads.clear();
-        await evaluate(`(()=>{let a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a&&${publicSkolfs}){a=document.createElement('a');a.href=${JSON.stringify(link.href)};document.body.append(a)}if(!a)throw Error('missing link');a.download=${JSON.stringify(name)};a.click()})()`);
+        await evaluate(`(()=>{let a=[...document.querySelectorAll('a[href]')].find(a=>a.href===${JSON.stringify(link.href)});if(!a&&${publicSkolfs}){a=document.createElement('a');a.href=${JSON.stringify(link.href)};document.body.append(a)}if(!a)throw Error('missing link');if(!${externalSJVFS})a.download=${JSON.stringify(name)};a.click()})()`);
         let done;
         for (let i = 0; i < 60; i++) {
           await sleep(500);
