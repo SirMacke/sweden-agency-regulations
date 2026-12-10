@@ -4,7 +4,8 @@ This repository checks Swedish agency regulations (myndighetsföreskrifter) for 
 paragraphs that are no longer in force, and proves each confirmed finding in Lean 4. Phase 1 covered three
 collections: Boverket (BFS), Finansinspektionen (FFFS) and Socialstyrelsen (SOSFS and HSLF-FS). Phase 2 batch 1
 added eight more: AFS, MCFFS, SSMFS, KIFS, SKSFS, HVMFS, EIFS and KFMFS. Batch 2 added LMFS, KAMFS, PFS, SCB-FS,
-CSNFS, STEMFS, MIGRFS and PMFS. It is a pilot: no lawyer has reviewed the results, and no agency has been contacted.
+CSNFS, STEMFS, MIGRFS and PMFS, and batch 3 IAFFS, IMYFS, KFS, RIFS, RGKFS, SGU-FS, SiSFS and UHRFS. It is a pilot:
+no lawyer has reviewed the results, and no agency has been contacted.
 
 **Built on Gustav Fredrikson's [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).** Its Lean
 kernel and its structure of the SFS statute book are used unchanged (Lake dependency `SweLaw`, pinned at commit
@@ -16,14 +17,14 @@ kernel and its structure of the SFS statute book are used unchanged (Lake depend
 - [results/](results/): published findings and unpublished candidates, machine-readable
 - Site: https://sirmacke.github.io/sweden-agency-regulations/ (built from `site/` by `.github/workflows/pages.yml`)
 
-Status: Phase 2 batch 2 done, 10 December 2026 (release v0.3.0). 19 of 91 collections checked: 733 regulations,
-7,807 citations, 447 candidates. There are 159 references to SFS law no longer in force (99 in provisions that still
+Status: Phase 2 batch 3 done, 10 December 2026 (release v0.4.0). 27 of 91 collections checked: 804 regulations,
+8,159 citations, 454 candidates. There are 161 references to SFS law no longer in force (101 in provisions that still
 apply, 60 in regulations for schemes that have ended), each checked against the current and the printed text and
 proved in Lean (`AgencyLaw/`). There are also 12 misprinted SFS numbers and 4 places where an agency's consolidated
 version differs from the printed text. 10 Phase 1 findings were withdrawn after the printed-text check
 (`data/verified/print_check.csv`); none from Phase 2. ELSÄK-FS, NFS and SIFS were skipped because their lists need
-JavaScript and have no open API; TRVFS was skipped because its robots.txt could not be read. Phase 2 continues with
-more collections.
+JavaScript and have no open API; TRVFS and AFFS because their robots.txt could not be read; AGVFS because its
+robots.txt disallows the printed regulations. Phase 2 continues with more collections.
 
 Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-checkpoint.md`. Per-collection notes:
 `docs/collections/`.
@@ -31,7 +32,7 @@ Pipeline and commands: [REPRODUCE.md](REPRODUCE.md). Progress: `docs/phase1-chec
 ## Releases
 
 Each change to the published numbers gets a GitHub release with a tag (v0.1.0 is the pilot, v0.2.0 Phase 2
-batch 1, v0.3.0 Phase 2 batch 2). A new batch of
+batch 1, v0.3.0 Phase 2 batch 2, v0.4.0 Phase 2 batch 3). A new batch of
 findings is a minor release (v0.2.0, ...); a correction is a patch release (v0.2.1, ...). The notes have a short
 "what changed" table, and when a correction lowers a number the notes say so plainly. The notes are kept in
 `docs/releases/` and published with `gh release create <tag> --title "<tag> – <name>" --notes-file docs/releases/<tag>.md`.

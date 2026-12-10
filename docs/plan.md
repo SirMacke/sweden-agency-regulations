@@ -86,6 +86,9 @@ published finding against the printed text. Keep both prominent on the page.
 - **Phase 2 gaps (from batch 1):** ELSÄK-FS and NFS were skipped because their listings need JavaScript and have no
   documented open API; retry only via an official API or ask the agency (Phase 3). The SFS index has wrong chapter
   structure for 2022:795, which gave a false `noArt` candidate; fix in tools/sfs_index.py or report upstream.
+- **Observation outside our scope (SFS itself):** point 2 of the transitional provisions to socialtjänstförordningen
+  (2025:468) says it repeals "socialtjänstförordningen (2001:973)"; the repealed ordinance is 2001:937. Could be
+  passed to Gustav (lean-swedish-law) or Regeringskansliet in Phase 3, with Max's OK.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)

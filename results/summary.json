@@ -1,5 +1,5 @@
 {
-  "candidates_not_published": 288,
+  "candidates_not_published": 293,
   "candidates_not_published_by_collection": {
     "AFS": 1,
     "BFS": 16,
@@ -9,28 +9,30 @@
     "HSLF-FS": 4,
     "HVMFS": 4,
     "KAMFS": 1,
+    "KFS": 2,
     "LMFS": 7,
     "MCFFS": 80,
     "MIGRFS": 5,
     "PFS": 10,
     "PMFS": 62,
+    "RGKFS": 3,
     "SKSFS": 1,
     "SSMFS": 3,
     "STEMFS": 6
   },
   "candidates_not_published_by_status": {
     "consolidation": 1,
-    "historical": 196,
+    "historical": 200,
     "misread": 12,
     "no_per_candidate_record": 6,
     "not_yet": 8,
     "redirected": 5,
-    "superseded": 37,
+    "superseded": 38,
     "typo": 12,
     "typo_consolidated_only": 1,
     "withdrawn_after_print_check": 10
   },
-  "candidates_total": 447,
+  "candidates_total": 454,
   "phase1": {
     "candidates_total": 78,
     "published_by_class": {
@@ -41,7 +43,7 @@
   },
   "published_by_class": {
     "legacy": 60,
-    "live": 99
+    "live": 101
   },
   "published_by_collection": {
     "BFS": 3,
@@ -50,15 +52,17 @@
     "FFFS": 6,
     "HSLF-FS": 24,
     "HVMFS": 5,
+    "KFS": 1,
     "KIFS": 1,
     "LMFS": 1,
     "MCFFS": 31,
     "MIGRFS": 1,
     "PFS": 3,
     "PMFS": 75,
+    "SISFS": 1,
     "SKSFS": 1,
     "SSMFS": 2,
     "STEMFS": 3
   },
-  "published_findings": 159
+  "published_findings": 161
 }

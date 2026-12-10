@@ -1,8 +1,8 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 19 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 27 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de två första
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de tre första
 omgångarna i fas 2 (åtta samlingar i varje, hämtade den 10 december 2026). Fas 2 fortsätter med samma metod på fler
 samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
@@ -11,13 +11,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **159 hänvisningar till lag som inte längre gäller**, i 73 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **99 i bestämmelser som fortfarande tillämpas** (52 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **161 hänvisningar till lag som inte längre gäller**, i 75 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **101 i bestämmelser som fortfarande tillämpas** (54 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **60 i föreskrifter som hör till en ordning som har upphört** (21 föreskrifter). Här är frågan snarare om föreskriften behövs.
 - **12 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -52,12 +52,22 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | STEMFS | Statens energimyndighet | 38 (ändringshistoriken för STEMFS 2018:5 och 2019:1 kunde inte hämtas) | energimyndigheten.a-w2m.se |
 | MIGRFS | Migrationsverket | 21 | migrationsverket.se |
 | PMFS | Polismyndigheten | 73 av 74, varav 23 i RPSFS (RPSFS 2009:22 finns bara som bild och kunde inte läsas) | polisen.se |
+| IAFFS | Inspektionen för arbetslöshetsförsäkringen | 4 | iaf.se |
+| IMYFS | Integritetsskyddsmyndigheten | 1 | imy.se |
+| KFS | Kommerskollegium | 4 (i KFS 1991:10 och 1996:3 är delar av texten oläsliga på grund av teckenkodningen) | kommerskollegium.se |
+| RIFS | Revisorsinspektionen | 4 | revisorsinspektionen.se |
+| RGKFS | Riksgäldskontoret | 6, varav en äldre föreskrift tryckt i SFS (1990:978) | riksgalden.se |
+| SGU-FS | Sveriges geologiska undersökning | 6 | sgu.se |
+| SiSFS | Statens institutionsstyrelse | 31, varav SiSUVFS 2024:1 (finns bara som bild och lästes i den konsoliderade versionen) | stat-inst.se |
+| UHRFS | Universitets- och högskolerådet | 15 | uhr.se, konsoliderade versioner där sådana finns |
 
-Sammanlagt 733 föreskrifter med 7 807 lagrumshänvisningar (3 538 i fas 1, 1 767 i omgång 1 och 2 502 i omgång 2 av
-fas 2). Fyra samlingar i fas 2 kunde inte granskas och hoppades över. Elsäkerhetsverkets (ELSÄK-FS) och
-Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan JavaScript, och det finns inget
-dokumenterat öppet API. Spelinspektionens föreskrifter (SIFS) visas bara med JavaScript. För Trafikverkets
-föreskrifter (TRVFS) kunde sökningens robots.txt inte läsas, så ingen automatisk hämtning gjordes.
+Sammanlagt 804 föreskrifter med 8 159 lagrumshänvisningar (3 538 i fas 1 och 1 767, 2 502 respektive 352 i
+omgång 1, 2 och 3 av fas 2). Sex samlingar i fas 2 kunde inte granskas och hoppades över. Elsäkerhetsverkets
+(ELSÄK-FS) och Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan JavaScript, och det finns
+inget dokumenterat öppet API. Spelinspektionens föreskrifter (SIFS) visas bara med JavaScript. För Trafikverkets
+föreskrifter (TRVFS) kunde sökningens robots.txt inte läsas, och för Arbetsförmedlingens (AFFS) kunde webbplatsens
+robots.txt inte läsas eftersom den omdirigeras. Arbetsgivarverkets robots.txt tillåter inte hämtning av de tryckta
+föreskrifterna (AGVFS). Från dessa tre samlingar hämtades därför ingenting automatiskt.
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
 annars grundförfattningen följd av alla ändringsförfattningar.
@@ -80,7 +90,8 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    omgång 1 behölls alla 43 fynd och det felskrivna numret utom KBMFS 2003:3, och anmärkningarna skrevs om. I
    omgång 2 behölls alla 84 fynd. 31 fynd i PMFS flyttades till föreskrifter för en ordning som har upphört (se
    Fynd), och det felskrivna numret i CSNFS 2001:1 redovisas i stället som en avvikelse mellan konsoliderad och
-   tryckt text.
+   tryckt text. I omgång 3 behölls båda fynden, efter en kontroll av att ingen av de nya förordningarna styr om
+   hänvisningar till den gamla.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -117,6 +128,14 @@ sådana avtal, vilket anges i anmärkningen. De fyra hänvisningarna till person
 2012:19, 2012:22 och 2012:30 redovisas som fynd, eftersom övergångsbestämmelserna till lagen (2018:218) bara gäller
 hänvisningar i lag eller förordning och inte i myndighetsföreskrifter.
 
+Omgång 3 gav två fynd, båda i bestämmelser som tillämpas. KFS 2020:1 4 § hänvisar till förordningen (2007:1244) om
+konsekvensutredning vid regelgivning. Den ersattes den 6 maj 2024 av förordningen (2024:183) om
+konsekvensutredningar, vars övergångsbestämmelser bara behåller 6–7 §§ i den gamla förordningen för kommittéer och
+särskilda utredare som tillsatts tidigare. SiSUVFS 2024:1 1 § anger socialtjänstförordningen (2001:937) bland de
+författningar som föreskrifterna kompletterar. Den ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468).
+Ingen av de nya förordningarna styr om hänvisningar till den gamla. I de övriga sex samlingarna i omgången hittades
+inga fynd.
+
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
@@ -139,6 +158,14 @@ hänvisningar i lag eller förordning och inte i myndighetsföreskrifter.
 | Statens energimyndighet (STEMFS) | 3 | 0 |
 | Migrationsverket (MIGRFS) | 1 | 0 |
 | Polismyndigheten (PMFS) | 44 | 31 |
+| Inspektionen för arbetslöshetsförsäkringen (IAFFS) | 0 | 0 |
+| Integritetsskyddsmyndigheten (IMYFS) | 0 | 0 |
+| Kommerskollegium (KFS) | 1 | 0 |
+| Revisorsinspektionen (RIFS) | 0 | 0 |
+| Riksgäldskontoret (RGKFS) | 0 | 0 |
+| Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
+| Statens institutionsstyrelse (SiSFS) | 1 | 0 |
+| Universitets- och högskolerådet (UHRFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -243,6 +270,8 @@ hänvisningar i lag eller förordning och inte i myndighetsföreskrifter.
 | P2-PMFS-70 | RPSFS 2002:1 | bilaga 1 | Vägmärkesförordning (1978:1001) | 2007-06-01 | SFS 2007:90 | Utbildningsplanen i bilaga 1 tar upp vägmärkesförordningen (1978:1001). Den upphävdes den 1 juni 2007 och ersattes av vägmärkesförordningen (2007:90). |
 | P2-PMFS-71 | RPSFS 2002:1 | bilaga 1 | Lag (2001:558) | 2019-07-01 | SFS 2019:371 | Utbildningsplanen i bilaga 1 tar upp lagen (2001:558) om vägtrafikregister. Den lagen upphävdes den 1 juli 2019 och ersattes av vägtrafikdatalagen (2019:369) och lagen (2019:370) om fordons registrering och användning. |
 | P2-PMFS-75 | RPSFS 2000:57 | 6 kap. 2 § | 7 kap. 10 § körkortsförordningen (1998:980) | se anm. |  | 6 kap. 2 § gäller anmälan till Vägverket enligt 7 kap. 10 § körkortsförordningen (1998:980). Den paragrafen upphävdes den 1 januari 2010 genom förordningen (2009:1369). |
+| P2-KFS-1 | KFS 2020:1 | 4 § | förordning (2007:1244) | 2024-05-06 | SFS 2024:183 | 4 § hänvisar till förordningen (2007:1244) om konsekvensutredning vid regelgivning. Den upphävdes den 6 maj 2024 och ersattes av förordningen (2024:183) om konsekvensutredningar. Övergångsbestämmelserna gäller endast tidigare tillsatta kommittéer och särskilda utredare. |
+| P2-SISFS-1 | SiSUVFS 2024:1 | 1 § | socialtjänstförordningen (2001:937) | 2025-07-01 | SFS 2025:468 | 1 § anger socialtjänstförordningen (2001:937) som en av de författningar som föreskrifterna kompletterar. Den förordningen ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468); 1 § ändrades inte genom SiSUVFS 2024:2 eller 2025:1. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -339,10 +368,13 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 19 av 91 samlingar är granskade. ELSÄK-FS, NFS, SIFS och TRVFS hoppades över (se ovan). I den gemensamma
-  samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
+- 27 av 91 samlingar är granskade. ELSÄK-FS, NFS, SIFS, TRVFS, AFFS och AGVFS hoppades över (se ovan). I den
+  gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
-  saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas.
+  saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen.
+- Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
+  kontrollerades visuellt i den tryckta PDF:en.
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
 - Paragrafhänvisningar kontrolleras bara när kapitlet står utskrivet direkt före lagen.
 - Konsoliderade versioner är inte officiella. Alla redovisade fynd har kontrollerats mot den tryckta
@@ -367,7 +399,10 @@ Opus gjorde den andra granskningen av fynden.
 
 Fas 2, omgång 2 (åtta samlingar, 304 föreskrifter, 2 502 lagrumshänvisningar, 232 kandidater) kördes den
 10 december 2026 på samma sätt: Codex för hämtning, läsning, granskning och kontroll mot tryckt text, Claude Opus för
-den andra granskningen. Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
+den andra granskningen.
+
+Fas 2, omgång 3 (åtta samlingar, 71 föreskrifter, 352 lagrumshänvisningar, 7 kandidater) kördes den 10 december 2026
+på samma sätt. Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
 aktuella. Någon jämförelse görs därför inte här. Varje fynd behöver ändå läsas av en människa på myndigheten innan
@@ -380,5 +415,7 @@ i sin tur bygger på Lexifinas lean-romania-law. Föreskrifterna har hämtats fr
 Socialstyrelsen, Arbetsmiljöverket, Myndigheten för civilt försvar, Strålsäkerhetsmyndigheten, Kemikalieinspektionen,
 Skogsstyrelsen, Havs- och vattenmyndigheten, Energimarknadsinspektionen, Kronofogdemyndigheten, Lantmäteriet,
 Kammarkollegiet, Pensionsmyndigheten, Statistiska centralbyrån, Centrala studiestödsnämnden, Statens energimyndighet,
-Migrationsverket och Polismyndigheten. Författningar
-omfattas inte av upphovsrätt (1 kap. 9 § upphovsrättslagen).
+Migrationsverket, Polismyndigheten, Inspektionen för arbetslöshetsförsäkringen, Integritetsskyddsmyndigheten,
+Kommerskollegium, Revisorsinspektionen, Riksgäldskontoret, Sveriges geologiska undersökning, Statens
+institutionsstyrelse och Universitets- och högskolerådet. Författningar omfattas inte av upphovsrätt (1 kap. 9 §
+upphovsrättslagen).

@@ -2384,6 +2384,36 @@
       "printed_doc": "RPSFS 2000:57",
       "lean_module": "AgencyLaw.F.PMFS",
       "note_en": "6 kap. 2 § concerns notification to Vägverket under 7 kap. 10 § körkortsförordningen (1998:980). That section was repealed on 1 January 2010 by förordningen (2009:1369)."
+    },
+    {
+      "id": "P2-KFS-1",
+      "collection": "KFS",
+      "reg": "KFS 2020:1",
+      "provision": "4 §",
+      "words": "förordning (2007:1244)",
+      "cited_act": "Förordning (2007:1244) om konsekvensutredning vid regelgivning",
+      "repealed": "2024-05-06",
+      "repealed_by": "SFS 2024:183",
+      "class": "live",
+      "note_sv": "4 § hänvisar till förordningen (2007:1244) om konsekvensutredning vid regelgivning. Den upphävdes den 6 maj 2024 och ersattes av förordningen (2024:183) om konsekvensutredningar. Övergångsbestämmelserna gäller endast tidigare tillsatta kommittéer och särskilda utredare.",
+      "printed_doc": "KFS 2020:1",
+      "lean_module": "AgencyLaw.F.KFS",
+      "note_en": "4 § requires a notification to be accompanied by an impact assessment under förordningen (2007:1244) om konsekvensutredning vid regelgivning. That ordinance was repealed on 6 May 2024 and replaced by förordningen (2024:183) om konsekvensutredningar; its transitional provisions cover only committees and special inquiries appointed earlier."
+    },
+    {
+      "id": "P2-SISFS-1",
+      "collection": "SiSFS",
+      "reg": "SiSUVFS 2024:1",
+      "provision": "1 §",
+      "words": "socialtjänstförordningen (2001:937)",
+      "cited_act": "Socialtjänstförordning (2001:937)",
+      "repealed": "2025-07-01",
+      "repealed_by": "SFS 2025:468",
+      "class": "live",
+      "note_sv": "1 § anger socialtjänstförordningen (2001:937) som en av de författningar som föreskrifterna kompletterar. Den förordningen ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468); 1 § ändrades inte genom SiSUVFS 2024:2 eller 2025:1.",
+      "printed_doc": "SiSUVFS 2024:1",
+      "lean_module": "AgencyLaw.F.SISFS",
+      "note_en": "1 § lists socialtjänstförordningen (2001:937) among the acts these regulations supplement. That ordinance was replaced on 1 July 2025 by socialtjänstförordningen (2025:468); 1 § was not changed by SiSUVFS 2024:2 or 2025:1."
     }
   ],
   "typos": [
