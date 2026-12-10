@@ -44,6 +44,7 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 32 | Trelleborg (municipality) | robots.txt disallows PDF paths; 4 PDFs in `data/kommun/manifest_M5.csv` | current waste, general, market and harbour regulations | `incoming/kommun/trelleborg/` | open |
 | 33 | Falkenberg (municipality) | official waste PDF returned 404 and Vivab redirect malformed; see `docs/collections/kommun-M5.md` | current waste regulation and adopted annex | `incoming/kommun/falkenberg/` | open |
 | 34 | Munkedal and Tanum (municipalities) | https://www.rambo.se/om-rambo/var-verksamhet/avfallsplan-och-foreskrifter/ (TLS verification failed on VM) | current waste rules for both municipalities, if the browser validates TLS normally; otherwise stop | `incoming/kommun/munkedal/`, `incoming/kommun/tanum/` | open |
+| 35 | Simrishamn and Tomelilla (municipalities) | `docs/collections/kommun-M5.md` and `data/kommun/verdicts_M5.md` (former operator PDF, current chain not established; Tomelilla minutes host TLS failed on VM) | signed Tomelilla 2026-03-23 decision and current adopted shared waste-regulation PDF / chain from both municipalities; if browser TLS fails, stop | `incoming/kommun/simrishamn/`, `incoming/kommun/tomelilla/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
