@@ -86,6 +86,10 @@ hand will cost more than the scan itself.
    caveat is one short clause ("Inte juridiskt granskat.") in the footer, and in the method section only if it fits;
    roomier grouped findings list, consistent spacing. Colour: red stays for findings; Swedish blue (~#006AA7) as the
    UI accent, yellow (~#FECC02) only as a thin accent; AA contrast in both themes; no flag, crown or agency logos. One Fable 5.2 pass on branch `design/v6`; deploy only after Max's OK on the composite.
+14. **Second review split (Max, 10 Dec, D9a):** from batch 6, Codex gathers an evidence file per batch
+   (`docs/review-evidence-brief.md`) and Opus reads it and decides keep / drop / reclassify. Saves Claude time while
+   keeping a second model on the judgement calls (redirects, live vs legacy). Page v6 + v6.1 approved and merged
+   (PR #1) the same day.
 
 ## Backlog (ideas only, not started)
 
