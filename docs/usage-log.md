@@ -65,7 +65,9 @@ One Claude Fable 5.2 session (high effort), look and layout of `site/index.html`
 | 2026-12-10 | batch 2: 10 collections | Codex gpt-6.2-sol (high) | started 01:30 UTC |
 | 2026-12-10 | batch 2 second review | Claude Opus (high) | 84 kept; 31 PMFS reclassified legacy; 1 typo -> consolidation |
 | 2026-12-10 | batch 2 English notes, prose, v0.3.0 notes | Claude Opus (high) | v0.3.0 released 02:40 UTC: 19 collections, 159 findings |
-| 2026-12-10 | batch 3: 10 small collections | Codex gpt-6.2-sol (high) | started 02:42 UTC |
+| 2026-12-10 | batch 3: 10 small collections | Codex gpt-6.2-sol (high) | started 02:42 UTC; 8 checked, 2 skipped (AFFS, AGVFS: robots.txt) |
+| 2026-12-10 | batch 3 review, notes, prose, v0.4.0 notes | Claude Opus (high) | v0.4.0 released 03:00 UTC: 27 collections, 804 regulations, 161 findings |
 
-VM meter: 66% at 00:55 UTC, 67% at 01:26 and 02:38 UTC 10 Dec (Phase 1 baseline 63%; checkpoint at about 70%).
+VM meter: 66% at 00:55 UTC, 67% at 01:26, 02:38 and 03:00 UTC 10 Dec (Phase 1 baseline 63%; checkpoint at about 70%).
 
+Codex weekly meter (from local Codex session logs): 95% at 00:41, 97% at 02:01, 99% at 03:40 local (02:40 UTC) 10 Dec; resets 07:47 UTC 10 Dec. Phase 2 paused after batch 3 because Codex was spent.
