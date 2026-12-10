@@ -6074,6 +6074,21 @@
       "printed_doc": "SKVFS 2015:12",
       "lean_module": "AgencyLaw.F.SKVFS",
       "note_en": "1 § provides a cash-register exemption for 2016 and 2017 by reference to 20 § of lotterilagen (1994:1000), repealed on 1 January 2019 by SFS 2018:1138. The exemption was time-limited."
+    },
+    {
+      "id": "P2-AFFS-1",
+      "collection": "AFFS",
+      "reg": "AFFS 2023:2",
+      "provision": "5 §",
+      "words": "lagen (1997:238)",
+      "cited_act": "Lag (1997:238) om arbetslöshetsförsäkring",
+      "repealed": "2025-10-01",
+      "repealed_by": "SFS 2024:506",
+      "class": "live",
+      "note_sv": "5 § hänvisar till lagen (1997:238) om arbetslöshetsförsäkring, som upphävdes den 1 oktober 2025 genom lagen (2024:506); äldre lag gäller fortfarande för pågående ersättningsperioder vid ikraftträdandet. Statsbidragsreglerna gäller även ersättning enligt den nya lagen, men AFFS 2025:2 ändrade endast 2 § och lämnade hänvisningen i 5 § oförändrad.",
+      "printed_doc": "AFFS 2023:2",
+      "lean_module": "AgencyLaw.F.AFFS",
+      "note_en": "5 § refers to lagen (1997:238) om arbetslöshetsförsäkring, repealed on 1 October 2025 by lagen (2024:506); the old law still applies to compensation periods ongoing at commencement. The subsidy rules also cover compensation under the new law, but AFFS 2025:2 amended only 2 § and left the reference in 5 § unchanged."
     }
   ],
   "typos": [

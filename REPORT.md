@@ -12,9 +12,9 @@ gaps. Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **405 references to SFS law that is no longer in force**, in 253 regulations. Each was checked against the current
+- **406 references to SFS law that is no longer in force**, in 254 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **255 are in provisions that still apply** (169 regulations). These are editorial errors that the agency can fix
+  - **256 are in provisions that still apply** (170 regulations). These are editorial errors that the agency can fix
     at its next amendment.
   - **150 are in regulations that serve a scheme or act that has ended** (84 regulations). Here the question is
     rather whether the regulation is still needed.
@@ -67,7 +67,7 @@ gaps. Phase 2 continues with the same method on more collections.
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
 | Kriminalvården (KVFS) | 0 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
-| Arbetsförmedlingen (AFFS) | 0 | 0 |
+| Arbetsförmedlingen (AFFS) | 1 | 0 |
 | Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
 | Spelinspektionen (SIFS) | 0 | 0 |
 | Trafikverket (TRVFS) | 0 | 0 |
@@ -322,7 +322,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 405 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
+All 406 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
 withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -357,7 +357,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (405 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (406 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

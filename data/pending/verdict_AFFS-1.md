@@ -1,0 +1,11 @@
+# P2-AFFS-1 — adversarial review
+
+**Keep, confirmed, live (medium confidence).** Counts: keep 1 (medium); drop 0; reclass 0.
+
+- The printed base (AFFS 2023:2, p. 2) states: “5 § En arbetslöshetskassa ska till Arbetsförmedlingen lämna en tidplan för utbetalningsdagar av ersättning enligt lagen (1997:238) om arbetslöshetsförsäkring.” The current agency collection checked on 10 December 2026 lists only AFFS 2025:2, effective 1 October 2025: it rewrites 2 § only, retaining the older wording of that section for subsidy periods before commencement. No amendment to 5 § or repeal of the base was listed. See `incoming/print/AFFS-2023-2.txt`, `NOTES.md` (row 9) and `pdfs.csv` in the same directory.
+- SFS 2024:506 transitional points 1–2 establish commencement and repeal on 1 October 2025. Point 3 says “Den upphävda lagen gäller dock fortfarande för den som har en pågående ersättningsperiod vid ikraftträdandet.” Point 4 also saved certain rules for entrepreneurs through 30 September 2026; point 5 deals with calculating entitlements after old-law periods. None redirects references in other enactments; neither does the successor act itself. The transitional provisions of SFS 2024:1351 likewise preserve older provisions for compensation under the old law, not redirect references. The citation is therefore not wrong for saved old-law periods, but the generally applicable provision does not name the new law.
+- The regulation implements the continuing subsidy scheme rather than a discontinued scheme. In particular, 3 § requires applying by the deadline determined from the schedule submitted under 5 §; 8 § of the enabling ordinance (1997:836), as amended by 2024:1351, expressly concerns subsidy payments linked to compensation under 2024:506. AFFS 2025:2 updates the general subsidy application requirements for the new regime. The finding is a wording omission in the current regulation, not a claim that the reference is inapplicable to all legacy cases.
+
+Sources: `../src/sweden-law/laws.csv`, `../src/sweden-law/2024/506/overgang.md`, the successor act's sections, and `../src/sweden-law/1997/836/{8.md,23.md,overgang.md}`; printed evidence as above. No new fetch required.
+
+Opus check required: P2-AFFS-1 (medium confidence; redirect and live/legacy question).

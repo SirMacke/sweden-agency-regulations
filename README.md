@@ -6,7 +6,7 @@ longer in force, with every confirmed finding proved in Lean 4. Built on Gustav 
 itself.
 
 So far 78 of the 91 regulation collections have been checked (3,283 regulations, 19,764 citations). They contain
-**405 references to law that is no longer in force**, in 253 regulations. **255** of them are in provisions that
+**406 references to law that is no longer in force**, in 254 regulations. **256** of them are in provisions that
 still apply; the other 150 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
 repealed in 2018. The check also found 48 misprinted SFS numbers and 5 places where an agency's consolidated

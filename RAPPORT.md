@@ -15,8 +15,8 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **405 hänvisningar till lag som inte längre gäller**, i 253 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **255 i bestämmelser som fortfarande tillämpas** (169 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **406 hänvisningar till lag som inte längre gäller**, i 254 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **256 i bestämmelser som fortfarande tillämpas** (170 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **150 i föreskrifter som hör till en ordning som har upphört** (84 föreskrifter). Här är frågan snarare om föreskriften behövs.
 - **48 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
@@ -125,7 +125,7 @@ och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar m
 AGVFS har ännu inte granskats. Där innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverkets tryckta föreskrifter kunde i omgång 17 hämtas via webbläsare.
 SKOLFS hoppades över eftersom det inte gick att fastställa
-vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
+vilka föreskrifter som gäller. Tio föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
 inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
 
@@ -221,9 +221,9 @@ säkerhetsskyddslagen (1996:627), som ersattes den 1 april 2019 av säkerhetssky
 samlingarna hittades inga fynd.
 
 I omgång 5 publicerades först 23 fynd och ett felskrivet SFS-nummer. Efter kontroll av tryckt text via webbläsare
-publiceras 26 fynd: tio i NFS, ett i SvKFS, fjorton i FFS och ett i KVFS, samt två felskrivna SFS-nummer.
-En hänvisning i KVFS hade redan ändrats och fem kandidater i KBVFS och AFFS publiceras inte, eftersom tryckt text
-respektive ändringshistorik inte kunnat kontrolleras fullständigt ([docs/browser-queue.md](docs/browser-queue.md)).
+publiceras 27 fynd: tio i NFS, ett i SvKFS, fjorton i FFS, ett i KVFS och ett i AFFS, samt två felskrivna SFS-nummer.
+En hänvisning i KVFS hade redan ändrats och fyra kandidater i KBVFS publiceras inte, eftersom tryckt text
+inte kunnat kontrolleras fullständigt ([docs/browser-queue.md](docs/browser-queue.md)).
 
 Därefter granskades Transportstyrelsens författningssamling (TSFS). Granskningen gav 18 fynd, varav 15 i
 bestämmelser som fortfarande tillämpas och tre i föreskrifter för en ordning som har upphört, samt fem
@@ -287,7 +287,7 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
 | Statens institutionsstyrelse (SiSFS) | 1 | 0 |
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
-| Arbetsförmedlingen (AFFS) | 0 | 0 |
+| Arbetsförmedlingen (AFFS) | 1 | 0 |
 | Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
 | Försvarsmakten (FFS) | 10 | 4 |
 | Mediemyndigheten (MEMYFS) | 0 | 0 |
@@ -594,6 +594,7 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | P2-SJVFS-137 | SJVFS 2023:30 | 1 kap. 3 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | I 1 kap. 3 § hänvisas till Mervärdesskattelag (1994:200), som upphörde att gälla 2023-07-01 genom 2023:200. Avgifter på utsädesområdet; senaste omtryck 2026. |
 | P2-SKVFS-32 | SKVFS 2009:14 | 1 § | lagen (2001:182) | 2026-04-02 | SFS 2026:126 | Definitionen av make, barn, föräldrar och vårdnadshavare hänvisar till 2 kap. 3 § 10 lagen (2001:182), som upphävdes den 2 april 2026 genom 2026:126. Hänvisningen kvarstår i SKVFS 2021:9 och avser alltjämt identitetskort. |
 | P2-SKVFS-63 | SKVFS 2014:9 | 7 kap. 1 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | Undantaget från vissa uppgifter på kassakvittot hänvisar till mervärdesskattelagen (1994:200), upphävd den 1 juli 2023 genom 2023:200. Hänvisningen kvarstår i omtrycket SKVFS 2021:17 och gäller ett fortsatt kassaregisterkrav. |
+| P2-AFFS-1 | AFFS 2023:2 | 5 § | lagen (1997:238) | 2025-10-01 | SFS 2024:506 | 5 § hänvisar till lagen (1997:238) om arbetslöshetsförsäkring, som upphävdes den 1 oktober 2025 genom lagen (2024:506); äldre lag gäller fortfarande för pågående ersättningsperioder vid ikraftträdandet. Statsbidragsreglerna gäller även ersättning enligt den nya lagen, men AFFS 2025:2 ändrade endast 2 § och lämnade hänvisningen i 5 § oförändrad. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 

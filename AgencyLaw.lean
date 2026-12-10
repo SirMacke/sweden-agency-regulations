@@ -1,6 +1,7 @@
 import AgencyLaw.Kernel
 import AgencyLaw.Test
 import AgencyLaw.F.AAFS
+import AgencyLaw.F.AFFS
 import AgencyLaw.F.BFS
 import AgencyLaw.F.BOLFS
 import AgencyLaw.F.CSNFS

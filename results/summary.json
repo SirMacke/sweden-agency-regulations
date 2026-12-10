@@ -1,8 +1,8 @@
 {
-  "candidates_not_published": 914,
+  "candidates_not_published": 913,
   "candidates_not_published_by_collection": {
     "AAFS": 2,
-    "AFFS": 2,
+    "AFFS": 1,
     "AFS": 1,
     "BFS": 17,
     "BOLFS": 5,
@@ -71,7 +71,7 @@
     "superseded": 91,
     "typo": 48,
     "typo_consolidated_only": 1,
-    "unverified": 176,
+    "unverified": 175,
     "withdrawn_after_print_check": 10
   },
   "candidates_total": 1319,
@@ -85,10 +85,11 @@
   },
   "published_by_class": {
     "legacy": 150,
-    "live": 255
+    "live": 256
   },
   "published_by_collection": {
     "AAFS": 10,
+    "AFFS": 1,
     "BFS": 3,
     "BOLFS": 4,
     "CSNFS": 1,
@@ -134,5 +135,5 @@
     "TSFS": 19,
     "TVFS": 4
   },
-  "published_findings": 405
+  "published_findings": 406
 }

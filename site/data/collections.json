@@ -20,9 +20,9 @@
     "in_force": 7,
     "in_force_is_estimate": false,
     "estimate_method": "",
-    "status": "checked_clean",
+    "status": "findings",
     "checked_scope": "Alla sju gällande grundföreskrifter; text från textsamlingen lagar (insamlad 29–30 oktober 2026).",
-    "findings": 0,
+    "findings": 1,
     "url": "https://arbetsformedlingen.se/om-oss/var-verksamhet/styrning-och-resultat/forfattningssamling-AFFS"
   },
   {
