@@ -127,6 +127,11 @@ hand will cost more than the scan itself.
    D3 Göteborg and Arjeplog go to the browser queue (rows 24–25). D4 Skatteverket's HTML web text is not print
    evidence; the nine SKVFS items that rest on it stay unpublished. Brief: [`docs/municipal-brief.md`](municipal-brief.md).
 
+22. **Codex-only pause (Max, 10 Dec, via the main thread):** Claude weekly allowance is nearly exhausted.
+   Until Saturday 12 Dec 2026 at 22:00 UTC, no new Claude, Opus or Fable runs; continue municipal first passes,
+   independent second reviews and hard-case checks on Codex (high). The municipal site section and other UI
+   work wait until the reset. The existing publication gates and separation of municipal and agency totals remain.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
