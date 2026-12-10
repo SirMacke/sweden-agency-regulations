@@ -1,0 +1,40 @@
+{
+  "candidates_not_published": 52,
+  "candidates_not_published_by_collection": {
+    "AFS": 1,
+    "BFS": 16,
+    "FFFS": 25,
+    "HSLF-FS": 4,
+    "KIFS": 1,
+    "SSMFS": 5
+  },
+  "candidates_not_published_by_status": {
+    "confirmed_not_in_findings": 3,
+    "historical": 9,
+    "no_per_candidate_record": 6,
+    "not_yet": 8,
+    "superseded": 9,
+    "typo": 6,
+    "typo_consolidated_only": 1,
+    "withdrawn_after_print_check": 10
+  },
+  "candidates_total": 85,
+  "phase1": {
+    "candidates_total": 78,
+    "published_by_class": {
+      "legacy": 3,
+      "live": 30
+    },
+    "published_findings": 33
+  },
+  "published_by_class": {
+    "legacy": 3,
+    "live": 30
+  },
+  "published_by_collection": {
+    "BFS": 3,
+    "FFFS": 6,
+    "HSLF-FS": 24
+  },
+  "published_findings": 33
+}

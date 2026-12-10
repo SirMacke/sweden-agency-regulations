@@ -73,6 +73,7 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
   SFS act it names. Gustav did this for förordningar only; nobody has done it for myndighetsföreskrifter.
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
+- **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
 
 Note for the public page: the field has about 70 near-identical repos and many withdrawn or artefact findings. Our
 main differentiators are the strict split between proved findings and unproved candidates, and the check of every
