@@ -1,27 +1,27 @@
-# References to repealed law in Swedish agency regulations: a pilot of eleven collections
+# References to repealed law in Swedish agency regulations: a pilot of 19 collections
 
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the results, and no agency has been contacted.
 
-It covers Phase 1 (three collections, texts fetched on 9 December 2026) and the first batch of Phase 2 (eight more
-collections, fetched on 10 December 2026). Phase 2 continues with the same method on more collections.
+It covers Phase 1 (three collections, texts fetched on 9 December 2026) and the first two batches of Phase 2 (eight
+collections each, fetched on 10 December 2026). Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **75 references to SFS law that is no longer in force**, in 48 regulations. Each was checked against the current
+- **159 references to SFS law that is no longer in force**, in 73 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **46 are in provisions that still apply** (33 regulations). These are editorial errors that the agency can fix
+  - **99 are in provisions that still apply** (52 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **29 are in regulations that serve a scheme or act that has ended** (15 regulations). Here the question is
+  - **60 are in regulations that serve a scheme or act that has ended** (21 regulations). Here the question is
     rather whether the regulation is still needed.
-- **7 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **12 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
-- **3 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
+- **4 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   Phase 2 finding was withdrawn by that check.
-- Candidates reviewed: 215 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
-  HVMFS 9, EIFS 8, KFMFS 0). The rest were set aside as transitional provisions, provisions already amended,
+- Candidates reviewed: 447 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
+  HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137). The rest were set aside as transitional provisions, provisions already amended,
   references redirected by a rule in SFS, or law that enters into force after 28 October 2026.
 
 | Collection | Wording error in a provision that applies | Regulation for a scheme that has ended |
@@ -37,12 +37,36 @@ collections, fetched on 10 December 2026). Phase 2 continues with the same metho
 | Havs- och vattenmyndigheten (HVMFS) | 5 | 0 |
 | Energimarknadsinspektionen (EIFS) | 1 | 1 |
 | Kronofogdemyndigheten (KFMFS) | 0 | 0 |
+| Lantmäteriet (LMFS) | 1 | 0 |
+| Kammarkollegiet (KAMFS) | 0 | 0 |
+| Pensionsmyndigheten (PFS) | 3 | 0 |
+| Statistiska centralbyrån (SCB-FS) | 0 | 0 |
+| Centrala studiestödsnämnden (CSNFS) | 1 | 0 |
+| Statens energimyndighet (STEMFS) | 3 | 0 |
+| Migrationsverket (MIGRFS) | 1 | 0 |
+| Polismyndigheten (PMFS) | 44 | 31 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
 issued under the 1988 act and ordinance on flammable and explosive goods (1988:868 and 1988:1145). Both were replaced
 on 1 September 2010 (SFS 2010:1011 and 2010:1075), but the regulations were never reissued and are still listed as
 in force. For these the question is whether to repeal or replace them rather than to fix a reference.
+
+Polismyndigheten (PMFS, with the older RPSFS series) has the most findings in batch 2: 75 in 18 regulations. 36 of
+them refer to vapenlagen (1996:67) or vapenförordningen (1996:70). Both were replaced on 1 June 2026 by vapenlagen
+(2026:408) and vapenförordningen (2026:409), but ten regulations still refer to the old ones. Six of those were
+issued under vapenförordningen (1996:70), and no redirect rule in SFS points references to it at the new ordinance.
+All 31 findings in those six regulations are therefore counted as findings in regulations for a scheme that has
+ended, including the ones that cite other acts. For these the question is rather whether to replace them with new
+regulations issued under the new ordinance. The other PMFS findings are, among other places, in training plans for
+security guards and in older RPSFS regulations, with references to acts such as personuppgiftslagen (1998:204),
+polisdatalagen and säkerhetsskyddslagen (1996:627).
+
+Two cases need a comment. PFS 2012:9 4 § refers to lagen (2004:543) om samtjänst vid medborgarkontor, which still
+applies to joint service agreements made before 1 June 2019, so the reference can still matter for those
+agreements; the note says so. The four references to personuppgiftslagen (1998:204) in RPSFS 2012:19, 2012:22 and
+2012:30 are reported as findings because the transitional provisions of lagen (2018:218) cover references in an act
+or ordinance ("lag eller förordning") only, not in agency regulations.
 
 Some examples:
 
@@ -57,6 +81,8 @@ Some examples:
 - MCFFS 2026:3 and MCFFS 2026:4 refer to vapenlagen (1996:67), replaced by vapenlagen (2026:408) on 1 June 2026.
 - EIFS 2022:11, 2 kap. 5 §, refers to lagen (1997:614) om kommunal redovisning, replaced by lagen (2018:597) on
   1 January 2019.
+- PFS 2010:6, 27 §, and MIGRFS 2026:13, 9 §, refer to lagen (1994:137) om mottagande av asylsökande m.fl., replaced
+  by mottagandelagen (2026:999) on 1 October 2026. MIGRFS 2026:13 entered into force the same day.
 
 The purpose is to help. Every finding is something the agency can correct itself, often as part of its next
 amendment.
@@ -76,14 +102,25 @@ amendment.
 | HVMFS | Havs- och vattenmyndigheten | 28, of which 8 in FIFS (one general-advice-only document left out) | havochvatten.se |
 | EIFS | Energimarknadsinspektionen | 34 (two not yet in force left out) | ei.se |
 | KFMFS | Kronofogdemyndigheten | 7 (one not yet in force left out) | kronofogden.se |
+| LMFS | Lantmäteriet | 19 of 20, of which 5 in LMVFS (LMVFS 1994:4 exists only as an image and could not be read) | lantmateriet.se |
+| KAMFS | Kammarkollegiet | 21 (KAMFS 2000:1 and 2001:10 have no linked PDF and could not be read) | kammarkollegiet.se, fmi.se and trafa.se |
+| PFS | Pensionsmyndigheten | 72 | pensionsmyndigheten.se |
+| SCB-FS | Statistiska centralbyrån | 47 | scb.se |
+| CSNFS | Centrala studiestödsnämnden | 13 | csn.se, consolidated versions |
+| STEMFS | Statens energimyndighet | 38 (the amendment history of STEMFS 2018:5 and 2019:1 could not be fetched) | energimyndigheten.a-w2m.se |
+| MIGRFS | Migrationsverket | 21 | migrationsverket.se |
+| PMFS | Polismyndigheten | 73 of 74, of which 23 in RPSFS (RPSFS 2009:22 exists only as an image and could not be read) | polisen.se |
 
-429 regulations in all, with 5,305 citations read by the scanner (3,538 in Phase 1, 1,767 in Phase 2 batch 1). The
+733 regulations in all, with 7,807 citations read by the scanner (3,538 in Phase 1, 1,767 in Phase 2 batch 1 and
+2,502 in batch 2). The
 text read is the current wording: the agency's consolidated version if it covers the latest amendment, otherwise
 the base regulation followed by every amending regulation. Texts were fetched on 9 December 2026 (Phase 1) and
 10 December 2026 (Phase 2).
 
-Two collections in Phase 2 were skipped: Elsäkerhetsverket (ELSÄK-FS) and Naturvårdsverket (NFS). Their lists of
-regulations show only the first hits without JavaScript, and neither has a documented open API.
+Four collections in Phase 2 were skipped. The lists of regulations of Elsäkerhetsverket (ELSÄK-FS) and
+Naturvårdsverket (NFS) show only the first hits without JavaScript, and neither has a documented open API.
+Spelinspektionen's regulations (SIFS) are shown only with JavaScript. For Trafikverket (TRVFS) the robots.txt of the
+search could not be read, so nothing was fetched automatically.
 
 ## Method
 
@@ -98,8 +135,10 @@ regulations show only the first hits without JavaScript, and neither has a docum
    after 28 October 2026 were set aside. So were references that a redirect rule in SFS points to the new law. For
    example, KBMFS 2003:3 sets an annual allowance from the price base amount under lagen (1962:381) om allmän
    försäkring, but 1 kap. 7 § and 2 kap. 4 § of lagen (2010:111) redirect such references to
-   socialförsäkringsbalken. In Phase 2 batch 1 a second reviewer (Claude Opus) read every finding Codex had
-   confirmed: of 43 findings and one misprint it kept all but KBMFS 2003:3, and it rewrote the notes.
+   socialförsäkringsbalken. In Phase 2 a second reviewer (Claude Opus) read every finding Codex had confirmed. In
+   batch 1 it kept all 43 findings and the misprint except KBMFS 2003:3, and it rewrote the notes. In batch 2 it kept
+   all 84 findings. It moved 31 PMFS findings to regulations for a scheme that has ended (see Summary), and it
+   reported the misprint in CSNFS 2001:1 as a difference between the consolidated and the printed text instead.
 4. **Printed text.** Each finding was compared with the printed regulation: the base regulation, or the amending
    regulation that gave the provision its current wording. Only findings found in the printed text are published.
 5. **Proof.** Each published finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain
@@ -119,8 +158,8 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 75 published findings were therefore checked against the printed PDF. The check withdrew none of the Phase 2
-batch 1 findings. In Phase 1 it withdrew 10 findings that had been confirmed and proved earlier:
+All 159 published findings were therefore checked against the printed PDF. The check withdrew none of the Phase 2
+findings. In Phase 1 it withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
   cited acts appeared in quoted statute text or explanatory information, not in the agency's own rules.
@@ -133,25 +172,28 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** Eleven collections out of 91. ELSÄK-FS and NFS were skipped (see above), and in the shared HSLF-FS
-  only Socialstyrelsen's own regulations were checked. No lawyer has reviewed the findings, and each one needs to be
+- **A pilot.** 19 collections out of 91. ELSÄK-FS, NFS, SIFS and TRVFS were skipped (see above), and in the shared
+  HSLF-FS only Socialstyrelsen's own regulations were checked. No lawyer has reviewed the findings, and each one needs to be
   read by someone at the agency before it is corrected.
+- **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
+  2001:10 have no linked PDF, and the amendment history of STEMFS 2018:5 and 2019:1 could not be fetched.
 - **References by name only are not checked**, except for the codes (balkar). "socialtjänstlagen" without a number
   is not read.
 - **Paragraph references** are checked only when the chapter is written directly before the act.
 - **Consolidated versions vs the printed text.** The scan read consolidated versions where they existed. Published
-  findings were checked against print, but there may be other differences between the two versions beyond the three
+  findings were checked against print, but there may be other differences between the two versions beyond the four
   reported.
 - **Snapshot dates.** The SFS structure is the text in force on 28 October 2026. Law changed after that date can
   give both missed and false findings; the false ones were removed in the review.
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (75 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (159 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
-- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first batch.
+- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first two
+  batches.
   Time and usage per phase: `docs/usage-log.md`.
 
 ## Sources and credit
@@ -160,6 +202,8 @@ SFS data: Sveriges riksdag via lexifina/sweden-law. Proof kernel and SFS structu
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law) (CC0). The regulations were fetched from
 Boverket, Finansinspektionen, Socialstyrelsen, Arbetsmiljöverket, Myndigheten för civilt försvar,
 Strålsäkerhetsmyndigheten, Kemikalieinspektionen, Skogsstyrelsen, Havs- och vattenmyndigheten,
-Energimarknadsinspektionen and Kronofogdemyndigheten; they are not covered by copyright
+Energimarknadsinspektionen, Kronofogdemyndigheten, Lantmäteriet, Kammarkollegiet, Pensionsmyndigheten, Statistiska
+centralbyrån, Centrala studiestödsnämnden, Statens energimyndighet, Migrationsverket and Polismyndigheten; they are
+not covered by copyright
 (1 kap. 9 § upphovsrättslagen).
 The code and results of this repository are under the MIT licence ([LICENSE](LICENSE)).

@@ -1,9 +1,9 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av elva författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 19 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och den första
-omgången i fas 2 (åtta samlingar till, hämtade den 10 december 2026). Fas 2 fortsätter med samma metod på fler
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de två första
+omgångarna i fas 2 (åtta samlingar i varje, hämtade den 10 december 2026). Fas 2 fortsätter med samma metod på fler
 samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
@@ -11,13 +11,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **75 hänvisningar till lag som inte längre gäller**, i 48 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **46 i bestämmelser som fortfarande tillämpas** (33 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **29 i föreskrifter som hör till en ordning som har upphört** (15 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **7 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
-- **3 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
+- **159 hänvisningar till lag som inte längre gäller**, i 73 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **99 i bestämmelser som fortfarande tillämpas** (52 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **60 i föreskrifter som hör till en ordning som har upphört** (21 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **12 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -44,10 +44,20 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | HVMFS | Havs- och vattenmyndigheten | 28, varav 8 i FIFS (ett rent allmänt råd utelämnat) | havochvatten.se |
 | EIFS | Energimarknadsinspektionen | 34 (två ännu inte ikraftträdda föreskrifter utelämnade) | ei.se |
 | KFMFS | Kronofogdemyndigheten | 7 (en ännu inte ikraftträdd föreskrift utelämnad) | kronofogden.se |
+| LMFS | Lantmäteriet | 19 av 20, varav 5 i LMVFS (LMVFS 1994:4 finns bara som bild och kunde inte läsas) | lantmateriet.se |
+| KAMFS | Kammarkollegiet | 21 (KAMFS 2000:1 och 2001:10 saknar länkad PDF och kunde inte läsas) | kammarkollegiet.se, fmi.se och trafa.se |
+| PFS | Pensionsmyndigheten | 72 | pensionsmyndigheten.se |
+| SCB-FS | Statistiska centralbyrån | 47 | scb.se |
+| CSNFS | Centrala studiestödsnämnden | 13 | csn.se, konsoliderade versioner |
+| STEMFS | Statens energimyndighet | 38 (ändringshistoriken för STEMFS 2018:5 och 2019:1 kunde inte hämtas) | energimyndigheten.a-w2m.se |
+| MIGRFS | Migrationsverket | 21 | migrationsverket.se |
+| PMFS | Polismyndigheten | 73 av 74, varav 23 i RPSFS (RPSFS 2009:22 finns bara som bild och kunde inte läsas) | polisen.se |
 
-Sammanlagt 429 föreskrifter med 5 305 lagrumshänvisningar. Två samlingar i fas 2 kunde inte granskas:
-Elsäkerhetsverkets (ELSÄK-FS) och Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan
-JavaScript, och det finns inget dokumenterat öppet API. De hoppades därför över.
+Sammanlagt 733 föreskrifter med 7 807 lagrumshänvisningar (3 538 i fas 1, 1 767 i omgång 1 och 2 502 i omgång 2 av
+fas 2). Fyra samlingar i fas 2 kunde inte granskas och hoppades över. Elsäkerhetsverkets (ELSÄK-FS) och
+Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan JavaScript, och det finns inget
+dokumenterat öppet API. Spelinspektionens föreskrifter (SIFS) visas bara med JavaScript. För Trafikverkets
+föreskrifter (TRVFS) kunde sökningens robots.txt inte läsas, så ingen automatisk hämtning gjordes.
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
 annars grundförfattningen följd av alla ändringsförfattningar.
@@ -66,8 +76,11 @@ annars grundförfattningen följd av alla ändringsförfattningar.
    Detsamma gäller hänvisningar som en hänvisningsregel i SFS styr om till den nya lagen. Exempel: KBMFS 2003:3
    räknar arvodet utifrån prisbasbeloppet enligt lagen (1962:381) om allmän försäkring, men 1 kap. 7 § och
    2 kap. 4 § lagen (2010:111) om införande av socialförsäkringsbalken styr om hänvisningen till
-   socialförsäkringsbalken. I fas 2 läste en andra granskare (Claude Opus) alla fynd som Codex hade bekräftat. Av
-   43 fynd och ett felskrivet nummer behölls alla utom KBMFS 2003:3, och anmärkningarna skrevs om.
+   socialförsäkringsbalken. I fas 2 läste en andra granskare (Claude Opus) alla fynd som Codex hade bekräftat. I
+   omgång 1 behölls alla 43 fynd och det felskrivna numret utom KBMFS 2003:3, och anmärkningarna skrevs om. I
+   omgång 2 behölls alla 84 fynd. 31 fynd i PMFS flyttades till föreskrifter för en ordning som har upphört (se
+   Fynd), och det felskrivna numret i CSNFS 2001:1 redovisas i stället som en avvikelse mellan konsoliderad och
+   tryckt text.
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -88,6 +101,22 @@ ersattes den 1 september 2010 (SFS 2010:1011 och 2010:1075), men föreskrifterna
 står fortfarande som gällande i myndighetens förteckning. För dem är frågan snarare om de ska upphävas eller
 ersättas än om hänvisningen ska rättas.
 
+Polismyndigheten (PMFS, med äldre RPSFS) har flest fynd i omgång 2: 75 i 18 föreskrifter. 36 av dem hänvisar till
+vapenlagen (1996:67) eller vapenförordningen (1996:70). Båda ersattes den 1 juni 2026 av vapenlagen (2026:408) och
+vapenförordningen (2026:409), men hänvisningarna till de gamla författningarna står kvar i tio föreskrifter. Sex av
+dem meddelades med stöd av vapenförordningen (1996:70), och ingen hänvisningsregel i SFS styr om hänvisningarna
+till den nya förordningen. Alla 31 fynd i de sex föreskrifterna räknas därför som fynd i föreskrifter för en
+ordning som har upphört, även de som gäller andra lagar. För dem är frågan snarare om de ska ersättas av nya
+föreskrifter som meddelas med stöd av den nya förordningen. Övriga PMFS-fynd finns bland annat i utbildningsplaner för väktare
+och skyddsvakter och i äldre RPSFS-föreskrifter, med hänvisningar till exempelvis personuppgiftslagen (1998:204),
+polisdatalagen och säkerhetsskyddslagen (1996:627).
+
+Två fall behöver en kommentar. PFS 2012:9 4 § hänvisar till lagen (2004:543) om samtjänst vid medborgarkontor, som
+fortfarande gäller för samtjänstavtal som ingåtts före den 1 juni 2019. Hänvisningen kan alltså ha betydelse för
+sådana avtal, vilket anges i anmärkningen. De fyra hänvisningarna till personuppgiftslagen (1998:204) i RPSFS
+2012:19, 2012:22 och 2012:30 redovisas som fynd, eftersom övergångsbestämmelserna till lagen (2018:218) bara gäller
+hänvisningar i lag eller förordning och inte i myndighetsföreskrifter.
+
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
 |---|---|---|
@@ -102,6 +131,14 @@ ersättas än om hänvisningen ska rättas.
 | Havs- och vattenmyndigheten (HVMFS) | 5 | 0 |
 | Energimarknadsinspektionen (EIFS) | 1 | 1 |
 | Kronofogdemyndigheten (KFMFS) | 0 | 0 |
+| Lantmäteriet (LMFS) | 1 | 0 |
+| Kammarkollegiet (KAMFS) | 0 | 0 |
+| Pensionsmyndigheten (PFS) | 3 | 0 |
+| Statistiska centralbyrån (SCB-FS) | 0 | 0 |
+| Centrala studiestödsnämnden (CSNFS) | 1 | 0 |
+| Statens energimyndighet (STEMFS) | 3 | 0 |
+| Migrationsverket (MIGRFS) | 1 | 0 |
+| Polismyndigheten (PMFS) | 44 | 31 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -153,6 +190,59 @@ ersättas än om hänvisningen ska rättas.
 | P2-HVMFS-3 | HVMFS 2019:21 | 3 § | förordningen (2018:1939) | 2026-05-15 | SFS 2026:311 | 3 § ger termer och begrepp samma betydelse som i förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter. |
 | P2-HVMFS-4 | HVMFS 2019:21 | 8 § och 11 § | 8 § förordning (2018:1939) | 2026-05-15 | SFS 2026:311 | 8 § och 11 § (lydelse enligt HVMFS 2020:16) hänvisar till tillstånd enligt 8 § förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter. |
 | P2-HVMFS-5 | FIFS 2004:2 | bilaga 2, punkt 8 | 21 § första stycket djurskyddslagen (1988:534) | 2019-04-01 | SFS 2018:1192 | Bilaga 2 punkt 8 avser Djurförsöksetiska nämndens utlåtande vid etisk prövning enligt 21 § första stycket djurskyddslagen (1988:534). Den lagen upphävdes den 1 april 2019 och ersattes av djurskyddslagen (2018:1192). |
+| P2-LMFS-1 | LMFS 2016:1 | 1 kap. 3 § | lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | Definitionen av landgeografisk information i 1 kap. 3 §, i lydelse enligt LMFS 2019:3, hänvisar till lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner. |
+| P2-PFS-1 | PFS 2012:9 | 4 § | lagen (2004:543) | 2019-06-01 | SFS 2019:212 | Enligt 4 §, i lydelse enligt PFS 2014:3, får personlig kod överlämnas där samtjänst enligt lagen (2004:543) om samtjänst vid medborgarkontor utövas. Den lagen upphävdes den 1 juni 2019 och ersattes av lagen (2019:212) om viss gemensam offentlig service; den upphävda lagen gäller bara för samtjänstavtal som ingåtts före den dagen. |
+| P2-PFS-2 | PFS 2010:6 | 27 § | lagen (1994:137) | 2026-10-01 | SFS 2026:999 | 27 § hänvisar till bidrag till bostadskostnaden enligt lagen (1994:137) om mottagande av asylsökande m.fl. Den lagen upphävdes den 1 oktober 2026 och ersattes av mottagandelagen (2026:999). |
+| P2-PFS-3 | PFS 2010:6 | 27 § | socialtjänstlagen (2001:453) | 2025-07-01 | SFS 2025:400 | 27 § hänvisar till omkostnadsersättning till den som enligt socialtjänstlagen (2001:453) tagit emot barn i familjehem. Den lagen upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400). |
+| P2-CSNFS-1 | CSNFS 2022:5 | 3 kap. 1 § | 9 §§ förordningen (2022:857) | se anm. |  | 3 kap. 1 §, i lydelse enligt CSNFS 2025:1, hänvisar till 4 a–9 §§ förordningen (2022:857) om omställningsstudiestöd. 9 § upphävdes den 1 januari 2025 genom förordningen (2024:1096) och gäller bara för studier som påbörjats före den 1 juli 2025, medan den nya lydelsen av 3 kap. 1 § gäller studier som påbörjas från och med den dagen. |
+| P2-STEMFS-1 | STEMFS 2013:4 | 3 § | säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | 3 § anger att bestämmelser om hantering av sekretessbelagda uppgifter som rör rikets säkerhet finns i säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
+| P2-STEMFS-2 | STEMFS 2013:4 | 3 § | säkerhetsskyddsförordningen (1996:633) | 2019-04-01 | SFS 2018:658 | 3 § hänvisar även till säkerhetsskyddsförordningen (1996:633). Den upphävdes den 1 april 2019 och ersattes av säkerhetsskyddsförordningen (2018:658), som i sin tur ersattes den 1 december 2021 av säkerhetsskyddsförordningen (2021:955). |
+| P2-STEMFS-3 | STEMFS 2017:2 | 16 § | 5 kap. 1 § lagen (2004:1199) | 2021-01-01 | SFS 2020:1173 | 16 § hänvisar till en rapport som upprättats och verifierats enligt 5 kap. 1 § lagen (2004:1199) om handel med utsläppsrätter. Den lagen upphävdes den 1 januari 2021 och ersattes av lagen (2020:1173) om vissa utsläpp av växthusgaser; den upphävda lagen gäller bara för utsläpp före utgången av 2020. |
+| P2-MIGRFS-1 | MIGRFS 2026:13 | 9 § 5 | lagen (1994:137) | 2026-10-01 | SFS 2026:999 | Enligt 9 § punkt 5 ska ansökningskortet innehålla uppgift om att sökanden omfattas av lagen (1994:137) om mottagande av asylsökande m.fl. Den lagen upphävdes den 1 oktober 2026, samma dag som föreskrifterna trädde i kraft, och ersattes av mottagandelagen (2026:999). |
+| P2-PMFS-7 | PMFS 2017:10 | 1 kap. 1 § | 3 §§ lagen (1980:578) | 2024-01-01 | SFS 2023:421 | 1 kap. 1 § nämner arbete som ordningsvakt enligt 2, 2 a, 2 b eller 3 §§ lagen (1980:578) om ordningsvakter. Den lagen upphävdes den 1 januari 2024 och ersattes av lagen (2023:421) om ordningsvakter. |
+| P2-PMFS-8 | PMFS 2017:10 | 9 kap. 9 § | vapenlagens (1996:67) | 2026-06-01 | SFS 2026:408 | 9 kap. 9 § förutsätter att vapenlagens (1996:67) krav på licens för OC-spray är uppfyllda för att en väktare ska få bära OC-spray. Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-9 | PMFS 2017:10 | bilaga 1 | lagen (1998:150) | 2013-07-01 | SFS 2013:460 | Utbildningsplanen i bilaga 1 tar upp lagen (1998:150) om allmän kameraövervakning. Den lagen upphävdes den 1 juli 2013; i dag gäller kamerabevakningslagen (2018:1200). |
+| P2-PMFS-10 | PMFS 2017:10 | bilaga 3 | lagen (1968:430) | 1994-07-01 | SFS 1994:200 | Utbildningsplanen i bilaga 3 tar upp lagen (1968:430) om mervärdeskatt. Den lagen upphävdes den 1 juli 1994; i dag gäller mervärdesskattelagen (2023:200). |
+| P2-PMFS-11 | PMFS 2017:10 | bilaga 11 | 9 kap. 2 § vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Utbildningsplanen i bilaga 11 hänvisar bland annat till 9 kap. 2 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-12 | PMFS 2017:10 | bilaga 11 | 17 kap. 1 § vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | Utbildningsplanen i bilaga 11 hänvisar till 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70). Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-13 | PMFS 2017:10 | bilaga 12 | vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | Bilaga 12 hänvisar till vapenförordningen (1996:70) i fråga om väktares rätt att bära skjutvapen och bevakningsföretags förvaring av skjutvapen. Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-14 | PMFS 2017:9 | 5 kap. 5 § | vapenlagens (1996:67) | 2026-06-01 | SFS 2026:408 | 5 kap. 5 § förutsätter att vapenlagens (1996:67) krav på licens för OC-spray är uppfyllda för att en skyddsvakt ska få bära OC-spray. Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-15 | PMFS 2017:9 | 7 kap., allmänna råd | 7 § kungörelsen (1969:84) | 2026-07-01 | SFS 2026:224 | De allmänna råden i 7 kap. hänvisar till 7 § kungörelsen (1969:84) om polisens användning av skjutvapen i fråga om varningsskott. Kungörelsen upphävdes den 1 juli 2026, samma dag som lagen (2025:1062) om polisens användning av skjutvapen trädde i kraft. |
+| P2-PMFS-16 | PMFS 2017:9 | bilaga 1 | Lag om straff för terroristbrott (2003:148) | 2022-07-01 | SFS 2022:666 | Utbildningsplanen i bilaga 1 tar upp lagen (2003:148) om straff för terroristbrott. Den lagen upphävdes den 1 juli 2022 och ersattes av terroristbrottslagen (2022:666). |
+| P2-PMFS-17 | PMFS 2017:9 | bilaga 1 | Säkerhetsskyddsförordning (1996:633) | 2019-04-01 | SFS 2018:658 | Utbildningsplanen i bilaga 1 tar upp säkerhetsskyddsförordningen (1996:633). Den upphävdes den 1 april 2019 och ersattes av säkerhetsskyddsförordningen (2018:658), som i sin tur ersattes den 1 december 2021 av säkerhetsskyddsförordningen (2021:955). |
+| P2-PMFS-18 | PMFS 2017:9 | bilaga 4 | 9 kap. 2 § vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Utbildningsplanen i bilaga 4 hänvisar bland annat till 9 kap. 2 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-19 | PMFS 2017:9 | bilaga 4 | 17 kap. 1 § vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | Utbildningsplanen i bilaga 4 hänvisar till 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70). Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-20 | PMFS 2016:31 | 4 § | 26 § förordningen (2014:1102) | 2023-01-01 | SFS 2022:1718 | 4 § hänvisar till 26 § förordningen (2014:1102) med instruktion för Polismyndigheten. Den förordningen upphävdes den 1 januari 2023 och ersattes av förordningen (2022:1718) med instruktion för Polismyndigheten. |
+| P2-PMFS-21 | PMFS 2016:6 | 5 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 5 § anger att OC-spray omfattas av bestämmelserna i vapenlagen (1996:67) och vapenförordningen (1996:70). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-22 | PMFS 2016:6 | 5 § | vapenförordningen (1996:70) | 2026-06-01 | SFS 2026:409 | 5 § hänvisar även till vapenförordningen (1996:70). Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-23 | RPSFS 2012:30 | 9 § | personuppgiftslagen (1998:204) | 2018-05-25 | SFS 2018:218 | 9 § anger att Rikspolisstyrelsen är personuppgiftsansvarig enligt personuppgiftslagen (1998:204) för behandlingen av personuppgifter i ATK. Lagen upphävdes den 25 maj 2018, när EU:s dataskyddsförordning började tillämpas och lagen (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning trädde i kraft. |
+| P2-PMFS-24 | RPSFS 2012:22 | 2 § | Polisdatalagen (1998:622) | 2012-03-01 | SFS 2010:361 | 2 § anger att polisdatalagen (1998:622) innehåller särskilda regler om behandling av personuppgifter. Den lagen upphävdes den 1 mars 2012 och ersattes av polisdatalagen (2010:361), som i sin tur ersattes den 1 januari 2019 av lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område. |
+| P2-PMFS-25 | RPSFS 2012:22 | 2 § | polisdataförordningen (1999:81) | 2012-03-01 | SFS 2010:1155 | 2 § hänvisar även till polisdataförordningen (1999:81). Den upphävdes den 1 mars 2012 och ersattes av polisdataförordningen (2010:1155), som i sin tur ersattes den 1 januari 2019 av förordningen (2018:1942) om polisens behandling av personuppgifter inom brottsdatalagens område. |
+| P2-PMFS-26 | RPSFS 2012:22 | 8 § | 23 § personuppgiftslagen (1998:204) | 2018-05-25 | SFS 2018:218 | 8 § anger att polisen ska lämna information till den registrerade i enlighet med 23 § personuppgiftslagen (1998:204). Lagen upphävdes den 25 maj 2018, när EU:s dataskyddsförordning började tillämpas och lagen (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning trädde i kraft. |
+| P2-PMFS-27 | RPSFS 2012:19 | 6 § | Personuppgiftslagen (1998:204) | 2018-05-25 | SFS 2018:218 | 6 § anger att personuppgiftslagen (1998:204) innehåller generella bestämmelser om automatiserad behandling av personuppgifter. Lagen upphävdes den 25 maj 2018, när EU:s dataskyddsförordning började tillämpas och lagen (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning trädde i kraft. |
+| P2-PMFS-28 | RPSFS 2012:19 | 6 § | Polisdatalagen (2010:361) | 2019-01-01 | SFS 2018:1693 | 6 § hänvisar även till polisdatalagen (2010:361). Den lagen upphävdes den 1 januari 2019 och ersattes av lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område. |
+| P2-PMFS-29 | RPSFS 2012:19 | 6 § | polisdataförordningen (2010:1155) | 2019-01-01 | SFS 2018:1942 | 6 § hänvisar även till polisdataförordningen (2010:1155). Den upphävdes den 1 januari 2019 och ersattes av förordningen (2018:1942) om polisens behandling av personuppgifter inom brottsdatalagens område. |
+| P2-PMFS-30 | RPSFS 2012:19 | 24 § | 23 § personuppgiftslagen (1998:204) | 2018-05-25 | SFS 2018:218 | 24 § anger att provtagaren ska lämna information i enlighet med 23 § personuppgiftslagen (1998:204). Lagen upphävdes den 25 maj 2018, när EU:s dataskyddsförordning började tillämpas och lagen (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning trädde i kraft. |
+| P2-PMFS-31 | RPSFS 2011:20 | 5 § | 3 kap. 8 § första stycket polisförordningen (1998:1558) | 2015-01-01 | SFS 2014:1104 | 5 § anger att den som anställs som polisintendent eller polissekreterare ska genomgå utbildning för att kunna fatta beslut enligt 3 kap. 8 § första stycket polisförordningen (1998:1558). Den förordningen upphävdes den 1 januari 2015 och ersattes av polisförordningen (2014:1104). |
+| P2-PMFS-32 | RPSFS 2009:21 | 1 § | säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | 1 § anger att bestämmelser om sjöfartsskydd bland annat finns i säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
+| P2-PMFS-33 | RPSFS 2009:21 | 1 § | säkerhetsskyddsförordningen (1996:633) | 2019-04-01 | SFS 2018:658 | 1 § hänvisar även till säkerhetsskyddsförordningen (1996:633). Den upphävdes den 1 april 2019 och ersattes av säkerhetsskyddsförordningen (2018:658), som i sin tur ersattes den 1 december 2021 av säkerhetsskyddsförordningen (2021:955). |
+| P2-PMFS-34 | RPSFS 2009:21 | 9 § | 14 §§ säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | Enligt 9 § 7 ska sökandens lojalitet prövas enligt 11 och 14 §§ säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
+| P2-PMFS-35 | RPSFS 2009:21 | 9 § | 26 §§ säkerhetsskyddsförordningen (1996:633) | 2019-04-01 | SFS 2018:658 | 9 § 7 hänvisar även till 14 och 26 §§ säkerhetsskyddsförordningen (1996:633). Den upphävdes den 1 april 2019 och ersattes av säkerhetsskyddsförordningen (2018:658), som i sin tur ersattes den 1 december 2021 av säkerhetsskyddsförordningen (2021:955). |
+| P2-PMFS-36 | RPSFS 2009:21 | 20 § | 19 § säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | 20 § hänvisar till registerkontroll enligt 14 § och samtycke enligt 19 § säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
+| P2-PMFS-37 | RPSFS 2009:21 | 22 § | lagen (1966:374) | 2018-03-01 | SFS 2017:1272 | Enligt 22 § gäller ett förordnande som sjöfartsskyddskontrollant inom Sveriges sjöterritorium enligt lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner. |
+| P2-PMFS-38 | RPSFS 2009:21 | bilaga 1 | lagen (2003:148) | 2022-07-01 | SFS 2022:666 | Utbildningsplanen i bilaga 1 tar upp lagen (2003:148) om straff för terroristbrott. Den lagen upphävdes den 1 juli 2022 och ersattes av terroristbrottslagen (2022:666). |
+| P2-PMFS-39 | RPSFS 2009:21 | bilaga 1 | 15 § lagen (1976:371) | 2011-04-01 | SFS 2010:611 | Utbildningsplanen i bilaga 1 tar upp 15 § lagen (1976:371) om behandlingen av häktade och anhållna m.fl. Den lagen upphävdes den 1 april 2011 och ersattes av häkteslagen (2010:611). |
+| P2-PMFS-54 | RPSFS 2005:9 | 1 kap. 1 § | 3 §§ vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 1 kap. 1 § anger att det framgår av 1 kap. 1–3 §§ vapenlagen (1996:67) vad som avses med skjutvapen. Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-55 | RPSFS 2005:9 | 1 kap. 1 § | lagen (1988:868) | 2010-09-01 | SFS 2010:1011 | 1 kap. 1 § hänvisar till lagen (1988:868) om brandfarliga och explosiva varor i fråga om förvaring av ammunition som utgör explosiva varor. Den lagen upphävdes den 1 september 2010 och ersattes av lagen (2010:1011) om brandfarliga och explosiva varor. |
+| P2-PMFS-56 | RPSFS 2005:9 | 1 kap. 1 § | förordningen (1988:1145) | 2010-09-01 | SFS 2010:1075 | 1 kap. 1 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor. Den förordningen upphävdes den 1 september 2010 och ersattes av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-PMFS-57 | RPSFS 2005:9 | 1 kap. 1 § | luftfartsförordningen (1986:171) | 2010-09-01 | SFS 2010:770 | 1 kap. 1 § anger att bestämmelser om skjutvapen i luftfartyg finns i luftfartsförordningen (1986:171). Den förordningen upphävdes den 1 september 2010 och ersattes av luftfartsförordningen (2010:770). |
+| P2-PMFS-58 | RPSFS 2005:9 | 2 kap. 4 § | lagen (1992:1119) | 2011-08-01 | SFS 2011:791 | 2 kap. 4 § definierar ackrediterat certifieringsorgan med hänvisning till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll. |
+| P2-PMFS-59 | RPSFS 2005:9 | 3 kap. 2 § | 1 kap. 3 § vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 3 kap. 2 § hänvisar till vapen och anordningar som avses i 1 kap. 3 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-60 | RPSFS 2005:9 | 4 kap. 9 § | 5 kap. 2 § andra stycket vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 4 kap. 9 § hänvisar till förvaring enligt 5 kap. 2 § andra stycket vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-69 | RPSFS 2002:1 | 4 kap., allmänna råd | 4 § förordningen (1987:26) | se anm. |  | De allmänna råden i 4 kap. gäller parkeringsvakter som ska förordnas att ge anvisningar enligt 4 § förordningen (1987:26) om parkeringsvakter i kommuner. Den paragrafen upphävdes den 1 juli 2005 genom förordningen (2005:19). |
+| P2-PMFS-70 | RPSFS 2002:1 | bilaga 1 | Vägmärkesförordning (1978:1001) | 2007-06-01 | SFS 2007:90 | Utbildningsplanen i bilaga 1 tar upp vägmärkesförordningen (1978:1001). Den upphävdes den 1 juni 2007 och ersattes av vägmärkesförordningen (2007:90). |
+| P2-PMFS-71 | RPSFS 2002:1 | bilaga 1 | Lag (2001:558) | 2019-07-01 | SFS 2019:371 | Utbildningsplanen i bilaga 1 tar upp lagen (2001:558) om vägtrafikregister. Den lagen upphävdes den 1 juli 2019 och ersattes av vägtrafikdatalagen (2019:369) och lagen (2019:370) om fordons registrering och användning. |
+| P2-PMFS-75 | RPSFS 2000:57 | 6 kap. 2 § | 7 kap. 10 § körkortsförordningen (1998:980) | se anm. |  | 6 kap. 2 § gäller anmälan till Vägverket enligt 7 kap. 10 § körkortsförordningen (1998:980). Den paragrafen upphävdes den 1 januari 2010 genom förordningen (2009:1369). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -187,6 +277,37 @@ ersättas än om hänvisningen ska rättas.
 | P2-MCFFS-30 | SÄIFS 1989:4 | förordningen (1988:1145) | 2010-09-01 | 2 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
 | P2-MCFFS-31 | SÄIFS 1989:4 | 14 § förordningen (1988:1145) | 2010-09-01 | 10 § gör undantag från kravet på varningsanslag enligt 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor. |
 | P2-MCFFS-32 | SÄIFS 1989:4 | 11 § första stycket lagen (1988:868) | 2010-09-01 | 11 § anger när tillstånd enligt 11 § första stycket lagen (1988:868) om brandfarliga och explosiva varor krävs för brandfarlig biograffilm. Lagen ersattes den 1 september 2010 av lagen (2010:1011) om brandfarliga och explosiva varor. |
+| P2-PMFS-1 | PMFS 2025:7 | vapenlagen (1996:67) | 2026-06-01 | 1 § anger vad som ska beaktas vid märkning av skjutvapen och vapendelar enligt 2 a kap. vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408); vapenförordningen (1996:70), som föreskrifterna meddelades med stöd av, ersattes samma dag av vapenförordningen (2026:409). |
+| P2-PMFS-2 | PMFS 2023:19 | 5 kap. 5 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 1 § beskriver en rekvisition enligt 5 kap. 5 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-3 | PMFS 2023:19 | 6 §§ vapenförordningen (1996:70) | 2026-06-01 | 2 § anger att inköps- och försäljningsförteckningar enligt 5 kap. 5–6 §§ vapenförordningen (1996:70) ska föras i Polismyndighetens digitala vapenbok. Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-4 | PMFS 2023:19 | 5 kap. 6 a § vapenförordningen (1996:70) | 2026-06-01 | 5 § anger vad en förmedlingsförteckning enligt 5 kap. 6 a § vapenförordningen (1996:70) ska innehålla. Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-5 | PMFS 2023:19 | 5 kap. 13 § vapenförordningen (1996:70) | 2026-06-01 | 6 § anger hur en anmälan enligt 5 kap. 13 § vapenförordningen (1996:70) ska göras. Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-6 | PMFS 2023:19 | 5 kap. 14 § vapenförordningen (1996:70) | 2026-06-01 | 7 § anger hur en yrkesmässig förmedlare ska göra en anmälan enligt 5 kap. 14 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-40 | RPSFS 2009:13 | 2 kap. 3 § vapenförordningen (1996:70) | 2026-06-01 | De allmänna råden under rubriken Allmänt i 5 kap. hänvisar till 2 kap. 3 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-41 | RPSFS 2009:13 | 21 § förordningen (1998:899) | se anm. | De allmänna råden under rubriken Allmänt i 5 kap. hänvisar till anmälan enligt 21 § förordningen (1998:899) om miljöfarlig verksamhet och hälsoskydd. Den paragrafen upphävdes genom förordningen (2013:262). |
+| P2-PMFS-42 | RPSFS 2009:13 | 5 kap. 5 § vapenlagen (1996:67) | 2026-06-01 | De allmänna råden under rubriken Allmänt i 5 kap. hänvisar till särskilda villkor för förvaring enligt 2 kap. 5 § och 5 kap. 5 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-43 | RPSFS 2009:13 | 2 kap. 12 § vapenlagen (1996:67) | 2026-06-01 | De allmänna råden om införsel i 12 kap. hänvisar till 2 kap. 12 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-44 | RPSFS 2009:13 | tullförordningen (2000:1306) | 2016-05-01 | De allmänna råden om utförsel i 12 kap. anger att utförsel utan anmälan vid en tullstation är ett brott mot tullförordningen (2000:1306). Den förordningen upphävdes den 1 maj 2016 och ersattes av tullförordningen (2016:287). |
+| P2-PMFS-45 | RPSFS 2009:13 | 4 kap. 5 § vapenförordningen (1996:70) | 2026-06-01 | De allmänna råden om nordisk polis transitering av skjutvapen i 12 kap. hänvisar till 4 kap. 5 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-46 | RPSFS 2009:13 | 2 kap. 10 § första stycket vapenlagen (1996:67) | 2026-06-01 | 13 kap. 1 § hänvisar till kravet på tillstånd att driva handel med skjutvapen i 2 kap. 10 § första stycket vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-47 | RPSFS 2009:13 | 5 kap. 3 § vapenförordningen (1996:70) | 2026-06-01 | De allmänna råden till 13 kap. 2 § hänvisar till 5 kap. 3 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-48 | RPSFS 2009:13 | 8 kap. 2 § vapenförordningen (1996:70) | 2026-06-01 | 16 kap. 1 § anger att den som tar emot skjutvapen för reparation eller översyn ska föra en reparationsförteckning enligt 8 kap. 2 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-49 | RPSFS 2009:13 | 5 kap. 1 § vapenlagen (1996:67) | 2026-06-01 | 17 kap. 1 § återger skyldigheten att hålla skjutvapen och ammunition under uppsikt enligt 5 kap. 1 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-50 | RPSFS 2006:13 | vapenlagen (1996:67) | 2026-06-01 | 1 kap. 1 § avgränsar föreskrifterna till museer vars huvudmän får tillstånd att inneha skjutvapen enligt 2 kap. 3 § c vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408); vapenförordningen (1996:70), som föreskrifterna meddelades med stöd av, ersattes samma dag av vapenförordningen (2026:409). |
+| P2-PMFS-51 | RPSFS 2006:13 | lagen (1992:1119) | 2011-08-01 | 2 kap. 5 § definierar ackrediterat certifieringsorgan med hänvisning till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll. |
+| P2-PMFS-52 | RPSFS 2006:13 | 1 kap. 3 § vapenlagen (1996:67) | 2026-06-01 | 3 kap. 3 § hänvisar till vapen och anordningar som avses i 1 kap. 3 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-53 | RPSFS 2006:13 | lagen (1988:868) | 2010-09-01 | 5 kap. 1 § anger att bestämmelser om förvaring av ammunition finns i föreskrifter som meddelats med stöd av lagen (1988:868) om brandfarliga och explosiva varor. Den lagen upphävdes den 1 september 2010 och ersattes av lagen (2010:1011) om brandfarliga och explosiva varor. |
+| P2-PMFS-61 | RPSFS 2005:4 | vapenlagen (1996:67) | 2026-06-01 | 1 kap. 1 § anger att bestämmelser om förvaring av skjutvapen och ammunition finns i vapenlagen (1996:67) och vapenförordningen (1996:70). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-62 | RPSFS 2005:4 | vapenförordningen (1996:70) | 2026-06-01 | 1 kap. 1 § hänvisar även till vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-63 | RPSFS 2005:4 | lagen (1988:868) | 2010-09-01 | 1 kap. 1 § hänvisar till lagen (1988:868) om brandfarliga och explosiva varor i fråga om förvaring av ammunition som räknas till explosiva varor. Den lagen upphävdes den 1 september 2010 och ersattes av lagen (2010:1011) om brandfarliga och explosiva varor. |
+| P2-PMFS-64 | RPSFS 2005:4 | förordningen (1988:1145) | 2010-09-01 | 1 kap. 1 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor. Den förordningen upphävdes den 1 september 2010 och ersattes av förordningen (2010:1075) om brandfarliga och explosiva varor. |
+| P2-PMFS-65 | RPSFS 2005:4 | lagen (1992:1119) | 2011-08-01 | 2 kap. 5 § definierar ackrediterat certifieringsorgan med hänvisning till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll. |
+| P2-PMFS-66 | RPSFS 2005:4 | 1 kap. 3 § vapenlagen (1996:67) | 2026-06-01 | 3 kap. 2 § hänvisar till vapen och anordningar som avses i 1 kap. 3 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-67 | RPSFS 2005:4 | 5 kap. 2 § andra stycket vapenlagen (1996:67) | 2026-06-01 | 4 kap. 8 § hänvisar till förvaring enligt 5 kap. 2 § andra stycket vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-68 | RPSFS 2005:4 | 5 kap. 5 § vapenlagen (1996:67) | 2026-06-01 | 8 kap. 1 § hänvisar till polismyndighetens möjlighet att förena tillstånd med särskilda förvaringsvillkor enligt 5 kap. 5 § vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408). |
+| P2-PMFS-72 | RPSFS 2000:59 | 2 kap. 7 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 2 kap. 1 § gäller intyg om godkännande av förvärv av skjutvapen i ett annat EU-land enligt 2 kap. 7 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-73 | RPSFS 2000:59 | 6 kap. 1 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 3 kap. 1 § gäller ansökan om tillstånd att föra över skjutvapen enligt 6 kap. 1 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
+| P2-PMFS-74 | RPSFS 2000:59 | 6 kap. 4 § första stycket vapenförordningen (1996:70) | 2026-06-01 | 3 kap. 2 § gäller ansökan om generellt tillstånd för vapenhandlare enligt 6 kap. 4 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409). |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -199,6 +320,11 @@ ersättas än om hänvisningen ska rättas.
 | FFFS | FFFS 2024:21 | ingressen | Ingressen anger bemyndigande i 5 kap. 2 § 5 "förordningen (2024:329) om bank- och finansieringsrörelse"; förordningen om bank- och finansieringsrörelse har nummer 2004:329. |
 | FFFS | FFFS 2025:2 | 6 kap. 1 § | 6 kap. 1 § hänvisar till "7 § inkassolagen (1974:82)" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna. |
 | HVMFS | HVMFS 2019:25 | 4 kap. 8 § | 4 kap. 8 § hänvisar till 25 och 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter har nummer 1998:1388. |
+| LMFS | LMFS 2022:5 | 14 § | 14 § hänvisar till 2 kap. 6 § fastighetsbildningslagen (1979:988). Fastighetsbildningslagen har SFS-nummer 1970:988; 1979:988 är numret på förordningen om svensk normaltid. |
+| CSNFS | CSNFS 2006:7 | 8 § | 8 §, i lydelse enligt CSNFS 2019:5, hänvisar till 3 a kap. 4 § utlänningslagen (2005:715). Utlänningslagen har SFS-nummer 2005:716. |
+| MIGRFS | MIGRFS 2026:11 | ingressen | Ingressen anger bemyndigande i 5 a kap. 5 § utlänningsförordningen (2006:716). Utlänningsförordningen har SFS-nummer 2006:97. |
+| MIGRFS | MIGRFS 2026:6 | ingressen | Ingressen anger bemyndigande i 13 § medborgarskapsförordningen (2001:2018). Medborgarskapsförordningen har SFS-nummer 2001:218. |
+| PMFS | RPSFS 2000:28 | ingressen | Ingressen anger bemyndigande i 53 § jaktförordningen (1987:259). Jaktförordningen har SFS-nummer 1987:905; 1987:259 är jaktlagen. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -207,18 +333,21 @@ ersättas än om hänvisningen ska rättas.
 | FFFS-2 | FFFS 2007:17 | FFFS 2024:8 | Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen (2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3. |
 | SOS-13 | SOSFS 2009:31 | HSLF-FS 2017:35 / HSLF-FS 2022:51 | Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade versionen på webben har kvar den gamla hänvisningen. |
 | TYPO-SOSFS 2009:31 | SOSFS 2009:31 | SOSFS 2011:16 | SOSFS 2011:16 rättade det felskrivna numret "(2002:11)" i 6 kap. 4 § till 2002:297. Den konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan 2023 (se SOS-14 och SOS-15). |
+| TYPO-CSNFS 2001:1 | CSNFS 2001:1 | CSNFS 2018:2 | Den konsoliderade versionen (t.o.m. CSNFS 2025:4) anger studiestödsförordningen (2000:665) i inledningen till de allmänna råden till 3 kap. 23 § första stycket 2 i 12 kap. Den tryckta ändringsförfattningen CSNFS 2018:2 anger det rätta numret 2000:655. |
 
 Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med data i `data/findings.csv`.
 
 ## Begränsningar
 
-- Elva av 91 samlingar är granskade. ELSÄK-FS och NFS hoppades över (se ovan). I den gemensamma samlingen HSLF-FS
-  granskades bara Socialstyrelsens egna föreskrifter.
+- 19 av 91 samlingar är granskade. ELSÄK-FS, NFS, SIFS och TRVFS hoppades över (se ovan). I den gemensamma
+  samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
+- Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
+  saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas.
 - Hänvisningar med lagens namn utan nummer ("socialtjänstlagen") kontrolleras bara för balkarna.
 - Paragrafhänvisningar kontrolleras bara när kapitlet står utskrivet direkt före lagen.
 - Konsoliderade versioner är inte officiella. Alla redovisade fynd har kontrollerats mot den tryckta
   författningen, men texten lästes ofta i den konsoliderade versionen. Det kan finnas fler avvikelser mellan
-  versionerna än de tre som redovisas ovan.
+  versionerna än de fyra som redovisas ovan.
 - Kandidater som inte redovisas som fynd finns i `results/candidates.jsonl`. Ingen av dem räknas som fynd, inte
   heller de som har granskats.
 - SFS-strukturen avser lydelsen 28 oktober 2026. Lagar som ändrats därefter kan ge både missade och falska fynd.
@@ -234,7 +363,11 @@ kostar 200 USD i månaden, och fas 1 använde en mindre del av en veckas kvot.
 
 Fas 2, omgång 1 (åtta samlingar, 209 föreskrifter, 1 767 lagrumshänvisningar, 137 kandidater) kördes natten till den
 10 december 2026, till största delen av Codex: hämtning, läsning, granskning och kontroll mot tryckt text. Claude
-Opus gjorde den andra granskningen av fynden. Tid och kvot för båda faserna redovisas i `docs/usage-log.md`.
+Opus gjorde den andra granskningen av fynden.
+
+Fas 2, omgång 2 (åtta samlingar, 304 föreskrifter, 2 502 lagrumshänvisningar, 232 kandidater) kördes den
+10 december 2026 på samma sätt: Codex för hämtning, läsning, granskning och kontroll mot tryckt text, Claude Opus för
+den andra granskningen. Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
 aktuella. Någon jämförelse görs därför inte här. Varje fynd behöver ändå läsas av en människa på myndigheten innan
@@ -245,5 +378,7 @@ det rättas.
 SFS-data: Sveriges riksdag via lexifina/sweden-law. Bevisramverk: Gustav Fredrikson, lean-swedish-law (CC0), som
 i sin tur bygger på Lexifinas lean-romania-law. Föreskrifterna har hämtats från Boverket, Finansinspektionen,
 Socialstyrelsen, Arbetsmiljöverket, Myndigheten för civilt försvar, Strålsäkerhetsmyndigheten, Kemikalieinspektionen,
-Skogsstyrelsen, Havs- och vattenmyndigheten, Energimarknadsinspektionen och Kronofogdemyndigheten. Författningar
+Skogsstyrelsen, Havs- och vattenmyndigheten, Energimarknadsinspektionen, Kronofogdemyndigheten, Lantmäteriet,
+Kammarkollegiet, Pensionsmyndigheten, Statistiska centralbyrån, Centrala studiestödsnämnden, Statens energimyndighet,
+Migrationsverket och Polismyndigheten. Författningar
 omfattas inte av upphovsrätt (1 kap. 9 § upphovsrättslagen).

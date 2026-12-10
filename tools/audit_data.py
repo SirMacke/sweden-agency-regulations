@@ -90,12 +90,15 @@ CONSOLIDATION_NOTES = {
     "TYPO-SOSFS 2009:31": "SOSFS 2011:16 rättade det felskrivna numret \"(2002:11)\" i 6 kap. 4 § till 2002:297. Den "
               "konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan "
               "2023 (se SOS-14 och SOS-15).",
+    "TYPO-CSNFS 2001:1": "Den konsoliderade versionen (t.o.m. CSNFS 2025:4) anger studiestödsförordningen (2000:665) i "
+              "inledningen till de allmänna råden till 3 kap. 23 § första stycket 2 i 12 kap. Den tryckta "
+              "ändringsförfattningen CSNFS 2018:2 anger det rätta numret 2000:655.",
 }
 
 
 def consolidation_diffs(collections, prints):
     dirs = {c["dir"] for c in collections}
-    for id_, coll in (("FFFS-2", "FFFS"), ("SOS-13", "SOS"), ("TYPO-SOSFS 2009:31", "SOS")):
+    for id_, coll in (("FFFS-2", "FFFS"), ("SOS-13", "SOS"), ("TYPO-SOSFS 2009:31", "SOS"), ("TYPO-CSNFS 2001:1", "CSNFS")):
         if coll in dirs:
             p = prints[id_]
             if p["found"] != "no":
