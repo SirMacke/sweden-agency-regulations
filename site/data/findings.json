@@ -12,7 +12,8 @@
       "class": "live",
       "note_sv": "Kunskapskrav för certifierade kontrollansvariga nämner den upphävda lagen (2006:545) om skyddsrum. Den ersattes den 1 juni 2026 av lagen (2026:440) om skyddsrum och skyddade utrymmen.",
       "printed_doc": "BFS 2025:4",
-      "lean_module": "AgencyLaw.F.BFS"
+      "lean_module": "AgencyLaw.F.BFS",
+      "note_en": "The knowledge requirements for certified quality controllers (kontrollansvariga) mention the repealed lagen (2006:545) om skyddsrum. It was replaced on 1 June 2026 by lagen (2026:440) om skyddsrum och skyddade utrymmen."
     },
     {
       "id": "BFS-2",
@@ -26,7 +27,8 @@
       "class": "live",
       "note_sv": "Samma punktlista nämner den upphävda förordningen (2006:638) om skyddsrum. Den ersattes den 1 juni 2026 av förordningen (2026:443) om skyddsrum och skyddade utrymmen.",
       "printed_doc": "BFS 2025:4",
-      "lean_module": "AgencyLaw.F.BFS"
+      "lean_module": "AgencyLaw.F.BFS",
+      "note_en": "The same list mentions the repealed förordningen (2006:638) om skyddsrum. It was replaced on 1 June 2026 by förordningen (2026:443) om skyddsrum och skyddade utrymmen."
     },
     {
       "id": "BFS-3",
@@ -40,7 +42,8 @@
       "class": "legacy",
       "note_sv": "Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas?",
       "printed_doc": "BFS 2016:10",
-      "lean_module": "AgencyLaw.F.BFS"
+      "lean_module": "AgencyLaw.F.BFS",
+      "note_en": "The regulations supplement förordningen (2016:880), which ceased to apply at the end of February 2017 but still applies to applications submitted by 28 February 2017. Question: is BFS 2016:10 still needed, or can it be repealed?"
     },
     {
       "id": "FFFS-1",
@@ -54,7 +57,8 @@
       "class": "legacy",
       "note_sv": "1 § i lydelse enligt FFFS 2018:22 (i kraft 2019-01-01) anger att auktoriserade marknadsplatser ska föra en förteckning enligt 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. Den lagen upphävdes den 1 januari 2019 genom lagen (2018:1625), som endast gäller vissa offentliga funktionärer, och föreskriften hänvisar därför till en paragraf som inte längre gäller. Om föreskriften har stöd i annan lag har inte prövats här.",
       "printed_doc": "FFFS 2018:22",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "1 §, as amended by FFFS 2018:22 (in force from 1 January 2019), requires authorized marketplaces to keep a register under 13 § lagen (2000:1087) om anmälningsskyldighet för vissa innehav av finansiella instrument. That act was repealed on 1 January 2019 by lagen (2018:1625), which applies only to certain public officials, so the regulation refers to a section that no longer applies. Whether the regulation has a basis in another act has not been examined here."
     },
     {
       "id": "FFFS-3",
@@ -68,7 +72,8 @@
       "class": "live",
       "note_sv": "4 kap. 11 § hänvisar vid omröstning i disciplinnämnden till 18 § förvaltningslagen (1986:223). Den lagen upphävdes den 1 juli 2018 och ersattes av förvaltningslagen (2017:900), där omröstning regleras i 29 §.",
       "printed_doc": "FFFS 2007:17",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "4 kap. 11 § refers, for votes in the disciplinary board, to 18 § förvaltningslagen (1986:223). That act was repealed on 1 July 2018 and replaced by förvaltningslagen (2017:900), where voting is governed by 29 §."
     },
     {
       "id": "FFFS-4",
@@ -82,7 +87,8 @@
       "class": "live",
       "note_sv": "Tabellen över verksamhetskoder i 5 § (konsoliderad version t.o.m. FFFS 2024:9) hänvisar till \"2 kap. 15 § lagen (2007:528) om värdepappersmarknaden\". 2 kap. i den lagen innehåller endast 1–6 §§ och någon 15 § tycks inte ha funnits; avsikten är troligen undantagen från tillståndsplikt i 2 kap. 5 §.",
       "printed_doc": "FFFS 2021:18",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "The table of business codes in 5 § (consolidated version up to FFFS 2024:9) refers to \"2 kap. 15 § lagen (2007:528) om värdepappersmarknaden\". Chapter 2 of that act contains only 1–6 §§, and a 15 § seems never to have existed; the intended reference is probably the exemptions from the authorization requirement in 2 kap. 5 §."
     },
     {
       "id": "FFFS-5",
@@ -96,7 +102,8 @@
       "class": "live",
       "note_sv": "Bilaga 3, 21 b § (post AA.V.1 Reservfond) hänvisar till 13 kap. 24 § försäkringsrörelselagen (2010:2043). Den paragrafen upphävdes den 1 juli 2016 genom lag (2016:121); reservfond i försäkringsföreningar regleras nu genom 13 kap. 8 § lagen (2018:672) om ekonomiska föreningar.",
       "printed_doc": "FFFS 2020:20",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "Annex 3, 21 b § (item AA.V.1 Reserve fund) refers to 13 kap. 24 § försäkringsrörelselagen (2010:2043). That section was repealed on 1 July 2016 by lag (2016:121); the reserve fund of insurance associations is now governed by 13 kap. 8 § lagen (2018:672) om ekonomiska föreningar."
     },
     {
       "id": "FFFS-6",
@@ -110,7 +117,8 @@
       "class": "live",
       "note_sv": "2 kap. 4 § (lydelse från 2020-01-01) definierar koncern bl.a. enligt lagen (1987:667) om ekonomiska föreningar. Den lagen upphävdes den 1 juli 2018 och ersattes av lagen (2018:672) om ekonomiska föreningar.",
       "printed_doc": "FFFS 2015:19",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "2 kap. 4 § (wording from 1 January 2020) defines a group partly by reference to lagen (1987:667) om ekonomiska föreningar. That act was repealed on 1 July 2018 and replaced by lagen (2018:672) om ekonomiska föreningar."
     },
     {
       "id": "FFFS-7",
@@ -124,7 +132,8 @@
       "class": "live",
       "note_sv": "Bilaga 3, 33 § (post AA.V.1 Reservfond) hänvisar, jämte 13 kap. 8 § lagen (2018:672), till 13 kap. 24 § försäkringsrörelselagen (2010:2043). Den paragrafen upphävdes redan den 1 juli 2016 genom lag (2016:121).",
       "printed_doc": "FFFS 2019:23",
-      "lean_module": "AgencyLaw.F.FFFS"
+      "lean_module": "AgencyLaw.F.FFFS",
+      "note_en": "Annex 3, 33 § (item AA.V.1 Reserve fund) refers, alongside 13 kap. 8 § lagen (2018:672), to 13 kap. 24 § försäkringsrörelselagen (2010:2043). That section was repealed as early as 1 July 2016 by lag (2016:121)."
     },
     {
       "id": "SOS-1",
@@ -138,7 +147,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till 2 § lagen (1994:953) om åligganden för personal inom hälso- och sjukvården, som upphävdes den 1 januari 1999 (ersatt av lagen (1998:531), som i sin tur ersattes av patientsäkerhetslagen (2010:659) 2011). Övergångsregeln 13 § lagen (1998:532) omfattar hänvisningar i 'lag eller annan författning' och därmed även myndighetsföreskrifter, men den pekar på lagen (1998:531) som i sin tur upphävdes den 1 januari 2011.",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to 2 § lagen (1994:953) om åligganden för personal inom hälso- och sjukvården, which was repealed on 1 January 1999 (replaced by lagen (1998:531), itself replaced by patientsäkerhetslagen (2010:659) in 2011). The transitional rule in 13 § lagen (1998:532) covers references in 'lag eller annan författning' (an act or other statute) and so also agency regulations, but it points to lagen (1998:531), which in turn was repealed on 1 January 2011."
     },
     {
       "id": "SOS-2",
@@ -152,7 +162,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till 6 § lagen (1984:542) om behörighet att utöva yrke inom hälso- och sjukvården m.m., som upphävdes den 1 januari 1999; behörighetsreglerna finns i dag i patientsäkerhetslagen (2010:659). Övergångsregeln 13 § lagen (1998:532) omfattar hänvisningar i 'lag eller annan författning' och därmed även myndighetsföreskrifter, men den pekar på lagen (1998:531) som i sin tur upphävdes den 1 januari 2011.",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to 6 § lagen (1984:542) om behörighet att utöva yrke inom hälso- och sjukvården m.m., which was repealed on 1 January 1999; the rules on professional qualifications are now in patientsäkerhetslagen (2010:659). The transitional rule in 13 § lagen (1998:532) covers references in 'lag eller annan författning' (an act or other statute) and so also agency regulations, but it points to lagen (1998:531), which in turn was repealed on 1 January 2011."
     },
     {
       "id": "SOS-3",
@@ -166,7 +177,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till 15 § förordningen (1994:1290) om åligganden för personal inom hälso- och sjukvården, som upphävdes den 1 januari 1999 (ersatt av förordningen (1998:1513), i sin tur ersatt av patientsäkerhetsförordningen (2010:1369) 2011).",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to 15 § förordningen (1994:1290) om åligganden för personal inom hälso- och sjukvården, which was repealed on 1 January 1999 (replaced by förordningen (1998:1513), itself replaced by patientsäkerhetsförordningen (2010:1369) in 2011)."
     },
     {
       "id": "SOS-4",
@@ -180,7 +192,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till 3 § förordningen (1996:933) om verksamhetschef inom hälso- och sjukvården, som upphävdes den 1 april 2017 genom hälso- och sjukvårdsförordningen (2017:80).",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to 3 § förordningen (1996:933) om verksamhetschef inom hälso- och sjukvården, which was repealed on 1 April 2017 by hälso- och sjukvårdsförordningen (2017:80)."
     },
     {
       "id": "SOS-5",
@@ -194,7 +207,8 @@
       "class": "live",
       "note_sv": "Kommentartexten anger att implantat regleras av lagen (1993:584) om medicintekniska produkter, som upphävdes den 15 juli 2021 och ersattes av lagen (2021:600) med kompletterande bestämmelser till EU:s förordningar om medicintekniska produkter.",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary states that implants are governed by lagen (1993:584) om medicintekniska produkter, which was repealed on 15 July 2021 and replaced by lagen (2021:600) med kompletterande bestämmelser till EU:s förordningar om medicintekniska produkter."
     },
     {
       "id": "SOS-6",
@@ -208,7 +222,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till lagen (1994:954) om disciplinpåföljd m.m. på hälso- och sjukvårdens område, som upphävdes den 1 januari 1999; motsvarande regler finns i dag i patientsäkerhetslagen (2010:659). Övergångsregeln 13 § lagen (1998:532) omfattar hänvisningar i 'lag eller annan författning' och därmed även myndighetsföreskrifter, men den pekar på lagen (1998:531) som i sin tur upphävdes den 1 januari 2011.",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to lagen (1994:954) om disciplinpåföljd m.m. på hälso- och sjukvårdens område, which was repealed on 1 January 1999; the corresponding rules are now in patientsäkerhetslagen (2010:659). The transitional rule in 13 § lagen (1998:532) covers references in 'lag eller annan författning' (an act or other statute) and so also agency regulations, but it points to lagen (1998:531), which in turn was repealed on 1 January 2011."
     },
     {
       "id": "SOS-7",
@@ -222,7 +237,8 @@
       "class": "live",
       "note_sv": "3 § (lydelse enligt HSLF-FS 2017:24) och 27 § hänvisar till avfallsförordningen (2011:927), som upphävdes den 1 augusti 2020 och ersattes av avfallsförordningen (2020:614); den senare ändringen HSLF-FS 2020:82 rättade inte detta. Ingen allmän hänvisningsregel finns i den nya förordningen.",
       "printed_doc": "HSLF-FS 2017:24",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "3 § (as amended by HSLF-FS 2017:24) and 27 § refer to avfallsförordningen (2011:927), which was repealed on 1 August 2020 and replaced by avfallsförordningen (2020:614); the later amendment HSLF-FS 2020:82 did not correct this. The new ordinance has no general redirect rule."
     },
     {
       "id": "SOS-8",
@@ -236,7 +252,8 @@
       "class": "live",
       "note_sv": "2 § avgränsar vilka skjutvapen som avses genom 1 kap. 2 och 3 §§ och 2 kap. 1 och 2 §§ vapenlagen (1996:67), som upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408), som saknar en allmän hänvisningsregel. Senaste ändring av föreskrifterna är HSLF-FS 2017:18; ingen senare ändring har hittats.",
       "printed_doc": "SOSFS 2008:21",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "2 § defines the firearms concerned by reference to 1 kap. 2 and 3 §§ and 2 kap. 1 and 2 §§ vapenlagen (1996:67), which was repealed on 1 June 2026 and replaced by vapenlagen (2026:408), which has no general redirect rule. The latest amendment to the regulations is HSLF-FS 2017:18; no later amendment has been found."
     },
     {
       "id": "SOS-9",
@@ -250,7 +267,8 @@
       "class": "live",
       "note_sv": "7 a § (HSLF-FS 2017:14) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation.",
       "printed_doc": "HSLF-FS 2017:14",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "7 a § (HSLF-FS 2017:14) refers to 6 kap. 7 § patientdatalagen (2008:355), but all of chapter 6 was repealed on 1 January 2023 by SFS 2022:915; the rules on shared records are now in lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."
     },
     {
       "id": "SOS-10",
@@ -264,7 +282,8 @@
       "class": "live",
       "note_sv": "3 a § (HSLF-FS 2017:13) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation.",
       "printed_doc": "HSLF-FS 2017:13",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "3 a § (HSLF-FS 2017:13) refers to 6 kap. 7 § patientdatalagen (2008:355), but all of chapter 6 was repealed on 1 January 2023 by SFS 2022:915; the rules on shared records are now in lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."
     },
     {
       "id": "SOS-11",
@@ -278,7 +297,8 @@
       "class": "live",
       "note_sv": "1 kap. 5 § hänvisar till lagen (2002:297) om biobanker i hälso- och sjukvården m.m. för krav på information och samtycke; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38), som saknar en allmän hänvisningsregel.",
       "printed_doc": "SOSFS 2009:30",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "1 kap. 5 § refers to lagen (2002:297) om biobanker i hälso- och sjukvården m.m. for the requirements on information and consent; the act was repealed on 1 July 2023 and replaced by biobankslagen (2023:38), which has no general redirect rule."
     },
     {
       "id": "SOS-12",
@@ -292,7 +312,8 @@
       "class": "live",
       "note_sv": "6 a § (HSLF-FS 2017:34) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation.",
       "printed_doc": "HSLF-FS 2017:34",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "6 a § (HSLF-FS 2017:34) refers to 6 kap. 7 § patientdatalagen (2008:355), but all of chapter 6 was repealed on 1 January 2023 by SFS 2022:915; the rules on shared records are now in lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."
     },
     {
       "id": "SOS-14",
@@ -306,7 +327,8 @@
       "class": "live",
       "note_sv": "1 kap. 6 § hänvisar till lagen (2002:297) om biobanker i hälso- och sjukvården m.m. för krav på information och samtycke; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38).",
       "printed_doc": "SOSFS 2009:31",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "1 kap. 6 § refers to lagen (2002:297) om biobanker i hälso- och sjukvården m.m. for the requirements on information and consent; the act was repealed on 1 July 2023 and replaced by biobankslagen (2023:38)."
     },
     {
       "id": "SOS-15",
@@ -320,7 +342,8 @@
       "class": "live",
       "note_sv": "2 kap. 4 § (lydelse enligt SOSFS 2013:14) hänvisar till 4 kap. 9 § lagen (2002:297) om villkoren för att lägga ned en biobank; lagen upphävdes den 1 juli 2023 och ersattes av biobankslagen (2023:38).",
       "printed_doc": "SOSFS 2009:31",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "2 kap. 4 § (as amended by SOSFS 2013:14) refers to 4 kap. 9 § lagen (2002:297) for the conditions for closing down a biobank; the act was repealed on 1 July 2023 and replaced by biobankslagen (2023:38)."
     },
     {
       "id": "SOS-16",
@@ -334,7 +357,8 @@
       "class": "live",
       "note_sv": "9 a § (HSLF-FS 2017:35) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation.",
       "printed_doc": "HSLF-FS 2017:35",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "9 a § (HSLF-FS 2017:35) refers to 6 kap. 7 § patientdatalagen (2008:355), but all of chapter 6 was repealed on 1 January 2023 by SFS 2022:915; the rules on shared records are now in lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."
     },
     {
       "id": "SOS-17",
@@ -348,7 +372,8 @@
       "class": "live",
       "note_sv": "4 a § (HSLF-FS 2017:36) hänvisar till 6 kap. 7 § patientdatalagen (2008:355), men hela 6 kap. upphävdes den 1 januari 2023 genom SFS 2022:915; reglerna om sammanhållen dokumentation finns nu i lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation.",
       "printed_doc": "HSLF-FS 2017:36",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "4 a § (HSLF-FS 2017:36) refers to 6 kap. 7 § patientdatalagen (2008:355), but all of chapter 6 was repealed on 1 January 2023 by SFS 2022:915; the rules on shared records are now in lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation."
     },
     {
       "id": "SOS-18",
@@ -362,7 +387,8 @@
       "class": "live",
       "note_sv": "Det allmänna rådet till 4 § hänvisar till socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400), som saknar en allmän hänvisningsregel. Föreskrifterna upphävs den 1 mars 2027 genom HSLF-FS 2026:35.",
       "printed_doc": "SOSFS 2012:6",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The general advice to 4 § refers to socialtjänstlagen (2001:453), which was repealed on 1 July 2025 and was replaced by socialtjänstlagen (2025:400), which has no general redirect rule. The regulations will be repealed on 1 March 2027 by HSLF-FS 2026:35."
     },
     {
       "id": "SOS-19",
@@ -376,7 +402,8 @@
       "class": "live",
       "note_sv": "5 § hänvisar till läkemedelsförteckningen enligt lagen (2005:258) om läkemedelsförteckning, som upphävdes den 1 maj 2021 och ersattes av lagen (2018:1212) om nationell läkemedelslista.",
       "printed_doc": "SOSFS 2012:16",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "5 § refers to the medication record under lagen (2005:258) om läkemedelsförteckning, which was repealed on 1 May 2021 and replaced by lagen (2018:1212) om nationell läkemedelslista."
     },
     {
       "id": "SOS-20",
@@ -390,7 +417,8 @@
       "class": "live",
       "note_sv": "Blanketterna i bilagorna 1 och 3 hänvisar till 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall och till 3 § 3 steriliseringslagen; lagen upphävdes den 1 juli 2025 (ersatt av lagen (2024:238) om fastställande av kön i vissa fall) och 3 § steriliseringslagen har sedan dess bara två punkter (SFS 2024:240).",
       "printed_doc": "HSLF-FS 2016:6",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The forms in annexes 1 and 3 refer to 1 § lagen (1972:119) om fastställande av könstillhörighet i vissa fall and to 3 § 3 steriliseringslagen. The act was repealed on 1 July 2025 (replaced by lagen (2024:238) om fastställande av kön i vissa fall), and since then 3 § steriliseringslagen has only two items (SFS 2024:240)."
     },
     {
       "id": "SOS-21",
@@ -404,7 +432,8 @@
       "class": "legacy",
       "note_sv": "Föreskrifterna kompletterar förordningen (2015:454) om statsbidrag till kvinno- och tjejjourer (ingressen och 1 §), som upphävdes den 1 januari 2023 och ersattes av förordningen (2022:257); den gamla förordningen gäller bara för bidrag som beviljats före 2023.",
       "printed_doc": "HSLF-FS 2016:61",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The regulations supplement förordningen (2015:454) om statsbidrag till kvinno- och tjejjourer (preamble and 1 §), which was repealed on 1 January 2023 and replaced by förordningen (2022:257); the old ordinance applies only to grants awarded before 2023."
     },
     {
       "id": "SOS-22",
@@ -418,7 +447,8 @@
       "class": "live",
       "note_sv": "7 § och 9 § (bevis om rätt att använda yrkestiteln undersköterska) hänvisar till socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400), som saknar en allmän hänvisningsregel.",
       "printed_doc": "HSLF-FS 2023:20",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "7 § and 9 § (proof of the right to use the professional title undersköterska, assistant nurse) refer to socialtjänstlagen (2001:453), which was repealed on 1 July 2025 and was replaced by socialtjänstlagen (2025:400), which has no general redirect rule."
     },
     {
       "id": "SOS-23",
@@ -432,7 +462,8 @@
       "class": "live",
       "note_sv": "7 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; 2 § hänvisar i gällande lydelse (t.o.m. HSLF-FS 2025:42) till socialtjänstlagen (2025:400), men 7 § har inte ändrats.",
       "printed_doc": "HSLF-FS 2022:49",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "7 § refers to the duty of confidentiality in socialtjänstlagen (2001:453), which was repealed on 1 July 2025. 2 §, as currently worded (up to HSLF-FS 2025:42), refers to socialtjänstlagen (2025:400), but 7 § has not been amended."
     },
     {
       "id": "SOS-24",
@@ -446,7 +477,8 @@
       "class": "live",
       "note_sv": "3 kap. 3 och 5 §§ (allmänna råd) och 5 kap. 2 § hänvisar till tystnadsplikt i socialtjänstlagen (2001:453), som upphävdes den 1 juli 2025; ändringen HSLF-FS 2025:45 uppdaterade andra hänvisningar till socialtjänstlagen (2025:400) men inte dessa.",
       "printed_doc": "HSLF-FS 2025:3",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "3 kap. 3 and 5 §§ (general advice) and 5 kap. 2 § refer to the duty of confidentiality in socialtjänstlagen (2001:453), which was repealed on 1 July 2025. The amendment HSLF-FS 2025:45 updated other references to socialtjänstlagen (2025:400), but not these."
     },
     {
       "id": "SOS-25",
@@ -460,7 +492,8 @@
       "class": "live",
       "note_sv": "Kommentartexten hänvisar till 2 c § hälso- och sjukvårdslagen (1982:763, HSL), som upphävdes den 1 april 2017 och ersattes av hälso- och sjukvårdslagen (2017:30). Föreskriften har inga ändringar, så den tryckta grundförfattningen är gällande text.",
       "printed_doc": "SOSFS 1996:28",
-      "lean_module": "AgencyLaw.F.SOS"
+      "lean_module": "AgencyLaw.F.SOS",
+      "note_en": "The commentary refers to 2 c § hälso- och sjukvårdslagen (1982:763, HSL), which was repealed on 1 April 2017 and replaced by hälso- och sjukvårdslagen (2017:30). The regulation has never been amended, so the printed base regulation is the current text."
     },
     {
       "id": "P2-KIFS-1",
@@ -474,7 +507,8 @@
       "class": "live",
       "note_sv": "12 kap. 7 §, i lydelse enligt KIFS 2020:6, anger att det av förordningen (2007:1205) med instruktion för Läkemedelsverket framgår att Giftinformationscentralen är det utsedda organet i Sverige. Den förordningen upphävdes den 1 april 2020 och ersattes av förordningen (2020:57) med instruktion för Läkemedelsverket, där uppgiften finns i 20 §.",
       "printed_doc": "KIFS 2020:6",
-      "lean_module": "AgencyLaw.F.KIFS"
+      "lean_module": "AgencyLaw.F.KIFS",
+      "note_en": "12 kap. 7 §, as amended by KIFS 2020:6, states that under förordningen (2007:1205) med instruktion för Läkemedelsverket, Giftinformationscentralen is the designated body in Sweden. That ordinance was repealed on 1 April 2020 and replaced by förordningen (2020:57) med instruktion för Läkemedelsverket, where the task is set out in 20 §."
     },
     {
       "id": "P2-SKSFS-1",
@@ -488,7 +522,8 @@
       "class": "live",
       "note_sv": "Enligt 7 kap. 5 § får växtdelar och plantor saluföras endast om de står i överensstämmelse med växtskyddslagen (1972:318) eller föreskrifter som meddelats med stöd av den. Lagen upphävdes den 1 juli 2022 och ersattes av växtskyddslagen (2022:725).",
       "printed_doc": "SKSFS 2002:2",
-      "lean_module": "AgencyLaw.F.SKSFS"
+      "lean_module": "AgencyLaw.F.SKSFS",
+      "note_en": "Under 7 kap. 5 §, plant parts and plants may be marketed only if they comply with växtskyddslagen (1972:318) or regulations issued under it. The act was repealed on 1 July 2022 and replaced by växtskyddslagen (2022:725)."
     },
     {
       "id": "P2-EIFS-1",
@@ -502,7 +537,8 @@
       "class": "legacy",
       "note_sv": "Enligt 1 § gäller föreskrifterna de risk- och sårbarhetsanalyser och åtgärdsplaner som ska upprättas enligt 3 kap. 9 c § ellagen (1997:857). Den paragrafen upphävdes den 1 juli 2022 (SFS 2022:596) och kraven finns nu i 3 kap. 45 § ellagen; föreskrifterna meddelades med stöd av elförordningen (2013:208), som upphävdes den 1 juni 2023.",
       "printed_doc": "EIFS 2013:3",
-      "lean_module": "AgencyLaw.F.EIFS"
+      "lean_module": "AgencyLaw.F.EIFS",
+      "note_en": "Under 1 §, the regulations apply to the risk and vulnerability analyses and action plans required by 3 kap. 9 c § ellagen (1997:857). That section was repealed on 1 July 2022 (SFS 2022:596), and the requirements are now in 3 kap. 45 § ellagen. The regulations were issued under elförordningen (2013:208), which was repealed on 1 June 2023."
     },
     {
       "id": "P2-EIFS-2",
@@ -516,7 +552,8 @@
       "class": "live",
       "note_sv": "2 kap. 5 § hänvisar till lagen (1997:614) om kommunal redovisning. Den lagen upphävdes redan den 1 januari 2019 och ersattes av lagen (2018:597) om kommunal bokföring och redovisning.",
       "printed_doc": "EIFS 2022:11",
-      "lean_module": "AgencyLaw.F.EIFS"
+      "lean_module": "AgencyLaw.F.EIFS",
+      "note_en": "2 kap. 5 § refers to lagen (1997:614) om kommunal redovisning. That act was repealed as early as 1 January 2019 and replaced by lagen (2018:597) om kommunal bokföring och redovisning."
     },
     {
       "id": "P2-MCFFS-1",
@@ -530,7 +567,8 @@
       "class": "live",
       "note_sv": "Undantagen i 1 kap. 3 och 5 §§, 2 kap. 5–7 §§ och 3 kap. 4 § hänvisar till vapenlagen (1996:67). Den lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408).",
       "printed_doc": "MCFFS 2026:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The exemptions in 1 kap. 3 and 5 §§, 2 kap. 5–7 §§ and 3 kap. 4 § refer to vapenlagen (1996:67). That act was repealed on 1 June 2026 and replaced by vapenlagen (2026:408)."
     },
     {
       "id": "P2-MCFFS-2",
@@ -544,7 +582,8 @@
       "class": "live",
       "note_sv": "Undantagen från tillståndsplikt i 2 kap. 2, 4 och 5 §§ hänvisar till vapenlagen (1996:67). Den lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408).",
       "printed_doc": "MCFFS 2026:3",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The exemptions from the permit requirement in 2 kap. 2, 4 and 5 §§ refer to vapenlagen (1996:67). That act was repealed on 1 June 2026 and replaced by vapenlagen (2026:408)."
     },
     {
       "id": "P2-MCFFS-3",
@@ -558,7 +597,8 @@
       "class": "live",
       "note_sv": "Anmärkning 2 till avsnitt 16.1.2 i bilagan anger att transport av avfall även regleras i avfallsförordningen (2011:927). Den förordningen upphävdes redan den 1 augusti 2020 och ersattes av avfallsförordningen (2020:614).",
       "printed_doc": "MSBFS 2024:11",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Note 2 to section 16.1.2 of the annex states that the transport of waste is also governed by avfallsförordningen (2011:927). That ordinance was repealed as early as 1 August 2020 and replaced by avfallsförordningen (2020:614)."
     },
     {
       "id": "P2-MCFFS-4",
@@ -572,7 +612,8 @@
       "class": "live",
       "note_sv": "Punkt 1 i bilagan beskriver vård och omsorg bland annat som verksamhet enligt socialtjänstlagen (2001:453). Den lagen upphävdes den 1 juli 2025 och ersattes av socialtjänstlagen (2025:400).",
       "printed_doc": "MSBFS 2021:8",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 1 of the annex describes health and social care as including activities under socialtjänstlagen (2001:453). That act was repealed on 1 July 2025 and replaced by socialtjänstlagen (2025:400)."
     },
     {
       "id": "P2-MCFFS-5",
@@ -586,7 +627,8 @@
       "class": "live",
       "note_sv": "Punkt 4 i bilagan avser byggnader med verksamhet som kräver tillstånd enligt lagen (1966:742) om hotell- och pensionatrörelse. Den lagen upphävdes den 1 januari 2025 och ersattes av lagen (2024:1082) om hotell- och pensionatsrörelser, som i stället kräver anmälan till Polismyndigheten.",
       "printed_doc": "MSBFS 2021:8",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 4 of the annex covers buildings with activities that require a permit under lagen (1966:742) om hotell- och pensionatrörelse. That act was repealed on 1 January 2025 and replaced by lagen (2024:1082) om hotell- och pensionatsrörelser, which instead requires notification to Polismyndigheten."
     },
     {
       "id": "P2-MCFFS-6",
@@ -600,7 +642,8 @@
       "class": "legacy",
       "note_sv": "1 kap. 1 § anger att föreskrifterna gäller säkerhetskrav enligt 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, med stöd av vilken föreskrifterna också meddelades. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap.",
       "printed_doc": "MSBFS 2020:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "1 kap. 1 § states that the regulations concern security requirements under 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, under which the regulations were also issued. That ordinance was repealed on 1 October 2022 and replaced by förordningen (2022:524) om statliga myndigheters beredskap."
     },
     {
       "id": "P2-MCFFS-7",
@@ -614,7 +657,8 @@
       "class": "legacy",
       "note_sv": "5 kap. 1 § ställer särskilda krav på myndigheter som har ett särskilt ansvar för krisberedskapen enligt 10 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap.",
       "printed_doc": "MSBFS 2020:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "5 kap. 1 § sets specific requirements for agencies with special responsibility for crisis preparedness under 10 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap. That ordinance was repealed on 1 October 2022 and replaced by förordningen (2022:524) om statliga myndigheters beredskap."
     },
     {
       "id": "P2-MCFFS-8",
@@ -628,7 +672,8 @@
       "class": "legacy",
       "note_sv": "1 kap. 1 § anger att föreskrifterna gäller säkerhetskrav enligt 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, med stöd av vilken föreskrifterna också meddelades. Den förordningen upphävdes den 1 oktober 2022 och ersattes av förordningen (2022:524) om statliga myndigheters beredskap.",
       "printed_doc": "MSBFS 2020:6",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "1 kap. 1 § states that the regulations concern security requirements under 19 § förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap, under which the regulations were also issued. That ordinance was repealed on 1 October 2022 and replaced by förordningen (2022:524) om statliga myndigheters beredskap."
     },
     {
       "id": "P2-MCFFS-9",
@@ -642,7 +687,8 @@
       "class": "live",
       "note_sv": "2 § hänvisar till signalen beredskapslarm enligt 24 § förordningen (2006:942) om krisberedskap och höjd beredskap. Den förordningen upphävdes den 1 april 2016; signalen beskrivs nu i 10 § förordningen (2015:1053) om totalförsvar och höjd beredskap.",
       "printed_doc": "MSBFS 2011:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § refers to the alert signal beredskapslarm under 24 § förordningen (2006:942) om krisberedskap och höjd beredskap. That ordinance was repealed on 1 April 2016; the signal is now described in 10 § förordningen (2015:1053) om totalförsvar och höjd beredskap."
     },
     {
       "id": "P2-MCFFS-10",
@@ -656,7 +702,8 @@
       "class": "legacy",
       "note_sv": "1 kap. 2 § ger begreppen samma betydelse som i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "MSBFS 2009:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "1 kap. 2 § gives terms the same meaning as in lagen (1988:868) om brandfarliga och explosiva varor. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-11",
@@ -670,7 +717,8 @@
       "class": "legacy",
       "note_sv": "1 kap. 2 § ger begreppen samma betydelse som i förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "MSBFS 2009:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "1 kap. 2 § gives terms the same meaning as in förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-12",
@@ -684,7 +732,8 @@
       "class": "legacy",
       "note_sv": "Definitionerna av ackrediterat certifieringsorgan, kontrollorgan och laboratorium i 1 kap. 2 § hänvisar till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll.",
       "printed_doc": "MSBFS 2009:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The definitions of accredited certification body, inspection body and laboratory in 1 kap. 2 § refer to lagen (1992:1119) om teknisk kontroll. That act was repealed on 1 August 2011 and replaced by lagen (2011:791) om ackreditering och teknisk kontroll."
     },
     {
       "id": "P2-MCFFS-13",
@@ -698,7 +747,8 @@
       "class": "legacy",
       "note_sv": "Föreskrifterna gäller undantag från underrättelseskyldigheten enligt 3 kap. 3 § första stycket lagen (2006:545) om skyddsrum (rubriken, 1 och 2 §§). Lagen upphävdes den 1 juni 2026 och ersattes av lagen (2026:440) om skyddsrum och skyddade utrymmen, där underrättelseskyldigheten finns i 3 kap. 2 §.",
       "printed_doc": "SRVFS 2006:6",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The regulations concern exemptions from the duty to notify under the first paragraph of 3 kap. 3 § lagen (2006:545) om skyddsrum (title, 1 and 2 §§). The act was repealed on 1 June 2026 and replaced by lagen (2026:440) om skyddsrum och skyddade utrymmen, where the duty to notify is in 3 kap. 2 §."
     },
     {
       "id": "P2-MCFFS-14",
@@ -712,7 +762,8 @@
       "class": "legacy",
       "note_sv": "1 § hänvisar till 3 kap. 2 § andra stycket förordningen (2006:638) om skyddsrum, med stöd av vilken föreskrifterna meddelades. Förordningen upphävdes den 1 juni 2026 och ersattes av förordningen (2026:443) om skyddsrum och skyddade utrymmen.",
       "printed_doc": "SRVFS 2006:6",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "1 § refers to the second paragraph of 3 kap. 2 § förordningen (2006:638) om skyddsrum, under which the regulations were issued. The ordinance was repealed on 1 June 2026 and replaced by förordningen (2026:443) om skyddsrum och skyddade utrymmen."
     },
     {
       "id": "P2-MCFFS-15",
@@ -726,7 +777,8 @@
       "class": "legacy",
       "note_sv": "2 § ger begreppen samma betydelse som i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SRVFS 2004:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § gives terms the same meaning as in lagen (1988:868) om brandfarliga och explosiva varor. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-16",
@@ -740,7 +792,8 @@
       "class": "legacy",
       "note_sv": "2 § ger begreppen samma betydelse som i förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SRVFS 2004:7",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § gives terms the same meaning as in förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-18",
@@ -754,7 +807,8 @@
       "class": "legacy",
       "note_sv": "Punkt 1.2 anger att väteperoxid är brandfarlig vara enligt lagen (1988:868) om brandfarliga och explosiva varor, och punkt 12.1 hänvisar till samma lag för ansvar. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1999:2",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 1.2 states that hydrogen peroxide is a flammable good under lagen (1988:868) om brandfarliga och explosiva varor, and item 12.1 refers to the same act for penalties. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-19",
@@ -768,7 +822,8 @@
       "class": "legacy",
       "note_sv": "Definitionen av ackrediterat kontrollorgan i tredjepartsställning i 2.1 hänvisar till lagen (1992:1119) om teknisk kontroll. Den lagen upphävdes den 1 augusti 2011 och ersattes av lagen (2011:791) om ackreditering och teknisk kontroll.",
       "printed_doc": "SÄIFS 1998:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The definition of an accredited third-party inspection body in 2.1 refers to lagen (1992:1119) om teknisk kontroll. That act was repealed on 1 August 2011 and replaced by lagen (2011:791) om ackreditering och teknisk kontroll."
     },
     {
       "id": "P2-MCFFS-20",
@@ -782,7 +837,8 @@
       "class": "legacy",
       "note_sv": "Punkt 6.1 anger att bestämmelser om ansvar och förverkande finns i lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1998:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 6.1 states that the provisions on penalties and forfeiture are in lagen (1988:868) om brandfarliga och explosiva varor. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-21",
@@ -796,7 +852,8 @@
       "class": "legacy",
       "note_sv": "Punkt 1.2, förkortningen LBE i 2.1 och punkt 11.1 hänvisar till lagen (1988:868) om brandfarliga och explosiva varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1996:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 1.2, the abbreviation LBE in 2.1 and item 11.1 refer to lagen (1988:868) om brandfarliga och explosiva varor. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-22",
@@ -810,7 +867,8 @@
       "class": "legacy",
       "note_sv": "Förkortningen FBE i 2.1 avser förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1996:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "The abbreviation FBE in 2.1 refers to förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-23",
@@ -824,7 +882,8 @@
       "class": "legacy",
       "note_sv": "Punkt 1.2 anger att ammoniumnitrat är brandfarlig vara enligt lagen (1988:868) om brandfarliga och explosiva varor och förordningen (1988:1145). Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1995:6",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 1.2 states that ammonium nitrate is a flammable good under lagen (1988:868) om brandfarliga och explosiva varor and förordningen (1988:1145). The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-24",
@@ -838,7 +897,8 @@
       "class": "legacy",
       "note_sv": "Punkt 1.2 hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1995:6",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "Item 1.2 also refers to förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-25",
@@ -852,7 +912,8 @@
       "class": "legacy",
       "note_sv": "2 § anger att bestämmelserna om brandfarliga varor i lagen (1988:868) om brandfarliga och explosiva varor gäller för NC-varor. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § states that the provisions on flammable goods in lagen (1988:868) om brandfarliga och explosiva varor apply to NC goods. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-26",
@@ -866,7 +927,8 @@
       "class": "legacy",
       "note_sv": "2 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § also refers to förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-27",
@@ -880,7 +942,8 @@
       "class": "legacy",
       "note_sv": "10 § gör undantag från kravet på varningsanslag enligt 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "10 § makes an exemption from the requirement for warning signs under 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-28",
@@ -894,7 +957,8 @@
       "class": "legacy",
       "note_sv": "11 § gäller tillstånd till hantering enligt 11 § första stycket lagen (1988:868) om brandfarliga och explosiva varor. Lagen ersattes den 1 september 2010 av lagen (2010:1011) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:5",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "11 § concerns permits for handling under the first paragraph of 11 § lagen (1988:868) om brandfarliga och explosiva varor. The act was replaced on 1 September 2010 by lagen (2010:1011) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-29",
@@ -908,7 +972,8 @@
       "class": "legacy",
       "note_sv": "2 § anger att bestämmelserna om brandfarliga varor i lagen (1988:868) om brandfarliga och explosiva varor gäller för brandfarlig biograffilm. Lagen och förordningen (1988:1145), med stöd av vilken föreskrifterna meddelades, ersattes den 1 september 2010 av lagen (2010:1011) och förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § states that the provisions on flammable goods in lagen (1988:868) om brandfarliga och explosiva varor apply to flammable cinema film. The act, and förordningen (1988:1145) under which the regulations were issued, were replaced on 1 September 2010 by lagen (2010:1011) and förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-30",
@@ -922,7 +987,8 @@
       "class": "legacy",
       "note_sv": "2 § hänvisar även till förordningen (1988:1145) om brandfarliga och explosiva varor, med stöd av vilken föreskrifterna meddelades. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "2 § also refers to förordningen (1988:1145) om brandfarliga och explosiva varor, under which the regulations were issued. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-31",
@@ -936,7 +1002,8 @@
       "class": "legacy",
       "note_sv": "10 § gör undantag från kravet på varningsanslag enligt 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. Förordningen ersattes den 1 september 2010 av förordningen (2010:1075) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "10 § makes an exemption from the requirement for warning signs under 14 § förordningen (1988:1145) om brandfarliga och explosiva varor. The ordinance was replaced on 1 September 2010 by förordningen (2010:1075) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-MCFFS-32",
@@ -950,7 +1017,8 @@
       "class": "legacy",
       "note_sv": "11 § anger när tillstånd enligt 11 § första stycket lagen (1988:868) om brandfarliga och explosiva varor krävs för brandfarlig biograffilm. Lagen ersattes den 1 september 2010 av lagen (2010:1011) om brandfarliga och explosiva varor.",
       "printed_doc": "SÄIFS 1989:4",
-      "lean_module": "AgencyLaw.F.MCFFS"
+      "lean_module": "AgencyLaw.F.MCFFS",
+      "note_en": "11 § states when a permit under the first paragraph of 11 § lagen (1988:868) om brandfarliga och explosiva varor is required for flammable cinema film. The act was replaced on 1 September 2010 by lagen (2010:1011) om brandfarliga och explosiva varor."
     },
     {
       "id": "P2-SSMFS-1",
@@ -964,7 +1032,8 @@
       "class": "live",
       "note_sv": "Ordförklaringarna i 3 § hänvisar till avfallsförordningen (2011:927). Den förordningen upphävdes den 1 augusti 2020 och ersattes av avfallsförordningen (2020:614).",
       "printed_doc": "SSMFS 2018:3",
-      "lean_module": "AgencyLaw.F.SSMFS"
+      "lean_module": "AgencyLaw.F.SSMFS",
+      "note_en": "The definitions in 3 § refer to avfallsförordningen (2011:927). That ordinance was repealed on 1 August 2020 and replaced by avfallsförordningen (2020:614)."
     },
     {
       "id": "P2-SSMFS-2",
@@ -978,7 +1047,8 @@
       "class": "live",
       "note_sv": "7 § tredje stycket, i lydelse enligt SSMFS 2022:3 (beslutad den 9 februari 2022), hänvisar till säkerhetsskyddsförordningen (2018:658). Den förordningen upphävdes redan den 1 december 2021 och ersattes av säkerhetsskyddsförordningen (2021:955).",
       "printed_doc": "SSMFS 2022:3",
-      "lean_module": "AgencyLaw.F.SSMFS"
+      "lean_module": "AgencyLaw.F.SSMFS",
+      "note_en": "The third paragraph of 7 §, as amended by SSMFS 2022:3 (adopted on 9 February 2022), refers to säkerhetsskyddsförordningen (2018:658). That ordinance had already been repealed on 1 December 2021 and replaced by säkerhetsskyddsförordningen (2021:955)."
     },
     {
       "id": "P2-HVMFS-1",
@@ -992,7 +1062,8 @@
       "class": "live",
       "note_sv": "1 § andra stycket (lydelse enligt FIFS 2011:11) och definitionen av inomskärs i 2 § 3 utgår från baslinjerna i lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner.",
       "printed_doc": "FIFS 2011:11",
-      "lean_module": "AgencyLaw.F.HVMFS"
+      "lean_module": "AgencyLaw.F.HVMFS",
+      "note_en": "The second paragraph of 1 § (as amended by FIFS 2011:11) and the definition of inshore (inomskärs) in 2 § 3 are based on the baselines in lagen (1966:374) om Sveriges sjöterritorium. That act was repealed on 1 March 2018 and replaced by lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner."
     },
     {
       "id": "P2-HVMFS-2",
@@ -1006,7 +1077,8 @@
       "class": "live",
       "note_sv": "Definitionen av utomskärs i 2 § 4 hänvisar till territorialhavet enligt 3 § lagen (1966:374) om Sveriges sjöterritorium. Den lagen upphävdes den 1 mars 2018 och ersattes av lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner.",
       "printed_doc": "FIFS 1994:14",
-      "lean_module": "AgencyLaw.F.HVMFS"
+      "lean_module": "AgencyLaw.F.HVMFS",
+      "note_en": "The definition of offshore (utomskärs) in 2 § 4 refers to the territorial sea under 3 § lagen (1966:374) om Sveriges sjöterritorium. That act was repealed on 1 March 2018 and replaced by lagen (2017:1272) om Sveriges sjöterritorium och maritima zoner."
     },
     {
       "id": "P2-HVMFS-3",
@@ -1020,7 +1092,8 @@
       "class": "live",
       "note_sv": "3 § ger termer och begrepp samma betydelse som i förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter.",
       "printed_doc": "HVMFS 2019:21",
-      "lean_module": "AgencyLaw.F.HVMFS"
+      "lean_module": "AgencyLaw.F.HVMFS",
+      "note_en": "3 § gives terms and concepts the same meaning as in förordningen (2018:1939) om invasiva främmande arter. That ordinance was repealed on 15 May 2026 and replaced by förordningen (2026:311) om invasiva främmande arter."
     },
     {
       "id": "P2-HVMFS-4",
@@ -1034,7 +1107,8 @@
       "class": "live",
       "note_sv": "8 § och 11 § (lydelse enligt HVMFS 2020:16) hänvisar till tillstånd enligt 8 § förordningen (2018:1939) om invasiva främmande arter. Den förordningen upphävdes den 15 maj 2026 och ersattes av förordningen (2026:311) om invasiva främmande arter.",
       "printed_doc": "HVMFS 2020:16",
-      "lean_module": "AgencyLaw.F.HVMFS"
+      "lean_module": "AgencyLaw.F.HVMFS",
+      "note_en": "8 § and 11 § (as amended by HVMFS 2020:16) refer to permits under 8 § förordningen (2018:1939) om invasiva främmande arter. That ordinance was repealed on 15 May 2026 and replaced by förordningen (2026:311) om invasiva främmande arter."
     },
     {
       "id": "P2-HVMFS-5",
@@ -1048,7 +1122,8 @@
       "class": "live",
       "note_sv": "Bilaga 2 punkt 8 avser Djurförsöksetiska nämndens utlåtande vid etisk prövning enligt 21 § första stycket djurskyddslagen (1988:534). Den lagen upphävdes den 1 april 2019 och ersattes av djurskyddslagen (2018:1192).",
       "printed_doc": "FIFS 2004:2",
-      "lean_module": "AgencyLaw.F.HVMFS"
+      "lean_module": "AgencyLaw.F.HVMFS",
+      "note_en": "Item 8 of annex 2 concerns the opinion of Djurförsöksetiska nämnden (the animal ethics committee) in an ethical review under the first paragraph of 21 § djurskyddslagen (1988:534). That act was repealed on 1 April 2019 and replaced by djurskyddslagen (2018:1192)."
     }
   ],
   "typos": [
@@ -1056,43 +1131,50 @@
       "collection": "BFS",
       "reg": "BFS 2013:6 (omtryck av BFS 2011:19)",
       "provision": "ingressen",
-      "note_sv": "\"plan- och byggförordningen (2011:388)\"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en."
+      "note_sv": "\"plan- och byggförordningen (2011:388)\"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en.",
+      "note_en": "\"plan- och byggförordningen (2011:388)\"; the correct number is 2011:338. Checked in the printed PDF."
     },
     {
       "collection": "BFS",
       "reg": "BFS 2013:7",
       "provision": "ingressen",
-      "note_sv": "\"plan- och byggförordningen (2011:388)\"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en."
+      "note_sv": "\"plan- och byggförordningen (2011:388)\"; rätt nummer är 2011:338. Kontrollerat i den tryckta PDF:en.",
+      "note_en": "\"plan- och byggförordningen (2011:388)\"; the correct number is 2011:338. Checked in the printed PDF."
     },
     {
       "collection": "FFFS",
       "reg": "FFFS 2010:7",
       "provision": "ingressen",
-      "note_sv": "Grundförfattningens ingress anger bemyndigande i 8 kap. 42 § 2 \"lagen (2007:529) om värdepappersmarknaden\"; lagen om värdepappersmarknaden har nummer 2007:528. Felet finns bara i ingressen från 2010 och påverkar inte gällande bestämmelser."
+      "note_sv": "Grundförfattningens ingress anger bemyndigande i 8 kap. 42 § 2 \"lagen (2007:529) om värdepappersmarknaden\"; lagen om värdepappersmarknaden har nummer 2007:528. Felet finns bara i ingressen från 2010 och påverkar inte gällande bestämmelser.",
+      "note_en": "The preamble of the base regulation cites as its legal basis 8 kap. 42 § 2 \"lagen (2007:529) om värdepappersmarknaden\"; lagen om värdepappersmarknaden is numbered 2007:528. The error is only in the 2010 preamble and does not affect provisions in force."
     },
     {
       "collection": "FFFS",
       "reg": "FFFS 2019:21",
       "provision": "bilaga 1 a och 1 b, avsnitt 1.1",
-      "note_sv": "Bilagorna 1 a och 1 b (ansökan om ägarprövning) hänvisar till \"15 kap. 1 § försäkringsrörelselagen (2010:43)\", både i den tryckta grundförfattningen och i den konsoliderade versionen. Rätt nummer är 2010:2043, vilket också anges i inledningen till samma bilagor."
+      "note_sv": "Bilagorna 1 a och 1 b (ansökan om ägarprövning) hänvisar till \"15 kap. 1 § försäkringsrörelselagen (2010:43)\", både i den tryckta grundförfattningen och i den konsoliderade versionen. Rätt nummer är 2010:2043, vilket också anges i inledningen till samma bilagor.",
+      "note_en": "Annexes 1 a and 1 b (application for ownership assessment) refer to \"15 kap. 1 § försäkringsrörelselagen (2010:43)\", both in the printed base regulation and in the consolidated version. The correct number is 2010:2043, which is also given in the introduction to the same annexes."
     },
     {
       "collection": "FFFS",
       "reg": "FFFS 2024:21",
       "provision": "ingressen",
-      "note_sv": "Ingressen anger bemyndigande i 5 kap. 2 § 5 \"förordningen (2024:329) om bank- och finansieringsrörelse\"; förordningen om bank- och finansieringsrörelse har nummer 2004:329."
+      "note_sv": "Ingressen anger bemyndigande i 5 kap. 2 § 5 \"förordningen (2024:329) om bank- och finansieringsrörelse\"; förordningen om bank- och finansieringsrörelse har nummer 2004:329.",
+      "note_en": "The preamble cites as its legal basis 5 kap. 2 § 5 \"förordningen (2024:329) om bank- och finansieringsrörelse\"; förordningen om bank- och finansieringsrörelse is numbered 2004:329."
     },
     {
       "collection": "FFFS",
       "reg": "FFFS 2025:2",
       "provision": "6 kap. 1 §",
-      "note_sv": "6 kap. 1 § hänvisar till \"7 § inkassolagen (1974:82)\" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna."
+      "note_sv": "6 kap. 1 § hänvisar till \"7 § inkassolagen (1974:82)\" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna.",
+      "note_en": "6 kap. 1 § refers to \"7 § inkassolagen (1974:82)\" in the printed regulation. Inkassolagen is numbered 1974:182, which is given correctly elsewhere in the regulations."
     },
     {
       "collection": "HVMFS",
       "reg": "HVMFS 2019:25",
       "provision": "4 kap. 8 §",
-      "note_sv": "4 kap. 8 § hänvisar till 25 och 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter har nummer 1998:1388."
+      "note_sv": "4 kap. 8 § hänvisar till 25 och 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter har nummer 1998:1388.",
+      "note_en": "4 kap. 8 § refers to 25 and 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter is numbered 1998:1388."
     }
   ],
   "consolidation_diffs": [
@@ -1102,7 +1184,8 @@
       "reg": "FFFS 2007:17",
       "provision": "1 a kap. 10 §",
       "printed_doc": "FFFS 2024:8",
-      "note_sv": "Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen (2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3."
+      "note_sv": "Den tryckta ändringen FFFS 2024:8 gav 1 a kap. 10 § ny lydelse utan hänvisningen till 19 kap. 9 § lagen (2007:528). Den konsoliderade versionen (t.o.m. FFFS 2026:37) har kvar den äldre lydelsen från FFFS 2013:3.",
+      "note_en": "The printed amendment FFFS 2024:8 gave 1 a kap. 10 § new wording without the reference to 19 kap. 9 § lagen (2007:528). The consolidated version (up to FFFS 2026:37) keeps the earlier wording from FFFS 2013:3."
     },
     {
       "id": "SOS-13",
@@ -1110,7 +1193,8 @@
       "reg": "SOSFS 2009:31",
       "provision": "1 kap. 2 § och 2 kap. 2 §",
       "printed_doc": "HSLF-FS 2017:35 / HSLF-FS 2022:51",
-      "note_sv": "Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade versionen på webben har kvar den gamla hänvisningen."
+      "note_sv": "Hänvisningen till lagen (1998:531) ändrades i den tryckta texten till patientsäkerhetslagen (2010:659) redan genom SOSFS 2011:16 (lydelser enligt HSLF-FS 2017:35 och HSLF-FS 2022:51). Den konsoliderade versionen på webben har kvar den gamla hänvisningen.",
+      "note_en": "In the printed text, the reference to lagen (1998:531) was changed to patientsäkerhetslagen (2010:659) as early as SOSFS 2011:16 (wording as in HSLF-FS 2017:35 and HSLF-FS 2022:51). The consolidated version on the web keeps the old reference."
     },
     {
       "id": "TYPO-SOSFS 2009:31",
@@ -1118,7 +1202,8 @@
       "reg": "SOSFS 2009:31",
       "provision": "6 kap. 4 §",
       "printed_doc": "SOSFS 2011:16",
-      "note_sv": "SOSFS 2011:16 rättade det felskrivna numret \"(2002:11)\" i 6 kap. 4 § till 2002:297. Den konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan 2023 (se SOS-14 och SOS-15)."
+      "note_sv": "SOSFS 2011:16 rättade det felskrivna numret \"(2002:11)\" i 6 kap. 4 § till 2002:297. Den konsoliderade versionen har kvar felskrivningen. Lagen (2002:297) om biobanker är dessutom upphävd sedan 2023 (se SOS-14 och SOS-15).",
+      "note_en": "SOSFS 2011:16 corrected the misprinted number \"(2002:11)\" in 6 kap. 4 § to 2002:297. The consolidated version keeps the misprint. In addition, lagen (2002:297) om biobanker was repealed in 2023 (see SOS-14 and SOS-15)."
     }
   ]
 }

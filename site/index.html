@@ -3,18 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
   <title>Inaktuella hänvisningar i myndighetsföreskrifter – pilotgranskning</title>
+  <script>
+    // Light and Swedish unless the reader has chosen otherwise on this page; the system colour scheme is not followed.
+    try {
+      if (localStorage.getItem("foreskrifter-theme") === "dark") document.documentElement.dataset.theme = "dark";
+      if (localStorage.getItem("foreskrifter-lang") === "en") document.documentElement.lang = "en";
+    } catch (e) { /* storage blocked: keep the defaults */ }
+  </script>
   <style>
-    /* Layout: a few lines of text, the counts as bars, then the map; under it one line per finding,
-       grouped by the act it cites. No rules, boxes or tables. */
+    /* Layout: links and the two switches top right, a few lines of text, then the map. Under it an index of
+       sections beside the chosen section; the findings are grouped by collection and by the act they cite. */
     :root {
+      color-scheme: light;
       --bg: #ffffff;
       --ink: #111111;
       --muted: #4f5358;
       --link: #1438c8;
       --link-hover: #0a2070;
       --visited: #5b2a91;
+      --line: #d9dcdf;
+      --field: #6b7178;
       --grey-fill: #d9dcdf;
       --grey-ink: #111111;
       --grey-hatch: rgba(0, 0, 0, .15);
@@ -23,41 +32,35 @@
       --red-fill: #b5261b;
       --red-ink: #ffffff;
       --dark-hatch: rgba(0, 0, 0, .24);
-      --cand: #6b7178;
-      --proved: #2b2f33;
       --strike: #b5261b;
-      --wedge: rgba(0, 0, 0, .07);
-      --sans: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+      --sans: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
       --mono: Consolas, "Liberation Mono", Menlo, monospace;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #101214;
-        --ink: #f3f3f3;
-        --muted: #b4b9bf;
-        --link: #8db4ff;
-        --link-hover: #c3d8ff;
-        --visited: #c9a8f7;
-        --grey-fill: #3a3f45;
-        --grey-ink: #ffffff;
-        --grey-hatch: rgba(255, 255, 255, .14);
-        --green-fill: #23793f;
-        --red-fill: #c23427;
-        --dark-hatch: rgba(0, 0, 0, .3);
-        --cand: #8b929a;
-        --proved: #e1e4e7;
-        --strike: #f0604f;
-        --wedge: rgba(255, 255, 255, .1);
-      }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #101214;
+      --ink: #f3f3f3;
+      --muted: #b4b9bf;
+      --link: #8db4ff;
+      --link-hover: #c3d8ff;
+      --visited: #c9a8f7;
+      --line: #33383e;
+      --field: #8b929a;
+      --grey-fill: #3a3f45;
+      --grey-ink: #ffffff;
+      --grey-hatch: rgba(255, 255, 255, .14);
+      --green-fill: #23793f;
+      --red-fill: #c23427;
+      --dark-hatch: rgba(0, 0, 0, .3);
+      --strike: #f0604f;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
-      margin: 0; padding: 1.5rem 0 0;
+      margin: 0;
       background: var(--bg); color: var(--ink);
       font: 1.0625rem/1.5 var(--sans);
     }
-    @media (min-width: 48rem) { body { font-size: 1.125rem; } }
     [hidden] { display: none !important; }
     a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .17em; }
     a:visited { color: var(--visited); }
@@ -71,43 +74,45 @@
     @media (min-width: 48rem) { .wrap { padding: 0 2rem; } }
     h1, h2, h3, h4 { font-weight: 700; line-height: 1.15; margin: 0; }
     p { margin: 0; }
+    code { font: .9em var(--mono); overflow-wrap: anywhere; }
+
+    /* Top row: links, language, theme */
+    .top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem;
+      padding-top: 1rem; font-size: .875rem;
+    }
+    @media (min-width: 48rem) { .top { justify-content: flex-end; gap: .3rem 2rem; padding-top: 1.5rem; font-size: .9375rem; } }
+    .top nav { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
+    @media (min-width: 48rem) { .top nav { gap: .2rem 1.4rem; } }
+    .top nav a, .top nav a:visited { color: var(--ink); }
+    .top nav a:hover { color: var(--link-hover); }
+    .tools { display: flex; align-items: center; gap: .15rem; }
+    .tools button {
+      font: inherit; color: var(--ink); background: none; border: 0; border-radius: 0; margin: 0; cursor: pointer;
+      min-width: 1.75rem; min-height: 1.75rem; padding: .15rem .3rem;
+      text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em;
+    }
+    .tools button:hover { text-decoration-thickness: 3px; }
+    .tools button[aria-pressed="true"] { font-weight: 700; text-decoration: none; cursor: default; }
+    .tools .theme { display: grid; place-items: center; width: 1.875rem; height: 1.875rem; padding: 0; margin-left: .35rem; text-decoration: none; }
+    .tools .theme:hover { color: var(--link-hover); }
+    .theme .sun, :root[data-theme="dark"] .theme .moon { display: none; }
+    :root[data-theme="dark"] .theme .sun { display: block; }
 
     /* Opening lines */
-    h1 { font-size: clamp(1.875rem, 1.1rem + 2.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
-    .lede { font-size: 1.25rem; line-height: 1.3; margin-top: .6rem; max-width: 44rem; }
+    h1 { margin-top: 2.25rem; font-size: clamp(1.875rem, 1.1rem + 2.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+    @media (min-width: 48rem) { h1 { margin-top: 3.25rem; } }
+    .lede { font-size: 1.1875rem; line-height: 1.3; margin-top: .6rem; max-width: 44rem; }
     @media (min-width: 48rem) { .lede { font-size: 1.375rem; } }
-    .pilot { margin-top: .9rem; }
-
-    /* Counts from citation to finding: number and label on the left, bars on the right.
-       The second bar restarts the scale at the candidates; the wedge shows where they sit in the first. */
-    #tratt { margin-top: 1.5rem; }
-    .pipe { --labw: 6.75rem; --bh: 1.125rem; --bt: .5rem; --gap: .8rem; margin: 0; padding: 0; list-style: none; }
-    @media (min-width: 48rem) { .pipe { --labw: 16rem; --bh: 1.25rem; } }
-    .pipe li { display: grid; grid-template-columns: var(--labw) minmax(0, 1fr); column-gap: .75rem; }
-    @media (min-width: 48rem) { .pipe li { column-gap: 1.5rem; } }
-    .pipe li + li { margin-top: var(--gap); }
-    .pipe .num { display: block; font-size: 1.625rem; line-height: 1.15; }
-    @media (min-width: 48rem) { .pipe .num { font-size: 1.875rem; } }
-    .pipe .lab { display: block; font-size: .875rem; line-height: 1.3; }
-    @media (min-width: 48rem) { .pipe .lab { font-size: .9375rem; } }
-    .pipe .track { position: relative; display: block; }
-    .pipe .bar { display: flex; gap: 2px; height: var(--bh); margin-top: var(--bt); }
-    .pipe .bar i { flex: 0 0 auto; background: var(--c); }
-    .pipe .bar .read { flex: 1 1 0; --c: var(--grey-fill); }
-    .pipe .cand { --c: var(--cand); }
-    .pipe .proved { --c: var(--proved); }
-    .pipe .found { --c: var(--red-fill); }
-    .pipe .gone { box-shadow: inset 0 0 0 2px var(--cand); }
-    .pipe .gl { align-self: center; margin-left: .3rem; font-size: .8125rem; line-height: 1; color: var(--muted); white-space: nowrap; }
-    .pipe .wedge {
-      position: absolute; left: 0; width: 100%; top: calc(var(--bt) + var(--bh) + 2px);
-      height: calc(100% - var(--bh) - 4px + var(--gap)); fill: var(--wedge);
-    }
-    .pipe .zl { position: absolute; right: 0; top: calc(var(--bt) + var(--bh) + .3rem); font-size: .8125rem; line-height: 1.2; color: var(--muted); }
-    @media (forced-colors: active) { .pipe .bar i { forced-color-adjust: none; } }
+    .facts { margin: .9rem 0 0; padding: 0; list-style: none; }
+    .facts li { display: inline; }
+    .facts li:not(:last-child) { white-space: nowrap; }
+    .facts li:not(:last-child)::after { content: "\00a0\00a0\00b7\00a0"; color: var(--muted); }
+    .facts b { font-variant-numeric: tabular-nums; }
+    .pilot { margin-top: .5rem; font-weight: 700; }
 
     /* Legend */
-    #karta { margin-top: 1.6rem; }
+    #karta { margin-top: 1.75rem; }
     .legend { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; margin: 0; padding: 0; list-style: none; font-size: .9375rem; }
     .legend li { display: grid; grid-template-columns: 1.375rem minmax(0, 1fr); column-gap: .5rem; align-items: start; }
     .sw {
@@ -142,33 +147,65 @@
     .box:hover { filter: brightness(.9); }
     .box[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 1px; z-index: 2; }
     .box:focus-visible { outline: 5px solid var(--ink); outline-offset: 1px; z-index: 3; }
-    @media (prefers-color-scheme: dark) { .box:hover { filter: brightness(1.2); } }
+    :root[data-theme="dark"] .box:hover { filter: brightness(1.2); }
     @media (forced-colors: active) { .box, .sw { forced-color-adjust: none; } }
     .tip { position: fixed; z-index: 20; pointer-events: none; max-width: 18rem; background: var(--ink); color: var(--bg); padding: .4rem .6rem; font-size: .9375rem; line-height: 1.35; }
     .tip b { display: block; }
 
     /* Under the map: a note on the areas, then the chosen collection */
     .note { margin-top: .6rem; max-width: 50rem; font-size: .9375rem; color: var(--muted); }
-    #sel { margin-top: 1.4rem; min-height: 1.5em; }
+    #sel { margin-top: 1.25rem; min-height: 1.5em; }
 
-    /* Findings: under each collection, the cited act struck through, then one line per provision that cites it */
-    #fynd { margin-top: 2.25rem; scroll-margin-top: 1rem; }
+    /* Sections: an index of text links, beside the chosen section on wide screens and above it on narrow ones */
+    .below { margin-top: 2.25rem; padding-top: 1.75rem; border-top: 1px solid var(--line); scroll-margin-top: .5rem; }
+    .rail { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-bottom: 1.75rem; }
+    .rail button {
+      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; margin: 0; padding: .3rem 0; cursor: pointer; text-align: left;
+    }
+    .rail button > span:first-child { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; }
+    .rail button:hover { color: var(--link-hover); }
+    .rail button:hover > span:first-child { text-decoration-thickness: 3px; }
+    .rail button[aria-selected="true"] { color: var(--ink); font-weight: 700; cursor: default; }
+    .rail button[aria-selected="true"] > span:first-child { text-decoration: none; }
+    .rail .n { margin-left: .3rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+    @media (min-width: 64rem) {
+      .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; }
+      .rail { display: block; position: sticky; top: 1.25rem; margin: 0; }
+      .rail button { display: flex; justify-content: space-between; align-items: baseline; width: 100%; padding: .35rem 0; }
+    }
     h2 { font-size: 1.625rem; }
-    .intro { margin-top: .4rem; max-width: 44rem; }
+    .intro { margin-top: .5rem; max-width: 46rem; }
+    .panel { scroll-margin-top: 1rem; }
+    .panel:focus-visible { outline-offset: 6px; }
+
+    /* Findings: search and two selects, then per collection the cited act struck through and one line per provision citing it */
+    .filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .75rem 1rem; margin-top: 1.4rem; }
+    .filters > :first-child { grid-column: 1 / -1; }
+    @media (min-width: 40rem) {
+      .filters { grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); }
+      .filters > :first-child { grid-column: auto; }
+    }
+    .filters label { display: block; margin-bottom: .2rem; font-size: .875rem; font-weight: 700; }
+    .filters input, .filters select {
+      display: block; width: 100%; height: 2.5rem; margin: 0; padding: 0 .6rem;
+      font: 1rem/1.2 var(--sans); color: var(--ink); background-color: var(--bg);
+      border: 1px solid var(--field); border-radius: 0;
+    }
+    .filters input::placeholder { color: var(--muted); opacity: 1; }
+    .filters input:focus-visible, .filters select:focus-visible { outline-offset: 0; }
     .textbtn {
-      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; padding: 0; margin: .4rem 0 0; cursor: pointer;
+      font: inherit; color: var(--link); background: none; border: 0; border-radius: 0; padding: 0; margin: .6rem 0 0; cursor: pointer;
       text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em;
     }
     .textbtn:hover { color: var(--link-hover); text-decoration-thickness: 3px; }
+    .none { margin-top: 1.5rem; }
     .coll { margin-top: 2.25rem; }
     h3 { font-size: 1.25rem; }
-    .scope { margin-top: .2rem; max-width: 44rem; }
-    .one .coll { margin-top: 1.25rem; }
-    .one h3, .one .scope span { display: none; }
+    .scope { margin-top: .2rem; max-width: 46rem; font-size: .9375rem; }
     .coll ul { margin: 0; padding: 0; list-style: none; }
     .cite { margin-top: 1.2rem; }
     @media (min-width: 48rem) {
-      .cite { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 36rem); column-gap: 2.5rem; }
+      .cite { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 2.25rem; }
     }
     .act s { text-decoration: line-through var(--strike); text-decoration-thickness: max(2px, .11em); }
     .act .when { display: block; font-size: .9375rem; color: var(--muted); }
@@ -186,98 +223,384 @@
     .f p { margin-top: .4rem; font-size: .9375rem; }
     .f .src { color: var(--muted); }
 
-    /* One square per finding, in the column of the year the cited act stopped applying */
-    .years { margin: 1.75rem 0 0; max-width: 46rem; }
-    .years figcaption span { display: block; font-size: .9375rem; color: var(--muted); }
-    .years svg { display: block; margin-top: .4rem; overflow: visible; }
-    .years rect { fill: var(--red-fill); stroke: transparent; stroke-width: 2px; pointer-events: all; cursor: pointer; }
-    .years rect:hover { fill: var(--ink); }
-    .years line { stroke: var(--muted); stroke-width: 1px; }
-    .years text { fill: var(--muted); font: 13px/1 var(--sans); text-anchor: middle; }
-    .years text.n { fill: var(--ink); font-weight: 700; }
-    @media (forced-colors: active) { .years rect { forced-color-adjust: none; } }
-    code { font: .9em var(--mono); overflow-wrap: anywhere; }
+    /* The other sections: side notes, every collection, method */
+    .items p, .steps li, .prose p { margin-top: .7rem; max-width: 46rem; }
+    .items, .cols { font-size: .9375rem; }
+    .cols p { margin-top: 1.1rem; max-width: 46rem; }
+    .cols ul { margin: .35rem 0 0; padding: 0; list-style: none; columns: 2 17rem; column-gap: 2rem; }
+    .cols li { break-inside: avoid; padding: .1rem 0; }
+    .steps { margin: .4rem 0 0; padding-left: 1.4rem; }
 
-    /* Side notes and the full list of collections, folded away */
-    #mer { margin-top: 3rem; }
-    .fold { margin-top: .6rem; }
-    .fold > summary { cursor: pointer; font-weight: 700; width: fit-content; }
-    .fold > div { padding: .2rem 0 1rem 1.1rem; font-size: .9375rem; }
-    .fold p { margin-top: .6rem; max-width: 46rem; }
-    .fold ul { margin: .35rem 0 0; padding: 0; list-style: none; columns: 3 17rem; column-gap: 2rem; }
-    .fold li { break-inside: avoid; padding: .1rem 0; }
-
-    #kallor { margin-top: 3rem; padding-bottom: 3rem; font-size: .9375rem; color: var(--muted); }
-    #kallor p { max-width: 48rem; margin-top: .5rem; }
+    footer.wrap { margin-top: 4rem; }
+    .foot { padding: 1.5rem 0 3rem; border-top: 1px solid var(--line); font-size: .9375rem; color: var(--muted); }
+    .foot p { max-width: 50rem; }
+    .foot p + p { margin-top: .5rem; }
   </style>
 </head>
 <body>
+  <!-- Every text on the page comes from I18N in the script below. The Swedish in this markup (title, heading,
+       first lines) is only what a reader without JavaScript sees. -->
   <header class="wrap">
-    <h1>Inaktuella hänvisningar i myndighetsföreskrifter</h1>
+    <div class="top">
+      <nav data-t-label="navLabel">
+        <a href="#fynd" data-t="navFindings">Fynd</a>
+        <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
+        <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md" data-t="navReproduce">Återskapa</a>
+        <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
+      </nav>
+      <div class="tools">
+        <span role="group" data-t-label="langLabel">
+          <button type="button" data-lang="sv" lang="sv" aria-pressed="true">SV<span class="sr-only"> – svenska</span></button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN<span class="sr-only"> – English</span></button>
+        </span>
+        <button type="button" class="theme" id="theme">
+          <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </button>
+      </div>
+    </div>
+    <h1 data-t="title">Inaktuella hänvisningar i myndighetsföreskrifter</h1>
     <p class="lede" id="lede">En pilotgranskning av svenska myndigheters författningssamlingar.</p>
-    <p class="pilot" role="note"><strong>Pilot – inte granskad av jurist.</strong> Oberoende granskning, inte en myndighets webbplats. <a href="https://github.com/SirMacke/sweden-agency-regulations">Källkod, Lean-bevis och data på GitHub</a>.</p>
-    <noscript><p>Sidan behöver JavaScript för att visa granskningens resultat.</p></noscript>
+    <ul class="facts" id="facts" role="list" data-t-label="factsLabel"></ul>
+    <p class="pilot" role="note" data-t="pilot">Pilot – inte granskad av jurist.</p>
+    <noscript><p>Sidan behöver JavaScript för att visa granskningens resultat. / This page needs JavaScript to show the results.</p></noscript>
   </header>
 
   <main class="wrap">
-    <section id="tratt" aria-labelledby="h-tratt">
-      <h2 class="sr-only" id="h-tratt">Från hänvisning till fynd</h2>
-      <ol class="pipe" id="pipe" role="list"></ol>
-    </section>
-
     <section id="karta" aria-labelledby="h-karta">
-      <h2 class="sr-only" id="h-karta">Karta över författningssamlingarna</h2>
-      <ul class="legend" id="legend" aria-label="Teckenförklaring">
-        <li data-status="findings"><span class="sw st-findings" aria-hidden="true">n</span> <span>Fynd</span></li>
-        <li data-status="checked_clean"><span class="sw st-checked_clean" aria-hidden="true">✓</span> <span>Granskad utan fynd</span></li>
-        <li data-status="not_checked"><span class="sw st-not_checked" aria-hidden="true"></span> <span>Ej granskad</span></li>
-        <li><span class="sw st-not_checked est" aria-hidden="true"></span> <span>Snedstreckad: uppskattat antal (~)</span></li>
+      <h2 class="sr-only" id="h-karta" data-t="mapHeading"></h2>
+      <ul class="legend" id="legend" data-t-label="legendLabel">
+        <li data-status="findings"><span class="sw st-findings" aria-hidden="true">n</span> <span><span data-t="statusFindings"></span> <span class="ln"></span></span></li>
+        <li data-status="checked_clean"><span class="sw st-checked_clean" aria-hidden="true">✓</span> <span><span data-t="statusClean"></span> <span class="ln"></span></span></li>
+        <li data-status="not_checked"><span class="sw st-not_checked" aria-hidden="true"></span> <span><span data-t="statusNotChecked"></span> <span class="ln"></span></span></li>
+        <li><span class="sw st-not_checked est" aria-hidden="true"></span> <span data-t="legendEstimate"></span></li>
       </ul>
-      <div class="map" id="treemap" role="group" aria-describedby="map-help"
-           aria-label="Karta över författningssamlingarna efter antal gällande grundförfattningar, oftast uppskattat"></div>
-      <p class="sr-only" id="map-help">Piltangenterna flyttar mellan rutorna. Enter eller mellanslag visar uppgifter om samlingen under kartan. Samma uppgifter finns i listan Alla samlingar längre ned.</p>
-      <p class="note">Ytan motsvarar antalet gällande grundförfattningar. Antalet är exakt för <span id="exact">BFS och FFFS</span>;
-        övriga antal är grova uppskattningar, se <a href="#samlingar" id="to-all">alla samlingar</a>.
-        I HSLF-FS är endast Socialstyrelsens egna föreskrifter granskade.</p>
-      <p id="sel" aria-live="polite">Läser data…</p>
+      <div class="map" id="treemap" role="group" aria-describedby="map-help" data-t-label="mapLabel"></div>
+      <p class="sr-only" id="map-help" data-t="mapHelp"></p>
+      <p class="note" id="map-note"></p>
+      <p id="sel" aria-live="polite"></p>
     </section>
 
-    <section id="fynd" aria-labelledby="h-fynd">
-      <h2 id="h-fynd">Fynd</h2>
-      <p class="intro"><span id="split"></span> Bevisen i Lean visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan. Fynden finns också som <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/results/findings.csv">CSV-fil</a>.</p>
-      <button type="button" class="textbtn" id="show-all" hidden></button>
-      <figure class="years">
-        <figcaption><strong>År då den författning eller paragraf som hänvisningen avser upphörde att gälla</strong> <span id="years-note"></span></figcaption>
-        <div id="years-plot"></div>
-      </figure>
-      <div id="findings"></div>
-    </section>
+    <div class="below" id="avsnitt">
+      <div class="rail" id="rail" role="tablist" data-t-label="sectionsLabel">
+        <button type="button" role="tab" id="tab-fynd" aria-controls="fynd" aria-selected="true"><span data-t="tabFindings"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-felskrivningar" aria-controls="felskrivningar" aria-selected="false" tabindex="-1"><span data-t="tabTypos"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-konsolidering" aria-controls="konsolidering" aria-selected="false" tabindex="-1"><span data-t="tabConsolidation"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-samlingar" aria-controls="samlingar" aria-selected="false" tabindex="-1"><span data-t="tabCollections"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-metod" aria-controls="metod" aria-selected="false" tabindex="-1"><span data-t="tabMethod"></span></button>
+      </div>
 
-    <section id="mer" aria-label="Övrigt">
-      <details class="fold" id="felskrivningar"><summary></summary><div></div></details>
-      <details class="fold" id="konsolidering"><summary></summary><div></div></details>
-      <details class="fold" id="samlingar"><summary></summary><div></div></details>
-    </section>
+      <div>
+        <section class="panel" id="fynd" role="tabpanel" aria-labelledby="tab-fynd">
+          <h2 id="h-fynd"></h2>
+          <p class="sr-only" role="status" id="f-status"></p>
+          <p class="intro"><span id="split"></span> <span id="caveat"></span></p>
+          <form class="filters" id="filters" role="search" data-t-label="searchLabel">
+            <div><label for="q" data-t="searchField"></label><input type="search" id="q" autocomplete="off" spellcheck="false"></div>
+            <div><label for="f-coll" data-t="collLabel"></label><select id="f-coll"></select></div>
+            <div><label for="f-cls" data-t="clsLabel"></label><select id="f-cls"></select></div>
+          </form>
+          <button type="button" class="textbtn" id="show-all" hidden></button>
+          <div id="findings"></div>
+        </section>
+        <section class="panel" id="felskrivningar" role="tabpanel" aria-labelledby="tab-felskrivningar" tabindex="0" hidden></section>
+        <section class="panel" id="konsolidering" role="tabpanel" aria-labelledby="tab-konsolidering" tabindex="0" hidden></section>
+        <section class="panel" id="samlingar" role="tabpanel" aria-labelledby="tab-samlingar" tabindex="0" hidden></section>
+        <section class="panel" id="metod" role="tabpanel" aria-labelledby="tab-metod" tabindex="0" hidden></section>
+      </div>
+    </div>
   </main>
 
-  <footer class="wrap" id="kallor">
-    <p id="method">Bevisen bygger på Gustav Fredriksons ramverk
-      <a id="lean-link" href="https://github.com/GustavFredrikson/lean-swedish-law">lean-swedish-law</a> (CC0).
-      Källkod, Lean-bevis och data för den här granskningen: <a href="https://github.com/SirMacke/sweden-agency-regulations">SirMacke/sweden-agency-regulations</a> (MIT).</p>
-    <p>Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a id="data-link" href="https://github.com/lexifina/sweden-law">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026.
-      Kartidén kommer från <a id="map-link" href="https://dev.harald.schil.ly/austrian-law-lean/karte.html">Harald Schillys karta över österrikisk lag</a>.</p>
-    <p><span id="asof"></span> Ingen myndighet har kontaktats. Pilot – inte granskad av jurist.</p>
-    <p lang="en">In English: this pilot examines Swedish agency regulations for outdated references.
-      Each published finding was checked against the printed text. Gustav Fredrikson's Lean framework establishes that the cited act or section is not in force according to the SFS data, not that the agency acted unlawfully.
-      Most collections remain unaudited, and no lawyer has reviewed the results.</p>
+  <footer class="wrap">
+    <div class="foot">
+      <p data-t="footIndependent"></p>
+      <p id="foot-credits"></p>
+      <p id="foot-source"></p>
+    </div>
   </footer>
 
   <div class="tip" id="tip" hidden></div>
 
   <script>
-    const statusText = {not_checked: "Ej granskad", checked_clean: "Granskad utan fynd", findings: "Fynd"};
-    const sv = value => value.toLocaleString("sv-SE");
+    // Every text the page shows, in both languages. An empty English value falls back to the Swedish one.
+    // {name} is filled in by the script. Keys used through html() may contain <a> and <strong>; keep the tags
+    // and their {…Url} placeholders when translating. numberWords is the words for 0–12, separated by "|".
+    // Reviewed English summary from the previous version, for whoever writes the English values:
+    //   "This pilot examines Swedish agency regulations for outdated references. Each published finding was
+    //   checked against the printed text. Gustav Fredrikson's Lean framework establishes that the cited act or
+    //   section is not in force according to the SFS data, not that the agency acted unlawfully. Most collections
+    //   remain unaudited, and no lawyer has reviewed the results."
+    const I18N = {
+      sv: {
+        pageTitle: "Inaktuella hänvisningar i myndighetsföreskrifter – pilotgranskning",
+        title: "Inaktuella hänvisningar i myndighetsföreskrifter",
+        ledeLoading: "En pilotgranskning av svenska myndigheters författningssamlingar.",
+        lede: "En pilotgranskning av {checked} svenska författningssamlingar hittade {found} hänvisningar till författningar eller paragrafer som inte gäller.",
+        numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
+        pilot: "Pilot – inte granskad av jurist.",
+        navLabel: "Länkar",
+        navFindings: "Fynd",
+        navReport: "Rapport",
+        navReproduce: "Återskapa",
+        langLabel: "Språk",
+        themeToDark: "Byt till mörkt läge",
+        themeToLight: "Byt till ljust läge",
+        factsLabel: "Granskningen i siffror",
+        factRegs: "granskade föreskrifter",
+        factCitations: "hänvisningar",
+        factFindings: "bekräftade fynd",
+        factWithdrawn: "återkallade efter kontroll mot tryckt text",
+        loading: "Läser data…",
+        loadError: "Kunde inte läsa in granskningens resultat: {error}",
+
+        mapHeading: "Karta över författningssamlingarna",
+        legendLabel: "Teckenförklaring",
+        statusFindings: "Fynd",
+        statusClean: "Granskad utan fynd",
+        statusNotChecked: "Ej granskad",
+        legendCount: "({n} samlingar)",
+        legendEstimate: "Snedstreckad: uppskattat antal (~)",
+        mapLabel: "Karta över författningssamlingarna efter antal gällande grundförfattningar, oftast uppskattat",
+        mapHelp: "Piltangenterna flyttar mellan rutorna. Enter eller mellanslag visar uppgifter om samlingen under kartan. Samma uppgifter finns i listan Alla samlingar längre ned.",
+        mapNote: "Ytan motsvarar antalet gällande grundförfattningar. Antalet är exakt för {exact}; övriga antal är grova uppskattningar, se <a href=\"#samlingar\">alla samlingar</a>. I HSLF-FS är endast Socialstyrelsens egna föreskrifter granskade.",
+        groupCentral: "Centrala samlingar och RFS",
+        groupCounty: "Länsstyrelser",
+        boxLabel: "{prefix}, {agency}, {count} författningar ({basis}), {status}",
+        boxFindings: "fynd",
+        basisEstimate: "uppskattning",
+        basisExact: "exakt antal",
+        actsCount: "{count} författningar ({basis})",
+        inAudit: "{status} i granskningen",
+        selPrompt: "Tryck på en ruta i kartan för att se uppgifter om samlingen.",
+        selFindings: "{n} fynd, listade här nedanför.",
+        selWebsite: "Samlingens webbsida",
+
+        sectionsLabel: "Avsnitt",
+        tabFindings: "Fynd",
+        tabTypos: "Felskrivna SFS-nummer",
+        tabConsolidation: "Konsolideringsavvikelser",
+        tabCollections: "Alla samlingar",
+        tabMethod: "Metod",
+
+        headAll: "{n} fynd",
+        headIn: "{n} fynd i {coll}",
+        headSome: "{n} av {total} fynd",
+        split: "{live} i författningar som rör pågående ordningar, {legacy} i författningar för ordningar som har upphört.",
+        caveat: "Bevisen i Lean visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan. Fynden finns också som <a href=\"{csvUrl}\">CSV-fil</a>.",
+        searchLabel: "Sök och filtrera fynden",
+        searchField: "Sök",
+        searchPlaceholder: "SFS-nummer, föreskrift eller ord",
+        collLabel: "Samling",
+        collAll: "Alla samlingar",
+        clsLabel: "Ordning",
+        clsAll: "Alla",
+        clsLive: "Pågående ordningar",
+        clsLegacy: "Ordningar som har upphört",
+        showAll: "Visa alla {n} fynd",
+        noMatch: "Inga fynd matchar sökningen.",
+        nFindings: "{n} fynd.",
+        audited: "Granskat: {scope}",
+        leanModule: "Lean-modul:",
+        repealedOn: "upphävd {date}",
+        ceasedOn: "upphörde att gälla vid utgången av {date}",
+        noRepealDate: "inget upphävandedatum",
+        regsCount: "{n} föreskrifter",
+        refersTo: "– hänvisar till {words}",
+        legacyLine: "– avser en ordning som har upphört",
+        more: "mer",
+        less: "dölj",
+        about: "om {id}",
+        srcAct: "Författning som hänvisningen avser: {act}.",
+        srcRepeal: "Upphävande: {act}.",
+        srcPrinted: "Kontrollerat mot tryckt text: {doc}.",
+
+        typosHeading: "{n} felskrivna SFS-nummer",
+        typosNote: "Felskrivningarna är inte bevisade i Lean.",
+        consHeading: "{n} avvikelser mellan konsoliderad version och tryckt text",
+        consNote: "Avvikelserna är inte bevisade i Lean.",
+        printedText: "Tryckt text: {doc}.",
+        collHeading: "Alla {n} samlingar – så har antalen tagits fram",
+        collNote: "Samlingar utan anmärkning är inte granskade.",
+        exactMethod: "Exakt antal.",
+
+        methodHeading: "Metod",
+        method1: "<strong>Hänvisningar.</strong> Fasta regler, inga språkmodeller, läste {citations} hänvisningar till lagar och förordningar i {regs} föreskrifter ur {checked} författningssamlingar.",
+        method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på Riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a>, med lydelse per 28 oktober 2026.",
+        method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
+        method4: "<strong>Bevis.</strong> Varje bekräftat fynd är skrivet som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons, återanvända oförändrade.",
+        method5: "<strong>Tryckt text.</strong> Varje fynd jämfördes med den tryckta författningen. {withdrawn} återkallades vid den kontrollen; {found} finns i den tryckta texten och redovisas här.",
+        methodEnd: "Bevisen visar att den författning eller paragraf som hänvisningen avser inte gäller enligt SFS-data, inte att myndigheten har handlat i strid med lag eller att föreskriften saknar rättsverkan. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats; {unchecked} av {collections} samlingar är inte granskade. Mer står i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur resultaten återskapas.",
+
+        footIndependent: "Oberoende granskning, inte en myndighets webbplats. Ingen myndighet har kontaktats. Pilot – inte granskad av jurist.",
+        footCredits: "Bevisen bygger på Gustav Fredriksons ramverk <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026. Kartidén kommer från <a href=\"{mapUrl}\">Harald Schillys karta över österrikisk lag</a>.",
+        footFetched: "Granskningen avser texter hämtade den {date}.",
+        footSource: "Källkod, Lean-bevis och data för den här granskningen: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
+      },
+      en: {
+        pageTitle: "Outdated references in Swedish agency regulations – pilot audit",
+        title: "Outdated references in Swedish agency regulations",
+        ledeLoading: "A pilot audit of Swedish agencies' regulation collections.",
+        lede: "A pilot audit of {checked} Swedish regulation collections found {found} references to acts or sections that are no longer in force.",
+        numberWords: "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve",
+        pilot: "Pilot – not reviewed by a lawyer.",
+        navLabel: "Links",
+        navFindings: "Findings",
+        navReport: "Report",
+        navReproduce: "Reproduce",
+        langLabel: "Language",
+        themeToDark: "Switch to dark mode",
+        themeToLight: "Switch to light mode",
+        factsLabel: "The audit in numbers",
+        factRegs: "regulations audited",
+        factCitations: "citations",
+        factFindings: "confirmed findings",
+        factWithdrawn: "withdrawn after the check against the printed text",
+        loading: "Loading data…",
+        loadError: "Could not load the audit results: {error}",
+
+        mapHeading: "Map of the regulation collections",
+        legendLabel: "Key",
+        statusFindings: "Findings",
+        statusClean: "Audited, no findings",
+        statusNotChecked: "Not audited",
+        legendCount: "({n} collections)",
+        legendEstimate: "Hatched: estimated count (~)",
+        mapLabel: "Map of the regulation collections by number of base regulations in force, mostly estimated",
+        mapHelp: "The arrow keys move between the boxes. Enter or Space shows details of the collection below the map. The same details are in the list All collections further down.",
+        mapNote: "Each area shows the number of base regulations in force. The count is exact for {exact}; the other counts are rough estimates, see <a href=\"#samlingar\">all collections</a>. In HSLF-FS only Socialstyrelsen's own regulations were audited.",
+        groupCentral: "Central collections and RFS",
+        groupCounty: "County administrative boards",
+        boxLabel: "{prefix}, {agency}, {count} regulations ({basis}), {status}",
+        boxFindings: "hits",
+        basisEstimate: "estimate",
+        basisExact: "exact count",
+        actsCount: "{count} regulations ({basis})",
+        inAudit: "{status} in the audit",
+        selPrompt: "Select a box in the map to see details of the collection.",
+        selFindings: "Findings: {n}, listed below.",
+        selWebsite: "Collection website",
+
+        sectionsLabel: "Sections",
+        tabFindings: "Findings",
+        tabTypos: "Misprinted SFS numbers",
+        tabConsolidation: "Consolidation differences",
+        tabCollections: "All collections",
+        tabMethod: "Method",
+
+        headAll: "{n} findings",
+        headIn: "Findings in {coll}: {n}",
+        headSome: "{n} of {total} findings",
+        split: "{live} in regulations for current schemes, {legacy} in regulations for schemes that have ended.",
+        caveat: "The Lean proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. The findings are also available as a <a href=\"{csvUrl}\">CSV file</a>.",
+        searchLabel: "Search and filter the findings",
+        searchField: "Search",
+        searchPlaceholder: "SFS number, regulation or word",
+        collLabel: "Collection",
+        collAll: "All collections",
+        clsLabel: "Scheme",
+        clsAll: "All",
+        clsLive: "Current schemes",
+        clsLegacy: "Schemes that have ended",
+        showAll: "Show all {n} findings",
+        noMatch: "No findings match the search.",
+        nFindings: "Findings: {n}.",
+        audited: "Audited: {scope}",
+        leanModule: "Lean module:",
+        repealedOn: "repealed {date}",
+        ceasedOn: "ceased to apply at the end of {date}",
+        noRepealDate: "no repeal date",
+        regsCount: "regulations: {n}",
+        refersTo: "– refers to {words}",
+        legacyLine: "– concerns a scheme that has ended",
+        more: "more",
+        less: "hide",
+        about: "about {id}",
+        srcAct: "Cited act: {act}.",
+        srcRepeal: "Repealed by: {act}.",
+        srcPrinted: "Checked against the printed text: {doc}.",
+
+        typosHeading: "{n} misprinted SFS numbers",
+        typosNote: "The misprints are not proved in Lean.",
+        consHeading: "{n} differences between the consolidated version and the printed text",
+        consNote: "The differences are not proved in Lean.",
+        printedText: "Printed text: {doc}.",
+        collHeading: "All {n} collections – how the counts were obtained",
+        collNote: "Collections with no status shown have not been audited.",
+        exactMethod: "Exact count.",
+
+        methodHeading: "Method",
+        method1: "<strong>Citations.</strong> Fixed rules, with no language model, read {citations} citations of acts and ordinances in {regs} regulations from {checked} regulation collections.",
+        method2: "<strong>Status.</strong> Each citation was looked up in the SFS structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from Riksdagen's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a>, with the text as in force on 28 October 2026.",
+        method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
+        method4: "<strong>Proof.</strong> Each confirmed finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's, reused unchanged.",
+        method5: "<strong>Printed text.</strong> Each finding was compared with the printed regulation. {withdrawn} were withdrawn at that check; {found} are in the printed text and are reported here.",
+        methodEnd: "The proofs show that the act or section the reference points to is not in force according to the SFS data, not that the agency has acted unlawfully or that the regulation has no legal effect. No lawyer has reviewed the results and no agency has been contacted; {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
+
+        footIndependent: "Independent audit, not an agency website. No agency has been contacted. Pilot – not reviewed by a lawyer.",
+        footCredits: "The proofs build on Gustav Fredrikson's framework <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Data from the Swedish Code of Statutes (SFS) comes from Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and reflects the text in force on 28 October 2026. The map idea comes from <a href=\"{mapUrl}\">Harald Schilly's map of Austrian law</a>.",
+        footFetched: "The audit covers texts fetched on {date}.",
+        footSource: "Source code, Lean proofs and data for this audit: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
+      }
+    };
+
+    const REPO = "https://github.com/SirMacke/sweden-agency-regulations";
+    // The three credit links are replaced by the ones in summary.json once it is read.
+    const LINKS = {
+      report: {sv: REPO + "/blob/main/RAPPORT.md", en: REPO + "/blob/main/REPORT.md"},
+      reproduce: REPO + "/blob/main/REPRODUCE.md",
+      csv: REPO + "/blob/main/results/findings.csv",
+      lean: "https://github.com/GustavFredrikson/lean-swedish-law",
+      data: "https://github.com/lexifina/sweden-law",
+      map: "https://dev.harald.schil.ly/austrian-law-lean/karte.html"
+    };
+    // AgencyLaw.F.BFS → …/blob/main/AgencyLaw/F/BFS.lean
+    const leanUrl = module => REPO + "/blob/main/" + module.split(".").join("/") + ".lean";
+    const LOCALE = {sv: "sv-SE", en: "en-GB"};
+    const SECTIONS = ["fynd", "felskrivningar", "konsolidering", "samlingar", "metod"];
+
     const $ = id => document.getElementById(id);
+    const root = document.documentElement;
+    let lang = root.lang === "en" ? "en" : "sv";
+    let D = null;                 // {collections, findings, typos, diffs, s} once the data files are read
+    let map = null;               // the treemap, built once
+    const state = {q: "", coll: "", cls: "", picked: null, open: new Set(), error: ""};
+    const remember = (key, value) => { try { localStorage.setItem("foreskrifter-" + key, value); } catch (e) { /* not stored */ } };
+
+    // Texts. t() gives plain text; html() gives markup with the filled-in values escaped.
+    const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (whole, key) => key in vars ? vars[key] : whole);
+    // Singular nouns when a count is 1 (also "~1"), e.g. "1 föreskrift", "1 regulation".
+    const SINGULAR = { sv: [["föreskrifter", "föreskrift"], ["grundförfattningar", "grundförfattning"]],
+                       en: [["regulations", "regulation"], ["findings", "finding"]] };
+    const t = (key, vars = {}) => {
+      let out = fill(I18N[lang][key] || I18N.sv[key], vars);
+      const c = String(vars.n ?? vars.count ?? "").replace(/^~/, "");
+      if (c === "1") for (const [pl, sg] of SINGULAR[lang]) out = out.replace(new RegExp(pl + "(?![a-zåäö])"), sg);
+      return out;
+    };
+    const escape = value => String(value).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+    const html = (key, vars = {}) => t(key, Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, escape(v)])));
+    // Text that lives in the data. The files only have Swedish (note_sv, agency, …); a later note_en or
+    // agency_en is used when the page is in that language and the field is there.
+    function local(r, field) {
+      const own = r[field + "_" + lang];
+      return own ? {text: own, lang} : {text: r[field + "_sv"] ?? r[field] ?? "", lang: "sv"};
+    }
+    const txt = (r, field) => local(r, field).text;
+    // The same text as an element, marked as Swedish when the page is in another language.
+    function data(spec, r, field, ...rest) {
+      const value = local(r, field);
+      return h(spec, value.lang === lang ? null : {lang: value.lang}, value.text, ...rest);
+    }
+    const num = value => value.toLocaleString(LOCALE[lang]);
+    const day = iso => new Date(iso + "T12:00:00").toLocaleDateString(LOCALE[lang], {day: "numeric", month: "long", year: "numeric"});
+    const word = n => t("numberWords").split("|")[n] || num(n);
+    const cap = text => text.charAt(0).toUpperCase() + text.slice(1);
+    const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const count = r => (r.in_force_is_estimate ? "~" : "") + num(r.in_force);
+    const basis = r => t(r.in_force_is_estimate ? "basisEstimate" : "basisExact");
+    const statusText = status => t({not_checked: "statusNotChecked", checked_clean: "statusClean", findings: "statusFindings"}[status]);
+    const statusLine = r => statusText(r.status) + (r.findings ? ": " + r.findings : "");
+
     // h("p.note", {title: "…"}, child, "text") – small DOM builder.
     function h(spec, ...rest) {
       const [tag, ...classes] = spec.split(".");
@@ -288,12 +611,6 @@
         if (item instanceof Node || typeof item !== "object") node.append(item);
         else for (const [k, v] of Object.entries(item)) node.setAttribute(k, v);
       }
-      return node;
-    }
-    function svg(tag, attrs, ...children) {
-      const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
-      for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
-      node.append(...children);
       return node;
     }
     // Show the shared tooltip next to the pointer, kept inside the viewport.
@@ -307,12 +624,6 @@
       tip.style.left = Math.max(8, x) + "px";
       tip.style.top = Math.max(8, y) + "px";
     }
-    const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const count = r => (r.in_force_is_estimate ? "~" : "") + sv(r.in_force);
-    const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("sv-SE", {day: "numeric", month: "long", year: "numeric"});
-    const words = ["noll", "en", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio", "tio", "elva", "tolv"];
-    const word = n => words[n] || sv(n);
-    const cap = text => text.charAt(0).toUpperCase() + text.slice(1);
 
     // Standard squarified treemap: add the next area while it improves the
     // worst aspect ratio of the row, then lay the row along the short side.
@@ -367,12 +678,12 @@
       const shown = collections.filter(r => r.in_force > 0);
       // Two groups keep the illustrative county estimates apart from the central collections.
       const groups = [
-        {title: "Centrala samlingar och RFS", rows: shown.filter(r => r.kind !== "county").sort(bySize)},
-        {title: "Länsstyrelser", rows: shown.filter(r => r.kind === "county").sort(bySize)}
+        {title: "groupCentral", rows: shown.filter(r => r.kind !== "county").sort(bySize)},
+        {title: "groupCounty", rows: shown.filter(r => r.kind === "county").sort(bySize)}
       ].filter(g => g.rows.length);
       for (const g of groups) {
         g.sum = g.rows.reduce((sum, r) => sum + r.in_force, 0);
-        g.head = h("div.grp", {"aria-hidden": "true"}, g.title + " (" + g.rows.length + ")");
+        g.head = h("div.grp", {"aria-hidden": "true"});
         map.append(g.head);
       }
       const total = groups.reduce((sum, g) => sum + g.sum, 0);
@@ -382,17 +693,9 @@
       document.addEventListener("keydown", () => { pointer = "key"; });
       window.addEventListener("scroll", () => { tip.hidden = true; }, {passive: true});
 
-      const statusLine = r => statusText[r.status] + (r.findings ? ": " + r.findings : "");
       for (const g of groups) for (const r of g.rows) {
-        const node = h("button.box.st-" + r.status + (r.in_force_is_estimate ? ".est" : ""), {
-          type: "button", tabindex: "-1", "aria-pressed": "false",
-          "aria-label": r.prefix + ", " + r.agency + ", " + count(r) + " författningar (" +
-            (r.in_force_is_estimate ? "uppskattning" : "exakt antal") + "), " + statusLine(r)
-        },
-          h("span.bp", (r.status === "checked_clean" ? "✓ " : "") + r.prefix),
-          r.findings ? h("span.bf", String(r.findings), h("i", " fynd")) : null,
-          h("span.bc", count(r)),
-          h("span.ba", r.agency));
+        const node = h("button.box.st-" + r.status + (r.in_force_is_estimate ? ".est" : ""),
+          {type: "button", tabindex: "-1", "aria-pressed": "false"});
         node.addEventListener("click", () => {
           select(r);
           const box = node.getBoundingClientRect();
@@ -410,10 +713,23 @@
       const order = [...nodes.keys()];
       if (order.length) nodes.get(order[0]).tabIndex = 0;
 
+      // Texts in the boxes and group headings; run again when the language changes.
+      function relabel() {
+        for (const g of groups) g.head.textContent = t(g.title) + " (" + g.rows.length + ")";
+        for (const [r, node] of nodes) {
+          node.setAttribute("aria-label", t("boxLabel",
+            {prefix: r.prefix, agency: txt(r, "agency"), count: count(r), basis: basis(r), status: statusLine(r)}));
+          node.replaceChildren(
+            h("span.bp", (r.status === "checked_clean" ? "✓ " : "") + r.prefix),
+            r.findings ? h("span.bf", String(r.findings), h("i", " " + t("boxFindings"))) : "",
+            h("span.bc", count(r)),
+            data("span.ba", r, "agency"));
+        }
+      }
+
       function showTip(r, e) {
-        tipAt(e, h("b", r.prefix + " – " + r.agency),
-          count(r) + " författningar" + (r.in_force_is_estimate ? " (uppskattning)" : " (exakt antal)"),
-          h("br"), statusLine(r) + (r.findings ? " i granskningen" : ""));
+        tipAt(e, h("b", r.prefix + " – " + txt(r, "agency")), t("actsCount", {count: count(r), basis: basis(r)}),
+          h("br"), r.findings ? t("inAudit", {status: statusLine(r)}) : statusLine(r));
       }
 
       function select(r) {
@@ -426,7 +742,7 @@
         onSelect(r);
       }
 
-      // After a click, bring the line under the map (and the first findings) into view.
+      // After a click, bring the line under the map (and the start of the findings) into view.
       function reveal(r) {
         const line = $("sel").getBoundingClientRect(), view = window.innerHeight;
         const want = Math.min(line.bottom + (r.findings ? Math.min(view * .45, 320) : 12) - view, line.top - 12);
@@ -489,42 +805,58 @@
           }
         }
       }
+      relabel();
       draw();
       new ResizeObserver(draw).observe(map);
+      return {relabel};
     }
 
-    // Opening lines; every number comes from summary.json.
-    function summary(s) {
-      const found = s.findings_live + s.findings_legacy;
-      $("lede").textContent = "En pilotgranskning av " + word(s.checked) + " svenska författningssamlingar hittade " +
-        sv(found) + " hänvisningar till författningar eller paragrafer som inte gäller.";
-      pipeline(s, found);
-      $("asof").textContent = "Granskningen avser texter hämtade den " + day(s.date) + ".";
-      $("lean-link").href = s.links["lean-swedish-law"];
-      $("data-link").href = s.links["lexifina/sweden-law"];
-      $("map-link").href = s.links.harald_schilly_map;
+    // Everything that does not need the data files: static texts, title, links, the two switches.
+    function chrome() {
+      root.lang = lang;
+      document.title = t("pageTitle");
+      for (const el of document.querySelectorAll("[data-t]")) el.textContent = t(el.dataset.t);
+      for (const el of document.querySelectorAll("[data-t-label]")) el.setAttribute("aria-label", t(el.dataset.tLabel));
+      $("q").placeholder = t("searchPlaceholder");
+      for (const b of document.querySelectorAll("[data-lang]")) b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+      const toTheme = t(root.dataset.theme === "dark" ? "themeToLight" : "themeToDark");
+      $("theme").setAttribute("aria-label", toTheme);
+      $("theme").title = toTheme;
+      $("nav-report").href = LINKS.report[lang];
+      $("caveat").innerHTML = html("caveat", {csvUrl: LINKS.csv});
+      $("foot-credits").innerHTML = html("footCredits", {leanUrl: LINKS.lean, dataUrl: LINKS.data, mapUrl: LINKS.map});
+      $("foot-source").innerHTML = (D ? html("footFetched", {date: day(D.s.date)}) + " " : "") + html("footSource", {repoUrl: REPO});
+      if (!D) $("lede").textContent = t("ledeLoading");
+      if (!D) $("h-fynd").textContent = t("tabFindings");
     }
 
-    // Four counts as bars. The first bar is every citation read, with the candidates as its first sliver;
-    // the bars under it are drawn on the candidates' scale, and the wedge joins the sliver to the full bar.
-    function pipeline(s, found) {
-      const gone = s.withdrawn_after_print_check, proved = found + gone;
-      const seg = (cls, n, of) => h("i." + cls, {style: "flex-basis:" + (n / of * 100).toFixed(2) + "%"});
-      const step = (n, label, ...bar) => h("li",
-        h("span", h("b.num", sv(n)), " ", h("span.lab", ...label)),
-        h("span.track", {"aria-hidden": "true"}, h("span.bar", ...bar)));
-      const read = step(s.citations_read, ["hänvisningar i " + sv(s.regulations_checked) + " granskade föreskrifter"],
-        seg("cand", s.candidates, s.citations_read), h("i.read"));
-      const sliver = (s.candidates / s.citations_read * 100).toFixed(2);
-      read.lastElementChild.append(
-        svg("svg", {class: "wedge", viewBox: "0 0 100 100", preserveAspectRatio: "none"},
-          svg("polygon", {points: "0,0 " + sliver + ",0 100,100 0,100"})),
-        h("span.zl", "förstorat nedan"));
-      $("pipe").append(read,
-        step(s.candidates, ["kandidater, lästa i sitt sammanhang"], seg("cand", 1, 1)),
-        step(proved, ["med bevis i Lean"], seg("proved", proved, s.candidates)),
-        step(found, ["publicerade fynd efter kontroll mot tryckt text", h("span.sr-only", " (" + sv(gone) + " återkallade)")],
-          seg("found", found, s.candidates), seg("gone", gone, s.candidates), h("span.gl", sv(gone) + " återkallade")));
+    // Opening lines, legend counts and the note under the map; every number comes from the data files.
+    function opening() {
+      const s = D.s, found = s.findings_live + s.findings_legacy;
+      $("lede").textContent = t("lede", {checked: word(s.checked), found: num(found)});
+      const fact = (n, key) => h("li", h("b", num(n)), " " + t(key));
+      $("facts").replaceChildren(...[fact(s.regulations_checked, "factRegs"), fact(s.citations_read, "factCitations"),
+        fact(found, "factFindings"), fact(s.withdrawn_after_print_check, "factWithdrawn")].flatMap(li => [li, " "]));
+      for (const item of document.querySelectorAll("#legend [data-status]")) {
+        const n = D.collections.filter(r => r.status === item.dataset.status).length;
+        item.hidden = !n;
+        item.querySelector(".ln").textContent = t("legendCount", {n: num(n)});
+      }
+      const exact = D.collections.filter(r => r.in_force > 0 && !r.in_force_is_estimate).map(r => r.prefix);
+      $("map-note").innerHTML = html("mapNote", {exact: new Intl.ListFormat(LOCALE[lang], {type: "conjunction"}).format(exact)});
+      const counts = [D.findings.length, D.typos.length, D.diffs.length, D.collections.length];
+      document.querySelectorAll("#rail .n").forEach((el, i) => { el.textContent = num(counts[i]); });
+    }
+
+    // The line under the map: the collection picked there.
+    function picked() {
+      const r = state.picked;
+      if (state.error) $("sel").textContent = t("loadError", {error: state.error});
+      else if (!r) $("sel").textContent = t(D ? "selPrompt" : "loading");
+      else $("sel").replaceChildren(h("strong", r.prefix), " – ", data("span", r, "agency"),
+        ". " + cap(t("actsCount", {count: count(r), basis: basis(r)})) + ". " +
+        (r.findings ? t("selFindings", {n: num(r.findings)}) : statusText(r.status) + ".") + " ",
+        r.url ? h("a", {href: r.url, rel: "noopener"}, t("selWebsite")) : "");
     }
 
     // "lagen (2006:545)" plus the act's title from cited_act when the quoted words stop at the number.
@@ -532,25 +864,58 @@
       const m = r.cited_act.match(/\((\d{4}:\d+)\)(.*)$/);
       return m && r.words.endsWith("(" + m[1] + ")") ? r.words + m[2] : r.words;
     }
-    const when = r => r.repealed ? (r.repealed_by ? "upphävd " : "upphörde att gälla vid utgången av ") + day(r.repealed) : "inget upphävandedatum";
+    const when = r => r.repealed ? t(r.repealed_by ? "repealedOn" : "ceasedOn", {date: day(r.repealed)}) : t("noRepealDate");
+    const leanLink = module => h("a", {href: leanUrl(module), rel: "noopener"}, h("code", module));
 
-    // Under each collection: what is cited, struck through, and one line per provision that cites it.
-    // Findings that cite the same act with the same end date share a group; the full note opens under the line.
-    function findingsList(rows, collections) {
-      const byPrefix = new Map(collections.map(c => [c.prefix, c]));
-      const sections = new Map(), items = new Map();
+    // The two selects; filled again when the language changes.
+    function filters() {
+      const names = [...new Set(D.findings.map(r => r.collection))];
+      const byPrefix = new Map(D.collections.map(c => [c.prefix, c]));
+      const option = (value, label) => h("option", {value}, label);
+      $("f-coll").replaceChildren(option("", t("collAll")), ...names.map(name => option(name, name +
+        (byPrefix.has(name) ? " – " + txt(byPrefix.get(name), "agency") : "") +
+        " (" + num(D.findings.filter(r => r.collection === name).length) + ")")));
+      $("f-cls").replaceChildren(option("", t("clsAll")), option("live", t("clsLive")), option("legacy", t("clsLegacy")));
+      $("f-coll").value = state.coll;
+      $("f-cls").value = state.cls;
+      $("q").value = state.q;
+    }
+
+    // The findings that pass the search and the two selects. Under each collection: what is cited, struck through,
+    // and one line per provision that cites it. Findings that cite the same act with the same end date share a
+    // group; the full note and the proof open under the line.
+    function findings() {
+      const all = D.findings, byPrefix = new Map(D.collections.map(c => [c.prefix, c]));
+      const terms = state.q.toLocaleLowerCase("sv").split(/\s+/).filter(Boolean);
+      const text = r => [r.id, r.collection, r.reg, txt(r, "provision"), r.words, txt(r, "cited_act"), r.repealed_by,
+        r.printed_doc, txt(r, "note"), byPrefix.has(r.collection) ? txt(byPrefix.get(r.collection), "agency") : ""]
+        .join(" ").toLocaleLowerCase("sv");
+      const rows = all.filter(r => (!state.coll || r.collection === state.coll) && (!state.cls || r.class === state.cls) &&
+        terms.every(term => text(r).includes(term)));
+      const narrowed = !!(terms.length || state.coll || state.cls);
+
+      const head = !narrowed ? t("headAll", {n: num(rows.length)})
+        : state.coll && !terms.length && !state.cls ? t("headIn", {n: num(rows.length), coll: state.coll})
+        : t("headSome", {n: num(rows.length), total: num(all.length)});
+      $("h-fynd").textContent = head;
+      if ($("f-status").textContent !== head) $("f-status").textContent = head;
+      const old = rows.filter(r => r.class === "legacy").length;
+      $("split").textContent = rows.length && !state.cls ? t("split", {live: num(rows.length - old), legacy: num(old)}) : "";
+      $("show-all").hidden = !narrowed;
+      $("show-all").textContent = t("showAll", {n: num(all.length)});
+
       const line = (r, lead) => {
         const item = h("details.f",
-          h("summary", h("b", r.reg), " " + r.provision,
-            r.words !== lead.words ? h("span.q", " – hänvisar till " + r.words) : null,
-            r.class === "legacy" ? h("span.q", " – avser en ordning som har upphört") : null,
-            "\u00a0", h("span.more", h("span.open", "mer"), h("span.less", "dölj"), h("span.sr-only", " om " + r.id))),
-          h("p", r.note_sv),
-          h("p.src", r.id + ". Författning som hänvisningen avser: " + r.cited_act + ". " +
-            (r.repealed_by ? "Upphävande: " + r.repealed_by + ". " : "") +
-            "Kontrollerat mot tryckt text: " + r.printed_doc + ". Lean-modul: ", h("code", r.lean_module), "."));
-        if (!r.repealed) item.open = true;  // no end date to state: the note has to explain
-        items.set(r, item);
+          h("summary", h("b", r.reg), " ", data("span", r, "provision"),
+            r.words !== lead.words ? h("span.q", " " + t("refersTo", {words: r.words})) : "",
+            r.class === "legacy" ? h("span.q", " " + t("legacyLine")) : "",
+            " ", h("span.more", h("span.open", t("more")), h("span.less", t("less")), h("span.sr-only", " " + t("about", {id: r.id})))),
+          data("p", r, "note"),
+          h("p.src", r.id + ". " + t("srcAct", {act: txt(r, "cited_act")}) + " " +
+            (r.repealed_by ? t("srcRepeal", {act: r.repealed_by}) + " " : "") +
+            t("srcPrinted", {doc: r.printed_doc}) + " " + t("leanModule") + " ", leanLink(r.lean_module), "."));
+        item.open = state.open.has(r.id);
+        item.addEventListener("toggle", () => { state.open[item.open ? "add" : "delete"](r.id); });
         return h("li", item);
       };
       const group = set => {
@@ -559,11 +924,12 @@
         for (const r of set) uses.set(r.words, (uses.get(r.words) || 0) + 1);
         const lead = set.find(r => uses.get(r.words) === Math.max(...uses.values()));
         return h("li.cite",
-          h("p.act", h("s", act(lead)), lead.replaced_by ? " → " + lead.replaced_by : null,
+          h("p.act", h("s", lang === "sv" ? null : {lang: "sv"}, act(lead)),
             h("span.when", when(lead),
-              set.length > 1 ? h("b", " · " + sv(new Set(set.map(r => r.reg)).size) + " föreskrifter") : null)),
+              new Set(set.map(r => r.reg)).size > 1 ? h("b", " · " + t("regsCount", {n: num(new Set(set.map(r => r.reg)).size)})) : "")),
           h("ul", {role: "list"}, ...set.map(r => line(r, lead))));
       };
+      const sections = [];
       for (const name of new Set(rows.map(r => r.collection))) {
         const own = rows.filter(r => r.collection === name), c = byPrefix.get(name);
         const groups = new Map();
@@ -574,126 +940,139 @@
         // Most cited first, then longest out of force; a finding without a date goes last.
         const ordered = [...groups.values()].sort((a, b) => b.length - a.length ||
           (a[0].repealed || "9").localeCompare(b[0].repealed || "9"));
-        const section = h("section.coll", h("h3", name + (c ? " – " + c.agency : "")),
-          h("p.scope", h("span", sv(own.length) + " fynd. "), c && c.checked_scope ? "Granskat: " + c.checked_scope : ""),
-          h("ul", {role: "list"}, ...ordered.map(group)));
-        sections.set(name, section);
-        $("findings").append(section);
+        const modules = [...new Set(all.filter(r => r.collection === name).map(r => r.lean_module))];
+        sections.push(h("section.coll",
+          h("h3", name, c ? " – " : "", c ? data("span", c, "agency") : ""),
+          h("p.scope", t("nFindings", {n: num(own.length)}) + " ",
+            (c && c.checked_scope ? t("audited", {scope: txt(c, "checked_scope")}) + " " : "") + t("leanModule") + " ", ...modules.flatMap((m, i) => [i ? ", " : "", leanLink(m)]), "."),
+          h("ul", {role: "list"}, ...ordered.map(group))));
       }
-      const split = set => {
-        const old = set.filter(r => r.class === "legacy").length;
-        return sv(set.length - old) + " i författningar som rör pågående ordningar, " + sv(old) + " i författningar för ordningar som har upphört.";
-      };
-      $("show-all").textContent = "Visa alla " + sv(rows.length) + " fynd";
-      // Show one collection, or all of them; returns the findings now listed.
-      function show(name) {
-        const only = sections.has(name) ? name : "";
-        const set = only ? rows.filter(r => r.collection === only) : rows;
-        for (const [key, section] of sections) section.hidden = !!only && key !== only;
-        $("findings").classList.toggle("one", !!only);  // the heading above already names the collection
-        $("h-fynd").textContent = sv(set.length) + " fynd" + (only ? " i " + only : "");
-        $("split").textContent = split(set);
-        $("show-all").hidden = !only;
-        return set;
-      }
-      function open(r) {
-        const item = items.get(r);
-        item.open = true;
-        item.scrollIntoView({block: "center", behavior: calm() ? "auto" : "smooth"});
-        item.firstElementChild.focus({preventScroll: true});
-      }
-      return {show, open};
+      $("findings").replaceChildren(...(sections.length ? sections : [h("p.none", t("noMatch"))]));
     }
 
-    // Unit chart: one square per finding, stacked in the column of the year the cited act stopped applying.
-    // The axis runs from the earliest such year to the year of the audit and stays put when one collection is shown.
-    function timeline(rows, asOf, open) {
-      const plot = $("years-plot");
-      const year = r => +r.repealed.slice(0, 4);
-      const stacked = set => {
-        const stacks = new Map();
-        for (const r of set) if (r.repealed) stacks.set(year(r), [...(stacks.get(year(r)) || []), r]);
-        return stacks;
-      };
-      const whole = stacked(rows);
-      if (!whole.size) return () => {};
-      const first = Math.min(...whole.keys()), last = +asOf.slice(0, 4), columns = last - first + 1;
-      const tallest = Math.max(...[...whole.values()].map(stack => stack.length));
-      let set = rows;
-      function draw() {
-        const width = plot.clientWidth;
-        if (!width) return;
-        const stacks = stacked(set), col = width / columns;
-        const side = Math.max(5, Math.min(14, Math.floor(col) - 2)), pitch = side + 2;
-        const base = 20 + tallest * pitch, height = base + 22;
-        const years = [...stacks.keys()].sort((a, b) => a - b);
-        const root = svg("svg", {width, height, viewBox: "0 0 " + width + " " + height, role: "img",
-          "aria-label": "Antal fynd per år då den författning eller paragraf som hänvisningen avser upphörde att gälla: " +
-            years.map(y => y + ": " + stacks.get(y).length).join(", ") + "."});
-        root.append(svg("line", {x1: 0, x2: width, y1: base + .5, y2: base + .5}));
-        for (let y = first; y <= last; y++) {
-          const mid = (y - first + .5) * col, stack = stacks.get(y) || [];
-          if (y === first || (y % 5 === 0 && y - first > 2)) root.append(svg("text", {x: mid, y: base + 17}, String(y)));
-          stack.forEach((r, i) => {
-            const mark = svg("rect", {x: mid - side / 2, y: base - (i + 1) * pitch, width: side, height: side});
-            mark.addEventListener("pointermove", e => {
-              if (e.pointerType === "mouse") tipAt(e, h("b", r.reg), cap(act(r)) + ", " + when(r));
-            });
-            mark.addEventListener("pointerleave", () => { $("tip").hidden = true; });
-            mark.addEventListener("click", () => open(r));
-            root.append(mark);
-          });
-          if (stack.length > 2) root.append(svg("text", {class: "n", x: mid, y: base - stack.length * pitch - 5}, String(stack.length)));
-        }
-        plot.replaceChildren(root);
-        const oldest = set.filter(r => r.repealed).map(r => r.repealed).sort()[0];
-        const undated = set.filter(r => !r.repealed).length;
-        $("years-note").textContent = "En ruta per fynd med känt upphävande- eller upphörandedatum." + (oldest ? " Äldst: " + oldest.slice(0, 4) + ", " +
-          Math.floor((new Date(asOf) - new Date(oldest)) / 31557600000) + " år före granskningen." : "") +
-          (undated ? " " + (undated === 1 ? "Ett" : sv(undated)) + " fynd saknar sådant datum." : "");
-      }
-      new ResizeObserver(draw).observe(plot);
-      return next => { set = next; draw(); };
-    }
+    // The other sections: misprinted SFS numbers, consolidated versions, every collection by how it was counted, method.
+    function others() {
+      const s = D.s, found = s.findings_live + s.findings_legacy;
+      const row = (r, ...more) => h("p", h("strong", r.reg), ", ", data("span", r, "provision"), ". ", data("span", r, "note"), ...more);
+      $("felskrivningar").replaceChildren(h("h2", t("typosHeading", {n: num(D.typos.length)})),
+        h("p.intro", t("typosNote")), h("div.items", ...D.typos.map(r => row(r))));
+      $("konsolidering").replaceChildren(h("h2", t("consHeading", {n: num(D.diffs.length)})),
+        h("p.intro", t("consNote")), h("div.items", ...D.diffs.map(r => row(r, " " + t("printedText", {doc: r.printed_doc})))));
 
-    function selection(r, show) {
-      const state = r.findings ? sv(r.findings) + " fynd, listade här nedanför." : statusText[r.status] + ".";
-      $("sel").replaceChildren(h("strong", r.prefix), " – " + r.agency + ". " + count(r) + " författningar " +
-        (r.in_force_is_estimate ? "(uppskattning)" : "(exakt antal)") + ". " + state + " ",
-        r.url ? h("a", {href: r.url, rel: "noopener"}, "Samlingens webbsida") : null);
-      show(r.findings ? r.prefix : "");
-    }
-
-    // The folded notes: misprinted SFS numbers, consolidated versions, and every collection by how it was counted.
-    function folds(data, collections) {
-      const fill = (id, title, ...body) => {
-        $(id).firstElementChild.textContent = title;
-        $(id).lastElementChild.replaceChildren(...body);
-      };
-      fill("felskrivningar", sv(data.typos.length) + " felskrivna SFS-nummer",
-        h("p", "Felskrivningarna är inte bevisade i Lean."),
-        ...data.typos.map(r => h("p", h("strong", r.reg), ", " + r.provision + ". " + r.note_sv)));
-      fill("konsolidering", sv(data.consolidation_diffs.length) + " avvikelser mellan konsoliderad version och tryckt text",
-        h("p", "Avvikelserna är inte bevisade i Lean."),
-        ...data.consolidation_diffs.map(r => h("p", h("strong", r.reg), ", " + r.provision + ". " + r.note_sv +
-          " Tryckt text: " + r.printed_doc + ".")));
       const methods = new Map();
-      for (const r of collections) {
-        const key = r.in_force_is_estimate ? r.estimate_method : "Exakt antal.";
+      for (const r of D.collections) {
+        const key = r.in_force_is_estimate ? txt(r, "estimate_method") : t("exactMethod");
         methods.set(key, [...(methods.get(key) || []), r]);
       }
-      const body = [h("p", "Samlingar utan anmärkning är inte granskade.")];
+      const body = [];
       for (const [method, rows] of [...methods].sort((a, b) => b[1].length - a[1].length)) {
         body.push(h("p", h("strong", method)), h("ul", ...rows.map(r => h("li", r.prefix + " – ",
-          r.url ? h("a", {href: r.url, rel: "noopener"}, r.agency) : r.agency, ", " + count(r) +
-          (r.status === "not_checked" ? "" : ". " + statusText[r.status] + (r.findings ? ": " + r.findings : ""))))));
+          r.url ? data("a", r, "agency", {href: r.url, rel: "noopener"}) : data("span", r, "agency"), ", " + count(r) +
+          (r.status === "not_checked" ? "" : ". " + statusLine(r))))));
       }
-      fill("samlingar", "Alla " + sv(collections.length) + " samlingar – så har antalen tagits fram", ...body);
-      $("to-all").addEventListener("click", () => { $("samlingar").open = true; });
-      if (location.hash.length > 1) {
-        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-        if (target && target.matches("details")) target.open = true;
+      $("samlingar").replaceChildren(h("h2", t("collHeading", {n: num(D.collections.length)})),
+        h("p.intro", t("collNote")), h("div.cols", ...body));
+
+      const step = (key, vars) => { const li = h("li"); li.innerHTML = html(key, vars); return li; };
+      const end = h("p");
+      end.innerHTML = html("methodEnd", {unchecked: num(s.collections - s.checked), collections: num(s.collections),
+        reportUrl: LINKS.report[lang], reproduceUrl: LINKS.reproduce});
+      $("metod").replaceChildren(h("h2", t("methodHeading")),
+        h("ol.steps",
+          step("method1", {citations: num(s.citations_read), regs: num(s.regulations_checked), checked: word(s.checked)}),
+          step("method2", {leanUrl: LINKS.lean, dataUrl: LINKS.data}),
+          step("method3", {candidates: num(s.candidates)}),
+          step("method4"),
+          step("method5", {withdrawn: num(s.withdrawn_after_print_check), found: num(found)})),
+        h("div.prose", end));
+    }
+
+    // Draw the whole page in the current language.
+    function render() {
+      chrome();
+      picked();
+      if (!D) return;
+      opening();
+      map.relabel();
+      filters();
+      findings();
+      others();
+    }
+
+    // Sections: one shown at a time, chosen in the index (a tablist) or by a link to #fynd, #metod, …
+    function show(id, focus) {
+      for (const name of SECTIONS) {
+        const on = name === id, tab = $("tab-" + name);
+        tab.setAttribute("aria-selected", String(on));
+        tab.tabIndex = on ? 0 : -1;
+        $(name).hidden = !on;
+        if (on && focus) tab.focus();
       }
+    }
+    function goTo(id, smooth) {
+      show(id);
+      $("avsnitt").scrollIntoView({block: "start", behavior: smooth && !calm() ? "smooth" : "auto"});
+    }
+    function controls() {
+      $("rail").addEventListener("click", e => {
+        const tab = e.target.closest("[role=tab]");
+        if (!tab) return;
+        show(tab.getAttribute("aria-controls"));
+        history.replaceState(null, "", "#" + tab.getAttribute("aria-controls"));
+      });
+      $("rail").addEventListener("keydown", e => {
+        const at = SECTIONS.findIndex(name => $("tab-" + name) === document.activeElement);
+        const step = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key];
+        const next = e.key === "Home" ? 0 : e.key === "End" ? SECTIONS.length - 1
+          : step && at >= 0 ? (at + step + SECTIONS.length) % SECTIONS.length : -1;
+        if (next < 0) return;
+        e.preventDefault();
+        show(SECTIONS[next], true);
+      });
+      document.addEventListener("click", e => {
+        const link = e.target.closest('a[href^="#"]');
+        const id = link ? link.getAttribute("href").slice(1) : "";
+        if (!SECTIONS.includes(id)) return;
+        e.preventDefault();
+        history.replaceState(null, "", "#" + id);
+        goTo(id, true);
+      });
+      window.addEventListener("hashchange", () => {
+        const id = decodeURIComponent(location.hash.slice(1));
+        if (SECTIONS.includes(id)) goTo(id);
+      });
+      for (const b of document.querySelectorAll("[data-lang]")) b.addEventListener("click", () => {
+        if (b.dataset.lang === lang) return;
+        lang = b.dataset.lang;
+        remember("lang", lang);
+        render();
+      });
+      $("theme").addEventListener("click", () => {
+        const dark = root.dataset.theme !== "dark";
+        if (dark) root.dataset.theme = "dark"; else delete root.dataset.theme;
+        remember("theme", dark ? "dark" : "light");
+        chrome();
+      });
+      $("filters").addEventListener("submit", e => e.preventDefault());
+      $("q").addEventListener("input", () => { state.q = $("q").value; findings(); });
+      $("f-coll").addEventListener("change", () => { state.coll = $("f-coll").value; findings(); });
+      $("f-cls").addEventListener("change", () => { state.cls = $("f-cls").value; findings(); });
+      $("show-all").addEventListener("click", () => {
+        state.q = state.coll = state.cls = "";
+        filters();
+        findings();
+        $("q").focus();
+      });
+    }
+
+    // A box in the map: say what it is under the map and narrow the findings to that collection.
+    function pick(r) {
+      state.picked = r;
+      state.coll = r.findings ? r.prefix : "";
+      if (r.findings) { state.q = state.cls = ""; show("fynd"); }
+      picked();
+      filters();
+      findings();
     }
 
     async function load(name) {
@@ -702,27 +1081,23 @@
       return response.json();
     }
     async function main() {
-      const [collections, data, s] = await Promise.all(["collections", "findings", "summary"].map(load));
-      summary(s);
-      const list = findingsList(data.findings, collections);
-      const chart = timeline(data.findings, s.date, list.open);
-      const show = name => chart(list.show(name));
-      $("show-all").addEventListener("click", () => show(""));
-      show("");
-      $("sel").textContent = "Tryck på en ruta i kartan för att se uppgifter om samlingen.";
-      treemap(collections, r => selection(r, show));
-      for (const item of document.querySelectorAll("#legend [data-status]")) {
-        const n = collections.filter(r => r.status === item.dataset.status).length;
-        item.hidden = !n;
-        item.lastElementChild.append(" (" + sv(n) + " samlingar)");
-      }
-      const exact = collections.filter(r => r.in_force > 0 && !r.in_force_is_estimate).map(r => r.prefix);
-      if (exact.length) $("exact").textContent = exact.length > 1
-        ? exact.slice(0, -1).join(", ") + " och " + exact[exact.length - 1] : exact[0];
-      folds(data, collections);
+      controls();
+      render();
+      const [collections, found, s] = await Promise.all(["collections", "findings", "summary"].map(load));
+      D = {collections, findings: found.findings, typos: found.typos, diffs: found.consolidation_diffs, s};
+      LINKS.lean = s.links["lean-swedish-law"];
+      LINKS.data = s.links["lexifina/sweden-law"];
+      LINKS.map = s.links.harald_schilly_map;
+      // A finding with no end date to state starts open: its note has to explain.
+      state.open = new Set(D.findings.filter(r => !r.repealed).map(r => r.id));
+      map = treemap(collections, pick);
+      render();
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (SECTIONS.includes(id)) goTo(id);
     }
     main().catch(err => {
-      $("sel").textContent = "Kunde inte läsa in granskningens resultat: " + err.message;
+      state.error = err.message;
+      picked();
       console.error(err);
     });
   </script>

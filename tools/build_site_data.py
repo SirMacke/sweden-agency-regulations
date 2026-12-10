@@ -63,6 +63,18 @@ def main():
               "provision": r["prov"], "printed_doc": r["printed_doc"].replace("|", "/"), "note_sv": r["note"]}
              for c, r in consolidation_diffs(selected, prints)]
 
+    # English notes (data/notes_en.csv: id,note_en) are optional; the page falls back to note_sv.
+    notes_en = {}
+    if (ROOT / "data/notes_en.csv").exists():
+        notes_en = {r["id"]: r["note_en"] for r in read_csv("data/notes_en.csv") if r["note_en"].strip()}
+    for item in public + diffs:
+        if item["id"] in notes_en:
+            item["note_en"] = notes_en[item["id"]]
+    for item in typos:
+        key = "TYPO-" + item["reg"]
+        if key in notes_en:
+            item["note_en"] = notes_en[key]
+
     sample = [int(r["listing_designations"]) for r in inventory
               if r["kind"].startswith("central") and int(r["listing_designations"] or 0) > 0]
     median = int(statistics.median(sample))
