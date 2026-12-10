@@ -158,3 +158,23 @@ the dated waste and market regulations; preserve the distinct information-list a
 operative categories. Scale up in batches with a human exception queue, a secondary
 numeric audit, a better named-act pass, and PDF print checks. Keep out of the main site
 until Max approves the municipal method and coverage.
+
+## Addendum 2026-12-10 — browser retrieval (M0b)
+
+The two previously unavailable municipalities yielded four officially linked
+PDF texts. Unchanged scan/candidate tools and offline named/numeric audits give:
+
+| Municipality | Docs | Citations | Candidates | Extra | Confirmed live (first pass) | Legacy | Redirected | Typos | Held | Misread | Print yes/no/unclear | Named-only |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|
+| Göteborg | 2 | 46 | 4 | 0 | 3 | 0 | 0 | 0 | 1 | 0 | 0/0/4 | 35 |
+| Arjeplog | 2 | 17 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0/0/2 | 15 |
+| **Increment** | **4** | **63** | **6** | **0** | **4** | **0** | **0** | **0** | **1** | **1** | **0/0/6** | **50** |
+
+Both waste texts have placeholder commencement dates; Göteborg's KF date is
+2026-02-26 and Arjeplog's 2016 version has no established decision date. Treat
+both commencement dates as unknown. The four confirmed references are first-pass
+legal/text-layer assessments of the officially linked version, not cleared for
+publication: PDF bytes were not supplied for independent visual checks, and
+formal commencement needs verification. The held key is the 2026:507 / 3 §
+1998:811 question; the misread is an amendment attribution. See
+`data/kommun/evidence_M0b.md` and `data/kommun/candidates_M0b.csv` (M0-28–33).
