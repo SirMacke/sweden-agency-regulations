@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """County 18 c § lists; official PDF text, or lagar as a text fallback only.
-Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|03|04|06|07|08|10|12|13|14|17.
-Downloads cached in work/_batch7, work/_batch8 or work/_batch9 and work/LSTxx/raw. For lagar official URL discovery,
+Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|03|04|06|07|08|10|12|13|14|17|20|21|22|23|24|25.
+Downloads cached in work/_batch7, work/_batch8, work/_batch9 or work/_batch10 and work/LSTxx/raw. For lagar official URL discovery,
 prepare work/_lagar at 17d82d3 as in docs/phase2-lagar-brief.md.
 Static HTML, including pre-rendered file-share state, supplies URLs; no private API.
 """
@@ -29,11 +29,14 @@ HOST = "https://www.lansstyrelsen.se"
 UA = "Mozilla/5.0 (compatible; research-crawler/0.1)"
 COLS = "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(",")
 INDEX = re.compile(r"(?m)^(\d{2}FS \d{4}:\d+)[ \t]*(\(ändringsförfattning\))?[^\n]*")
-DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31", "03":"undated (posted 2025-02-06)", "04":"2025-12-31", "06":"2019-12-31", "07":"2025-12-31", "08":"2025-12-31", "10":"2025-12-31", "13":"2020-12-31", "17":"2026-01-01"}
+DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31", "03":"undated (posted 2025-02-06)", "04":"2025-12-31", "06":"2019-12-31", "07":"2025-12-31", "08":"2025-12-31", "10":"2025-12-31", "13":"2020-12-31", "17":"2026-01-01", "21":"2026-01-01", "22":"2024-12-31", "24":"2025-12-31"}
 LAST = 0
 ROBOTS = RobotFileParser()
 
 LIST_PDF = {
+    '21': HOST+'/download/18.3310b5dd19bfec8bd5d15abf/1769686179177/21FS%202026-1%20F%C3%B6rteckning.pdf',
+    '22': HOST+'/download/18.4c443e4619540d2095a6a39/1740661731069/Sammanst%C3%A4llning%20av%20f%C3%B6reskrifter%20och%20allm%C3%A4nna%20r%C3%A5d%20beslutade%20av%20L%C3%A4nsstyrelsen%20V%C3%A4sternorrland%202025.pdf',
+    '24': HOST+'/download/18.401e36fd19f96fb458a89b59/1785847855248/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter%20och%20allm%C3%A4nna%20r%C3%A5d.pdf',
     '13': HOST+'/download/18.2b1344c417a75f02ce03270e/1630501563639/13_FS_2021_2.pdf',
     '17': HOST+'/download/18.71f0a24319bedd8ba5a42807/1769675681292/Samlad%20f%C3%B6rteckning%20f%C3%B6rfattningssamling%2020260101.pdf',
     '03': HOST+'/download/18.5069148016f1ab4b8a31f654/1738846198422/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter.pdf',
@@ -178,6 +181,54 @@ def base_rows(code):
             am[r].update("17FS "+a for a in amendments.get(n,[]))
         # Printed 2026:8/11 explicitly end these bases on 16/24 November 2026.
         for r in ("17FS 1992:1","17FS 2024:26"): bases.pop(r,None)
+    elif code=="21":
+        # Nature sections precede the water-protection section and follow Sjötrafik.
+        text=text[text.index("Vattenskyddsområden \n"):text.index("Strandskydd \n")]
+        matches=list(re.finditer(r"(?m)^(21FS|XLK) *([0-9]{4}):([0-9]+) *$",text))
+        for i,m in enumerate(matches):
+            r=f"{m[1]} {m[2]}:{int(m[3])}"
+            block=plain(text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)])
+            bases[r]=block.split("Bemyndigande:")[0][:200]
+        for a,b in [("2016:14","1999:35"),("2016:7","2005:63")]:
+            bases.pop("21FS "+a,None); am["21FS "+b].add("21FS "+a)
+        # 2010:8 has its own new speed restriction as well as a partial repeal.
+        am["21FS 1999:35"].add("21FS 2010:8")
+        # 21FS 2021:5 expressly repeals the earlier Baggsundet rule.
+        bases.pop("21FS 2011:9",None)
+    elif code=="22":
+        text=text.split("Kronologisk förteckning",1)[1].split("\nSökordsregister ",1)[0]
+        matches=list(re.finditer(r"(?m)^\d{4}-\d{2}-\d{2},\s*([^\n]+)",text))
+        last=None
+        for i,m in enumerate(matches):
+            r=m[1].strip().replace("22 FS ","22FS ")
+            block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            block=re.sub(r"Länsstyrelsen Västernorrland Rapport\s+2025-02-27\s+\d+ \(46\)\s+1591-2025", "",block)
+            title=plain(block)
+            if re.match(r"(?:Ändring(?:$| )|Ändrad|Rättelse|Minskning av förbudsområdet|2 § ändrad|Skyddsområde och skyddsföreskrifter upphävda|Föreskrift om ändring i)",title,re.I):
+                if last and last!=r: am[last].add(r)
+                continue
+            if re.search(r"Sökord[.:]\s*(?:Fornminne|Allmänna råd)",title,re.I): continue
+            last=r; bases[r]=title.split("Sökord:")[0][:200]
+            am[r].update(num(a.replace("22 FS ","22FS ")) for a in re.findall(r"22 FS \d{4}:\d+(?=\s+Rättelse)",block) if a.replace("22 FS ","22FS ")!=r)
+        # The register lists these as both bases and modifications of older rules.
+        # The two 2022 amendments are both to the 2021 water-quality base.
+        am["22FS 2021:5"].update(["22FS 2022:2","22FS 2022:7"])
+        # Printed 22FS 2026:1 ends this water-protection rule on 16 April 2026.
+        bases.pop("22FS 1981:5",None)
+        # 22FS 2012:5 expressly ended on 31 October 2014 (PDF and lagar text).
+        bases.pop("22FS 2012:5",None)
+    elif code=="24":
+        text=text[text.index("Beslutsdag "):]
+        matches=list(re.finditer(r"(?m)^(24FS|ACLK)\s+(\d{4}):\s*(\d+) *$",text))
+        for i,m in enumerate(matches):
+            r=f"{m[1]} {m[2]}:{int(m[3])}"
+            title=plain(text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)])
+            if re.search(r"^(?:Föreskrifter om kulturreservat|Föreskrifter om (?:utvidgat )?strandskydd|Beslut om utvidgat strandskydd|Föreskrifter om delvis upphävande)",title,re.I): continue
+            # Terrängkörningsförbud under terrängkörningsförordningen remains in scope.
+            bases[r]=title[:200]
+        for a,b in [("1994:6","24FS 1985:18"),("2006:65","24FS 2006:64"),("2023:19","24FS 2003:262")]:
+            bases.pop("24FS "+a,None); am[b].add("24FS "+a)
+        am["ACLK 1953:26"].add("24FS 1994:7")
     elif code=="08":
         matches=list(re.finditer(r"(?m)^(08FS \d{4}:\s*\d+|KLAK \d{4}(?: [AB])? nr \d+)[ \t]*(?:\((ändrings\w+)\))?[^\n]*",text))
         last=None
@@ -215,7 +266,7 @@ def urls(code,bases,am):
         n=entry["number"]
         if n.startswith(code+"FS") and entry["files"]:
             paths[n]=(entry["files"][0]["url"],"")
-    if code in {"03","04","06","07","08","10","13","17"}:
+    if code in {"03","04","06","07","08","10","13","17","21","22","24"}:
         # Exact designations in official filenames; only unique matches.
         links=defaultdict(set)
         for link in re.findall(r'"((?:https://www\.lansstyrelsen\.se)?/download/[^"<>]+?\.pdf)"',(WORK/f"{code}FS.html").read_text(),re.I):
@@ -317,6 +368,18 @@ def main(code):
     global WORK
     if code in {"03","04","06","07","08"}: WORK=ROOT/"work"/"_batch8"
     if code in {"10","13","17"}: WORK=ROOT/"work"/"_batch9"
+    if code in {"20","21","22","23","24","25"}: WORK=ROOT/"work"/"_batch10"
+    if code in {"20","23","25"}:
+        WORK.mkdir(parents=True,exist_ok=True)
+        ROBOTS.parse(get(HOST+"/robots.txt",WORK/"robots.txt",pdf=False,robots=False).decode().splitlines())
+        inventory=list(csv.DictReader((ROOT/"data/inventory.csv").open()))
+        landing=next(r["url"] for r in inventory if r["prefix"]==code+"FS")
+        get(landing,WORK/f"{code}FS.html",pdf=False)
+        out=ROOT/"work"/f"LST{code}"; out.mkdir(exist_ok=True)
+        with (out/"gaps.csv").open("w",newline="") as f:
+            w=csv.writer(f);w.writerow(["reg","reason","url_or_title"]);w.writerow(["","latest annual list not located; scope unknown",landing])
+        print("Skipped: annual list not located")
+        return
     prepare(code)
     out=ROOT/"work"/f"LST{code}"
     for sub in ["raw","txt"]: (out/sub).mkdir(parents=True,exist_ok=True)
