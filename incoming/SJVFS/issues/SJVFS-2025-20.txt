@@ -1,0 +1,1042 @@
+       Statens jordbruksverks                                                                                                SJVFS 2025:20
+       författningssamling
+                                                                                                                             Saknr D 33
+            ISSN 1102–0970
+                                                                                                                             Utkom från trycket
+         Föreskrifter om ändring i Statens jordbruksverks                                                                    den 25 juli 2025
+         föreskrifter och allmänna råd (SJVFS 2023:19) om                                                                    Omtryck
+         djurhälsopersonal;
+
+           beslutade den 24 juli 2025.
+
+               Statens jordbruksverk föreskriver, med stöd av 2 kap. 3 § förordningen
+           (2009:1386) om verksamhet inom djurens hälso- och sjukvård i fråga om
+           verkets föreskrifter och allmänna råd om djurhälsopersonal,
+
+               dels att nuvarande 9 kap. 1 § ska betecknas 10 kap. 1 §,
+               dels att rubriken till föreskrifterna, samt 1 kap. 5 och 6 §§, 2 kap. 8 §, 3
+           kap. 6, 7 och 9 §§, 8 kap. 1, 2, 3 och 4 §§, ska ha följande lydelse,
+               dels att rubriken närmast före 9 kap. 1 § ska sättas närmast före 10 kap.
+           1 §,
+               dels att det i föreskrifterna ska införas ett nytt kapitel, 9 kap., samt fyra
+           nya paragrafer, 3 kap. 6 a §, 8 kap. 1 a, 3 a och 3 b §§, av följande lydelse.
+               Dessutom beslutar Jordbruksverket följande allmänna råd.
+               Författningen och de allmänna råden kommer därför att ha följande
+           lydelse från och med den dag då dessa föreskrifter träder i kraft och de
+           allmänna råden börjar gälla.
+
+          Statens jordbruksverks föreskrifter och allmänna råd om
+          djurhälsopersonal och vårdgivare;
+
+          INNEHÅLL
+           1 kap. Gemensamma bestämmelser..........................................................2
+
+               Definitioner ..............................................................................................3
+               Djurhälsopersonals kontaktuppgifter .......................................................5
+           2 kap. Utfärdande av intyg ........................................................................5
+               Allmänna bestämmelser ...........................................................................5
+               Uppgifter som ska framgå av ett intyg .....................................................6
+           3 kap. Journalföring ...................................................................................7
+               Allmänna bestämmelser ...........................................................................7
+               Uppgifter som ska framgå av journalen ...................................................9
+           4 kap. Delegering ......................................................................................10
+
+                                                                                                                     1
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                 SJVFS 2025:20
+
+                                          5 kap. Operativa ingrepp som får utföras av djurhälsopersonal utan
+                                          veterinärmedicinska skäl .........................................................................12
+                                          6 kap. Djursjukskötares, godkänd legitimerad sjuksköterskas och
+                                          godkänd legitimerad tandläkares behandling med läkemedel.............13
+
+                                              Djursjukskötare och godkänd legitimerad sjuksköterska.......................13
+                                              Godkänd legitimerad tandläkare ............................................................14
+                                          7 kap. Veterinärs tillhandahållande av läkemedel till
+                                          djurhälsopersonal .....................................................................................14
+                                              Tillhandahållande till djursjukskötare och godkänd legitimerad
+                                              sjuksköterska ..........................................................................................14
+                                              Tillhandahållande till godkänd legitimerad tandläkare ..........................15
+                                          8 kap. Hantering av läkemedel och förbrukningsvaror som används
+                                          vid hantering av läkemedel ......................................................................15
+                                          9 kap. Vårdgivares skyldigheter och ansvar ..........................................16
+                                          10 kap. Övriga bestämmelser ..................................................................17
+
+                                       Bilagor
+                                          Bilaga Kurs i immobilisering.....................................................................19
+
+                                       1 kap. Gemensamma bestämmelser
+                                          1 § Grundläggande bestämmelser om läkemedel till djur finns i
+                                          Europaparlamentets och rådets förordning (EU) 2019/6 av den 11 december
+                                          2018 om veterinärmedicinska läkemedel och om upphävande av direktiv
+                                          2001/82/EG1.
+
+                                          2 § Bestämmelser om skyldighet att anmäla misstanke om att djur inte
+                                          hålls eller sköts i enlighet med djurskyddslagen (2018:1192), föreskrifter
+                                          som har meddelats med stöd av djurskyddslagen eller de EU-bestämmelser
+                                          som lagen kompletterar finns i djurskyddslagen.
+
+                                          3 § Bestämmelser om att en veterinär har skyldighet att anmäla misstanke
+                                          om smittsam sjukdom eller underrätta om iakttagelser av betydelse för
+                                          smittskyddet finns i:
+
+                                              1. zoonoslagen (1999:658),
+                                              2. epizootilagen (1999:657),
+                                              3. smittskyddslagen (2004:168), samt
+
+                                                             1 EUT L 4, 7.1.2019, s. 43 ELI: http://data.europa.eu/eli/reg/2019/6/oj (Celex 32019R0006).
+
+                                                 2
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                     SJVFS 2025:20
+
+   4. Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2021:10)
+om biosäkerhetsåtgärder samt anmälan och övervakning av djursjukdomar
+och smittämnen.
+
+4 § Bestämmelser om rapportering av biverkningar finns i föreskrifter från
+Läkemedelsverket.
+
+Definitioner
+
+5 § Om inte något annat anges i andra stycket betyder ord och uttryck i
+dessa föreskrifter samma sak som i kommissionens förordning (EU) 2019/6.
+
+   I dessa föreskrifter används därutöver följande begrepp med nedan
+angiven betydelse.
+
+Begrepp            Betydelse
+Anläggning
+Delegering         En fastighet, byggnad eller vid
+                   utedrift en plats där djur hålls på
+Djurhållare        tillfällig eller permanent basis.
+Djurhälsopersonal
+Djursjukskötare    När någon som tillhör djur-
+Djurvårdare        hälsopersonalen och har formell
+                   kompetens att utföra en arbets-
+                   uppgift överlåter denna uppgift till
+                   någon annan som också tillhör
+                   djurhälsopersonalen men saknar
+                   formell kompetens att utföra upp-
+                   giften.
+
+                   Fysiska eller juridiska personer
+                   som ansvarar för eller handhar
+                   djur, oavsett om detta sker
+                   stadigvarande eller tillfälligt.
+
+                   Begreppet har i dessa föreskrifter
+                   samma betydelse som i lagen
+                   (2009:302) om verksamhet inom
+                   djurens hälso- och sjukvård.
+
+                   Den som är behörig att utöva
+                   djursjukskötaryrket enligt lagen
+                   (2009:302) om verksamhet inom
+                   djurens hälso- och sjukvård.
+
+                   Den som är yrkesverksam med
+                   djurvårdande uppgifter inom dju-
+                   rens hälso- och sjukvård på en
+                   djurklinik, ett djursjukhus eller
+
+                                                                                                                     3
+Godkänd 2025-07-24 av Håkan Jöngren
+SJVFS 2025:20
+
+Begrepp                                             Betydelse
+Godkänd hovslagare
+Godkänd legitimerad fysioterapeut                   motsvarande inrättning utan att
+                                                    tillhöra djurhälsopersonalen.
+Godkänd legitimerad sjuksköterska
+Godkänd legitimerad tandläkare                      Hovslagare som är godkänd av
+Hästdjur                                            Jordbruksverket enligt lagen
+Immobilisering                                      (2009:302) om verksamhet inom
+Injicerbar transponder                              djurens hälso- och sjukvård.
+Intygsgivare
+Ordinera läkemedel                                  Fysioterapeut eller sjukgymnast
+Reell kompetens                                     som är godkänd av Jordbruks-
+Tillhandahålla läkemedel                            verket enligt lagen (2009:302) om
+                                                    verksamhet inom djurens hälso-
+                                                    och sjukvård.
+
+                                                    Sjuksköterska som är godkänd av
+                                                    Jordbruksverket enligt lagen
+                                                    (2009:302) om verksamhet inom
+                                                    djurens hälso- och sjukvård.
+
+                                                    Tandläkare som är godkänd av
+                                                    Jordbruksverket enligt lagen
+                                                    (2009:302) om verksamhet inom
+                                                    djurens hälso- och sjukvård.
+
+                                                    Häst, åsna, mulåsna och mula.
+
+                                                    Med hjälp av injektionsvapen,
+                                                    blåsrör eller injektionsprojektiler
+                                                    tillföra ett djur läkemedel som gör
+                                                    att djuret blir allmänt bedövat.
+
+                                                    Mikrochip som injiceras i ett djur
+                                                    i syfte att identitetsmärka djuret.
+
+                                                    Den som utfärdar ett intyg och
+                                                    tillhör djurhälsopersonalen.
+
+                                                    Bestämma vilket läkemedel ett
+                                                    specifikt djur eller djurgrupp ska
+                                                    behandlas med och hur läkemedlet
+                                                    ska användas.
+
+                                                    Det som en person har praktisk
+                                                    kunskap och förmåga att själv-
+                                                    ständigt utföra på ett säkert sätt.
+
+                                                    Ställa ett läkemedel till förfogande
+                                                    till djurhälsopersonal på annat sätt
+                                                    än via förskrivning på recept.
+
+                                                 4
+Godkänd 2025-07-24 av Håkan Jöngren
+Begrepp                                  SJVFS 2025:20
+Veterinär
+            Betydelse
+Vårdgivare
+            Den som är behörig att utöva
+            veterinäryrket enligt lagen
+            (2009:302) om verksamhet inom
+            djurens hälso- och sjukvård.
+
+            Begreppet har i dessa föreskrifter
+            samma betydelse som i lagen
+            (2009:302) om verksamhet inom
+            djurens hälso- och sjukvård.
+            (SJVFS 2025:20).
+
+Djurhälsopersonals kontaktuppgifter
+
+6 § Den som tillhör djurhälsopersonalen ska lämna följande kontakt-
+uppgifter till Jordbruksverket
+
+   1. namn,
+   2. folkbokföringsadress,
+   3. e-postadress,
+   4. telefonnummer, och
+   5. arbetsplats.
+   Alla ändringar av någon uppgift i första stycket ska lämnas till
+Jordbruksverket senast två veckor efter ändringen. (SJVFS 2025:20).
+
+2 kap. Utfärdande av intyg
+
+Allmänna bestämmelser
+
+1 § Den som tillhör djurhälsopersonalen och som har anlitats av en
+djurhållare ska på dennes begäran utfärda ett intyg om undersökningar,
+bedömningar eller behandlingar som har utförts på djurhållarens djur.
+
+2 § En intygsgivare ska vara medveten om innehållet i det intyg som han
+eller hon utfärdar och ha tillräcklig kännedom om vad intyget avser.
+
+   En intygsgivare får inte intyga andra uppgifter än sådana som han eller
+hon själv har personlig kännedom om eller själv har kontrollerat.
+
+3 § En intygsgivare får utan hinder av 2 § underteckna ett intyg på
+grundval av ett annat intyg eller bevis. Detta gäller om intygsgivaren har det
+aktuella intyget eller beviset tillgängligt när undertecknandet sker.
+
+   Allmänna råd till 2 kap. 3 §
+   Ett annat bevis kan till exempel utgöras av en journalanteckning om att
+   en vaccination eller annan behandling har utförts.
+
+4 § En intygsgivare får inte vara partisk eller ha något ekonomiskt intresse
+i det djur som intyget avser eller i något företag som berörs av intygandet.
+
+                                                                                                                     5
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                 SJVFS 2025:20
+
+                                              Med partisk enligt första stycket menas att intygsgivaren eller någon
+                                          närstående kan antas ha intresse av vad som framgår av intyget i en inte
+                                          oväsentlig utsträckning eller att det finns någon annan särskild omständighet
+                                          som gör att hans eller hennes opartiskhet i ärendet kan ifrågasättas.
+
+                                          5 § En intygsgivare får inte underteckna ett intyg in blanco eller ett intyg
+                                          som är ofullständigt ifyllt.
+
+                                              Om intygsgivaren använder ett färdigt intygsformulär, ska alla mar-
+                                          kerade platser för uppgifter i formuläret fyllas i. Om intygsgivaren inte kan
+                                          ange en uppgift i formuläret ska intygsgivaren dra ett streck eller på annat
+                                          sätt markera att uppgiften inte har undersökts. När en markerad plats är
+                                          färdigifylld ska intygsgivaren säkerställa att det inte går att fylla i mer
+                                          uppgifter genom att dra ett streck.
+
+                                          6 § En intygsgivare får bara skriva under eller på annat sätt signera ett
+                                          intyg på ett språk som han eller hon saknar tillräckliga kunskaper i om det i
+                                          intyget även finns en tillfredsställande översättning till ett språk som
+                                          intygsgivaren har tillräckliga kunskaper i.
+
+                                          7 § Om intygsgivaren ändrar i ett intyg ska han eller hon signera och datera
+                                          ändringen samt ange uppgifter om tidpunkt och plats för genomförandet av
+                                          dessa.
+
+                                          8 § En vårdgivare ska ansvara för att en kopia av intyg och eventuella
+                                          underliggande dokument eller intyg bevaras i minst fem år. Detta gäller inte
+                                          om intygsgivaren har journalfört all information som följer av intyget och
+                                          eventuella underliggande dokument eller intyg.
+                                          (SJVFS 2025:20).
+
+                                          Uppgifter som ska framgå av ett intyg
+
+                                          9 § Av ett intyg ska det klart framgå anledningen till att intyget upprättas
+                                          och, i förekommande fall, på vems uppdrag det sker.
+
+                                          10 § Ett intyg ska innehålla en beskrivning av de undersökningar,
+                                          bedömningar eller behandlingar som utgör underlag för intyget, samt upp-
+                                          gifter om tidpunkt och plats för genomförandet av dessa. Om intyget grundar
+                                          sig på underliggande dokument eller ett annat intyg ska dessa anges i intyget.
+
+                                          11 § En intygsgivare ska kontrollera djurens identitetsmärkning och ange
+                                          denna i intyget. Om ett djur saknar identitetsmärkning ska intygsgivaren
+                                          notera detta i intyget och istället ange ett så fullständigt signalement på
+                                          djuret som möjligt.
+
+                                          12 § Ett intyg ska, utöver de uppgifter som anges i 9–11 §§, innehålla
+                                          följande uppgifter:
+
+                                              1. Datum för utfärdandet.
+
+                                                 6
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+               2. Intygsgivarens underskrift i original eller elektroniska signering. En
+           underskrift ska vara beständig och i annan färg än svart.
+
+               3. Intygsgivarens namnförtydligande.
+               4. Intygsgivarens titel.
+               5. Adress och telefonnummer till intygsgivarens arbetsplats.
+               Ett vaccinationsintyg ska dessutom innehålla följande uppgifter:
+               1. Vaccinets namn.
+               2. Vaccindosens batchnummer.
+
+           13 § Bestämmelser om pass för sällskapsdjur finns i:
+               1. Europaparlamentets och rådets förordning (EU) nr 576/2013 av den 12
+
+           juni 2013 om förflyttning av sällskapsdjur utan kommersiellt syfte och om
+           upphävande av förordning (EG) nr 998/20032.
+
+               2. Statens jordbruksverks föreskrifter (SJVFS 2004:32) om utfärdande av
+           pass för sällskapsdjur.
+
+           14 § Bestämmelser om identitetshandlingar för hästdjur (hästpass) finns i
+           kommissionens genomförandeförordning (EU) 2015/262 av den 17 februari
+           2015 om fastställande av bestämmelser i enlighet med rådets direktiv
+           90/427/EEG och 2009/156/EG vad gäller metoder för identifiering av
+           hästdjur (förordning om pass för hästdjur)3 samt i kommissionens
+           genomförandeförordning (EU) 2021/963 av den 10 juni 2021 om fast-
+           ställande av tillämpningsföreskrifter för Europaparlamentets och rådets
+           förordningar (EU) 2016/429, (EU) 2016/1012 och (EU) 2019/6 vad gäller
+           identifiering och registrering av hästdjur och om fastställande av förlagor till
+           identitetshandlingar för dessa djur4.
+
+          3 kap. Journalföring
+
+           Allmänna bestämmelser
+
+           1 § Den som tillhör djurhälsopersonalen ska föra journal över samtliga
+           konsultationer och ska vid journalföringen vara synnerligt noggrann och
+           omsorgsfull. Konsultationer som rör allmänna frågor behöver inte
+           journalföras.
+
+               Till en journal räknas även röntgenbilder, remisser, remissvar,
+           analysuppgifter från laboratorier samt andra dokument eller datafiler som
+           har medicinsk anknytning till det eller de djur som journalen avser.
+
+                 2 EUT L 178, 28.6.2013, s. 1 ELI: http://data.europa.eu/eli/reg/2013/576/2024-03-26 (Celex 32013R0576).
+                 3 EUT L 59, 3.3.2015, s. 1 ELI: http://data.europa.eu/eli/reg_impl/2015/262/oj (Celex 32015R0262).
+                 4 EUT L 213, 16.6.2021, s. 3 ELI: http://data.europa.eu/eli/reg_impl/2021/963/oj (Celex 32021R0963).
+
+                                                                                                                     7
+Godkänd 2025-07-24 av Håkan Jöngren
+                                              Allmänna råd till 3 kap. 1 §
+                                              Med allmänna frågor avses till exempel frågor om vaccinations-
+                                              intervall, samt generell rådgivning om foder, tandvård och
+                                              viktminskning.
+
+                                          2 § Den som tillhör djurhälsopersonalen ska föra journal i direkt
+                                          anslutning till en konsultation eller så snart det är möjligt och i normalfallet
+                                          inom ett dygn.
+
+                                              Konsultationer i form av besättningsbesök som innefattar flera delar
+                                          såsom förberedelser inför besök, besöket i sig samt efterarbete i form av
+                                          kontroll av produktionsdata m.m. får journalföras efter att alla delar har
+                                          slutförts.
+
+                                              En veterinär som journalför behandlingar som har utförts i samband med
+                                          villkorad läkemedelsanvändning enligt Statens jordbruksverks föreskrifter
+                                          och allmänna råd (SJVFS 2023:21) om veterinärs ordination av läkemedel,
+                                          djurhållares registrering av uppgifter samt operativa ingrepp som djurhållare
+                                          får utföra får dock föra journal inom den tidsrymd som anges i de
+                                          föreskrifterna.
+
+                                          3 § En journal ska vara läsbar och föras på papper eller digitalt.
+
+                                          4 § En uppgift i en journal får inte utplånas eller göras oläslig. Om en
+                                          uppgift i en journal är oriktig ska den dock rättas. Rättelsen ska dateras och
+                                          signeras av den som har rättat uppgiften.
+
+                                          5 § En journal ska föras på sådant sätt att det går att ta fram uppgifter om
+                                          en konsultation som gäller ett specifikt djur eller en specifik djurgrupp vid
+                                          en given tidpunkt.
+
+                                              Om flera personer som tillhör djurhälsopersonalen undersöker eller
+                                          behandlar ett djur eller en djurgrupp vid samma konsultation ska varje
+                                          person säkerställa att de undersökningar och behandlingar som han eller hon
+                                          har utfört journalförs. Om de som har undersökt eller behandlat djuret eller
+                                          djurgruppen arbetar hos en och samma vårdgivare ska alla journal-
+                                          anteckningar vara samlade. Om en djurvårdare har undersökt eller behandlat
+                                          ett djur eller en djurgrupp ska den veterinär som har ordinerat under-
+                                          sökningen eller behandlingen säkerställa att undersökningen eller
+                                          behandlingen blir journalförd. Om en id-märkare eller djurhållare har märkt
+                                          ett djur med injicerbar transponder på en veterinärs ordination ska den
+                                          veterinär som har ordinerat behandlingen säkerställa att behandlingen blir
+                                          journalförd.
+
+                                              Den som tillhör djurhälsopersonalen och har haft ansvar för en
+                                          konsultation får överlåta åt någon annan att skriva en journalanteckning över
+                                          konsultationen. Detta gäller bara om den som har haft ansvar för kon-
+                                          sultationen kontrollerar att journalföringen är korrekt samt signerar
+                                          journalanteckningen.
+
+                                                                                                                                                         8
+
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+               Allmänna råd till 3 kap. 5 §
+               Ett säkerställande enligt 5 § andra stycket kan ske genom att varje person
+               journalför de undersökningar eller behandlingar som han eller hon har
+               utfört. Det kan dessutom ske genom att en av de personer som har
+               undersökt eller behandlat djuret eller djurgruppen journalför även andra
+               personers undersökningar och behandlingar och då anger vem som har
+               utfört behandlingen.
+
+           6 § Den som tillhör djurhälsopersonalen ska säkerställa att journalen är
+           tydlig och fullständig. (SJVFS 2025:20).
+
+           6 a § Av 2 kap. 1 a § lagen (2009:302) om djurens hälso- och sjukvård
+           framgår att en journal ska vara skriven på svenska. Dessutom får journal
+           föras på norska, danska eller engelska.
+
+               Trots det som anges i första stycket ska väsentliga ställningstaganden
+           som gäller vård och behandling samt slutanteckningar eller andra samman-
+           fattningar av genomförd vård alltid skrivas på svenska, danska eller norska.
+
+               Vårdgivaren ansvarar för att kraven i andra stycket uppfylls.
+               (SJVFS 2025:20).
+
+           7 § En vårdgivare ska bevara journalen i minst fem år räknat från dagen
+           för den sista noteringen i journalen eller den längre tid som framgår av annan
+           författning eller av särskilt beslut. (SJVFS 2025:20).
+
+           Uppgifter som ska framgå av journalen
+
+           8 § En journal ska i tillämpliga delar innehålla följande grunduppgifter:
+               1. Djurhållarens namn, adress och telefonnummer.
+               2. Anläggningens registreringsnummer eller godkännandenummer enligt
+
+           kommissionens förordning (EU) 2016/429.
+               3. Djurslag och djurslagskategori.
+               4. Djurets eller djurgruppens kön.
+               5. Djurets eller djurgruppens ålder eller åldersgrupp.
+               6. Djurets identitet eller annan beskrivning som gör att det går att
+
+           identifiera djuret eller djurgruppen.
+               Djurslagskategori enligt första stycket ska i tillämpliga fall anges enligt
+
+           Statens jordbruksverks föreskrifter (SJVFS 2023:7) om veterinärers
+           skyldighet att lämna upp-gifter om ordinerade eller förskrivna antimikro-
+           biella läkemedel.
+
+           9 § En journal ska för varje konsultation i tillämpliga delar innehålla
+           följande uppgifter:
+
+               1. Datum för konsultationen.
+               2. Anamnes inklusive skäl för konsultationen.
+               3. Djurets eller djurgruppens kliniska status.
+
+                                                                                                                     9
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                 SJVFS 2025:20
+
+                                              4. Vilka undersökningar, utredningar, behandlingar eller andra åtgärder
+                                          som har utförts på djuret eller djurgruppen. Det ska tydligt framgå varför
+                                          åtgärderna har utförts. Journalen ska även inkludera en beskrivning av hur
+                                          åtgärderna har utförts, vid vilken tidpunkt och av vem samt, när det är
+                                          relevant, en plan för fortsatta åtgärder.
+
+                                              5. Diagnos och eventuella differentialdiagnoser.
+                                              6. Eventuell kommunikation med djurhållaren om differentialdiagnoser,
+                                          behandlingsalternativ, prognos samt plan för fortsatta åtgärder.
+                                              7. Vilka eventuella råd som har getts till djurhållaren inklusive eventuella
+                                          hemgångsråd.
+                                              8. Namn och titel på den eller de som har ansvarat för undersökningarna
+                                          och behandlingarna samt vem som har utfört dem. En namnförkortning får
+                                          användas istället för namn och titel under förutsättning att det går att koppla
+                                          förkortningen till namn och titel. (SJVFS 2025:20).
+
+                                              Allmänna råd till 3 kap. 9 §
+                                              Vid beskrivning av anamnes bör det anges vilket problem djurhållaren
+                                              uppger att djuret har och hur länge det har hållit på. Även tidigare
+                                              sjukdomshistorik och eventuell pågående medicinering bör anges om
+                                              det är relevant.
+
+                                          10 § Vid behandling med läkemedel ska journalen, utöver vad som anges
+                                          i 8 och 9 §§, även innehålla följande uppgifter:
+
+                                              1. Läkemedlets namn.
+                                              2. Läkemedlets styrka och dosering inklusive behandlingstidens längd.
+                                              3. Administrationssätt och i tillämpliga fall injektionsställe.
+                                              Vid behandling av livsmedelsproducerande djur ska dessutom karenstid
+                                          anges i enlighet med vad som anges i beslutet om läkemedlets godkännande
+                                          för försäljning enligt artikel 5 i kommissionens förordning (EU) 2019/6 eller
+                                          enligt de villkor som anges i artikel 115 i samma förordning.
+
+                                       4 kap. Delegering
+
+                                          1 § Den som tillhör djurhälsopersonalen har formell kompetens enligt
+                                          följande:
+
+                                              1. En veterinär har formell kompetens att utföra samtliga uppgifter inom
+                                          djurens hälso- och sjukvård.
+
+                                              2. En djursjukskötare har formell kompetens att utföra de uppgifter som
+                                          ingår i utbildningen i djuromvårdnad enligt Statens jordbruksverks
+                                          föreskrifter och allmänna råd (SJVFS 2016:9) om behörigheter för
+                                          djurhälsopersonal.
+
+                                              3. En godkänd legitimerad sjuksköterska har samma formella kompetens
+                                          som en djursjukskötare.
+
+                                              4. En godkänd hovslagare har formell kompetens att utföra de uppgifter
+                                          som ingår i hovslagarutbildningen enligt Statens jordbruksverks föreskrifter
+                                          och allmänna råd om behörigheter för djurhälsopersonal.
+
+                                                 10
+
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+               5. En godkänd legitimerad tandläkare har formell kompetens att utföra
+           de uppgifter som följer dels av den utbildning som låg till grund för legi-
+           timationen som tandläkare, dels av vad som ingår i tilläggsutbildningen
+           enligt Statens jordbruksverks föreskrifter och allmänna råd om behörigheter
+           för djurhälsopersonal.
+
+               6. En godkänd legitimerad fysioterapeut har formell kompetens att utföra
+           de uppgifter som följer dels av den utbildning som låg till grund för
+           legitimationen som fysioterapeut, dels av vad som ingår i tilläggs-
+           utbildningen enligt Statens jordbruksverks föreskrifter och allmänna råd om
+           behörigheter för djurhälsopersonal.
+
+           2 § Den som tillhör djurhälsopersonalen får bara delegera en arbetsuppgift
+           om samtliga följande villkor är uppfyllda:
+
+               1. Den som delegerar arbetsuppgiften har formell och reell kompetens att
+           utföra uppgiften.
+
+               2. Den som tar emot delegeringen har reell kompetens att utföra
+           arbetsuppgiften.
+
+               3. Båda parter arbetar på samma arbetsplats.
+
+           3 § Den som har delegerat en arbetsuppgift ska fortlöpande kontrollera att
+           uppgiften utförs på ett sätt som är förenligt med en god och säker vård.
+
+           4 § Innan en arbetsuppgift får delegeras ska den som avser att delegera
+           uppgiften och den som ska ta emot delegeringen skriva under eller på annat
+           sätt signera en överenskommelse om delegering. Överenskommelsen får
+           gälla för ett enskilt tillfälle eller för högst ett år. Vårdgivaren ansvarar för att
+           överenskommelsen sparas i minst fem år efter upprättandet. Detta gäller
+           även om överenskommelsen har upphört att gälla.
+
+           5 § En överenskommelse om delegering enligt 4 § ska innehålla följande
+           uppgifter:
+
+               1. Vilken eller vilka arbetsuppgifter som delegeras.
+               2. Vem som delegerar uppgiften.
+               3. Till vem uppgiften delegeras.
+               4. Överenskommelsens giltighetstid.
+               5. Ett villkor som medger att båda parterna med omedelbar verkan kan
+           säga upp överenskommelsen om delegeringen inte längre är förenlig med en
+           god och säker vård eller om någon av parterna begär det.
+
+           6 § Delegering av operativa ingrepp får bara ske enligt följande:
+               1. En veterinär får delegera operativa ingrepp av enklare karaktär till en
+
+           djursjukskötare eller en godkänd legitimerad sjuksköterska.
+               2. En veterinär får delegera operativa ingrepp av enklare karaktär som
+
+           utförs på hovar till en godkänd hovslagare.
+
+                                                                                                                   11
+Godkänd 2025-07-24 av Håkan Jöngren
+                                              Allmänna råd till 4 kap. 6 § 1
+                                              Operativa ingrepp av enklare karaktär som kan delegeras till en djur-
+                                              sjukskötare eller en godkänd legitimerad sjuksköterska kan till exempel
+                                              vara något av följande ingrepp:
+                                              1. Extraktion av parodontalt skadade, lösa enkelrotiga tänder.
+                                              2. Extirpation av klokapsel vid klobrott.
+                                              3. Normalkastration av hankatt.
+
+                                          7 § Operativa ingrepp som har delegerats får bara utföras om en veterinär
+                                          befinner sig på platsen och kan agera om komplikationer uppstår.
+
+                                              Allmänna råd till 4 kap. 7 §
+                                              Att en veterinär befinner sig på platsen kan till exempel innebära att
+                                              veterinären befinner sig i samma eller angränsande rum eller någon
+                                              annanstans inom hörhåll. Att en veterinär kan agera om komplikationer
+                                              uppstår innebär att veterinären bara bör vara upptagen med något som
+                                              han eller hon kan avbryta utan att det får allvarliga konsekvenser.
+
+                                        5 kap. Operativa ingrepp som får utföras av djurhälsopersonal
+                                       utan veterinärmedicinska skäl
+
+                                          1 § Grundläggande bestämmelser om operativa ingrepp på eller
+                                          injektioner till djur finns i djurskyddslagen (2018:1192) och djurskydds-
+                                          förordningen (2019:66).
+
+                                          2 § En veterinär får utföra följande operativa ingrepp utan att det är
+                                          befogat av veterinärmedicinska skäl samt, när det gäller 6, utföra ingreppet
+                                          utan att djuret är bedövat:
+
+                                              1. Ta bort övertaliga spenar på kalvar av nötkreatur.
+                                              2. Sätta nosring på tjurar.
+                                              3. Ta bort vargtänder på hästdjur.
+                                              4. Sterilisera tjurar, baggar och galtar genom vasektomi eller kaudal
+                                          epididymektomi.
+                                              5. Ta ut och lägga in embryon på får och get.
+                                              6. Identitetsmärka djur genom frysmärkning, applicering av öronbrickor
+                                          eller inplantering av injicerbar transponder.
+                                              7. Identitetsmärka hundar, katter eller kaniner genom tatuering.
+
+                                          3 § En djursjukskötare eller en godkänd legitimerad sjuksköterska får
+                                          utföra följande operativa ingrepp utan att det är befogat av veterinär-
+                                          medicinska skäl samt, när det gäller punkten 1, utföra ingreppet utan att
+                                          djuret är bedövat:
+
+                                              1. Identitetsmärka djur genom inplantering av injicerbar transponder.
+                                              2. Identitetsmärka hundar, katter eller kaniner genom tatuering.
+
+                                                                                                                                                       12
+
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+           4 § En godkänd legitimerad tandläkare får ta bort vargtänder på hästdjur
+           utan att det är befogat av veterinärmedicinska skäl.
+
+          6 kap. Djursjukskötares, godkänd legitimerad sjuksköterskas
+          och godkänd legitimerad tandläkares behandling med läkemedel
+
+           Djursjukskötare och godkänd legitimerad sjuksköterska
+
+           1 § En djursjukskötare och en godkänd legitimerad sjuksköterska får ge
+           samtliga läkemedel till djur om en veterinär har ordinerat behandlingen.
+           Detta gäller dock bara om det inte framgår av den lagstiftning som anges i
+           2 kap. 13 och 14 §§ att ett läkemedel bara får ges av en veterinär.
+
+               För att en djursjukskötare och en godkänd legitimerad sjuksköterska ska
+           få ge läkemedel för immobilisering ska han eller hon med godkänt resultat
+           ha gått en kurs i immobilisering enligt bilagan till dessa föreskrifter.
+
+           2 § En djursjukskötare och en godkänd legitimerad sjuksköterska får
+           avliva hundar och katter med läkemedel för avlivning utan att en veterinär
+           har gjort en veterinärmedicinsk bedömning om djurhållaren specifikt har
+           bokat tid för att avliva djuret. En veterinär ska dock fastställa att djuret är
+           dött.
+
+               En djursjukskötare och en godkänd legitimerad sjuksköterska får bara
+           avliva djur enligt första stycket om en veterinär befinner sig på platsen och
+           kan agera om komplikationer uppstår.
+
+               Allmänna råd till 6 kap. 2 §
+               Att en veterinär befinner sig på platsen kan till exempel innebära att
+               veterinären befinner sig i samma eller angränsande rum eller någon
+               annanstans inom hörhåll. Att en veterinär kan agera om komplikationer
+               uppstår innebär att veterinären bör vara upptagen med något som han
+               eller hon kan avbryta utan att det får allvarliga konsekvenser.
+
+           3 § En djursjukskötare och en godkänd legitimerad sjuksköterska får utan
+           en veterinärs ordination vaccinera djur med vaccin mot följande sjukdomar:
+
+               1. Kattens parvovirus.
+               2. Kattsnuva
+               3. Valpsjuka hos hund och iller.
+               4. Smittsam leverinflammation hos hund (HCC).
+               5. Hundens parvovirus.
+               6. Kennelhosta hos hund.
+               7. Leptospiros hos hund.
+               8. Kaninpest – myxomatos.
+               9. Kaningulsot – RVHD.
+               En djursjukskötare och en godkänd legitimerad sjuksköterska som ska
+           vaccinera ett djur i enlighet med första stycket ska försäkra sig om att djuret
+
+                                                                                                                   13
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                 SJVFS 2025:20
+
+                                          är friskt genom att förhöra sig med djurhållaren om djurets hälsotillstånd
+                                          och därefter göra en bedömning av detsamma.
+
+                                              En djursjukskötare och en godkänd legitimerad sjuksköterska får bara
+                                          vaccinera djur enligt första stycket om en veterinär befinner sig på platsen
+                                          och kan agera om komplikationer uppstår.
+
+                                              Allmänna råd till 6 kap. 3 §
+                                              Se allmänna råd till 4 kap. 7 §.
+
+                                          Godkänd legitimerad tandläkare
+
+                                          4 § En godkänd legitimerad tandläkare får ge läkemedel för lokal bedöv-
+                                          ning och annan lokal behandling i munhålan utan att en veterinär har
+                                          ordinerat behandlingen.
+
+                                       7 kap. Veterinärs tillhandahållande av läkemedel till
+                                       djurhälsopersonal
+
+                                          1 § En veterinär får bara tillhandahålla läkemedel till djurhälsopersonal i
+                                          sådana situationer och till sådana personer som anges i detta kapitel.
+
+                                          Tillhandahållande till djursjukskötare och godkänd legitimerad
+                                          sjuksköterska
+
+                                          2 § En veterinär får tillhandahålla samtliga läkemedel som har ordinerats
+                                          av en veterinär till en djursjukskötare och en godkänd legitimerad sjuk-
+                                          sköterska med följande undantag:
+
+                                              1. En veterinär får inte tillhandahålla ett läkemedel om det av den
+                                          lagstiftning som anges i 2 kap. 13 och 14 §§ framgår att läkemedlet bara får
+                                          ges av en veterinär.
+
+                                              2. En veterinär får bara tillhandahålla läkemedel för immobilisering till
+                                          en djursjukskötare och en godkänd legitimerad sjuksköterska som med
+                                          godkänt resultat har gått en kurs i immobilisering enligt bilagan till dessa
+                                          föreskrifter.
+
+                                              Innan en veterinär får tillhandahålla läkemedel för immobilisering enligt
+                                          första stycket ska veterinären med godkänt resultat ha gått en kurs i immobi-
+                                          lisering enligt bilagan till dessa föreskrifter.
+
+                                          3 § En veterinär får utan föregående ordination tillhandahålla vaccin mot
+                                          följande sjukdomar till en djursjukskötare och en godkänd legitimerad
+                                          sjuksköterska:
+
+                                              1. Kattens parvovirus.
+                                              2. Kattsnuva
+                                              3. Valpsjuka hos hund och iller.
+                                              4. Smittsam leverinflammation hos hund (HCC).
+                                              5. Hundens parvovirus.
+                                              6. Kennelhosta hos hund.
+
+                                                 14
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+               7. Leptospiros hos hund.
+               8. Kaninpest – myxomatos.
+               9. Kaningulsot – RVHD.
+
+           4 § En veterinär får tillhandahålla läkemedel för avlivning av djur till en
+           djursjukskötare och en godkänd legitimerad sjuksköterska utan föregående
+           ordination.
+
+           Tillhandahållande till godkänd legitimerad tandläkare
+
+           5 § En veterinär får tillhandahålla läkemedel för lokal bedövning eller
+           annan lokal behandling i munhålan till en godkänd legitimerad tandläkare
+           utan föregående ordination.
+
+          8 kap. Hantering av läkemedel och förbrukningsvaror som
+          används vid hantering av läkemedel
+
+           1 § Ytterligare bestämmelser om hantering av läkemedel finns i 2 kap. 1 §
+           förordningen (2009:1386) om verksamhet inom djurens hälso- och sjukvård.
+           (SJVFS 2025:20).
+
+           1 a § En vårdgivare ska ansvara för hanteringen av läkemedel, sprutor,
+           kanyler och andra förbrukningsvaror som används i verksamheten. (SJVFS
+           2025:20).
+
+               Allmänna råd till 8 kap. 1 a §
+               Det bör finnas en skriftlig instruktion för hur läkemedel och förbruk-
+               ningsvaror ska hanteras i verksamheten. (SJVFS 2025:20).
+
+           2 § En vårdgivare ska se till att läkemedel och förbrukningsvaror förvaras
+               1. enligt tillverkarens anvisningar,
+               2. på ett sådant sätt att deras kvalitet inte försämras,
+               3. oåtkomliga för obehöriga personer, samt
+               4. i ett särskilt läkemedelsförråd som är anpassat till verksamhetens
+
+           inriktning och omfattning.
+               Istället för vad som anges i första stycket 4 får läkemedel som måste vara
+
+           lätt tillgängliga förvaras i annat utrymme utanför läkemedelsförrådet.
+           (SJVFS 2025:20).
+
+               Allmänna råd till 8 kap. 2 §
+               För att kunna förvara läkemedel oåtkomliga för obehöriga bör de
+               förvaras i ett låst utrymme oavsett om de förvaras i läkemedelsförrådet
+               eller utanför det.
+
+           3 § En vårdgivare ska se till att dokumentation förs för varje tillförsel och
+           varje uttag i form av förbrukning eller kassation av narkotiska läkemedel till
+
+                                                                                                                   15
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                 SJVFS 2025:20
+
+                                          eller från både läkemedelsförrådet och annat utrymme där narkotiska
+                                          läkemedel förvaras. Dokumentationen ska innehålla uppgifter om
+
+                                              1. mängd narkotiska läkemedel,
+                                              2. datum,
+                                              3. vem som utfört åtgärden, samt
+                                              4. vid uttag för förbrukning även uppgifter om till vilket djur läkemedlet
+                                          kommer att användas eller till vilket utrymme läkemedlet kommer att
+                                          förflyttas. (SJVFS 2025:20).
+
+                                          3 a § En vårdgivare ska regelbundet, dock minst en gång per månad,
+                                          inventera de narkotiska läkemedel som finns i läkemedelsförrådet och andra
+                                          utrymmen där narkotiska läkemedel förvaras. Att en inventering har
+                                          genomförts ska dokumenteras.
+
+                                              Inventeringen enligt första stycket ska inkludera en kontroll av att
+                                          mängden narkotiska läkemedel i läkemedelsförrådet och andra utrymmen
+                                          där narkotiska läkemedel förvaras stämmer överens med den mängd som
+                                          ska finnas i nämnda utrymmen enligt dokumentationen i 3 §. Om inte
+                                          mängden narkotiska läkemedel överensstämmer ska den som ansvarar för
+                                          hantering av läkemedel och andra förbrukningsvaror enligt 1 § utreda och
+                                          dokumentera avvikelsen. (SJVFS 2025:20).
+
+                                          3 b § En vårdgivare ska se till att dokumentationen enligt 3 och 3 a §§ förs
+                                          på ett sådant sätt att den inte kan utplånas eller göras oläslig samt att den
+                                          sparas i minst fem år. (SJVFS 2025:20).
+
+                                          4 § En vårdgivare ska utse en person på arbetsplatsen att ha hand om det
+                                          läkemedelsförråd som avses i 2 §.
+
+                                              Den som utses ska vara lämplig och ha tillräckliga kunskaper för
+                                          uppgiften. (SJVFS 2025:20).
+
+                                       9 kap. Vårdgivares skyldigheter och ansvar
+
+                                          1 § Ytterligare bestämmelser om en vårdgivares skyldigheter och ansvar
+                                          finns i 2 kap. 1 § samt 5 kap. 4 och 4 a §§ i lagen (2009:302) om verksamhet
+                                          inom djurens hälso- och sjukvård samt i 2 kap. 8 §, 3 kap. 6 a och 7 §§ samt
+                                          8 kap. i dessa föreskrifter (SJVFS 2025:20).
+
+                                           2 § En vårdgivare ska för varje verksamhet anmäla följande uppgifter till
+                                          Jordbruksverket:
+
+                                              1. Organisationsnummer eller, om organisationsnummer saknas, person-
+                                          nummer.
+
+                                              2. Vårdgivarens kontaktuppgifter (adress, telefonnummer och i
+                                          förekommande fall e-postadress).
+
+                                              3. Verksamhetens namn och kontaktuppgifter (verksamhetens adress,
+                                          telefonnummer och i förekommande fall e-postadress).
+
+                                              4. När verksamheten ska påbörjas, ändras eller läggas ned.
+
+                                                 16
+
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                   SJVFS 2025:20
+
+               5. Öppettider.
+               6. Verksamhetens inriktning.
+               Alla ändringar av någon uppgift i första stycket ska lämnas till
+           Jordbruksverket. (SJVFS 2025:20).
+
+           3 § En vårdgivare ska planera, strukturera, leda och kontrollera
+           verksamheten på ett sätt som leder till att kraven på god och säker vård av
+           djur uppnås enligt lagen (2009:302) om verksamhet inom djurens hälso- och
+           sjukvård eller föreskrifter meddelade med stöd av samma lag. (SJVFS
+           2025:20).
+
+           4 § En vårdgivare ska vidta de åtgärder och ha de rutiner som behövs för
+           att den personal som arbetar inom djurens hälso- och sjukvård inom
+           verksamheten har de förutsättningar som krävs för att de ska kunna utföra
+           sina arbetsuppgifter enligt gällande lagstiftning. (SJVFS 2025:20).
+
+           5 § En vårdgivare ska ansvara för att den egna personalen som arbetar
+           inom djurens hälso- och sjukvård har formell kompetens för de uppgifter
+           som åläggs dem. (SJVFS 2025:20).
+
+          10 kap. Övriga bestämmelser
+           1 § Om det finns särskilda skäl får Jordbruksverket medge undantag från
+           7 kap. 2 § första stycket 2 och andra stycket.
+
+               1. Denna författning5 träder i kraft den 1 november 2023. De allmänna
+           råden ska börja gälla samma dag.
+
+               2. Genom författningen upphör Statens jordbruksverks föreskrifter och
+           allmänna råd (SJVFS 2019:25) om skyldigheter för djurhållare och personal
+           inom djurens hälso- och sjukvård och Lantbruksstyrelsens allmänna råd
+           (LSFS 1986:4) för läkemedelshantering inom veterinärmedicinsk
+           verksamhet att gälla.
+
+               1. Denna författning6 träder i kraft den 1 september 2025. De allmänna
+           råden ska börja gälla samma dag.
+
+               2. Den som vid ikraftträdandet av denna författning bedriver en
+           verksamhet som avses i 5 kap. 4 § lagen (2009:302) om verksamhet inom
+           djurens hälso- och sjukvård ska ha anmält verksamheten enligt 9 kap. 2 §
+           dessa föreskrifter senast den 28 februari 2026.
+
+                 5 SJVFS 2023:19.
+                 6 SJVFS 2025:20.
+
+                                                                                                                   17
+Godkänd 2025-07-24 av Håkan Jöngren
+HÅKAN JÖNGREN
+
+               Marie von Knorring
+               (Internationella frågor och
+               djurhälsopersonalenheten)
+
+                                                                                                                                                       18
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                           SJVFS 2025:20
+                                                                                                                      Bilaga
+
+                                                                                                    Kurs i immobilisering
+
+            BILAGA
+            KURS I IMMOBILISERING
+
+             För att en kurs ska kunna tillgodoräknas som en sådan kurs i immobilisering som
+             avses i 6 kap. 1 § och 7 kap. 2 § i dessa föreskrifter ska samtliga nedan angivna
+             kriterier vara uppfyllda.
+
+             Kursledare
+
+             Kursens huvudlärare ska vara en veterinär med utbildning i immobilisering och
+             praktisk erfarenhet av att immobilisera både domesticerade och icke domesti-
+             cerade djur. Personer med annan utbildningsbakgrund som har kunskap och
+             erfarenhet inom olika delmoment får delta i undervisningen som lärare.
+
+                 Den som ska hålla en kurs i immobilisering ska innan han eller hon håller
+             första kursen anmäla detta till Jordbruksverket. Detta gäller inte för den som
+             håller en kurs i immobilisering som Jordbruksverket har godkänt enligt tidigare
+             föreskrifter.
+
+             Kursintyg
+
+             Kursanordnaren ska utfärda ett kursintyg till den som med godkänt resultat har
+             gått kursen. Av intyget ska det framgå namn på kursdeltagaren och att det gäller
+             en kurs i immobilisering enligt dessa föreskrifter.
+
+             Omfattning
+
+             Kursen ska vara på eftergymnasial nivå, omfatta minst 35 timmar samt inkludera
+             både teoretisk och praktisk undervisning. För veterinärer som går kursen kan
+             kursen förkortas med motsvarande timmar som de grundläggande teoretiska
+             delarna omfattar om veterinären har reell kompetens inom de områdena.
+
+             Examination
+
+             Kursen ska avslutas med en examen som visar att kursdeltagaren har förvärvat
+             de kunskaper som anges under rubriken ”Mål” nedan.
+
+             Mål
+
+             Efter genomgången kurs ska deltagarna ha förvärvat följande kunskaper:
+
+             Praktiska kunskaper
+                 1. Deltagarna ska kunna injicera läkemedel för immobilisering genom att
+
+             använda injektionsvapen, blåsrör och injektionsprojektiler.
+                 2. Deltagarna ska kunna hantera och övervaka djur på ett säkert sätt innan,
+
+             under och efter immobiliseringen.
+
+                                                                                                                            19
+Godkänd 2025-07-24 av Håkan Jöngren
+                                         SJVFS 2025:20
+
+                                   Teoretiska kunskaper
+                                       1. Anatomi och fysiologi, inklusive stresspåverkan för aktuella djurslag med
+
+                                   fokus på de delar som behövs för att kunna immobilisera djur.
+                                       2. Grundläggande farmakologi, dosering av läkemedel, läkemedelsbiverk-
+
+                                   ningar, vävnadsretande preparat, restsubstanser och karenstider.
+                                       3. Läkemedelshantering, innefattande följande moment:
+                                       a) Hur olika preparat ska hanteras.
+                                       b) Skillnaden mellan olika beredningar av samma preparat.
+                                       c) Vikten av datummärkning.
+                                       d) Korrekt hantering för att förhindra smittspridning och kontamination.
+                                       e) Förvaring av obrutna respektive öppnade förpackningar.
+                                       f) Hantering av läkemedelsavfall.
+                                       4. Hantering av djur på ett säkert sätt, inklusive grundläggande etologi för det
+
+                                   aktuella djurslaget samt hur stress och rädsla förebyggs i samband med immobi-
+                                   lisering.
+
+                                       5. Basala hygienrutiner vid injektioner.
+                                       6. Hantering och förvaring av injektionsvapen, blåsrör och injektions-
+                                   projektiler.
+                                       7. Arbetsmiljörisker vid hantering av djur, läkemedel och injektions-
+                                   utrustning.
+                                       8. Risker med immobilisering för den som immobiliserar, det djur som
+                                   immobiliseras, allmänheten samt natur och miljö. Riskförebyggande arbete
+                                   inklusive säkerhetsrutiner samt hantering av olycksfall.
+                                       9. Journalföring och rapportering.
+                                       10. Relevant lagstiftning för området inklusive den lagstiftning som reglerar
+                                   immobilisering av djur7.
+
+                                   Praktiskt genomförande
+
+                                   1. Den praktiska delen av kursen ska genomföras i en djurpark, i ett vilthägn eller
+                                   på en försöksdjursanläggning.
+
+                                       Med djurpark avses en anläggning som är godkänd för offentlig förevisning
+                                   enligt 3 kap. 6 § djurskyddsförordningen (2019:66), med vilthägn avses en
+                                   anläggning där vilt får hållas efter tillstånd enligt 41 a § jaktförordningen
+                                   (1987:905) och med försöksdjursanläggning avses en anläggning för försöksdjur
+                                   som är godkänd enligt 7 kap. 30 § djurskyddsförordningen.
+
+                                       2. Den praktiska delen av kursen ska ske under direkt handledning och
+                                   närvaro av en veterinär.
+
+                                       3. Djur eller modeller av djur ska användas för färdighetsträning. När det
+                                   gäller träning av injektionsteknik ska övningsmodeller användas innan träningen
+                                   övergår till levande djur. Vid träning av säker hantering av djur bör levande djur
+                                   användas.
+
+                                                   7 Exempel på relevant lagstiftning finns på Jordbruksverkets webbplats, www.jordbruksverket.se.
+
+                                         20
+
+Godkänd 2025-07-24 av Håkan Jöngren
+                                                                                                           SJVFS 2025:20
+                                                                                                                      Bilaga
+
+                                                                                                    Kurs i immobilisering
+
+                 4. Utrustning som används för hantering av djur samt andra tillbehör ska
+             finnas att tillgå för demonstration och övning.
+
+                 5. Bestämmelser om användning av djur i undervisning finns i Statens
+             jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:9) om försöksdjur.
+
+                                                                                                                            21
+Godkänd 2025-07-24 av Håkan Jöngren
+                                     Östertälje Tryckeri AB, Skarpnäck, 2025
+                                                                              22
+
+Godkänd 2025-07-24 av Håkan Jöngren
+

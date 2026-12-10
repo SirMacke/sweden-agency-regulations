@@ -1,0 +1,563 @@
+Statens jordbruksverks                                                                                                  SJVFS 2025:23
+författningssamling
+                                                                                                                        Saknr D 36
+ISSN 1102–0970
+                                                                                                                        Utkom från trycket
+Statens jordbruksverks föreskrifter om veterinärers                                                                     den 29 augusti 2025
+skyldighet att lämna uppgifter om användning av
+läkemedel för behandling av djur;
+
+beslutade den 28 augusti 2025.
+
+   Statens jordbruksverk föreskriver, med stöd av 2 kap. 3 § förordningen
+(2009:1386) om verksamhet inom djurens hälso- och sjukvård, följande.
+
+INNEHÅLL
+1 kap. Inledning ..........................................................................................2
+
+   Grundläggande bestämmelser ..................................................................2
+   Definitioner ..............................................................................................2
+2 kap. Gemensamma bestämmelser..........................................................4
+   Allmänna bestämmelser ...........................................................................4
+   Uppgifter om behandlingstillfälle, djur, diagnos m.m. ............................4
+   Uppgifter om läkemedel...........................................................................5
+3 kap. Särskilda bestämmelser om vissa djurslag och
+djurslagsgrupper.........................................................................................5
+   Uppgifter om anläggning .........................................................................6
+   Uppgifter om djurkategori........................................................................6
+   Uppgifter om ålderskategori.....................................................................6
+   Uppgifter om individnummer för nötkreatur............................................7
+4 kap. Bestämmelser om när och hur uppgifterna ska lämnas ..............7
+   Tidpunkt ...................................................................................................7
+   Inlämningssätt ..........................................................................................7
+
+          Bilagor
+           Bilaga 1 Djurkategorier ................................................................................9
+           Bilaga 2 Ålderskategorier ...........................................................................12
+
+                                                                                                                     1
+Godkänd 2025-08-28 av Anna Olofsson
+SJVFS 2025:23
+
+1 kap. Inledning
+
+Grundläggande bestämmelser
+
+1 § Grundläggande bestämmelser om en veterinärs skyldighet att lämna
+uppgifter om behandling av djur finns i lagen (2009:302) om verksamhet
+inom djurens hälso- och sjukvård och förordningen (2009:1386) om
+verksamhet inom djurens hälso- och sjukvård.
+
+   Grundläggande bestämmelser om insamling av uppgifter om antimikro-
+biella läkemedel finns i Europaparlamentets och rådets förordning (EU)
+2019/6 av den 11 december 2018 om veterinärmedicinska läkemedel och
+om upphävande av direktiv 2001/82/EG1 och kommissionens delegerade
+förordning (EU) 2021/578 av den 29 januari 2021 om komplettering av
+Europaparlamentets och rådets förordning (EU) 2019/6 vad gäller krav för
+insamling av uppgifter om försäljningsvolym och om användning av
+antimikrobiella läkemedel på djur2.
+
+Definitioner
+
+2 § Om inte något annat anges i andra stycket betyder ord och uttryck i
+dessa föreskrifter samma sak som i Europaparlamentets och rådets
+förordning (EU) 2019/6.
+
+   I dessa föreskrifter används följande begrepp med nedan angiven
+betydelse.
+
+Begrepp        Betydelse
+Anka
+Anläggning     Domesticerade djur av arterna Anas spp. och Cairina
+               moschata.
+Besättning
+Djurgrupp      Samma betydelse som i Europaparlamentets och rådets
+               förordning (EU) 2016/429 av den 9 mars 2016 om
+               överförbara djursjukdomar och om ändring och
+               upphävande av vissa akter med avseende på djurhälsa
+               (”djurhälsolag”)3.
+
+               Grupp av djur som tillhör samma djurslag och som hålls
+               på samma anläggning.
+
+               Grupp av djur som tillhör samma djurslag och som vid
+               samma tillfälle har behandlats med samma läkemedel för
+               samma orsak.
+
+                                                             1 EUT L 4, 7.1.2019, s. 43, ELI: http://data.europa.eu/eli/reg/2019/6/oj (Celex 32019R0006).
+                                                             2 EUT L 123, 9.4.2021, s. 7, ELI: http://data.europa.eu/eli/reg_del/2021/578/oj (Celex 32021R0578).
+                                                             3 EUT L 84, 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj (Celex 32016R0429).
+
+                                                 2
+Godkänd 2025-08-28 av Anna Olofsson
+             SJVFS 2025:23
+
+Begrepp      Betydelse
+Djurhållare
+             Fysisk eller juridisk person som ansvarar för eller har
+Får          hand om djur, oavsett om detta sker stadigvarande eller
+Get          tillfälligt.
+
+Gris         Domesticerade djur av arten Ovis aries.
+Gås
+Hund         Domesticerade djur av underarten Capra aegagrus
+Hägnat vilt  hircus.
+
+Häst         Domesticerade djur av arten Sus scrofa domesticus.
+
+Höns         Domesticerade djur av arten Anser anser domesticus.
+Kalkon
+             Domesticerade djur av underarten Canis lupus familiaris.
+Kanin för
+livsmedels-  Icke domesticerade djur som hålls i ett hägn och som
+produktion   huvudsakligen är avsedda för livsmedelsproduktion.
+Katt
+Mink         Domesticerade djur av arten Equus ferus caballus oavsett
+             om de är avsedda för livsmedelsproduktion eller inte.
+Nötkreatur
+Odlad fisk   Domesticerade djur av arten Gallus gallus domesticus.
+Ordinera
+läkemedel    Domesticerade djur av arten Meleagris gallopavo
+             domesticus.
+Ren
+Räv          Domesticerade djur av arten Oryctolagus cuniculus som
+             hålls i en besättning där det huvudsakliga syftet är
+Veterinär    livsmedelsproduktion.
+
+Villkorad    Domesticerade djur av arten Felis catus.
+läkemedels-
+användning   Domesticerade djur av arten Neovison vison som hålls för
+             pälsproduktion.
+
+             Domesticerade djur av arten Bos taurus.
+
+             Fiskar som hålls för livsmedelsproduktion.
+
+             Bestämma vilket läkemedel ett specifikt djur eller en
+             specifik djurgrupp ska behandlas med och hur läkemedlet
+             ska användas.
+
+             Domesticerade djur av arten Rangifer tarandus.
+
+             Domesticerade djur av arterna Vulpes vulpes och Vulpes
+             lagopus som hålls för pälsproduktion.
+
+             Den som är behörig att utöva veterinäryrket enligt lagen
+             (2009:302) om verksamhet inom djurens hälso- och
+             sjukvård.
+
+             Sådan läkemedelsanvändning till får, get, gris och
+             nötkreatur som avses i 5 kap. Statens jordbruksverks
+             föreskrifter och allmänna råd (SJVFS 2023:21) om veteri-
+
+                                                                                                                     3
+Godkänd 2025-08-28 av Anna Olofsson
+SJVFS 2025:23
+
+Begrepp                                             Betydelse
+
+                                                    närs ordination av läkemedel, djurhållares registrering av
+                                                    uppgifter samt operativa ingrepp som djurhållare får
+                                                    utföra.
+
+2 kap. Gemensamma bestämmelser
+
+Allmänna bestämmelser
+
+1 § En veterinär ska lämna uppgifter om samtliga behandlingar med
+läkemedel, inklusive foder som innehåller läkemedel, som han eller hon har
+ordinerat till följande djurslag och djurslagsgrupper:
+
+   1. Gris, höns, kalkon och nötkreatur.
+   2. Anka, får, get, gås, hägnat vilt, häst, kanin för livsmedelsproduktion,
+odlad fisk samt ren från och med den 1 januari 2026.
+
+2 § En veterinär ska lämna uppgifter om de behandlingar med antimikro-
+biella läkemedel, inklusive foder som innehåller antimikrobiella läkemedel,
+som han eller hon har ordinerat till djurslagen hund, katt, mink och räv från
+och med den 1 januari 2029.
+
+Uppgifter om behandlingstillfälle, djur, diagnos m.m.
+   3 § En veterinär ska för varje behandling enligt 1 och 2 §§ lämna
+
+uppgifter om när behandlingen påbörjades. Vid förskrivning eller
+tillhandahållande av läkemedel får veterinären istället lämna uppgifter om
+när han eller hon ordinerade läkemedlet.
+
+   Uppgifterna enligt första stycket ska lämnas enligt följande:
+   1. För en behandling av nötkreatur där en veterinär ska lämna uppgifter
+om individnummer enligt 3 kap. 5 § ska veterinären lämna uppgifter om
+antingen det datum som behandlingen påbörjades eller det datum som han
+eller hon ordinerade läkemedlet.
+   2. För en behandling som inte omfattas av 1 ska veterinären lämna
+uppgifter om antingen det datum eller den månad som behandlingen
+påbörjades eller det datum eller den månad som han eller hon ordinerade
+läkemedlet. För en behandling som har utförts inom villkorad
+läkemedelsanvändning får veterinären istället lämna uppgifter om det datum
+eller den månad som veterinären journalförde behandlingen, dock bara om
+behandlingen utfördes samma år som den journalfördes.
+
+4 § En veterinär ska för det djur eller den djurgrupp som en behandling
+enligt 1 eller 2 §§ avser lämna uppgifter om
+
+   1. vilket djurslag eller vilken djurslagsgrupp enligt 1 eller 2 §§ som djuret
+eller djurgruppen tillhör, och
+
+   2. hur många djur som har behandlats.
+
+                                                 4
+Godkänd 2025-08-28 av Anna Olofsson
+                                                                                                   SJVFS 2025:23
+
+               För behandling av odlad fisk får veterinären ange ett ungefärligt antal för
+           hur många djur som har behandlats enligt första stycket 2.
+
+           5 § En veterinär ska för varje behandling enligt 1 och 2 §§ lämna uppgifter
+           om diagnos eller annat skäl till behandlingen enligt Jordbruksverkets lista
+           över behandlingsorsaker4.
+
+           Uppgifter om läkemedel
+
+           6 § En veterinär ska för de antimikrobiella läkemedel som han eller hon
+           har ordinerat enligt 1 och 2 §§ lämna uppgifter om läkemedlets namn, i
+           tillämpliga fall läkemedlets styrka samt mängd ordinerat läkemedel.
+
+               Uppgifter om mängd enligt första stycket ska lämnas enligt följande
+           indelning:
+
+               1. Den mängd läkemedel som har använts vid ett besök eller lämnats ut
+           till djurhållaren i samband med besöket.
+
+               2. Den mängd läkemedel som har ordinerats via förskrivning. Uppgifter
+           om den mängd läkemedel som har förskrivits för att användas inom
+           villkorad läkemedelsanvändning ska dock bara lämnas enligt 3.
+
+               3. Den mängd läkemedel som en djurhållare har uppgett att han eller hon
+           har använt inom villkorad läkemedelsanvändning.
+
+           7 § En veterinär ska för andra läkemedel än antimikrobiella läkemedel
+           som han eller hon har ordinerat enligt 1 § lämna uppgifter om läkemedlets
+           namn och i tillämpliga fall läkemedlets styrka.
+
+               Uppgifterna enligt första stycket ska lämnas enligt följande indelning:
+               1. De läkemedel som har använts vid ett besök, lämnats ut till
+           djurhållaren eller ordinerats via förskrivning. Uppgifter om de läkemedel
+           som har förskrivits för att användas inom villkorad läkemedelsanvändning
+           ska dock bara lämnas enligt 2.
+               2. De läkemedel som en djurhållare har uppgett att han eller hon har
+           använt inom villkorad läkemedelsanvändning.
+
+          3 kap. Särskilda bestämmelser om vissa djurslag och
+          djurslagsgrupper
+
+           1 § En veterinär ska för behandlingar med läkemedel enligt 2 kap. 1 §,
+           utöver de uppgifter som han eller hon ska lämna enligt 2 kap. 3–7 §§, lämna
+           de uppgifter om anläggning, djurkategori, ålderskategori samt individ-
+           nummer som framgår av 2–5 §§.
+
+                 4 Aktuell lista över behandlingsorsaker finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                     5
+Godkänd 2025-08-28 av Anna Olofsson
+                                                 SJVFS 2025:23
+
+                                          Uppgifter om anläggning
+
+                                          2 § En veterinär ska för följande djurslag och djurslagsgrupper lämna
+                                          uppgifter om registreringsnummer5 eller godkännandenummer6 för den
+                                          anläggning där djuret eller djurgruppen hålls:
+
+                                              1. Anka.
+                                              2. Får.
+                                              3. Get.
+                                              4. Gris.
+                                              5. Gås.
+                                              6. Hägnat vilt.
+                                              7. Häst.
+                                              8. Höns.
+                                              9. Kalkon.
+                                              10. Kanin för livsmedelsproduktion.
+                                              11. Nötkreatur.
+                                              12. Odlad fisk.
+                                              13. Ren.
+                                              För djurslaget häst behöver veterinären bara lämna uppgifterna enligt
+                                          första stycket om anläggningen där hästen eller hästarna hålls är registrerad
+                                          hos Jordbruksverket för hållande av häst.
+
+                                          Uppgifter om djurkategori
+
+                                          3 § En veterinär ska för följande djurslag och djurslagsgrupper lämna
+                                          uppgifter om djurets eller djurgruppens djurkategori enligt indelningen i
+                                          bilaga 1:
+
+                                              1. Gris.
+                                              2. Hägnat vilt.
+                                              3. Höns.
+                                              4. Kalkon.
+                                              5. Nötkreatur.
+                                              6. Odlad fisk.
+
+                                          Uppgifter om ålderskategori
+
+                                          4 § En veterinär ska för följande djurslag lämna uppgifter om djurets eller
+                                          djurgruppens ålderskategori enligt indelningen i bilaga 2:
+
+                                              1. Får.
+                                              2. Get.
+
+                                                             5 Registreringsnummer som krävs enligt artikel 84 eller 172 i Europaparlamentets och rådets förordning (EU)
+                                                             2016/429.
+                                                             6 Godkännandenummer som krävs enligt artikel 94 eller 176 i Europaparlamentets och rådets förordning (EU)
+                                                             2016/429.
+
+                                                 6
+Godkänd 2025-08-28 av Anna Olofsson
+                                                                                                   SJVFS 2025:23
+
+               3. Gris med undantag av grisar som tillhör djurkategorin gris, sällskap
+           och hobby enligt bilaga 1.
+
+               4. Häst.
+               5. Nötkreatur.
+
+           Uppgifter om individnummer för nötkreatur
+
+           5 § En veterinär ska för nötkreatur lämna uppgifter om djurets eller
+           djurens individnummer.
+
+               Veterinären behöver inte lämna uppgifter om individnummer enligt
+           första stycket om behandlingen avser
+
+               1. en djurgrupp som bara har behandlats med antiparasitära läkemedel
+           eller vaccin, eller
+
+               2. en djurgrupp som inte innehåller några djur som tillhör ålderskategorin
+           nötkreatur över 2 års ålder enligt bilaga 2.
+
+          4 kap. Bestämmelser om när och hur uppgifterna ska lämnas
+
+           Tidpunkt
+
+           1 § En veterinär ska lämna uppgifterna enligt 2 och 3 kap. senast den 15:e
+           i månaden efter att veterinären har ordinerat läkemedelsbehandlingen.
+
+               För de behandlingar som har utförts inom villkorad läkemedelsanvänd-
+           ning ska veterinären lämna uppgifterna enligt 2 och 3 kap. senast den 15:e i
+           månaden efter att veterinären har journalfört användningen. Uppgifter om
+           behandlingar som har utförts under december månad ska dock lämnas senast
+           den 1 mars året efter att läkemedlet har använts.
+
+           Inlämningssätt
+
+           2 § En veterinär ska lämna uppgifterna enligt 2 och 3 kap. på något av
+           följande sätt:
+
+               1. Genom regelbunden överföring från ett databaserat journalförings-
+           system som fungerar för att lämna sådana uppgifter till Jordbruksverket.
+
+               2. Genom att använda Jordbruksverkets e-tjänst som är avsedd för att
+           lämna sådana uppgifter7.
+
+           3 § En veterinär kan lämna uppgifterna enligt 2 och 3 kap. antingen om
+           varje enskild behandling för sig eller om flera behandlingar tillsammans. En
+           veterinär får dock bara lämna uppgifter om flera behandlingar tillsammans
+           om samtliga följande villkor är uppfyllda:
+
+               1. Behandlingarna avser inte nötkreatur där individnummer krävs enligt
+           3 kap. 5 §.
+
+                 7 E-tjänsten finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                     7
+Godkänd 2025-08-28 av Anna Olofsson
+SJVFS 2025:23
+
+   2. Behandlingarna har påbörjats, ordinerats eller journalförts samma
+datum eller samma månad enligt 2 kap. 3 §.
+
+   3. Behandlingarna har samma behandlingsorsak.
+   4. Behandlingarna avser samma läkemedel.
+   5. Djuren eller djurgrupperna som har behandlats
+   a) tillhör samma djurslag eller djurslagsgrupp enligt 2 kap. 1 och 2 §§,
+   b) hålls på samma anläggning när uppgift om anläggningsnummer eller
+godkännandenummer krävs,
+   c) tillhör samma djurkategori när uppgift om djurkategori krävs, samt
+   d) tillhör samma ålderskategori när uppgift om ålderskategori krävs.
+
+   1. Denna författning träder i kraft den 1 oktober 2025.
+   2. Genom författningen upphör Statens jordbruksverks föreskrifter
+(SJVFS 2023:7) om veterinärers skyldighet att lämna uppgifter om
+ordinerade eller förskrivna antimikrobiella läkemedel att gälla.
+
+ANNA OLOFSSON
+
+                                                    Emelie Johansson
+                                                    (Internationella frågor och
+                                                    djurhälsopersonalenheten)
+
+                                                 8
+Godkänd 2025-08-28 av Anna Olofsson
+                       SJVFS 2025:23
+                                Bilaga 1
+
+                        Djurkategorier
+
+Bilaga 1
+Djurkategorier
+
+En veterinär ska använda följande djurkategorier när han eller hon lämnar
+uppgifter om behandling av djurslagen gris, hägnat vilt, höns, kalkon, nötkreatur
+och odlad fisk.
+
+Djurkategori           Förklaring
+Gris, köttproduktion
+                       Samtliga grisar som hålls i smågrisupp-
+Gris,                  födningar, i besättningar med slaktgrisar, i
+livdjursproduktion     integrerade besättningar och i andra besättningar
+                       där köttproduktion är det huvudsakliga syftet.
+Gris, sällskap och     Samtliga grisar som hålls i avelsbesättningar, på
+hobby                  seminstationer och i andra besättningar där en
+                       annan produktion än köttproduktion är det
+Hägnat vilt, bison     huvudsakliga syftet.
+Hägnat vilt, dovhjort  Grisar som hålls för sällskap och hobby och som
+Hägnat vilt,           uppnår en vuxenvikt på mindre än 80 kg
+kronhjort              (minigrisar).
+Hägnat vilt,           Hägnat vilt av arten Bison latifrons.
+mufflonfår             Hägnat vilt av arten Dama dama.
+Hägnat vilt, vildsvin  Hägnat vilt av arten Cervus elaphus.
+Hägnat vilt, älg
+Hägnat vilt, övrigt    Hägnat vilt av arten Ovis aries musimon.
+
+Höns, slaktkyckling,   Hägnat vilt av arten Sus scrofa.
+köttproduktion         Hägnat vilt av arten Alces alces.
+                       Hägnat vilt förutom bison, dovhjort, kronhjort,
+Höns, slaktkyckling,   mufflonfår, vildsvin och älg.
+livdjursproduktion     Samtliga höns som hålls i slaktkycklings-
+                       besättningar, på kläckerier och i andra besätt-
+                       ningar där köttproduktion är det huvudsakliga
+                       syftet. Även höns som hålls för produktion av
+                       kött i hobbybesättningar omfattas av denna
+                       kategori.
+                       Samtliga höns som hålls i besättningar med
+                       parents, grandparents och great grandparents, på
+                       kläckerier och i andra besättningar där produk-
+                       tion av föräldradjur av slaktkyckling är det
+                       huvudsakliga syftet.
+
+                                                                                                                             9
+Godkänd 2025-08-28 av Anna Olofsson
+SJVFS 2025:23
+Bilaga 1
+Djurkategorier
+
+Djurkategori                                 Förklaring
+Höns, värphöns,
+äggproduktion                                Samtliga höns och kycklingar som hålls i
+                                             värphönsbesättningar, i unghönsbesättningar, på
+Höns, värphöns,                              kläckerier och i andra besättningar där ägg-
+livdjursproduktion                           produktion för konsumtion är det huvudsakliga
+                                             syftet. Även höns som hålls för äggproduktion
+Kalkon,                                      för konsumtion i hobbybesättningar omfattas av
+köttproduktion                               denna kategori.
+
+Kalkon,                                      Samtliga höns som hålls i besättningar med
+livdjursproduktion                           parents, grandparents och great grandparents, på
+                                             kläckerier och i andra besättningar där produk-
+Nötkreatur,                                  tion av föräldradjur av värphöns är det huvud-
+köttproduktion med                           sakliga syftet.
+moderdjur
+Nötkreatur,                                  Samtliga kalkoner som hålls i slaktkalkon-
+köttproduktion utan                          besättningar, på kläckerier och i andra besätt-
+moderdjur                                    ningar där köttproduktion är det huvudsakliga
+Nötkreatur,                                  syftet. Även kalkoner som hålls för produktion
+mjölkproduktion                              av kött i hobbybesättningar omfattas av denna
+Nötkreatur, övrig                            kategori.
+
+Odlad fisk, atlantlax                        Samtliga kalkoner som hålls i besättningar med
+Odlad fisk,                                  parents, grandparents och great grandparents, på
+guldsparid                                   kläckerier och i andra besättningar där produk-
+Odlad fisk,                                  tion av föräldradjur är det huvudsakliga syftet.
+havsabborre
+                                             Samtliga nötkreatur som hålls i dikobesättningar
+                                             och i andra besättningar med moderdjur där
+                                             köttproduktion är det huvudsakliga syftet.
+
+                                             Samtliga nötkreatur som hålls i besättningar
+                                             utan moderdjur där köttproduktion är det huvud-
+                                             sakliga syftet.
+
+                                             Samtliga nötkreatur som hålls i besättningar där
+                                             mjölkproduktion är det huvudsakliga syftet.
+
+                                             Samtliga nötkreatur som hålls i avelsbesätt-
+                                             ningar, på seminstationer och i andra besätt-
+                                             ningar där det huvudsakliga syftet varken är
+                                             kött- eller mjölkproduktion.
+
+                                             Odlad fisk av arten Salmo salar.
+
+                                             Odlad fisk av arten Sparus aurata.
+
+                                             Odlad fisk av arten Dicentrarchus labrax.
+
+                                         10
+Godkänd 2025-08-28 av Anna Olofsson
+                      SJVFS 2025:23
+                               Bilaga 1
+
+                       Djurkategorier
+
+Djurkategori          Förklaring
+Odlad fisk, karp      Odlad fisk av arten Cyprinus carpio.
+Odlad fisk, regnbåge  Odlad fisk av arten Oncorhynchus mykiss.
+Odlad fisk, röding    Odlad fisk av arten Salvelinus alpinus.
+Odlad fisk, övrig     Odlad fisk förutom atlantlax, guldsparid,
+                      havsabborre, karp, regnbåge och röding.
+
+                                                                                                                            11
+Godkänd 2025-08-28 av Anna Olofsson
+                                         SJVFS 2025:23
+                                         Bilaga 2
+                                         Ålderskategorier
+
+                                Bilaga 2
+                                Ålderskategorier
+                                   En veterinär ska använda följande ålderskategorier när han eller hon lämnar
+                                   uppgifter om behandling av djurslagen får, get, gris, häst och nötkreatur.
+
+                                   Får och get
+                                   1. Lamm och killingar under 2 månaders ålder.
+                                   2. Lamm och killingar från och med 2 månader upp till 6 månaders ålder.
+                                   3. Ungdjur från och med 6 månader upp till 1 års ålder.
+                                   4. Får och getter från och med 1 års ålder.
+                                   5. Får och getter av blandad ålder.
+
+                                   Gris
+                                   1. Ej avvanda smågrisar.
+                                   2. Avvanda grisar upp till ca 35 kg.
+                                   3. Slaktgrisar från och med ca 35 kg till och med slaktvikt eller grisar avsedda
+                                   som livdjur upp till 1 års ålder.
+                                   4. Grisar från och med 1 års ålder.
+                                   5. Grisar av blandad ålder.
+
+                                   Häst
+                                   1. Föl under 4 månaders ålder.
+                                   2. Föl från och med 4 månader upp till 1 års ålder.
+                                   3. Unghästar från och med 1 år upp till 3 års ålder.
+                                   4. Hästar från och med 3 års ålder.
+                                   5. Hästar av blandad ålder.
+
+                                   Nötkreatur
+                                   1. Kalvar under 2 månaders ålder.
+                                   2. Kalvar från och med 2 månader upp till 6 månaders ålder.
+                                   3. Ungdjur från och med 6 månader upp till 2 års ålder.
+                                   4. Nötkreatur från och med 2 års ålder.
+                                   5. Nötkreatur av blandad ålder.
+
+                                         12
+Godkänd 2025-08-28 av Anna Olofsson
+                                                                                           Östertälje Tryckeri AB, Skarpnäck, 2025
+
+                                                                                                                            13
+Godkänd 2025-08-28 av Anna Olofsson
+

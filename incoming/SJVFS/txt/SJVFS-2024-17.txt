@@ -1,0 +1,1303 @@
+       Statens jordbruksverks                                                                                                    SJVFS 2026:6
+       författningssamling
+                                                                                                                                 Saknr M 11
+            ISSN 1102–0970
+                                                                                                                                 Utkom från trycket
+         Föreskrifter om ändring i Statens jordbruksverks                                                                        den 13 mars 2026
+         föreskrifter (SJVFS 2024:17) om seminverksamhet och                                                                     Omtryck
+         embryoverksamhet med däggdjur;
+
+           beslutade den 12 mars 2026.
+
+               Statens jordbruksverk föreskriver, med stöd av 4 och 14 §§ förordningen
+           (2006:816) om kontroll av husdjur, m.m., i fråga om Statens jordbruksverks
+           föreskrifter (SJVFS 2024:17) om seminverksamhet och embryoverksamhet
+           med däggdjur
+
+               dels att 1 kap. 4 §, 2 kap. 3 §, 3 kap. 8, 10 och 12 §§, 7 kap. 3 § och 8
+           kap. 2 § ska ha följande lydelse,
+
+               dels att det ska införas en ny paragraf, 3 kap. 5 a §, av följande lydelse.
+               Författningen kommer därför att ha följande lydelse från och med den
+           dag då denna författning träder i kraft.
+
+          INNEHÅLL
+           1 kap. Inledande bestämmelser .................................................................2
+
+               Allmänna bestämmelser ...........................................................................2
+           2 kap. Tillstånd för seminverksamhet och embryoverksamhet .............7
+           3 kap. Ansvar och kompetenskrav ............................................................9
+
+               Övergripande verksamhetsansvar.............................................................9
+               Hygien och läkemedelsanvändning..........................................................9
+               Ansvar och kompetenskrav inom seminverksamhet ................................9
+               Godkännande av kursplaner för utbildningar inom seminverksamhet...14
+               Utfärdande av kursintyg för utbildningar inom seminverksamhet.........14
+               Ansvar och kompetenskrav inom embryoverksamhet ...........................15
+           4 kap. Villkor för djur och avelsmaterial som används inom
+           seminverksamhet ......................................................................................15
+               Grundläggande villkor för djur och avelsmaterial som används inom
+               seminverksamhet ....................................................................................15
+               Nötkreatur...............................................................................................15
+               Gris .........................................................................................................16
+
+                                                                                                                     1
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              Får och get ..............................................................................................17
+                                              Häst.........................................................................................................18
+                                              Hund, katt och övriga djurarter ..............................................................18
+                                          5 kap. Villkor för donatorer och avelsmaterial som används inom
+                                          embryoverksamhet ...................................................................................18
+                                          6 kap. Samling och bearbetning av avelsmaterial .................................20
+                                          7 kap. Seminering och inläggning av embryon ......................................20
+                                          8 kap. Journalföring .................................................................................21
+                                              Grundläggande villkor för journalföring inom seminverksamhet och
+                                              embryoverksamhet .................................................................................21
+                                              Journalföring inom seminverksamhet ....................................................21
+                                              Journalföring inom embryoverksamhet..................................................22
+                                          9 kap. Avgift för offentlig kontroll ..........................................................22
+                                          10 kap. Övriga bestämmelser ..................................................................23
+
+                                       1 kap. Inledande bestämmelser
+
+                                          Allmänna bestämmelser
+
+                                          1 § Dessa föreskrifter innehåller bestämmelser om hur seminverksamhet
+                                          och embryoverksamhet med däggdjur som hålls av människan ska bedrivas
+                                          inom Sverige. Föreskrifterna gäller dock inte för seminverksamhet och
+                                          embryoverksamhet som bedrivs inom ramen för ett tillstånd för försöks-
+                                          djursverksamhet i enlighet med 7 kap. 2 § djurskyddslagen (2018:1192).
+
+                                          2 § Seminverksamhet eller embryoverksamhet som avser att skicka sper-
+                                          ma, ägg eller embryon från nötkreatur, får, get, gris eller häst till andra
+                                          länder inom Europeiska unionen måste ansöka om godkännande av sin
+                                          anläggning enligt artikel 94 i Europaparlamentets och rådets förordning
+                                          (EU) 2016/429 av den 9 mars 2016 om överförbara djursjukdomar och om
+                                          ändring och upphävande av vissa akter med avseende på djurhälsa (”djur-
+                                          hälsolag”)1. Bestämmelser om ansökan om godkännande av anläggning
+                                          finns i artikel 96 i Europaparlamentets och rådets förordning (EU) 2016/429
+                                          och 2 kap. 8 § Statens jordbruksverks föreskrifter och allmänna råd (SJVFS
+                                          2021:13) om registrering, godkännande, spårbarhet, förflyttning, införsel
+                                          samt export med avseende på djurhälsa.
+
+                                          3 § Ytterligare bestämmelser om seminverksamhet och embryoverksam-
+                                          het finns bland annat i
+
+                                                             1 EUT L 84, 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj (Celex 32016R0429).
+
+                                                 2
+
+Godkänd 2026-03-12 av Anna Olofsson
+                               SJVFS 2026:6
+
+   1. Europaparlamentets och rådets förordning (EU) 2016/429 av den
+9 mars 2016 om överförbara djursjukdomar och om ändring och upphä-
+vande av vissa akter med avseende på djurhälsa (”djurhälsolag”),
+
+   2. kommissionens delegerade förordning (EU) 2020/686 av den
+17 december 2019 om komplettering av Europaparlamentets och rådets för-
+ordning (EU) 2016/429 vad gäller godkännande av anläggningar för avels-
+material och spårbarhets- och djurhälsokrav för förflyttning av avelsmaterial
+från vissa hållna landlevande djur inom unionen2,
+
+   3. kommissionens genomförandeförordning (EU) 2020/999 av den 9 juli
+2020 om fastställande av tillämpningsföreskrifter för Europaparlamentets
+och rådets förordning (EU) 2016/429 vad gäller godkännande av anlägg-
+ningar för avelsmaterial och spårbarhet för avelsmaterial från nötkreatur,
+svin, får, getter och hästdjur3,
+
+   4. djurskyddslagen (2018:1192),
+   5. djurskyddsförordningen (2019:66),
+   6. Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:18)
+om nötkreaturhållning inom lantbruket m.m.,
+   7. Statens jordbruksverks föreskrifter (SJVFS 2019:31) om avelsarbete,
+   8. Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2020:8)
+om hållande av hundar och katter, samt
+   9. Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2021:13)
+om registrering, godkännande, spårbarhet, förflyttning, införsel samt export
+med avseende på djurhälsa.
+
+4 § I dessa föreskrifter används följande begrepp med nedan angiven
+
+betydelse.
+
+Begrepp             Betydelse
+
+Anläggning          Begreppet har i dessa föreskrifter
+                    samma betydelse som i Europa-
+                    parlamentets och rådets förord-
+                    ning (EU) 2016/429.
+
+Anordnare           Den som har fått tillstånd från
+                    Jordbruksverket att bedriva
+                    seminverksamhet eller embryo-
+                    verksamhet i enlighet med 4 §
+                    förordningen (2006:816) om kon-
+                    troll av husdjur, m.m.
+
+Ansvarig veterinär  Den veterinär eller organisation
+                    som anges i Jordbruksverkets
+                    tillstånd för embryoverksamhet.
+
+                 2 EUT L 174, 3.6.2020, s. 1, ELI: http://data.europa.eu/eli/reg_del/2020/686/oj (Celex 32020R0686).
+                 3 EUT L 221, 10.7.2020, s. 99, ELI: http://data.europa.eu/eli/reg_impl/2020/999/oj (Celex 32020R0999).
+
+                                                                                                                     3
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6      Betydelse
+
+                                          Begrepp                  Sperma, ägg och embryo avsedda
+                                          Avelsmaterial            för artificiell reproduktion.
+                                          Bagg- eller bockstation
+                                          Bearbetning              En anläggning vid vilken sperma
+                                                                   från baggar eller bockar samlas för
+                                          Besättning               att användas i seminverksamhet
+                                          Brucellos
+                                          BVD                      All hantering av avelsmaterial från
+                                          CAE                      samling till antingen paketering
+                                          CEM                      inför lagring, distribution eller
+                                          Distribution             direkt användning.
+                                          Donator
+                                          EBL                      Samtliga djur av en djurart som
+                                          EIA                      hålls på en anläggning och som
+                                          Embryo                   kan antas ha samma hälsostatus.
+                                          Embryoverksamhet
+                                                                   Infektion med Brucella abortus,
+                                                 4                 B. melitensis eller B. suis.
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                   Bovin virusdiarré.
+
+                                                                   Kaprin artrit/encefalit.
+
+                                                                   Smittsam livmoderinflammation
+                                                                   hos häst (contagious equine me-
+                                                                   tritis).
+
+                                                                   Alla former av förmedling av
+                                                                   sperma, ägg eller embryon.
+
+                                                                   Hondjur från vilket ägg eller em-
+                                                                   bryo samlas eller avses att samlas
+                                                                   från.
+
+                                                                   Enzootisk bovin leukos.
+
+                                                                   Ekvin infektiös anemi.
+
+                                                                   Det tidigaste utvecklingsstadiet
+                                                                   hos ett djur då det kan överföras
+                                                                   till ett moderdjur.
+
+                                                                   Verksamhet som innebär
+
+                                                                   1. samling och produktion av ägg
+                                                                   och embryon avsedda för artifi-
+                                                                   ciell reproduktion, eller
+
+                                                                   2. inläggning av embryon i reci-
+                                                                   pienter.
+           Begrepp                                                  SJVFS 2026:6
+
+           Enskild seminverksamhet   Betydelse
+           EVA
+           Får                       Verksamheten enligt 1 och 2 ovan
+           Galtstation               omfattar ett eller flera av följande
+           Get                       delmoment:
+           Gris
+           Hotade husdjursraser      1. Uttag och bearbetning av ägg
+                                     eller embryon.
+           Hund
+           Hälsostatus               2. Lagring av ägg eller embryon.
+
+Godkänd 2026-03-12 av Anna Olofsson  3. Distribution av ägg eller em-
+                                     bryon.
+
+                                     4. Produktion av embryon in vitro.
+
+                                     5. Inläggning av embryon i reci-
+                                     pienter.
+
+                                     Seminering av nötkreatur i
+                                     anordnarens egen besättning.
+
+                                     Infektion med ekvint arteritvirus.
+
+                                     Djur av de arter som tillhör släktet
+                                     Ovis samt korsningar mellan dessa
+                                     arter.
+
+                                     En anläggning i vilken sperma
+                                     från galtar samlas för att användas
+                                     i seminverksamhet.
+
+                                     Djur av de arter som tillhör släktet
+                                     Capra samt korsningar mellan
+                                     dessa arter.
+
+                                     Djur av de arter som tillhör famil-
+                                     jen Sus scrofa domestica.
+
+                                     Svenska husdjursraser för vilka
+                                     Jordbruksverket har godkänt
+                                     avelsprogram och som är be-
+                                     rättigade till miljöersättning för
+                                     hotade husdjursraser i enlighet
+                                     med förordningen (2022:1826)
+                                     om EU:s gemensamma jordbruks-
+                                     politik.
+
+                                     Djur av arten Canis lupus famili-
+                                     aris.
+
+                                     Ett djurs status avseende risk för
+                                     spridning av smittsamma djur-
+
+                                                                                    5
+                                                 SJVFS 2026:6          Betydelse
+
+                                          Begrepp                      sjukdomar baserat på hantering
+                                          Häst                         och provtagning.
+                                          IBR/IPV
+                                          In vitro                     Djur av de arter som tillhör släktet
+                                          Internseminverksamhet        Equus samt korsningar mellan
+                                          Katt                         dessa arter.
+                                          Nötkreatur
+                                          Organiserad seminverksamhet  Infektiös bovin rhinotracheit/in-
+                                                                       fektiös pustulär vulvovaginit.
+                                          PRRS
+                                          Recipient                    Förlopp som sker utanför ett djurs
+                                          Samlingsperiod               kropp.
+
+                                          Seminverksamhet              Spermasamling i en besättning
+                                                                       med användning av sperman i
+                                                 6                     samma besättning.
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                       Djur av arten Felis silvestris catus.
+
+                                                                       Djur av de arter som tillhör släk-
+                                                                       tena Bison, Bos och Bubalus samt
+                                                                       korsningar mellan dessa arter.
+
+                                                                       Seminverksamhet med nötkreatur
+                                                                       som omfattar lagring och
+                                                                       seminering där semineringen inte
+                                                                       sker i anordnarens besättning.
+
+                                                                       Porcint reproduktivt och respira-
+                                                                       toriskt syndrom.
+
+                                                                       Hondjur som har mottagit eller är
+                                                                       avsett att motta embryo.
+
+                                                                       Perioden från och med första
+                                                                       provtagningstillfället till och med
+                                                                       maximalt ett år framåt i tiden
+                                                                       under vilken ett handjur är till-
+                                                                       gängligt för spermasamling och
+                                                                       under vilken handjurets status
+                                                                       avseende smitta som kan spridas
+                                                                       med sperma inte förändras.
+
+                                                                       Verksamhet som består av ett eller
+                                                                       flera av följande delmoment:
+
+                                                                       1. Samling och bearbetning av
+                                                                       sperma.
+
+                                                                       2. Lagring av sperma.
+Begrepp                                           SJVFS 2026:6
+Slaktgrisar
+Sperma             Betydelse
+Stationsveterinär
+Ägg                3. Distribution av sperma.
+
+                   4. Seminering av hondjur.
+
+                   Grisar som är avsedda för slakt
+                   och som därmed inte ska användas
+                   för reproduktion.
+
+                   Ejakulat från ett eller flera dägg-
+                   djur antingen i oförändrad, bear-
+                   betad eller utspädd form avsedd
+                   för artificiell reproduktion.
+
+                   Den veterinär eller organisation
+                   som anges i Jordbruksverkets
+                   tillstånd för seminverksamhet.
+
+                   Honlig obefruktad reproduktions-
+                   cell (även benämnd oocyt, ovum).
+                   (SJVFS 2026:6).
+
+2 kap. Tillstånd för seminverksamhet och embryoverksamhet
+
+1 § Enligt 4 § förordningen (2006:816) om kontroll av husdjur, m.m. krävs
+Jordbruksverkets tillstånd för seminverksamhet, för överföring av befruk-
+tade ägg mellan hondjur och för hantering av andra ägg för avelsändamål än
+ägg från fjäderfä.
+
+2 § Tillstånd för de verksamheter som avses i 1 § lämnas endast om det till
+verksamheten finns knutet en eller flera veterinärer som ska utföra uppgifter
+i egenskap av stationsveterinär när det gäller seminverksamhet eller ansvarig
+veterinär när det gäller embryoverksamhet.
+
+   För att en organisation ska kunna fungera som stationsveterinär eller
+ansvarig veterinär enligt första stycket krävs att organisationen i sin tur har
+Jordbruksverkets tillstånd för den djurart och verksamhet som anordnarens
+tillstånd avser.
+
+   Den i ansökan föreslagna stationsveterinären eller föreslagna ansvariga
+veterinären enligt första och andra stycket ska gentemot den som ansöker
+om att bli anordnare samt gentemot Jordbruksverket ha åtagit sig att fort-
+löpande utföra de veterinära uppgifter som följer av dessa föreskrifter.
+
+3 § Den som avser att bli anordnare för någon eller några av de verksam-
+heter som avses i 1 § ska ansöka om tillstånd för detta hos Jordbruksverket4.
+En ansökan ska göras för varje djurart och för varje typ av verksamhet
+
+                 4 Närmare information för hur man ansöker om tillstånd finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+
+                                                                                                                     7
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                          (seminverksamhet eller embryoverksamhet). Ansökan ska innehålla föl-
+                                          jande uppgifter:
+
+                                              1. Sökandens namn, person- eller organisationsnummer samt kontakt-
+                                          uppgifter (adress, telefonnummer och e-postadress om sådan finns).
+
+                                              2. Anläggning eller anläggningar där verksamheten ska bedrivas (anlägg-
+                                          ningens eller anläggningarnas adress och registreringsnummer). Om
+                                          ansökan avser organiserad seminverksamhet med nötkreatur eller embryo-
+                                          verksamhet som bedrivs på olika anläggningar ska det även anges de
+                                          anläggningar där sperma eller embryon lagras.
+
+                                              3. Djurart som verksamheten ska omfatta.
+                                              4. Vilken typ av verksamhet som tillståndet ska omfatta.
+                                              5. Vilket eller vilka delmoment som verksamheten ska omfatta.
+                                              6. Namn och kontaktuppgifter till verksamhetens föreslagna ansvariga
+                                          veterinär eller ansvariga veterinärer respektive föreslagna stationsveterinär
+                                          eller stationsveterinärer.
+                                              7. Information om vilken utbildning i enlighet med en av Jordbruksverket
+                                          godkänd kursplan som veterinären har genomfört alternativt bevis eller intyg
+                                          om förvärvad motsvarande kompetens.
+                                              8. Intygande från verksamhetens föreslagna ansvariga veterinär eller
+                                          ansvariga veterinärer respektive föreslagna stationsveterinär eller stations-
+                                          veterinärer om deras åtagande att för verksamheten fortlöpande utföra de
+                                          veterinära uppgifter som följer av dessa föreskrifter. Intygandet ska göras
+                                          antingen genom egenhändigt undertecknande eller genom elektronisk
+                                          underskrift.
+                                              9. Om tidigare utförd offentlig kontroll av verksamheten har uppvisat
+                                          sådana brister att ett tillstånd för seminverksamhet eller embryoverksamhet
+                                          har återkallats: en redogörelse för hur de konstaterade bristerna har av-
+                                          hjälpts.
+                                              Om verksamheten avser att bedriva seminverksamhet med delmomentet
+                                          seminering av nötkreatur ska ansökan enligt första stycket även innehålla
+                                          uppgift om verksamheten avser enskild seminverksamhet eller organiserad
+                                          seminverksamhet.
+                                              En organisation som ska fungera som stationsveterinär eller ansvarig
+                                          veterinär och som inte själv bedriver semin- eller embryoverksamhet på
+                                          någon specifik anläggning ska ange detta i ansökan. Uppgifterna enligt
+                                          första stycket 2 behöver då inte anges. (SJVFS 2026:6).
+
+                                          4 § Den som ansöker om tillstånd enligt 3 § ska betala en ansökningsavgift
+                                          om 470 kronor till Jordbruksverket. Avgiften ska betalas i samband med
+                                          ansökan. Om avgiften inte betalas kommer ansökan inte att prövas.
+
+                                          5 § Vid ändringar i seminverksamheten eller embryoverksamheten
+                                          gällande något av det som framgår av 3 § 1–8 krävs ett nytt tillstånd innan
+                                          ändringen genomförs. Ansökan om nytt tillstånd görs i enlighet med 3 §.
+
+                                                 8
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+           6 § Om seminverksamheten eller embryoverksamheten upphör ska detta
+           meddelas till Jordbruksverket.
+
+           7 § Ett tillstånd för de verksamheter som avses i 1 § kan återkallas av Jord-
+           bruksverket om seminverksamheten eller embryoverksamheten inte upp-
+           fyller kraven i lagstiftningen på området eller de villkor som har meddelats
+           i beslutet om tillstånd.
+
+          3 kap. Ansvar och kompetenskrav
+
+           Övergripande verksamhetsansvar
+
+           1 § Anordnaren ansvarar för att seminverksamheten eller embryoverk-
+           samheten bedrivs i enlighet med Jordbruksverkets tillstånd, dessa
+           föreskrifter samt gällande lagstiftning på området.
+
+           2 § Anordnaren ansvarar för att de personer som deltar i seminverk-
+           samheten eller embryoverksamheten har den utbildning och kompetens som
+           krävs för att få utföra de uppgifter som är knutna till den verksamhet som
+           omfattas av Jordbruksverkets tillstånd.
+
+           3 § Stationsveterinären respektive den ansvariga veterinären ska fort-
+           löpande övervaka seminverksamheten eller embryoverksamheten för att
+           säkerställa att den bedrivs i enlighet med Jordbruksverkets tillstånd, dessa
+           föreskrifter samt gällande lagstiftning på området. Veterinären ska omedel-
+           bart påpeka brister i verksamheten för anordnaren samt rapportera bristerna
+           till länsstyrelsen om rättelse inte sker.
+
+           Hygien och läkemedelsanvändning
+
+           4 § De personer som deltar i seminverksamheten eller embryoverk-
+           samheten ska medverka till att upprätthålla god hygien och förebygga
+           smittspridning.
+
+           5 § Läkemedel ska användas med återhållsamhet och bara när det finns
+           behov av det. Vid val och dosering av antibiotika ska stationsveterinären
+           eller den ansvariga veterinären beakta risken för uppkomst av resistens.
+
+           Ansvar och kompetenskrav inom seminverksamhet
+
+           5 a § Stationsveterinären får utöver det som framgår av 8, 10 och 12 §§
+           seminera i en anordnares besättning. (SJVFS 2026:6).
+
+           Kompetenskrav inom seminverksamhet med nötkreatur
+
+           6 § För att få arbeta som stationsveterinär i en anordnares seminverksam-
+           het med nötkreatur ska veterinären
+
+                                                                                                                     9
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              1. med godkänt resultat ha genomfört en utbildning för veterinärer inom
+                                          seminverksamhet för nötkreatur som har anordnats i enlighet med en av
+                                          Jordbruksverket godkänd kursplan, eller
+
+                                              2. ha förvärvat en kompetens som motsvarar den som uppnås genom en
+                                          sådan utbildning som avses i 1.5
+
+                                          7 § För att i en anordnares organiserade seminverksamhet få seminera
+                                          nötkreatur i flera besättningar krävs
+
+                                              1. en genomförd utbildning eller förvärvad motsvarande kompetens
+                                          enligt 6 §,
+
+                                              2. en med godkänt resultat genomförd husdjursteknikerutbildning för
+                                          nötkreatur som har anordnats i enlighet med en av Jordbruksverket godkänd
+                                          kursplan, eller
+
+                                              3. en förvärvad kompetens som motsvarar den som uppnås genom den
+                                          utbildning som avses i 2 och som har erkänts av Jordbruksverket i enlighet
+                                          med 24 §.
+
+                                          8 § En anordnare, eller anordnarens närstående, får inom enskild
+                                          seminverksamhet seminera i anordnarens egen besättning under
+                                          förutsättning att denne har
+
+                                              1. med godkänt resultat genomfört en utbildning i seminteknik för nöt-
+                                          kreatur som har anordnats i enlighet med en av Jordbruksverket godkänd
+                                          kursplan,
+
+                                              2. en genomförd utbildning eller förvärvad motsvarande kompetens
+                                          enligt 7 §, eller
+
+                                              3. förvärvat en kompetens som motsvarar den som uppnås genom en
+                                          sådan utbildning som avses i 1 och som har erkänts av Jordbruksverket i
+                                          enlighet med 24 §.
+
+                                              Det som gäller enligt första stycket gäller också för andra som genom
+                                          anställning eller motsvarande regelbundet är delaktiga i den dagliga driften
+                                          eller skötseln av anordnarens djurhållning.
+
+                                              När en anordnare av enskild seminverksamhet anlitar en organisation
+                                          med tillstånd för organiserad seminverksamhet för seminering med sperma
+                                          som lagras av anordnaren omfattas semineringen av tillståndet för enskild
+                                          seminverksamhet. (SJVFS 2026:6).
+
+                                          Kompetenskrav inom seminverksamhet med gris
+
+                                          9 § För att få arbeta som stationsveterinär i en anordnares seminverk-
+                                          samhet med gris ska veterinären
+
+                                              1. med godkänt resultat ha genomfört en utbildning för veterinärer inom
+                                          seminverksamhet med gris som har anordnats i enlighet med en av Jord-
+                                          bruksverket godkänd kursplan, eller
+
+                                                             5 Bedömning av förvärvad motsvarande kompetens enligt 6 § 2 görs av Jordbruksverket i samband med
+                                                             prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+
+                                                 10
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+               2. ha förvärvat en kompetens som motsvarar den som uppnås genom en
+           sådan utbildning som avses i 1.6
+
+           10 § En anordnare, eller anordnarens närstående, får seminera i
+           anordnarens egen besättning under förutsättning att denne har
+
+               1. med godkänt resultat genomfört en utbildning i seminteknik för gris
+           som har anordnats i enlighet med en av Jordbruksverket godkänd kursplan,
+
+               2. en genomförd utbildning eller förvärvad motsvarande kompetens
+           enligt 9 §, eller
+
+               3. förvärvat en kompetens som motsvarar den som uppnås genom en
+           sådan utbildning som avses i 1 och som har erkänts av Jordbruksverket i
+           enlighet med 24 §.
+
+               Det som gäller enligt första stycket gäller också för andra som genom
+           anställning eller motsvarande regelbundet är delaktiga i den dagliga driften
+           eller skötseln av anordnarens djurhållning. (SJVFS 2026:6).
+
+           Kompetenskrav inom seminverksamhet med får och get
+
+           11 § För att få arbeta som stationsveterinär i en anordnares seminverk-
+           samhet med får och get ska veterinären
+
+               1. med godkänt resultat ha genomfört en utbildning för veterinärer inom
+           seminverksamhet för får och get som har anordnats i enlighet med en av
+           Jordbruksverket godkänd kursplan, eller
+
+               2. ha förvärvat en kompetens som motsvarar den som uppnås genom en
+           sådan utbildning som avses i 1.7
+
+           12 § En anordnare, eller anordnarens närstående, får seminera i
+           anordnarens egen besättning under förutsättning att denne har
+
+               1. med godkänt resultat genomfört en kurs i seminteknik för får och get
+           som har anordnats i enlighet med en av Jordbruksverket godkänd kursplan,
+
+               2. en genomförd utbildning eller förvärvad motsvarande kompetens
+           enligt 11 §, eller
+
+               3. förvärvat en kompetens som motsvarar den som uppnås genom en
+           sådan utbildning som avses i 1 och som har erkänts av Jordbruksverket i
+           enlighet med 24 §.
+
+               Det som gäller enligt första stycket gäller också för andra som genom
+           anställning eller motsvarande regelbundet är delaktiga i den dagliga driften
+           eller skötseln av anordnarens djurhållning. (SJVFS 2026:6).
+
+                 6 Bedömning av förvärvad motsvarande kompetens enligt 9 § 2 görs av Jordbruksverket i samband med
+                 prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+                 7 Bedömning av förvärvad motsvarande kompetens enligt 11 § 2 görs av Jordbruksverket i samband med
+                 prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+
+                                                                                                                   11
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                          Ansvar och kompetenskrav inom seminverksamhet med häst
+
+                                          13 § Stationsveterinären inom seminverksamhet med häst ansvarar för att
+                                          det upprätthålls ett gott djurskydd och ett gott smittskydd inom seminverk-
+                                          samheten.
+
+                                          14 § Stationsveterinären inom seminverksamhet med häst ansvarar för att
+                                          antalet semineringar per sto optimeras med avseende på djurskydd och
+                                          smittskydd.
+
+                                          15 § Stationsveterinären inom seminverksamhet med häst ska inför semi-
+                                          neringen bedöma stoets gynekologiska hälsotillstånd i den omfattning som
+                                          krävs för att uppfylla villkoren i 14 §.
+
+                                          16 § Seminering av hästar får endast utföras av den stationsveterinär som
+                                          anges i Jordbruksverkets tillstånd för seminverksamheten, en annan veteri-
+                                          när som uppfyller kraven på kompetens enligt 17 § eller en seminassistent
+                                          som uppfyller kraven på kompetens enligt 18 §. Om någon annan än
+                                          stationsveterinären utför seminering av ett hästdjur ska varje seminering ske
+                                          i samråd med stationsveterinären.
+
+                                          17 § För att få arbeta som stationsveterinär i en anordnares seminverk-
+                                          samhet med häst ska veterinären
+
+                                              1. med godkänt resultat ha genomfört en utbildning för veterinärer inom
+                                          seminverksamhet för häst som har anordnats i enlighet med en av Jordbruks-
+                                          verket godkänd kursplan, eller
+
+                                              2. ha förvärvat en kompetens som motsvarar den som uppnås genom en
+                                          sådan utbildning som avses i 1.8
+
+                                          18 § För att få seminera hästar som seminassistent i en anordnares semin-
+                                          verksamhet krävs
+
+                                              1. en med godkänt resultat genomförd utbildning för seminassistenter för
+                                          häst som har anordnats i enlighet med en av Jordbruksverket godkänd
+                                          kursplan, eller
+
+                                              2. en förvärvad kompetens som motsvarar den som uppnås genom en
+                                          sådan utbildning som avses i 1 och som har erkänts av Jordbruksverket i
+                                          enlighet med 24 §.
+
+                                          Kompetenskrav inom seminverksamhet med hund och katt
+
+                                          19 § För att få arbeta som stationsveterinär i en anordnares seminverk-
+                                          samhet med hund och katt ska veterinären
+
+                                                             8 Bedömning av förvärvad motsvarande kompetens enligt 17 § 2 görs av Jordbruksverket i samband med
+                                                             prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+
+                                                 12
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+               1. med godkänt resultat ha genomfört en utbildning för veterinärer inom
+           seminverksamhet för hund och katt som har anordnats i enlighet med en av
+           Jordbruksverket godkänd kursplan, eller
+
+               2. ha förvärvat en kompetens som motsvarar den som uppnås genom en
+           sådan utbildning som avses i 1.9
+
+           20 § Samling av sperma från hund och katt samt seminering av hund och
+           katt får endast utföras av en veterinär som har sådan kompetens som avses i
+           19 §.
+
+           Kompetenskrav inom seminverksamhet med övriga djurarter
+
+           21 § För att få arbeta som stationsveterinär i en anordnares seminverk-
+           samhet med andra djurarter än de som avses i 6–20 §§ ska veterinären ha
+           genomfört en ändamålsenlig utbildning eller inhämtat ändamålsenlig kom-
+           petens för den seminverksamhet som anordnaren avser att bedriva.10
+
+           22 § Seminering av djur av andra djurarter än de som anges i 6–20 §§ får
+           endast utföras av stationsveterinären.
+
+           Undantag från djurartsspecifik utbildning för veterinärer
+
+           23 § En veterinär som har erhållit någon av de djurartspecifika kompe-
+           tenser som avses i 6, 9, 11, 17, 19 och 21 §§ får arbeta som stationsveterinär
+           i en verksamhet som enbart omfattar delmomenten lagring och distribution
+           av sperma från andra djurarter än den djurart eller djurarter som utbildningen
+           har omfattat.
+
+           Beslut om förvärvad motsvarande kompetens
+
+           24 § Den som vill få sin förvärvade motsvarande kompetens erkänd av
+           Jordbruksverket för att få seminera djur i enlighet med 7, 8, 10, 12 eller
+           18 §§ ska ansöka om detta hos Jordbruksverket11. Arbete i anordnarens verk-
+           samhet får inte påbörjas förrän Jordbruksverket har beslutat att den sökande
+           uppfyller kraven för att få seminera djur i enlighet med 7, 8, 10, 12 eller
+           18 §§.
+
+               En ansökan om erkännande av förvärvad motsvarande kompetens enligt
+           första stycket ska innehålla följande uppgifter:
+
+               1. Sökandens namn, personnummer och kontaktuppgifter (adress, tele-
+           fonnummer och e-postadress om sådan finns).
+
+               2. Information om vilken utbildning som kompetensen ska motsvara.
+
+                 9 Bedömning av förvärvad motsvarande kompetens enligt 19 § 2 görs av Jordbruksverket i samband med
+                 prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+                 10 Bedömning av om utbildningen är ändamålsenlig för den verksamhet som ansökan omfattar enligt 21 §
+                 görs av Jordbruksverket i samband med prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+                 11 Närmare information för hur man ansöker om ett beslut om erkännande av förvärvad motsvarande kom-
+                 petens finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                   13
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              3. Utbildningsbevis, intyg eller motsvarande dokumentation som visar på
+                                          förvärvad motsvarande kompetens.
+
+                                          25 § Den som ansöker om erkännande av förvärvad motsvarande kom-
+                                          petens enligt 24 § ska betala en ansökningsavgift om 470 kronor till
+                                          Jordbruksverket. Avgiften ska betalas i samband med ansökan. Om avgiften
+                                          inte betalas kommer ansökan inte att prövas.
+
+                                          Godkännande av kursplaner för utbildningar inom seminverksamhet
+
+                                          26 § Den som vill få en kursplan som avses i 6–12 och 17–19 §§ godkänd
+                                          ska ansöka om detta hos Jordbruksverket12. En ansökan ska göras för varje
+                                          typ av utbildning som ska hållas. En ansökan ska innehålla uppgifter om
+                                          sökandens namn, person- eller organisationsnummer samt kontaktuppgifter
+                                          (adress, telefonnummer och e-postadress om sådan finns) samt bilagd kurs-
+                                          plan. Av kursplanen ska framgå följande uppgifter:
+
+                                              1. Utbildningens benämning samt vilken kompetens som utbildningen
+                                          avser att ge.
+
+                                              2. I förekommande fall krav på särskilda förkunskaper hos kursdelta-
+                                          garna.
+
+                                              3. Utbildningens längd och omfattning samt huvudsakliga upplägg och
+                                          innehåll. Här ska även beskrivas de moment som ingår i utbildningen samt
+                                          innehållet i utbildningens teoretiska och praktiska delar.
+
+                                              4. Vilka personer som ansvarar för de olika delarna i kursen och vad de
+                                          har för kompetens eller utbildning.
+
+                                          27 § Den som ansöker om godkännande enligt 26 § ska betala en ansök-
+                                          ningsavgift om 4 250 kronor till Jordbruksverket. Avgiften ska betalas i
+                                          samband med ansökan. Om avgiften inte betalas kommer ansökan inte att
+                                          prövas.
+
+                                          Utfärdande av kursintyg för utbildningar inom seminverksamhet
+
+                                          28 § Den som anordnar en utbildning som har godkänts enligt 26 § ska
+                                          utfärda ett kursintyg till de deltagare som har genomfört kursen med godkänt
+                                          resultat. Av intyget ska minst följande uppgifter framgå:
+
+                                              1. Vilken kompetens utbildningen har gett.
+                                              2. Datum för utfärdande av intyget.
+                                              3. Namn och personnummer på kursdeltagaren.
+                                              4. Jordbruksverkets diarienummer för beslut om godkännande av kurs-
+                                          planen.
+
+                                                             12 Närmare information för hur man ansöker om godkännande och vad en ansökan ska innehålla finns på
+                                                             Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                 14
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+           Ansvar och kompetenskrav inom embryoverksamhet
+
+           29 § Den ansvariga veterinären inom embryoverksamhet ansvarar för att
+           det upprätthålls ett gott djurskydd och ett gott smittskydd inom embryoverk-
+           samheten. Om någon annan än den ansvariga veterinären lägger in embryon
+           görs detta under ansvar av den ansvariga veterinären.
+
+           30 § För att få arbeta som ansvarig veterinär inom embryoverksamhet ska
+           veterinären ha genomfört en utbildning eller inhämtat kompetens som är
+           ändamålsenlig för den embryoverksamhet som anordnaren avser att
+           bedriva.13
+
+           31 § Delmomentet uttag av ägg eller embryon får endast utföras av eller
+           ske i närvaro av en veterinär. Om ryggmärgsbedövning eller nervrots-
+           bedövning används i samband med utförandet av delmomentet ska en sådan
+           bedövning läggas av en veterinär.
+
+          4 kap. Villkor för djur och avelsmaterial som används inom
+          seminverksamhet
+
+           Grundläggande villkor för djur och avelsmaterial som används inom
+           seminverksamhet
+
+           1 § Sperma som används inom seminverksamhet ska ha samlats enligt vid
+           tidpunkten för samlingen gällande regelverk för nationell seminverksamhet
+           eller gällande regler för handel med avelsmaterial inom Europeiska unionen.
+           Om sperman har samlats i ett annat land ska den ha förts in till Sverige enligt
+           vid tidpunkten för införseln gällande regelverk.
+
+           2 § När provtagning krävs enligt detta kapitel ska de metoder för provtag-
+           ning och analys som framgår av bilaga II till kommissionens delegerade
+           förordning (EU) 2020/686 användas.
+
+           Nötkreatur
+
+           3 § För att få samla och bearbeta sperma från nötkreatur avsedd för semi-
+           nering inom Sverige krävs att anläggningen är godkänd i enlighet med
+           artikel 94 i Europaparlamentets och rådets förordning (EU) 2016/429.14
+
+           4 § Som undantag från det som anges i 3 § får sperma från nötkreatur
+           avsedd för avel inom ett avelsprogram för hotade husdjursraser inom
+           Sverige samlas och bearbetas på en icke godkänd anläggning under förut-
+           sättning att samlingen sker enligt följande villkor:
+
+                 13 Bedömning av om utbildningen är ändamålsenlig för den verksamhet som ansökan omfattar görs av
+                 Jordbruksverket i samband med prövningen av ansökan om tillstånd enligt 2 kap. 3 §.
+                 14 Information om hur en ansökan om godkännande ska göras finns i 2 kap. Statens jordbruksverks föreskrifter
+                 och allmänna råd (SJVFS 2021:13) om registrering, godkännande, spårbarhet, förflyttning, införsel samt
+                 export med avseende på djurhälsa.
+
+                                                                                                                   15
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              1. Anordnaren ska säkerställa att de djur som donerar sperma hålls på ett
+                                          sådant sätt att de under minst 30 dagar före det att samlingsperioden inleds
+                                          och under samlingsperioden inte används för naturlig betäckning eller
+                                          kommer i direkt eller indirekt kontakt med djur med lägre hälsostatus.
+
+                                              2. Stationsveterinären ansvarar för att de djur som donerar sperma inte
+                                          uppvisar några symtom eller kliniska tecken på sjukdom på dagen för
+                                          samlingen.
+
+                                              3. Stationsveterinären ska under samlingsperioden säkerställa att de djur
+                                          som donerar sperma provtas med negativt provresultat för följande sjuk-
+                                          domar:
+
+                                              a) BVD.
+                                              b) Tuberkulos.
+                                              c) Brucellos.
+                                              d) EBL.
+                                              e) IBR/IPV.
+                                              f) Campylobacter fetus ssp. Venerealis.
+                                              g) Trichomonas foetus.
+                                              4. Provtagningen enligt 3 ska ske tidigast 30 dagar efter att tidsperioden
+                                          enligt 1 har påbörjats.
+
+                                          Gris
+
+                                          5 § För att få samla och bearbeta sperma från gris avsedd för seminering
+                                          inom Sverige krävs att anläggningen är godkänd i enlighet med artikel 94 i
+                                          Europaparlamentets och rådets förordning (EU) 2016/429. 15
+
+                                          6 § Som undantag från det som anges i 5 § får sperma från gris avsedd för
+                                          avel inom ett avelsprogram för hotade husdjursraser inom Sverige samlas
+                                          och bearbetas på en icke godkänd anläggning under förutsättning att sam-
+                                          lingen sker enligt följande villkor:
+
+                                              1. Anordnaren ska säkerställa att de djur som donerar sperma hålls på ett
+                                          sådant sätt att de under minst 30 dagar före det att samlingsperioden inleds
+                                          och under samlingsperioden inte används för naturlig betäckning eller
+                                          kommer i direkt eller indirekt kontakt med djur med lägre hälsostatus.
+
+                                              2. Stationsveterinären ansvarar för att de djur som donerar sperma inte
+                                          uppvisar några symtom eller kliniska tecken på sjukdom den dag sperma
+                                          samlas.
+
+                                              3. Stationsveterinären ska under samlingsperioden säkerställa att de djur
+                                          som donerar sperma provtas med negativt provresultat för följande
+                                          sjukdomar:
+
+                                              a) Brucellos.
+                                              b) Aujeszkys sjukdom.
+
+                                                             15 Information om hur en ansökan om godkännande ska göras finns i 2 kap. Statens jordbruksverks föreskrifter
+                                                             och allmänna råd (SJVFS 2021:13) om registrering, godkännande, spårbarhet, förflyttning, införsel samt
+                                                             export med avseende på djurhälsa.
+
+                                                 16
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+               c) PRRS.
+               4. Provtagningen enligt 3 ska ske tidigast 30 dagar efter att tidsperioden
+           enligt 1 har påbörjats.
+
+           7 § Som undantag från det som anges i 5 § får sperma från gris samlas för
+           användning inom internseminverksamhet på en icke godkänd anläggning
+           under förutsättning att seminverksamheten uppfyller följande villkor:
+
+               1. Anordnaren ska vidta åtgärder för att förebygga smittspridning vid
+           samling och bearbetning av sperma samt vid seminering.
+
+               2. Anordnaren ska vidta åtgärder för att inte introducera sjukdomar hos
+           de djur som donerar sperma.
+
+               3. Anordnaren ska säkerställa att de djur som donerar sperma inte an-
+           vänds för naturlig betäckning under samlingsperioden.
+
+               4. Det ska på anläggningen finnas ett avgränsat utrymme för bearbetning
+           av sperma. Utrymmet ska vara lätt att rengöra och desinficera.
+
+           Får och get
+
+           8 § Sperma från får och get avsedd för seminering inom Sverige ska
+           samlas enligt följande villkor:
+
+               1. Anordnaren ska säkerställa att de djur som donerar sperma hålls på ett
+           sådant sätt att de under minst 30 dagar före det att samlingsperioden inleds
+           och under samlingsperioden inte kommer i direkt eller indirekt kontakt med
+           djur med lägre hälsostatus eller används för naturlig betäckning.
+
+               2. Anordnaren ska säkerställa att de baggar som donerar sperma kommer
+           från anläggningar som ingår i ett kontrollprogram för sjukdomen maedi-
+           visna och är fria från maedi-visna.
+
+               3. Stationsveterinären ansvarar för att de djur som donerar sperma inte
+           uppvisar några symtom eller kliniska tecken på sjukdom den dag sperma
+           samlas.
+
+               4. Stationsveterinären ska under samlingsperioden säkerställa att de
+           baggar eller bockar som donerar sperma provtas med negativt resultat för
+           brucellos och border disease. Analysen av proverna för sjukdomen border
+           disease ska ske genom odling av virus.
+
+               5. Stationsveterinären ska under samlingsperioden säkerställa att de
+           bockar som donerar sperma provtas med negativt resultat för sjukdomen
+           CAE.
+
+               6. Provtagningen enligt 4 och 5 ska ske tidigast 30 dagar efter att tids-
+           perioden enligt 1 har påbörjats.
+
+           9 § Som undantag från det som anges i 8 § får sperma samlas för an-
+           vändning inom internseminverksamhet under förutsättning att seminverk-
+           samheten uppfyller följande villkor:
+
+               1. Anordnaren ska vidta åtgärder för att förebygga smittspridning vid
+           samling och bearbetning av sperma samt vid seminering.
+
+                                                                                                                   17
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              2. Anordnaren ska vidta åtgärder för att inte introducera sjukdomar hos
+                                          de djur som donerar sperma.
+
+                                              3. Anordnaren ska säkerställa att de djur som donerar sperma inte
+                                          används för naturlig betäckning under samlingsperioden.
+
+                                              4. Det ska på anläggningen finnas ett avgränsat utrymme för bearbetning
+                                          av sperma. Utrymmet ska vara lätt att rengöra och desinficera.
+
+                                          Häst
+
+                                          10 § Sperma från hingst avsedd för avel inom Sverige ska samlas enligt
+                                          följande villkor:
+
+                                              1. Stationsveterinären ansvarar för att de hingstar som donerar sperma
+                                          inte har betäckt naturligt inom 30 dagar innan samlingsperioden börjar samt
+                                          att de inte heller betäcker naturligt under samlingsperioden. Provtagning
+                                          enligt 3 får ske tidigast 14 dagar efter naturlig betäckning.
+
+                                              2. Stationsveterinären ansvarar för att de hingstar som donerar sperma
+                                          inte uppvisar några symtom eller kliniska tecken på sjukdom på dagen för
+                                          samlingen.
+
+                                              3. Stationsveterinären ska under samlingsperioden samt innan någon
+                                          sperma används för seminering säkerställa att de hingstar som donerar
+                                          sperma provtas med negativt provresultat för följande sjukdomar:
+
+                                              a) EIA.
+                                              b) CEM.
+                                              c) EVA.
+                                              4. Om sperman ska frysas, ska provtagning för sjukdomen CEM enligt 3
+                                          ske vid två tillfällen med minst sju dagar mellan provtagningarna.
+                                              5. Vid positivt serologiskt prov för sjukdomen EVA hos hingsten i sam-
+                                          band med provtagningen enligt 3 ska sperman testas med negativt prov-
+                                          resultat för sjukdomen.
+                                              6. Hingstar som sedan tidigare har bekräftats vara serologiskt positiva för
+                                          sjukdomen EVA undantas från villkoret om provtagning för denna sjukdom
+                                          enligt 3 under förutsättning att hästens sperma testas med negativt resultat
+                                          för sjukdomen.
+
+                                          Hund, katt och övriga djurarter
+
+                                          11 § Stationsveterinären ska säkerställa att sperma avsedd för seminverk-
+                                          samhet inom Sverige från hund, katt och djur av andra djurarter än de som
+                                          har nämnts tidigare i detta kapitel samlas från djur som vid samlingstillfället
+                                          inte uppvisar några symtom eller kliniska tecken på smittsam sjukdom.
+
+                                       5 kap. Villkor för donatorer och avelsmaterial som används
+                                       inom embryoverksamhet
+
+                                          1 § Ägg och embryon som används inom embryoverksamhet ska ha
+                                          samlats enligt vid tidpunkten för samlingen gällande regelverk för nationell
+
+                                                 18
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+           embryoverksamhet eller gällande regler för handel med avelsmaterial inom
+           Europeiska unionen. Om äggen eller embryona har samlats i ett annat land
+           ska de ha förts in till Sverige enligt vid tidpunkten för införseln gällande
+           regelverk.
+
+           2 § Samling av ägg och embryon får endast utföras från donatorer som
+           hålls på en anläggning som inte är föremål för restriktioner vad gäller för-
+           flyttning av djurhälsoskäl. Om en donator har förflyttats i samband med
+           samlingen ska anordnaren säkerställa att djuret senast härrör från en anlägg-
+           ning som inte är föremål för restriktioner vad gäller förflyttning av
+           djurhälsoskäl. Detta gäller även när ovarier och annan vävnad samlas efter
+           slakt på ett slakteri.
+
+           3 § Anordnaren ska säkerställa att embryon som är avsedda för embryo-
+           verksamhet inom Sverige kommer från donatorer som har befruktats genom
+           seminering, alternativt ägget har befruktats in vitro, med sperma som har
+           samlats enligt vid tidpunkten för samlingen gällande regelverk för handel
+           med avelsmaterial inom Europeiska unionen.
+
+           4 § Den ansvariga veterinären ska säkerställa att donatorer uppfyller
+           följande villkor:
+
+               1. Djuren ska vara födda i Europeiska unionen eller ha förts in i unionen
+           enligt vid tidpunkten för införseln gällande regelverk.
+
+               2. Djuren har inte betäckts naturligt de senaste 30 dagarna före sam-
+           lingen.
+
+               3. Djuren kommer från anläggningar där
+               a) de har vistats under minst 30 dagar före dagen för den första samlingen
+           av ägg eller embryon, och
+               b) ingen sjukdom i kategori D i enlighet med artikel 9.1 d i Europa-
+           parlamentets och rådets förordning (EU) 2016/429 för aktuell djurart har
+           rapporterats.
+               4. Djuren har under minst 30 dagar före första samlingen av ägg eller
+           embryon inte haft kontakt med andra djur från anläggningar där någon
+           sjukdom i kategori D i enlighet med artikel 9.1 d i Europaparlamentets och
+           rådets förordning (EU) 2016/429 för aktuell djurart har rapporterats.
+
+           5 § Den ansvariga veterinären ska säkerställa att donatorn inte uppvisar
+           några symtom eller kliniska tecken på sjukdom på dagen för samling av ägg
+           eller embryon.
+
+           6 § Den ansvariga veterinären eller en av den ansvariga veterinären utsedd
+           person ska säkerställa att mottagardjuret vid tillfället för inläggning av
+           embryon är i god allmänkondition och inte uppvisar några symtom eller
+           kliniska tecken på sjukdom.
+
+                                                                                                                   19
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                       6 kap. Samling och bearbetning av avelsmaterial
+
+                                          1 § Följande åtgärder ska vidtas vid samling och bearbetning av avels-
+                                          material:
+
+                                              1. Alla instrument, redskap och produkter som används vid samling och
+                                          bearbetning av avelsmaterial ska vara av sådan beskaffenhet och skötas så
+                                          att risken för spridning av smitta minimeras.
+
+                                              2. Alla instrument och redskap som inte är av engångstyp och som under
+                                          samling eller bearbetning kommer i kontakt med det djur från vilket avels-
+                                          materialet samlas eller med avelsmaterialet ska rengöras noggrant samt
+                                          desinficeras eller steriliseras före användning.
+
+                                              3. Förvaringskärl och transportkärl som inte är av engångstyp ska vara
+                                          noggrant desinficerade eller steriliserade inför varje påfyllning.
+
+                                              4. De kylmedel som används vid lagring samt transport av avelsmaterial
+                                          får inte tidigare ha använts för andra produkter av animaliskt ursprung.
+
+                                              5. Sperma från olika handjur får inte blandas i samma dos. Förbudet
+                                          gäller inte grissperma som är avsedd för produktion av slaktgrisar eller
+                                          blandning av sperma från flera hanhundar inför seminering. Doser med sper-
+                                          ma från flera hanhundar i samma dos får inte flyttas till andra anläggningar.
+
+                                              6. Om antibiotika används som tillsats i sperma från hov- och klövdjur
+                                          ska antibiotikans namn och koncentration journalföras. Med hov- och klöv-
+                                          djur avses de djur som förtecknas i bilaga III till Europaparlamentets och
+                                          rådets förordning (EU) 2016/429.
+
+                                          2 § Grundläggande bestämmelser om hur strån eller andra förpackningar
+                                          för avelsmaterial ska märkas finns i artikel 10 och 11 i kommissionens
+                                          delegerade förordning (EU) 2020/686. För nötkreatur, gris, får, get och häst
+                                          ska datum i märkningen anges i formatet dd/mm/åå.
+
+                                              Märkningen får innehålla fler uppgifter än vad som anges i första stycket.
+
+                                       7 kap. Seminering och inläggning av embryon
+
+                                          1 § Hondjur ska vid seminering eller inläggning av embryon vara i god
+                                          allmänkondition och inte uppvisa några symtom eller kliniska tecken på
+                                          sjukdom.
+
+                                          2 § Den som utför seminering eller inläggning av embryon ska inför varje
+                                          seminering respektive inläggning kontrollera hondjurets identitet.
+
+                                          3 § Den som utför seminering eller inläggning av embryon ska vidta åtgär-
+                                          der för att minimera risken för skada på, smittspridning till eller att orsaka
+                                          annan sjukdom hos mottagardjuret. (SJVFS 2026:6).
+
+                                                 20
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+          8 kap. Journalföring
+
+           Grundläggande villkor för journalföring inom seminverksamhet och
+           embryoverksamhet
+
+           1 § Grundläggande bestämmelser om journalföring inom seminverk-
+           samhet och embryoverksamhet finns i artikel 103 i Europaparlamentets och
+           rådets förordning (EU) 2016/429.
+
+           2 § Anordnaren ska spara de journaler som avses i artikel 103 i Europa-
+           parlamentets och rådets förordning (EU) 2016/429 i minst tre år från den
+           dag då avelsmaterialet användes. Detsamma gäller de journaler som ska
+           föras enligt dessa föreskrifter. (SJVFS 2026:6).
+
+           Journalföring inom seminverksamhet
+
+           3 § Anordnaren ska säkerställa att det vid varje spermasamling förs
+           journaler som, utöver de uppgifter som ska journalföras enligt artikel 103 i
+           Europaparlamentets och rådets förordning (EU) 2016/429, även innehåller
+           åtminstone följande uppgifter:
+
+               1. Spermans volym, motilitet, koncentration och eventuell avvikande
+           morfologi.
+
+               2. Antalet spermadoser.
+               3. Spädningsvätska samt eventuell tillsats av antibiotika.
+
+           4 § Anordnaren ska säkerställa att det i samband med lagring och distri-
+           bution av sperma förs journaler som, utöver de uppgifter som ska journal-
+           föras enligt artikel 103 i Europaparlamentets och rådets förordning (EU)
+           2016/429, även innehåller uppgifter om datum för tillförsel till samt uttag ur
+           lagret.
+
+           5 § Anordnaren ska säkerställa att det vid varje seminering förs journaler
+           som innehåller åtminstone följande uppgifter:
+
+               1. Handjurets identifieringsuppgifter. Handjurets identitetsuppgifter
+           behöver dock inte anges vid seminering med sperma från flera grisar som
+           har blandats i samma dos för produktion av slaktgris.
+
+               2. Spermans identitet och märkning enligt 6 kap. 2 § i dessa föreskrifter.
+               3. Hondjurets identifieringsuppgifter.
+               4. Datum för seminering.
+               5. Vem som har utfört semineringen.
+
+           6 § Stationsveterinären ska inom seminverksamhet med häst föra journal
+           över den undersökning som ska utföras enligt 3 kap. 15 §. Veterinären ska
+           utöver de uppgifter som ska journalföras enligt 3 kap. 8–10 §§ Statens jord-
+           bruksverks föreskrifter och allmänna råd (SJVFS 2023:19) om djurhälso-
+           personal även journalföra följande uppgifter:
+
+               1. Stoets gynekologiska hälsotillstånd och brunststatus.
+
+                                                                                                                   21
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                 SJVFS 2026:6
+
+                                              2. Datum för seminering.
+
+                                          Journalföring inom embryoverksamhet
+
+                                          7 § Anordnaren ska säkerställa att det vid varje samling, bearbetning och
+                                          produktion av ägg och embryon förs journaler som, utöver de uppgifter som
+                                          ska journalföras enligt artikel 103 i Europaparlamentets och rådets förord-
+                                          ning (EU) 2016/429, även innehåller åtminstone följande uppgifter:
+
+                                              1. Antal uttagna ägg eller embryon samt deras kondition.
+                                              2. Vilka behandlingar som har utförts på donator samt ägg eller embryon.
+                                              3. Vilka metoder som har använts för mognad, befruktning och odling av
+                                          ägg samt uppgifter om odlingsmedier vid in vitro-produktion av embryon.
+                                              4. Handjurets identitet.
+                                              5. Vem som har utfört samlingen eller delmomentet.
+
+                                          8 § Anordnaren ska säkerställa att det i samband med lagring och distri-
+                                          bution av ägg och embryon förs journaler som, utöver de uppgifter som ska
+                                          journalföras enligt artikel 103 i Europaparlamentets och rådets förordning
+                                          (EU) 2016/429, även innehåller uppgifter om datum för tillförsel till samt
+                                          uttag ur lagret.
+
+                                          9 § Anordnaren ska säkerställa att det vid varje inläggning av embryon
+                                          samt behandling av djur inför inläggning förs journaler som innehåller
+                                          åtminstone följande uppgifter:
+
+                                              1. Platsen där inläggningen av embryon samt behandlingarna har ägt
+                                          rum.
+
+                                              2. Datum för inläggning.
+                                              3. Embryots identitet.
+                                              4. Vilken veterinär som har utfört behandlingen.
+                                              Journalföringen enligt första stycket undantar inte veterinären från
+                                          kraven på journalföring enligt 3 kap. Statens jordbruksverks föreskrifter och
+                                          allmänna råd (SJVFS 2023:19) om djurhälsopersonal.
+
+                                       9 kap. Avgift för offentlig kontroll
+
+                                          1 § Länsstyrelserna ska ta ut en avgift för kostnader för offentlig kontroll
+                                          och annan offentlig verksamhet som hänger samman med kontrollen.
+
+                                          2 § Avgiften enligt 1 § ska debiteras med 675 kronor för varje påbörjad
+                                          30-minutersperiod. Debitering ska ske för arbete hos kontrollobjektet, restid
+                                          samt förberedande och uppföljande administrativt arbete. Vid kontroll av
+                                          flera kontrollobjekt samma dag ska kostnaden för restiden fördelas mellan
+                                          kontrollobjekten. Längsta tid som får debiteras för resa per kontroll är två
+                                          timmar.
+
+                                                 22
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                                                                                    SJVFS 2026:6
+
+          10 kap. Övriga bestämmelser
+
+           1 § Om länsstyrelsen upptäcker allvarliga brister i en anordnares verksam-
+           het vid offentlig kontroll enligt 10 § förordningen (2006:816) om kontroll
+           av husdjur, m.m. ska länsstyrelsen rapportera detta till Jordbruksverket.
+
+           2 § Om det finns särskilda skäl kan Jordbruksverket medge undantag från
+           bestämmelserna i 3–5 kap. i dessa föreskrifter under förutsättning att det inte
+           strider mot någon överordnad lagstiftning.
+
+               1. Denna författning16 träder i kraft den 22 februari 2026.
+               2. Genom författningen upphävs
+               a) Statens jordbruksverks föreskrifter (SJVFS 1999:112) om seminverk-
+           samhet med svin,
+               b) Statens jordbruksverks föreskrifter (SJVFS 1999:114) om seminverk-
+           samhet med får och get,
+               c) Statens jordbruksverks föreskrifter (SJVFS 2004:41) om seminverk-
+           samhet med nötkreatur,
+               d) Statens jordbruksverks föreskrifter (SJVFS 2009:91) om seminverk-
+           samhet med hund och katt,
+               e) Statens jordbruksverks föreskrifter (SJVFS 2010:12) om verksamhet
+           med ägg och embryon från nötkreatur, hästdjur, gris, får och get, och
+               f) Statens jordbruksverks föreskrifter (SJVFS 2015:1) om seminverk-
+           samhet med hästdjur.
+               3. Tillstånd för seminverksamhet och tillstånd för embryoverksamhet
+           som har beslutats enligt de gamla författningarna gäller fortfarande och ska
+           anses beslutade med stöd av motsvarande bestämmelser i den nya författ-
+           ningen.
+               4. Den som i sin verksamhet har seminerat med sperma från får eller get
+           som förmedlats av en organisation och därmed har omfattats av organisa-
+           tionens tillstånd för seminverksamhet i enlighet med 1 kap. 3 § Statens
+           jordbruksverks föreskrifter (SJVFS 1999:114) om seminverksamhet med får
+           och get, ska senast den 1 januari 2026 ha ansökt om tillstånd i enlighet med
+           den nya författningen om han eller hon avser att fortsätta bedriva semin-
+           verksamhet.
+               5. Den som i sin verksamhet har seminerat med sperma från gris som
+           förmedlats av en galtstation och därmed har omfattats av galtstationens
+           tillstånd för seminverksamhet i enlighet med 1 kap. 2 § Statens jordbruks-
+           verks föreskrifter (SJVFS 1999:112) om seminverksamhet med svin, ska
+           senast den 1 januari 2026 ha ansökt om tillstånd för seminverksamhet i
+
+                 16 SJVFS 2024:17.
+
+                                                                                                                   23
+
+Godkänd 2026-03-12 av Anna Olofsson
+SJVFS 2026:6
+
+enlighet med den nya författningen om han eller hon avser att fortsätta
+bedriva seminverksamhet.
+
+   6. Den som i sin verksamhet har seminerat med sperma från nötkreatur
+och som har ansetts omfattas av ett tillstånd för organiserad verksamhet i
+enlighet med 1 kap. 1 § Statens jordbruksverks föreskrifter (SJVFS 2004:41)
+om seminverksamhet med nötkreatur, och som inte omfattas av definitionen
+av organiserad seminverksamhet i den nya författningen, ska senast den
+1 januari 2026 ha ansökt om tillstånd för seminverksamhet i enlighet med
+den nya författningen om han eller hon avser att fortsätta bedriva seminverk-
+samhet.
+
+   7. Kursplaner för utbildningar inom seminverksamhet som har godkänts
+enligt de gamla författningarna gäller fortfarande och ska anses beslutade
+med stöd av motsvarande bestämmelser i den nya författningen.
+
+   8. Sperma, ägg och embryon som har samlats enligt tidigare gällande
+nationella regelverk får användas inom seminverksamhet och embryoverk-
+samhet inom Sverige.
+
+Denna författning17 träder i kraft den 13 april 2026.
+
+ANNA OLOFSSON
+
+                                                                              Caroline Johansson
+                                                                              (Djurvälfärdsenheten)
+
+                                                             17 SJVFS 2026:6
+
+                                                 24
+
+Godkänd 2026-03-12 av Anna Olofsson
+                                     Östertälje Tryckeri AB, Skarpnäck, 2026
+                                                                              25
+
+Godkänd 2026-03-12 av Anna Olofsson
+

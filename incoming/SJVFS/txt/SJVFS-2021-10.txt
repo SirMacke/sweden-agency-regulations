@@ -1,0 +1,2428 @@
+       Statens jordbruksverks                                                                                                SJVFS 2026:3
+       författningssamling
+                                                                                                                             Saknr K 12
+            ISSN 1102–0970
+                                                                                                                             Utkom från trycket
+         Föreskrifter om ändring i Statens jordbruksverks                                                                    den 27 februari 2026
+         föreskrifter och allmänna råd (SJVFS 2021:10) om                                                                    Omtryck
+         biosäkerhetsåtgärder samt anmälan och övervakning av
+         djursjukdomar och smittämnen;
+
+           beslutade den 26 februari 2026.
+
+               Statens jordbruksverk föreskriver, med stöd av 3 § förordningen
+           (2006:815) om provtagning på djur, m.m. i fråga om verkets föreskrifter och
+           allmänna råd (SJVFS 2021:10) om biosäkerhetsåtgärder samt anmälan och
+           övervakning av djursjukdomar och smittämnen1
+
+               dels att 5 kap. ska upphöra att gälla,
+               dels att 4 kap. 1 och 6 §§ samt 7 kap. 1 § ska ha följande lydelse.
+               Författningen och de allmänna råden kommer därför att ha följande
+           lydelse från och med den dag då denna författning träder i kraft.
+
+          INNEHÅLL
+           1 kap. Inledande bestämmelser .................................................................2
+
+               Definitioner ..............................................................................................2
+               Ömsesidighetsklausul ...............................................................................4
+           2 kap. Biosäkerhetsåtgärder ......................................................................4
+               Anläggningar med fjäderfä eller fåglar i fångenskap...............................4
+               Anläggningar med hållna grisar ...............................................................6
+           3 kap. Skyldighet att anmäla djursjukdomar och smittämnen m.m. ..13
+               Tillämpningsområde...............................................................................13
+               Vem ska anmäla?....................................................................................13
+               Vad omfattar anmälningsskyldigheten? .................................................14
+               När ska anmälan göras?..........................................................................17
+               Hur ska anmälan göras? .........................................................................18
+           4 kap. Övervakning av djursjukdomar och smittämnen ......................19
+           5 kap. Har upphävts genom (SJVFS 2026:3). ........................................21
+
+                 1 Författningen senast omtryckt SJVFS 2025:10.
+
+                                                                                                                     1
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+
+6 kap. Övervakning av aviär influensa hos fjäderfä .............................21
+7 kap. Undantag ........................................................................................22
+
+   Ikraftträdande- och övergångsbestämmelser..........................................22
+
+Bilagor
+Bilaga 1 Förteckning över koder m.m. för djursjukdomar och smittämnen
+som omfattas av anmälningsskyldighet ......................................................24
+
+Bilaga 2 Uppgifter som ska lämnas vid anmälan av klinisk misstanke om
+hästsjukdom (3 kap. 7 § 3 jämförd med 22 §) ............................................35
+
+Bilaga 3 Uppgifter som ska lämnas vid anmälan av preliminär diagnos av
+ESBLCARBA, MRSA och MRSP (3 kap. 7 § 4 jämförd med 23 §)..............36
+
+Bilaga 4 Uppgifter som ska lämnas vid anmälan av indexfall av salmonella
+(3 kap. 25 §)................................................................................................37
+
+Bilaga 5 Uppgifter som ska lämnas vid anmälan av indexfall av
+djursjukdomar eller smittämne hos vattenlevande djur (3 kap. 25 §).........39
+
+Bilaga 6 Uppgifter som ska lämnas vid anmälan av indexfall av
+djursjukdomar eller smittämne (3 kap. 24 och 25 §§) ................................41
+
+Bilaga 7 Program för övervakning av sjukdomar (4 kap. 8 §) ...................43
+
+1 kap. Inledande bestämmelser
+
+Definitioner
+
+1 § Utöver vad som anges i Europaparlamentets och rådets förordning
+(EU) 2016/429 av den 9 mars 2016 om överförbara djursjukdomar och om
+ändring och upphävande av vissa akter med avseende på djurhälsa
+(”djurhälsolag”)2 samt dess underakter betyder i dessa föreskrifter:
+
+Begrepp           Betydelse
+
+Biosäkerhetsplan  Samma betydelse som i kommissionens
+                  delegerade förordning (EU) 2020/691 av den 30
+                  januari 2020 om komplettering av
+                  Europaparlamentets och rådets förordning (EU)
+                  2016/429 vad gäller bestämmelser för
+                  vattenbruksanläggningar och transportörer av
+                  vattenlevande djur3. I dessa föreskrifter används
+                  begreppet även för landlevande djur.
+
+                                                             2 EUT L 84, 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj (Celex 32016R0429).
+                                                             3 EUT L 174, 3.6.2020, p. 345–378, ELI: http://data.europa.eu/eli/reg_del/2020/691/oj (Celex 32020R0691)
+
+                                                 2
+Godkänd 2026-02-26 av Olof Johansson
+Begrepp                                                                SJVFS 2026:3
+Djurhälsobesök
+                     Betydelse
+EHEC
+ESBLCARBA            Besök på en anläggning av en veterinär för de
+Fadderdjur           ändamål som anges i artikel 25.2 i
+                     Europaparlamentets och rådets förordning (EU)
+Frilevande vildsvin  2016/429.
+Grisar
+                     Enterohemorragisk Escherichia coli
+Hållna grisar
+                     Överförbar resistens hos Enterobacterales
+Hägnade vildsvin     orsakad av betalaktamaser som kan bryta ner
+                     karbapenemer.
+Indexfall
+                     Fågel vilken används som guide och skydd för
+Journalföring i      kycklingar som hålls för vidmakthållande av
+anläggningens        stammen av fjädervilt. Fadderdjuret kan vara av
+journal              annan ålder, ras eller art.
+MRSA
+MRSP                 Grisar av arten Sus scrofa ssp som inte är hållna.
+
+                     Djur av de arter av hov- och klövdjur i familjen
+                     Suidae som förtecknas i bilaga III till
+                     Europaparlamentets och rådets förordning (EU)
+                     2016/429. Hit hör både tamgrisar och vildsvin.
+
+                     Grisar som hålls av människor. Även hägnade
+                     vildsvin och förrymda tamgrisar omfattas av
+                     begreppet.
+
+                     Vildsvin eller korsningar mellan tamgrisar och
+                     vildsvin som hålls i vilthägn eller i hägn med
+                     godkännande för offentlig förevisning.
+
+                     Det fall av en djursjukdom eller ett smittämne
+                     som först påvisas under en sammanhängande
+                     smittperiod hos en art i en anläggning, hos
+                     bisamhällen i en bigård, hos vilt i en kommun,
+                     hos vild fisk, vilda blötdjur eller vilda kräftdjur i
+                     ett vattenområde eller hos sällskapsdjur i samma
+                     hushåll.
+
+                     Sådan journalföring som beskrivs i artikel 102.1
+                     i Europaparlamentets och rådets förordning
+                     (EU) 2016/429.
+
+                     Meticillinresistent Staphylococcus aureus.
+
+                     Meticillinresistent Staphylococcus pseud-
+                     intermedius.
+
+                                                                                                                     3
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3       Betydelse
+
+Begrepp            Dödlighet som överstiger den förväntade
+Onormal dödlighet  dödligheten för aktuell djurkategori och aktuell
+                   anläggning.
+Pälsdjur
+STEC               Djur som föds upp eller hålls för produktion av
+                   päls och/eller skinn.
+
+                   Shigatoxinbildande Escherichia coli. STEC
+                   används synonymt med VTEC
+                   (Verotoxinbildande Escherichia coli). (SJVFS
+                   2025:10).
+
+Ömsesidighetsklausul
+
+2 § Varor som lagligen saluförs i en annan medlemsstat i Europeiska
+unionen eller i Turkiet, eller som har sitt ursprung i och som lagligen saluförs
+i en EFTA-stat som är part i EES-avtalet förutsätts vara förenliga med dessa
+föreskrifter. Tillämpningen av dessa föreskrifter omfattas av
+Europaparlamentets och rådets förordning (EU) 2019/515 av den 19 mars
+2019 om ömsesidigt erkännande av varor som är lagligen saluförda i en
+annan medlemsstat och om upphävande av förordning (EG) nr 764/20084.
+(SJVFS 2024:30).
+
+2 kap. Biosäkerhetsåtgärder
+
+Anläggningar med fjäderfä eller fåglar i fångenskap
+
+1 § Bestämmelserna i 1–8 §§ gäller biosäkerhetsåtgärder som en aktör ska
+vidta för att motverka överföring av sjukdom mellan fjäderfäflockar och från
+vilda fåglar till fjäderfä eller fåglar i fångenskap som aktören ansvarar för.
+Åtgärderna ska förebygga att smittämnen sprids direkt eller indirekt till, från
+och inom anläggningen exempelvis via djur, produkter, foder, fordon,
+utrustning eller människor. Bestämmelserna kompletterar kraven i artikel 10
+i förordning (EU) 2016/429.
+
+   Fåglar som hålls för egen konsumtion, användning eller som
+sällskapsdjur och utan att kött eller ägg säljs från dessa omfattas av
+bestämmelserna för fåglar i fångenskap men inte av bestämmelserna för
+fjäderfä. (SJVFS 2025:10).
+
+2 § Fjäderfä ska hållas åtskilda från fåglar i fångenskap på anläggningen
+genom att de hålls i separata byggnader eller på olika delar av anläggningen
+så att direkt och indirekt kontakt förhindras. Kravet gäller inte då fåglar i
+fångenskap används som fadderdjur.
+
+                                                             4 EUT L 91, 29.3.2019, s. 1, ELI: http://data.europa.eu/eli/reg/2019/515/oj (Celex 32019R0515).
+
+                                                 4
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+           3 § Vilda fåglar som tillfälligt vistas på en anläggning i
+           rehabiliteringssyfte eller motsvarande ska hållas åtskilda från fjäderfän och
+           fåglar i fångenskap som hålls på anläggningen genom att de hålls i separata
+           byggnader eller på olika delar av anläggningen så att direkt och indirekt
+           kontakt förhindras.
+
+           4 § Aktören ska upprätthålla goda skötselrutiner på anläggningen.
+
+               Allmänna råd till 4 §
+               Risken för överföring av sjukdom mellan fjäderfäflockar och från vilda
+               fåglar till fjäderfä och fåglar i fångenskap kan minskas genom följande
+               åtgärder:
+
+               1. Endast de som sköter djuren bör ha tillträde till djurutrymmena.
+
+               2. Området runt hus och inhägnader bör hållas rent. Redskap och
+               utrustning som används till djuren bör rengöras och desinficeras
+               regelbundet.
+
+               3. Eventuellt foderspill bör omedelbart avlägsnas så att det inte lockar
+               vilda fåglar.
+
+               4. Den som har vistats utomlands och där har varit i direkt kontakt med
+               fjäderfä bör undvika kontakt med fjäderfä och fåglar i fångenskap under
+               minst 48 timmar efter hemkomsten.
+
+               5. Skobyte bör ske vid ingången (tröskeln) till utrymmet där djuren hålls.
+
+               6. Händerna bör tvättas med tvål och vatten både före och efter kontakt
+               med djuren.
+
+           4 a § Anläggningar med fjäderfä och kläckerier som anges i 4 kap. 4 §
+           andra stycket ska uppfylla följande krav:
+
+               1. Det ska finnas hygienregler på anläggningen som har upprättats i
+           samråd med veterinär.
+
+               2. Journalen för anläggningen ska innehålla uppgifter om besökare.
+               3. På ett kläckeri ska det inte förekomma andra fjäderfän än daggamla
+           kycklingar kläckta på samma kläckeri.
+               4. Verksamheten vid ett kläckeri ska baseras på en enkelriktad cirkulation
+           av kläckägg, rörlig utrustning och personal. Funktionella enheter såsom
+           enheter avsedda för lagring, ruvning, kläckning, könssortering och
+           paketering ska hållas åtskilda från varandra. Det gäller även utrustning som
+           tillhör sådana enheter.
+               5. Kläckägg ska rengöras och desinficeras före inläggning i inkubator.
+               6. Utrymmen och utrustning som används i samband med ruvning,
+           kläckning samt hantering av kläckägg och daggamla kycklingar ska
+           rengöras och desinficeras efter varje kläckningsomgång.
+
+                                                                                                                     5
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                              7. Avloppsvatten ska hanteras så att risk för smittspridning inte
+                                          uppkommer. (SJVFS 2024:30).
+
+                                          5 § Fjäderfä som tillhör ordningen andfåglar ska hållas åtskilda från andra
+                                          arter av fjäderfä på anläggningen genom att de hålls i separata byggnader
+                                          eller på olika delar av anläggningen så att direkt och indirekt kontakt
+                                          förhindras.
+
+                                          6 § Fjäderfä och fåglar i fångenskap som hålls utomhus ska ges foder och
+                                          dricksvatten inomhus eller under ett skydd utomhus som förhindrar kontakt
+                                          med vilda and- och vadarfåglar.
+
+                                          7 § Fjäderfä som hålls utomhus ska hållas inhägnade.
+                                              För fjäderfä som hålls för vidmakthållande av stammen av fjädervilt
+
+                                          gäller dessutom följande:
+                                              1. Andfåglar som hålls utomhus under perioden oktober–maj ska hållas i
+
+                                          en inhägnad som är helt täckt med nät som hindrar vilda and- och
+                                          vadarfåglar från att ta sig in i inhägnaden.
+
+                                              2. Vattenbehållare för badmöjligheter utomhus får användas i
+                                          inhägnaden om det krävs för djurens välbefinnande, och under förutsättning
+                                          att åtgärder har vidtagits så att vilda and- och vadarfåglar inte kan förorena
+                                          vattnet.
+
+                                              3. En aktör får inte ta in viltlevande andfåglar på anläggningen.
+
+                                          8 § Andfåglar och vadarfåglar får inte användas för att locka andra fåglar
+                                          vid jakt. Om Jordbruksverket godkänner det får dock sådana fåglar användas
+                                          som lockfåglar för att attrahera vilda fåglar för provtagning.
+
+                                          Anläggningar med hållna grisar
+
+                                          9 § Bestämmelserna i 10–27 §§ gäller biosäkerhetsåtgärder som en aktör
+                                          som håller grisar ska vidta för att motverka överföring av smittsamma
+                                          sjukdomar hos grisar. Åtgärderna ska förebygga att smittämnen sprids direkt
+                                          eller indirekt till, från och inom anläggningen. Grisar som hålls som
+                                          försöksdjur i en godkänd försöksdjursanläggning enligt 7 kap. 30 §
+                                          djurskyddsförordningen (2019:66) är undantagna från dessa krav. (SJVFS
+                                          2025:10).
+
+                                          Rengöring, hygien, skötsel och andra biosäkerhetsåtgärder
+
+                                          10 § En aktör ska främja god hygien och biosäkerhet på sin anläggning för
+                                          hållna grisar. På anläggningen ska det finnas desinfektionsmedel tillgängligt
+                                          som är lämpligt att använda efter rengöring av bland annat skodon,
+                                          utrustning och fordon.
+
+                                              Åtgärder ska vidtas för att motverka att frilevande vildsvin får
+                                          direktkontakt med grisar som hålls inomhus om stallbyggnaden inte är helt
+                                          stängd eller tät. (SJVFS 2025:10).
+
+                                                 6
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+               Allmänna råd till 10 §
+               1. Det bör finnas utrymme och utrustning på anläggningen för att kunna
+               rengöra och desinficera utrustning, fordon och maskiner. Denna plats
+               bör vara på en smittskyddsmässigt lämplig del av anläggningen. Hänsyn
+               behöver tas till exempelvis avrinning, stänk och aerosoler.
+
+               2. Grisar som tas in på anläggningen och som är avsedda för avel och
+               rekrytering bör vara isolerade från övriga grisar i minst tre veckor. I det
+               utrymme där de isolerade grisarna hålls bör separata redskap, kläder
+               och skodon användas. Utrymmet bör ha separat ventilation och
+               gödselhantering. Det bör även finnas utrustning som möjliggör tvätt och
+               desinfektion av händer före inträde i respektive efter utträde ur
+               isoleringsutrymmet.
+
+               3. Externa transportörer, av exempelvis djur, foder, gödsel och kadaver,
+               bör inte ha tillträde till stall, hage, hägn eller annat utrymme där grisar
+               hålls.
+
+               4. Ytan för lastning och lossning av grisar på anläggningen bör rengöras
+               och desinficeras efter varje lastning och lossning. Det innebär att denna
+               yta bör vara hårdgjord.
+
+               5. Åtgärder för att motverka att frilevande vildsvin får direktkontakt med
+               hållna grisar inomhus kan exempelvis vara att stänga fönster och portar
+               kvälls- och nattetid, minska lockelserna för vildsvinen i närområdet,
+               stängsel, åtling eller jakt. (SJVFS 2025:10).
+
+           11 § En person ska tvätta och desinficera händerna före inträde till stall,
+           hage, hägn eller annat utrymme där grisar hålls. Kravet gäller endast vid det
+           första inträdet så länge personen befinner sig på samma anläggning. Den
+           som har befunnit sig i sådana utrymmen ska även tvätta och desinficera
+           händerna innan han eller hon lämnar anläggningen. Aktören ska informera
+           om dessa krav.
+
+               Första stycket gäller inte vid in- och utträde i hagar och hägn som sker
+           med stöd av allemansrätten, eller när grisar hålls i privat bostad. (SJVFS
+           2025:10).
+
+           12 § En aktör som erbjuder jakt eller träningsverksamhet på en anläggning
+           med hägnade vildsvin ska se till att besökarna har rena kläder och väl
+           rengjorda skodon när de går in i hägn.
+
+               Användningen av skyddskläder, skoskydd och skodon i utrymmen med
+           livsmedelsproducerande djur regleras i Statens jordbruksverks föreskrifter
+           och allmänna råd (SJVFS 2013:14) om förebyggande och särskilda åtgärder
+           avseende hygien m.m. för att förhindra spridning av zoonoser och andra
+           smittämnen. (SJVFS 2025:10).
+
+                                                                                                                     7
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                              Allmänna råd till 12 §
+                                              Aktören bör även vidta åtgärder för att smitta från andra vildsvin inte
+                                              överförs via hundar som förs med in i hägn. Det kan exempelvis innebära
+                                              att medföljande hundar är rengjorda när de förs in i hägn eller att man
+                                              tillämpar besöksförbud för hunden i 48 timmar efter vildsvinsjakt.
+                                              (SJVFS 2025:10).
+
+                                          13 § En person som har besökt anläggningar med hållna klövdjur eller på
+                                          annat sätt haft kontakt med klövdjur i ett tredje land får inte besöka
+                                          utrymmen där grisar hålls i Sverige förrän minst 48 timmar har passerat från
+                                          kontakttillfället. Aktören ska informera om detta krav. (SJVFS 2025:10).
+
+                                          14 § En aktör ska journalföra datum för den stallrengöring som regleras i
+                                          4 kap. 1 § andra stycket Statens jordbruksverks föreskrifter och allmänna
+                                          råd (SJVFS 2019:20) om grishållning samt ange det desinfektionsmedel som
+                                          i förekommande fall har använts.
+
+                                              Kravet på journalföring i första stycket gäller inte om anläggningen i sin
+                                          biosäkerhetsplan har en nedtecknad rutin för rengöringen. Rutinen ska ange
+                                          vilket desinfektionsmedel som i förekommande fall används. Avsteg från
+                                          rengöringsrutinen ska antecknas i anläggningens journal.
+                                          Biosäkerhetsplanen ska uppdateras minst vartannat år. (SJVFS 2025:10).
+
+                                          15 § Utrustning som används i djurutrymmen för grisar och som kommer
+                                          i kontakt med djuren eller deras avföring ska rengöras i samband med den
+                                          stallrengöring som ska utföras enligt 4 kap. 1 § andra stycket Statens
+                                          jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:20) om
+                                          grishållning.
+
+                                              En aktör ska journalföra datum för utförd rengöring och ange det
+                                          desinfektionsmedel som i förekommande fall har använts i anläggningens
+                                          journal. Känslig utrustning som kan ta skada av vatten eller rengöringsmedel
+                                          får rengöras på annat lämpligt sätt. Den alternativa rengöringsmetoden ska
+                                          dokumenteras i anläggningens journal.
+
+                                              Kravet på journalföring i andra stycket gäller inte om anläggningen i sin
+                                          biosäkerhetsplan har en nedtecknad rutin för rengöringen i första stycket.
+                                          Rutinen ska ange vilket desinfektionsmedel som i förekommande fall
+                                          används. Avsteg från rengöringsrutinen ska antecknas i anläggningens
+                                          journal. Biosäkerhetsplanen ska uppdateras minst vartannat år. (SJVFS
+                                          2025:10).
+
+                                              Allmänna råd till 15 §
+                                              Ett lämpligt sätt att rengöra känslig utrustning på kan till exempel vara
+                                              att följa de skötselråd som framgår av produktbeskrivningen. Om sådan
+                                              saknas kan tillverkaren kontaktas för råd om rengöring. (SJVFS
+                                              2025:10).
+
+                                                 8
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+           16 § Utrustning, maskiner och fordon som används i ett djurutrymme med
+           grisar och som används på flera olika anläggningar med hållna grisar ska
+           rengöras och desinficeras innan de flyttas mellan anläggningarna.
+           Detsamma gäller vid försäljning.
+
+               Aktören ska journalföra datum för utförd rengöring och ange det
+           desinfektionsmedel som använts i anläggningens journal.
+
+               Kravet på journalföring i andra stycket gäller inte om anläggningen i sin
+           biosäkerhetsplan har en nedtecknad rutin för rengöringen i första stycket.
+           Rutinen ska ange vilket desinfektionsmedel som i förekommande fall
+           används. Avsteg från rengöringsrutinen ska antecknas i anläggningens
+           journal. Biosäkerhetsplanen ska uppdateras minst vartannat år.
+
+               I de fall en aktör har flera anläggningar som ingår i samma
+           epidemiologiska enhet behöver sådan rengöring som avses i första stycket
+           inte utföras mellan enhetens anläggningar. Om en sådan aktör också har en
+           skyldighet att ha en biosäkerhetsplan enligt 20 § ska det i den planen
+           redogöras för hur risken med utrustning som används på flera anläggningar
+           hanteras. (SJVFS 2025:10).
+
+           Förvaring av foder och strö till grisar
+
+           17 § En aktör som håller grisar ska förhindra att frilevande vildsvin får
+           åtkomst till grisarnas foder, foderråvara och strömedel som förvaras på
+           anläggningen där grisarna hålls eller på annan plats som aktören nyttjar. För
+           strömedel som förvaras utomhus är det tillräckligt att det skyddas så att det
+           strömedlet inte kan beträdas av frilevande vildsvin. (SJVFS 2025:10).
+
+           Ytterligare biosäkerhetsåtgärder för hållna grisar som vistas eller hålls
+           utomhus
+
+           18 § Grisar får bara vara lösa utomhus i rastgårdar, hagar eller hägn.
+               Aktörer som håller grisar i rastgårdar, hagar eller hägn ska se till att
+
+           grisarna är inhägnade på ett sådant sätt att de förhindras att ta sig ut ur
+           inhägnaden och frilevande vildsvin förhindras att ta sig in i inhägnaden.
+
+               Aktörer enligt andra stycket ska även vidta åtgärder för att på annat sätt
+           motverka överföring av smitta genom direktkontakt mellan hållna grisar och
+           frilevande vildsvin. (SJVFS 2025:10).
+
+               Allmänna råd till 18 §
+               1. Tamgrisar som hålls utomhus bör kunna hållas inomhus på
+               anläggningen under en begränsad tidsperiod för att skydda dem mot
+               misstänkt smitta i närområdet.
+
+               2. Åtgärder för att motverka att frilevande vildsvin får direktkontakt med
+               hållna grisar kan exempelvis vara att minska lockelserna för vildsvinen
+               att ta sig in till grisarna, dubbla stängsel, åtling eller jakt. (SJVFS
+               2025:10).
+
+                                                                                                                     9
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                          19 § I anslutning till varje inhägnat område med grisar ska det finnas
+                                          skyltar som upplyser om att det är förbjudet att mata djuren. (SJVFS
+                                          2025:10).
+
+                                              Allmänna råd till 19 §
+                                              Skyltarna bör placeras i anslutning till platser där besökare och
+                                              allmänheten kan förväntas röra sig, såsom vid angränsande vägar,
+                                              promenadstigar etc. (SJVFS 2025:10).
+
+                                          Biosäkerhetsplan
+
+                                          20 § Följande anläggningar ska ha en biosäkerhetsplan för grishållning:
+                                              1. Slakterier som tar emot grisar från fler än en anläggning.
+                                              2. Andra anläggningar än slakterier där det hålls fler än 10 suggor eller
+
+                                          50 grisar någon gång under året.
+                                              När antalet grisar beräknas enligt första stycket 2 behöver inte smågrisar
+
+                                          som har fötts på anläggningen, är yngre än 4 månader och ska förmedlas
+                                          vidare räknas med. (SJVFS 2025:10).
+
+                                          21 § Alla som arbetar på anläggningen och berörs av biosäkerhetsplanen
+                                          ska känna till och följa den. Planen ska finnas tillgänglig på svenska. Den
+                                          ska även finnas tillgänglig på andra språk, om det behövs för att berörd
+                                          personal på anläggningen ska kunna förstå innehållet. (SJVFS 2025:10).
+
+                                          22 § Biosäkerhetsplanen ska vara daterad med det datum då den
+                                          upprättades, alternativt senast uppdaterades. Den ska uppdateras minst
+                                          vartannat år och dessutom när det sker större förändringar på anläggningen.
+                                          I biosäkerhetsplanen ska den person som är ansvarig för planen anges.
+                                          (SJVFS 2025:10).
+
+                                              Allmänna råd till 22 §
+                                              1. Biosäkerhetsplanen bör upprättas och uppdateras i samråd med en
+                                              veterinär.
+
+                                              2. Exempel på större förändringar på anläggningen som
+                                              biosäkerhetsplanen ska anpassas till är om- eller tillbyggnader, ägarbyte
+                                              eller förändringar av produktionsinriktning. (SJVFS 2025:10).
+
+                                          23 § Biosäkerhetsplanen ska beskriva det förebyggande arbetet för att
+                                          minska risken för att smittämnen kan ta sig in på, spridas inom eller ta sig ut
+                                          från anläggningen. (SJVFS 2025:10).
+
+                                              Allmänna råd till 23 §
+                                              En biosäkerhetsplan bör åtminstone innehålla följande:
+
+                                              1. En planskiss över anläggningen där till exempel byggnader, vägar,
+                                              gårdsplan, gödselbrunn, spolplatta och foderförvaring ingår. Om
+
+                                                 10
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+               relevant bör användningsområde anges för de inritade objekten. Har en
+               aktör olika epidemiologiska enheter på anläggningen bör det framgå av
+               planskissen. Det bör även framgå om aktören har flera anläggningar som
+               ingår i samma epidemiologisk enhet.
+
+               2. En skiss över körvägar på anläggningen för
+
+               a. inkommande och utgående transporter, såsom djurtransporter,
+               foderleveranser, gödseltransport eller kadaverhämtning, och
+
+               b. transporter inom anläggningen.
+
+               3. En sammanställning enligt nedanstående punkterna a–c över vilka
+               smittskyddsmässiga risker det finns på anläggningen samt vilka
+               riskreducerande åtgärder som har vidtagits eller planeras att vidtas fram
+               till nästa revidering av biosäkerhetsplanen.
+
+               a. Risker för att smittämne kan ta sig in på anläggningen, exempelvis via
+               inkommande personer, djur, fordon, foder, utrustning som används på
+               flera anläggningar, vilda djur eller skadedjur.
+
+               b. Risker för att smittämne kan spridas inom anläggningen, exempelvis
+               via personal, djur, fordon, maskiner, utrustning, redskap eller vatten.
+
+               c. Risker för att smittämne kan överföras från anläggningen ut i miljön,
+               till mottagliga vilda djur eller till andra anläggningar, exempelvis via
+               djur, foder, gödsel eller utrustning som används på flera anläggningar.
+
+               4. En beskrivning av hur rengöring och i förekommande fall desinfektion
+               utförs av lokaler, transportmedel, utrustning och fodersystem samt vilka
+               rutiner som finns för handtvätt och skyddskläder. Har en aktör olika
+               epidemiologiska enheter på anläggningen bör det finnas en beskrivning
+               av hur man upprätthåller åtskillnaden mellan de olika enheterna.
+
+               5. En beskrivning av hur smittskyddet ska hanteras i händelse av kris. En
+               kris kan exempelvis uppstå i samband med avsaknad av el, rent vatten
+               eller foder eller en störning i utleveranser av djur. Det kan också vara
+               ett sjukdomsutbrott i den egna besättningen, i en närliggande besättning
+               eller på vilda djur, såsom frilevande vildsvin. En aktör bör ha en
+               beredskap för vad som krävs i samband med utbrott av en smittsam
+               sjukdom, i synnerhet afrikansk svinpest. Sjukdomsutbrott kan leda till
+               förflyttningsförbud eller till att en avlivning av ett stort antal djur kan bli
+               aktuell. Aktören bör ha en lista med kontaktuppgifter till de som kan
+               ställa upp med det som behövs vid en kris i form av reservelverk,
+               vattencisterner, tomma djurutrymmen som kan tas i anspråk eller
+               liknande.
+
+                                                                                                                   11
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                              6. En beskrivning av den utbildning som har getts till personalen inom
+                                              biosäkerhet och smittämnen som kan överföras till grisar. Det bör också
+                                              finnas en notering av datum och vilka som deltog. (SJVFS 2025:10).
+
+                                          Djurhälsobesök
+
+                                          24 § Aktörer som har en anläggning som uppfyller kriterierna i 20 § ska
+                                          se till att anläggningen får ett djurhälsobesök minst vartannat år.
+
+                                              När antalet grisar beräknas på en anläggning som enbart håller en
+                                          besättning med grisar av en ras som omfattas av det svenska
+                                          bevarandeansvaret behöver inte smågrisar som har fötts på anläggningen
+                                          och som är yngre än 9 månader räknas med. Föräldradjuren ska vara införda
+                                          i huvudavsnittet av stamboken som förs av en avelsorganisation som är
+                                          erkänd av Jordbruksverket. (SJVFS 2025:10).
+
+                                          25 § Aktörer som har en anläggning som inte uppfyller kriterierna i 20 §
+                                          men där det någon gång under året hålls fler än tre grisar ska se till att
+                                          anläggningen får ett djurhälsobesök minst vart tredje år.
+
+                                              När antalet grisar beräknas behöver inte smågrisar som har fötts på
+                                          anläggningen, är yngre än 4 månader och ska förmedlas vidare räknas med.
+                                          För anläggningar som enbart håller en besättning med grisar av en ras som
+                                          omfattas av det svenska bevarandeansvaret behöver inte smågrisar som har
+                                          fötts på anläggningen och som är yngre än 9 månader räknas med.
+                                          Föräldradjuren ska vara införda i huvudavsnittet av stamboken som förs av
+                                          en avelsorganisation som är erkänd av Jordbruksverket. (SJVFS 2025:10).
+
+                                          26 § Aktörer som har en anläggning som endast håller tre eller färre grisar
+                                          som har tillgång till utevistelse i rastgård, hage eller hägn ska se till att
+                                          anläggningen får ett djurhälsobesök minst vart femte år.
+
+                                              När antalet grisar beräknas behöver inte smågrisar som har fötts på
+                                          anläggningen, är yngre än 4 månader och ska förmedlas vidare räknas med.
+                                          För anläggningar som enbart håller en besättning med grisar av en ras som
+                                          omfattas av det svenska bevarandeansvaret behöver inte smågrisar som har
+                                          fötts på anläggningen och som är yngre än 9 månader räknas med.
+                                          Föräldradjuren ska vara införda i huvudavsnittet av stamboken som förs av
+                                          en avelsorganisation som är erkänd av Jordbruksverket. (SJVFS 2025:10).
+
+                                          27 § Djurhälsobesöket ska journalföras i anläggningens journal. Det som
+                                          ska anges är datumet för besöket samt en sammanfattning av besöket och
+                                          den rådgivning som har getts. (SJVFS 2025:10).
+
+                                                 12
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+          3 kap. Skyldighet att anmäla djursjukdomar och smittämnen
+          m.m.
+
+           Tillämpningsområde
+
+           1 § Detta kapitel innehåller bestämmelser om skyldighet för aktörer,
+           veterinärer och personer som är ansvariga för ett laboratorium att anmäla
+           misstänkta, påvisade eller bekräftade fall av smittsamma djursjukdomar och
+           smittämnen samt bestämmelser om när och hur en anmälan ska göras.
+
+               Bestämmelser om anmälan av salmonella finns även i zoonoslagen
+           (1999:658).
+
+               Bestämmelser om anmälan av epizootiska sjukdomar finns även i
+           epizootilagen (1999:657).
+
+               Bestämmelser om anmälan av amerikansk yngelröta, trakékvalster och
+           varroakvalster finns även i bisjukdomslagen (1974:211) och i
+           bisjukdomsförordningen (1974:212).
+
+           Vem ska anmäla?
+
+           Anmälningsskyldighet för veterinärer
+
+           2 § Utöver anmälningsskyldigheten av misstänkt epizootisk sjukdom
+           enligt 3 a § epizootilagen och misstänkt fall av salmonella enligt 3 §
+           zoonoslagen gäller anmälningsskyldighet för den veterinär som
+
+               1. misstänker en sjukdom eller ett smittämne enligt 7 § 1–3 eller
+               2. påvisar en sjukdom eller ett smittämne enligt 9 § 1 och 2.
+
+           3 § Om prover skickas för analys till ett laboratorium utanför Sverige ska
+           anmälan göras av den veterinär som är ansvarig för provtagningen.
+
+           Anmälningsskyldighet för aktörer
+
+           4 § Utöver anmälningsskyldigheten i 2 § epizootilagen och i 2 §
+           bisjukdomslagen gäller anmälningsskyldighet den aktör som
+
+               1. misstänker en förtecknad sjukdom5 enligt 7 § 1,
+               2. påvisar en förtecknad sjukdom enligt 9 § 1 eller
+               3. noterar avvikelser enligt 7 § 5
+               hos djur som aktören ansvarar för.
+
+           5 § Om prover skickas för analys till ett laboratorium utanför Sverige, utan
+           att någon veterinär är ansvarig för provtagningen, ska aktören göra anmälan.
+
+                 5 Se förtecknade sjukdomar i artikel 5.1.a i förordning (EU) 2016/429 och i bilagan till kommissionens
+                 delegerade förordning (EU) 2018/1629 av den 25 juli 2018 om ändring av förteckningen över sjukdomar i
+                 bilaga II till Europaparlamentets och rådets förordning (EU) 2016/429 om överförbara djursjukdomar och om
+                 ändring och upphävande av vissa akter med avseende på djurhälsa (”djurhälsolag”).
+
+                                                                                                                   13
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                          Anmälningsskyldighet vid ett laboratorium
+
+                                          6 § Om en djursjukdom eller smittämne som omfattas av
+                                          anmälningsskyldighet misstänks, konstateras eller bekräftas på ett
+                                          laboratorium ska den som ansvarar för laboratoriet se till att anmälan görs.
+
+                                          Vad omfattar anmälningsskyldigheten?
+
+                                          Anmälan av misstanke om sjukdom eller smittämne
+
+                                          7 § Anmälningsskyldighet gäller
+                                              1. när det finns skäl att misstänka förekomst hos djur av en förtecknad
+
+                                          sjukdom, markerad med bokstaven f i bilaga 1 som inte omfattas av
+                                          anmälningsskyldighet enligt epizootilagen eller bisjukdomslagen,
+
+                                              2. när det finns skäl att misstänka förekomst av smittsam eller misstänkt
+                                          smittsam djursjukdom eller smittämne som normalt inte förekommer i
+                                          landet,
+
+                                              3. när kliniska symptom hos häst ger anledning att misstänka
+                                          hästinfluensa (typ A), kvarka, virusabort (centralnervös form) eller
+                                          virusarterit,
+
+                                              4. vid misstanke (preliminär diagnos) om ESBLCARBA hos
+                                          Enterobacterales, MRSA eller MRSP enligt 8 §,
+
+                                              5. när onormal dödlighet, andra tecken på allvarlig sjukdom eller
+                                          väsentligt minskad produktion med obestämd orsak förekommer hos djur
+                                          som en aktör ansvarar för och
+
+                                              6. när det finns skäl att misstänka förekomst av Renibakterios (BKD)
+                                          eller Infektiös pankreasnekros (IPN) genogrupp 2. (SJVFS 2024:30).
+
+                                          8 § Diagnosen av ESBLCARBA hos Enterobacterales, MRSA och MRSP är
+                                          misstänkt (preliminär diagnos) vid följande tillfällen:
+
+                                              1. ESBLCARBA misstänks när isolat av bakterier tillhörande familjen
+                                          Enterobacterales visar nedsatt känslighet för karbapenemer vid testning med
+                                          fenotypiska metoder.
+
+                                              2. MRSA misstänks när isolat av Staphylococcus aureus visar nedsatt
+                                          känslighet för oxacillin, cefoxitin eller annan cefalosporin vid testning med
+                                          fenotypiska metoder.
+
+                                              3. MRSP misstänks när isolat av Staphylococcus pseudintermedius visar
+                                          nedsatt känslighet för oxacillin, cefoxitin eller annan cefalosporin vid
+                                          testning med fenotypiska metoder.
+
+                                              Ansvarig för det undersökande laboratoriet ska meddela provtagande
+                                          veterinär den preliminära diagnosen samt se till att bakterieisolat av
+                                          Enterobacterales, med misstänkt ESBLCARBA, MRSA eller MRSP omgående
+                                          skickas till Statens veterinärmedicinska anstalt för konfirmering, typning,
+                                          registrering samt kontroll av resistensmönster.
+
+                                                 14
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+               Skyldigheten i andra stycket att se till att bakterieisolat skickas till Statens
+           veterinärmedicinska anstalt gäller provtagande veterinär om det
+           undersökande laboratoriet ligger utanför Sverige.
+
+           Anmälan av påvisad eller bekräftad sjukdom eller smittämne som omfattas
+           av anmälan enligt epizootilagen, zoonoslagen eller 9 §
+
+           9 § Utöver anmälningsskyldigheten enligt epizootilagen, zoonoslagen och
+           bisjukdomslagen samt 7 § gäller anmälningsskyldighet även
+
+               1. när en sjukdom eller ett smittämne i bilaga 1 påvisas hos djur eller i en
+           anläggning där det hålls djur och där smittämnet kan kopplas till djuren,
+
+               2. när en smittsam eller misstänkt smittsam sjukdom eller smittämne som
+           normalt inte förekommer i landet och som inte återfinns i bilaga 1 påvisas
+           hos djur,
+
+               3. när en preliminär diagnos av ESBLCARBA hos Enterobacterales, MRSA
+           eller MRSP enligt 7 § 4 är bekräftad,
+
+               4. bekräftad diagnos av andra meticillinresistenta koagulaspositiva
+           stafylokocker än Staphylococcus aureus samt S. pseudintermedius och
+
+               5. bekräftad diagnos av STEC med epidemiologisk koppling mellan djur
+           och människa, där STEC-stam påvisats från djur och människa med EHEC-
+           infektion.
+
+           10 § Anmälningsskyldigheten för påvisad sjukdom eller påvisat
+           smittämne gäller indexfall.
+
+               Salmonella som påvisas i prov från lymfknuta som tas på slakteri är dock
+           inte ett indexfall.
+
+           11 § Utöver indexfall ska även övriga fall anmälas när ESBLCARBA hos
+           Enterobacterales, MRSA, MRSP, andra meticillinresistenta
+           koagulaspositiva stafylokocker än Staphylococcus aureus och S.
+           pseudintermedius påvisas hos djur som inte är pälsdjur, vattenlevande djur
+           eller livsmedelsproducerande djur. Det gäller även samtliga hästdjur och
+           djur som hålls i djurpark eller liknande anläggning enligt 3 kap. 6 §
+           djurskyddsförordningen (2019:66).
+
+           12 § Om inte annat anges i detta kapitel gäller anmälningsskyldighet när
+           en sjukdom eller ett smittämne har konstaterats genom
+
+               1. obduktion eller histologisk undersökning av undersökningsmaterial
+           som inte är livsmedel,
+
+               2. påvisande av smittämne i prov från djur från undersökningsmaterial
+           som inte är livsmedel,
+
+               3. både påvisande av smittämne och förekomst av
+           patologanatomiska/kliniska förändringar för de smittämnen som markeras
+           med * i bilaga 1 till dessa föreskrifter,
+
+               4. påvisande av antikroppar (enkelprov) mot smittämne som omfattas av
+           epizootilagen,
+
+                                                                                                                   15
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                              5. signifikant ökad antikroppsnivå (titerstegring vid parprov) eller
+                                          verifiering på annat sätt av smittämne som inte omfattas av epizootilagen,
+                                          eller
+
+                                              6. påvisande av antikroppar (enkelprov) mot de smittämnen som
+                                          markeras med ** i bilaga 1 till dessa föreskrifter.
+
+                                              Trots vad som anges i 1–6 får, i samråd med Jordbruksverket, anmälan
+                                          avvakta tills ytterligare undersökningar som bekräftat diagnosen har
+                                          genomförts.
+
+                                          13 § För salmonella gäller anmälningsskyldigheten för påvisad sjukdom
+                                          eller smittämne enligt detta kapitel då salmonellabakterien påvisas i
+
+                                              1. prov som tas vid obduktion av djur,
+                                              2. prov från levande djur, eller
+                                              3. miljöprover som tagits i anläggning med djur inklusive kläckerier.
+                                              Krav på hur Jordbruksverket och länsstyrelsen ska underrättas när
+                                          salmonella konstateras finns även i 4 § Statens jordbruksverks föreskrifter
+                                          (SJVFS 2004:2) om bekämpande av salmonella hos djur.
+
+                                          14 § Diagnosen av ESBLCARBA hos Enterobacterales, MRSA och MRSP
+                                          är bekräftad vid följande tillfällen:
+
+                                              1. ESBLCARBA är bekräftad när gener som medierar resistens av typen
+                                          ESBLCARBA har konstaterats hos isolat av bakterier tillhörande familjen
+                                          Enterobacterales med molekylärbiologiska metoder.
+
+                                              2. MRSA är bekräftad när arten Staphylococcus aureus är bekräftad och
+                                          någon av de gener som medierar meticillinresistens har konstaterats med
+                                          molekylärbiologiska metoder.
+
+                                              3. MRSP är bekräftad när arten Staphylococcus pseudintermedius är
+                                          bekräftad och någon av de gener som medierar meticillinresistens har
+                                          konstaterats med molekylärbiologiska metoder.
+
+                                              Om en preliminär diagnos av ESBLCARBA hos Enterobacterales, MRSA
+                                          eller MRSP inte blir bekräftad vid den konfirmerande undersökningen ska
+                                          den som anmält den preliminära diagnosen meddela aktuell länsstyrelse
+                                          detta.
+
+                                              Ansvarig för det undersökande laboratoriet ska i de fall ESBLCARBA hos
+                                          Enterobacterales, MRSA och MRSP upptäcks vid undersökning med
+                                          molekylärbiologisk metod utan föregående fenotypisk undersökning se till
+                                          att bakterieisolatet omgående skickas till Statens veterinärmedicinska
+                                          anstalt. Om inget bakterieisolat finns ska provmaterialet skickas till Statens
+                                          veterinärmedicinska anstalt.
+
+                                              Skyldigheten i tredje stycket att se till att bakterieisolat skickas till
+                                          Statens veterinärmedicinska anstalt gäller provtagande veterinär om det
+                                          undersökande laboratoriet ligger utanför Sverige. (SJVFS 2024:30).
+
+                                          15 § Diagnosen av meticillinresistenta koagulaspositiva stafylokocker
+                                          andra än Staphylococcus aureus och S. pseudintermedius är misstänkt när
+
+                                                 16
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+           isolat av dessa bakteriearter visar nedsatt känslighet för oxacillin, cefoxitin
+           eller annan cefalosporin vid testning med fenotypiska metoder.
+
+               Ansvarig för det undersökande laboratoriet ska se till att bakterieisolatet
+           omgående skickas till Statens Veterinärmedicinska anstalt för konfirmering,
+           typning, registrering samt kontroll av resistensmönster.
+
+               Skyldigheten att se till att bakterieisolat skickas till Statens
+           veterinärmedicinska anstalt gäller provtagande veterinär om det
+           undersökande laboratoriet ligger utanför Sverige.
+
+               Diagnosen är bekräftad när arten är bekräftad och någon av de gener som
+           medierar meticillinresistens har konstaterats med molekylärbiologiska
+           metoder.
+
+           16 § Diagnosen STEC med epidemiologisk koppling mellan djur och
+           människa är bekräftad när identisk STEC-stam har isolerats från djur och
+           människa med EHEC-infektion genom jämförande molekylärbiologisk
+           typning utförd med PFGE-teknik, MLVA-teknik eller genom
+           helgenomsekvensering.
+
+           17 § Om prover för att bekräfta diagnos enligt 14–16 §§ skickas för analys
+           till ett laboratorium utanför Sverige ska den som är ansvarig för
+           provtagningen försäkra sig om att diagnosen ställs i enlighet med dessa
+           bestämmelser samt att isolat av de agens som anges i 14–15 §§ skickas till
+           Statens veterinärmedicinska anstalt.
+
+           När ska anmälan göras?
+
+           18 § Anmälan ska göras omedelbart i följande fall.
+               1. Sjukdomar i kategori A, betecknade med bokstaven a i bilaga 1.
+               2. Djursjukdomar eller smittämnen som normalt inte förekommer i
+
+           landet.
+
+           19 § Anmälan ska göras utan onödigt dröjsmål i följande fall.
+               1. Förtecknade sjukdomar, betecknade med bokstaven f i bilaga 1, som
+
+           inte tillhör kategori A.
+               2. Sjukdomar hos vattenlevande djur som Sverige har vidtagit nationella
+
+           åtgärder mot enligt artikel 226 i Europaparlamentets och rådets förordning
+           (EU) 2016/429.
+
+               3. Klinisk misstanke av hästinfluensa (typ A), kvarka, virusabort
+           (centralnervös form) eller virusarterit hos häst.
+
+               4. Preliminär diagnos av ESBLCARBA hos Enterobacterales, MRSA eller
+           MRSP.
+
+           20 § Anmälan av djursjukdomar och smittämnen som omfattas av
+           anmälningsskyldighet ska ske inom fem arbetsdagar från den dag diagnosen
+           konstaterats om inget annat anges i epizootilagen, zoonoslagen eller i 18 och
+           19 §§.
+
+                                                                                                                   17
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                          Hur ska anmälan göras?
+
+                                          Veterinärer och laboratorier
+
+                                          21 § En veterinär som misstänker eller påvisar en förtecknad sjukdom
+                                          enligt 7 § 1 och 2 samt 9 § 1 och 2 ska anmäla det till Jordbruksverket.
+                                          Detsamma gäller ansvarig för ett laboratorium där en sådan sjukdom
+                                          misstänks eller påvisas.
+
+                                              Allmänt råd till 3 a § epizootilagen och 21 §
+                                              För epizootiska sjukdomar, sjukdomar i kategori A och sjukdomar som
+                                              normalt inte finns i landet, bör anmälan göras genom ett telefonsamtal
+                                              eller på motsvarande sätt.
+
+                                          22 § Anmälan av klinisk misstanke om ett indexfall av hästinfluensa (typ
+                                          A), kvarka, virusabort (centralnervös form) eller virusarterit hos häst ska
+                                          göras till länsstyrelsen6 i det län där indexfallet misstänks. De uppgifter som
+                                          anmälan ska innehålla framgår av bilaga 2.
+
+                                          23 § Anmälan av preliminär diagnos av ESBLCARBA hos Enterobacterales,
+                                          MRSA eller MRSP enligt 7 § 4 ska göras till länsstyrelsen7 i det län där
+                                          djuret stadigvarande befinner sig samt till länsstyrelsen i det län där
+                                          provtagande veterinär har sin verksamhet. De uppgifter som anmälan ska
+                                          innehålla framgår av bilaga 3. (SJVFS 2024:30).
+
+                                          24 § Anmälan av bekräftad diagnos av ESBLCARBA hos Enterobacterales,
+                                          MRSA eller MRSP, STEC eller andra meticillinresistenta koagulaspositiva
+                                          stafylokocker än Staphylococcus aureus samt S. pseudintermedius enligt 9
+                                          § 3–5 ska göras till Jordbruksverket.8 De uppgifter som anmälan ska
+                                          innehålla framgår av bilaga 6.
+
+                                          25 § Anmälan till Jordbruksverket9 av ett indexfall av en
+                                          anmälningspliktig sjukdom ska innehålla de uppgifter som framgår av
+                                          bilagorna 4–6 om inte sjukdomen eller smittämnet omfattas av 22 eller 23
+                                          §§.
+
+                                          Aktörer
+
+                                          26 § En aktör som misstänker eller påvisar en förtecknad sjukdom ska
+                                          anmäla det till en veterinär inom Jordbruksverkets
+                                          distriktsveterinärorganisation.
+
+                                                             6 Mer information om hur en anmälan ska göras finns på länsstyrelsernas webbplats, www.lansstyrelsen.se
+                                                             eller på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             7 Mer information om hur en anmälan ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             8 Mer information om hur anmälan ska göras finns på Jordbruksverkets webbplats, www.jordbruksverket.se.
+                                                             9 Mer information om hur anmälan ska göras finns på Jordbruksverkets webbplats, www.jordbruksverket.se.
+
+                                                 18
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+               En anmälan om onormal dödlighet, andra tecken på allvarlig sjukdom
+           eller väsentligt minskad produktion med obestämd orsak enligt 7 § 5 ska
+           göras till en distriktsveterinär eller till en annan veterinär för ytterligare
+           undersökning och vid behov ska veterinären ansvara för att provtagning
+           sker.
+
+          4 kap. Övervakning av djursjukdomar och smittämnen
+
+           1 § Detta kapitel innehåller bestämmelser om övervakning i form av
+           djurhälsobesök, provtagning och undersökning avseende förekomst av
+           förtecknade djursjukdomar samt andra anmälningspliktiga djursjukdomar
+           och smittämnen. Bestämmelserna kompletterar artiklarna 25–28 i
+           Europaparlamentets och rådets förordning (EU) 2016/429 samt
+           kommissionens delegerade förordning (EU) 2020/689 av den 17 december
+           2019 om komplettering av Europaparlamentets och rådets förordning (EU)
+           2016/429 vad gäller bestämmelser om övervakning, utrotningsprogram och
+           sjukdomsfri status för vissa förtecknade sjukdomar och nya sjukdomar10.
+
+               Särskilda bestämmelser om övervakning av aviär influensa hos fjäderfä
+           finns i kapitel 6. (SJVFS 2026:3).
+
+           2 § Provtagning för att kartlägga förekomst av djursjukdom eller
+           smittämne ska ske i den omfattning och på det sätt som framgår av
+           Jordbruksverkets beslut om fastställande av den nationella
+           övervakningsplanen. Provtagning ska ske av sådana djur, djurprodukter,
+           foder och material i djurens miljö som finns på en anläggning, i en byggnad
+           eller annan inrättning eller i ett geografiskt område som framgår av den
+           nationella övervakningsplanen. Jordbruksverket kan besluta om ytterligare
+           provtagning.
+
+           3 § Riskbaserade besök för att övervaka djurens hälsa i
+           vattenbruksanläggningar ska ske i den omfattning som framgår av
+           Jordbruksverkets beslut om riskklassificering av anläggningen.
+           Hälsobesöken utförs av Jordbruksverket eller av Jordbruksverket godkänd
+           aktör eller organisation.
+
+           4 § Aktörer ska se till att de anläggningar som de ansvarar för får
+           djurhälsobesök av en veterinär. Detta framgår av artikel 25 i
+           Europaparlamentets och rådets förordning (EU) 2016/429.
+
+               Aktörer som ansvarar för följande anläggningar ska se till att
+           djurhälsobesöken utförs i enlighet med de intervaller och moment som anges
+           i 5 och 6 §§:
+
+               1. Anläggningar med höns och kalkoner där avsikten är att samtidigt
+           hålla fler än 1000 avelsfjäderfän.
+
+                 10 EUT L 174, 3.6.2020, s. 211, ELI http://data.europa.eu/eli/reg_del/2020/689/oj (Celex 32020R0689).
+
+                                                                                                                   19
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                              2. Kläckerier med en samtidig maximal ruvningskapacitet på fler än
+                                          1 000 kläckägg från höns och kalkoner.
+
+                                              3. Godkända kläckerier och fjäderfäanläggningar enligt artikel 94.1 c och
+                                          d i Europaparlamentets och rådets förordning (EU) 2016/429.
+
+                                              Anläggningar som anges i andra stycket kan efter beslut från
+                                          Jordbruksverket undantas från kraven i 5 och 6 §§ om de deltar i ett frivilligt
+                                          program som innefattar djurhälsobesök som Jordbruksverket bedömer är
+                                          ändamålsenligt. (SJVFS 2024:30).
+
+                                          5 § Djurhälsobesök enligt 4 § andra stycket ska utföras åtminstone
+                                              1. kvartalsvis vid anläggningar som håller far- eller morföräldradjur för
+
+                                          uppfödning eller kläckäggsproduktion,
+                                              2. kvartalsvis vid kläckerier,
+                                              3. årsvis vid anläggningar med fjäderfä för vidmakthållande av stammen
+
+                                          av fjädervilt, samt
+                                              4. halvårsvis vid annan anläggning än den som avses i 1–3.
+                                              Besöken enligt första stycket ska ske vid den bästa tidpunkten under en
+
+                                          värp- eller produktionsperiod för att upptäcka sjukdomar. (SJVFS 2024:30).
+
+                                          6 § Djurhälsobesök enligt 4 § andra stycket ska innefatta följande
+                                          moment:
+
+                                              1. Genomgång av anläggningens verksamhet och biosäkerhetsåtgärder.
+                                              2. Inspektion av fjäderfäna.
+                                              3. Undersökning av eventuellt sjukt eller dött fjäderfä.
+                                              4. Granskning av att provtagningar enligt bilaga 7 har ägt rum.
+                                              5. Genomgång av anläggningens journalföring. (SJVFS 2026:3).
+
+                                          7 § Den veterinär som utför djurhälsobesök på en sådan anläggning som
+                                          anges i 4 § andra stycket ska redovisa resultatet skriftligt till aktören.
+                                          Redovisningen ska innehålla rekommendationer angående
+                                          biosäkerhetsåtgärder och behandlingar samt testresultat och andra relevanta
+                                          uppgifter för anläggningens typ av produktion och storlek. (SJVFS
+                                          2024:30).
+
+                                          8 § Aktörer som ansvarar för sådana anläggningar med fjäderfä som avses
+                                          i 4 § andra stycket 1 och 3 ska se till att provtagning utförs enligt bilaga 7.
+                                          Proverna ska skickas för analys till det laboratorium som Jordbruksverket
+                                          anvisar. (SJVFS 2024:30).
+
+                                          9 § Aktörer som ansvarar för sådana kläckerier som avses i 4 § andra
+                                          stycket 2 ska genomföra mikrobiologisk hygienkontroll. Hygienkontrollen
+                                          ska bestå av bakteriologisk provtagning. Proverna ska tas med
+                                          kontaktagarplattor eller svabbar minst var sjätte vecka från åtminstone de
+                                          rengjorda och desinfekterade ruvarna och kläckarna. Formerna för
+                                          hygienkontrollen ska utarbetas i samråd med veterinär. Dokumentation som
+
+                                                 20
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:3
+
+           visar att provtagningen har utförts på föreskrivet sätt ska sparas i minst tre
+           år och kunna visas upp vid offentlig kontroll. (SJVFS 2024:30).
+
+           10 § Aktörer som ansvarar för sådana kläckerier som avses i 4 § andra
+           stycket 3 ska se till att de prover som ingår i den mikrobiologiska
+           hygienkontroll som föreskrivs i del 1 i bilaga II till kommissionens
+           delegerade förordning (EU) 2019/2035 av den 28 juni 2019 om
+           komplettering av Europaparlamentets och rådets förordning (EU) 2016/429
+           vad gäller bestämmelser om anläggningar som håller landlevande djur och
+           kläckerier samt om spårbarhet för vissa hållna landlevande djur och
+           kläckägg11 tas med kontaktagarplattor eller svabbar. Proverna ska tas från
+           åtminstone de rengjorda och desinfekterade ruvarna och kläckarna.
+           Dokumentation som visar att provtagningen har utförts på föreskrivet sätt
+           ska sparas i minst tre år och kunna visas upp vid offentlig kontroll. (SJVFS
+           2024:30).
+
+          5 kap. Har upphävts genom (SJVFS 2026:3).
+
+          6 kap. Övervakning av aviär influensa hos fjäderfä
+
+           1 § Detta kapitel innehåller bestämmelser om övervakning i form av
+           provtagning och undersökning avseende förekomst av aviär influensa hos
+           fjäderfä. Bestämmelserna kompletterar artikel 28 i Europaparlamentets och
+           rådets förordning (EU) 2016/429 samt artikel 10 och bilaga II i
+           kommissionens delegerade förordning (EU) 2020/689.
+
+           2 § Provtagning ska ske varje år i den omfattning som anges i det beslut
+           som Jordbruksverket fattar varje år och på sådana slakterier som anges av
+           Statens veterinärmedicinska anstalt. Jordbruksverket kan besluta om
+           ytterligare provtagning. Fjäderfä som hålls i hägn ska dock provtas i hägnen.
+           Jordbruksverket bestämmer i vilka hägn sådan provtagning ska ske.
+           Provtagning av anka och gås i besättningar, som valts ut av Jordbruksverket,
+           ska ske i besättningen.
+
+           3 § Provtagning enligt 2 § ska utföras av en veterinär som tjänstgör på ett
+           sådant slakteri som avses i 2 § eller av en person som veterinären delegerat
+           provtagningen till. Provtagning av fjäderfä som hålls i hägn samt annan
+           provtagning ute i besättning ska utföras av veterinär. Avelsfjäderfäflockar
+           undersöks vid det sista provtagningstillfället genom prover tagna enligt
+           bilaga 7. (SJVFS 2024:30).
+
+           4 § Prov som tagits ut enligt 2 och 3 §§ ska, av den person som avses i 3
+           §, sändas in till Statens veterinärmedicinska anstalt för analys. Insändandet
+           ska ske enligt särskilda anvisningar från denna myndighet.
+
+                 11 EUT L 314, 5.12.2019, s. 115, ELI: http://data.europa.eu/eli/reg_del/2019/2035/oj (Celex 32019R2035).
+
+                                                                                                                   21
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:3
+
+                                       7 kap. Undantag
+                                          1 § Om det finns särskilda skäl kan Jordbruksverket medge undantag från
+                                          bestämmelserna i
+
+                                              1. 2 kap. 2–8 §§, 11–19 §§, 21 §, 22 § och 24–26 §§,
+                                              2. 3 kap. 2, 3 och 5 §§, 7 § 2–4, 8–17 §§, 19 § 2–4 samt 20–26 §§,
+                                              3. 4 kap. 2 och 3 §§ och
+                                              4. 6 kap. 2–4 §§. (SJVFS 2026:3).
+
+                                          Ikraftträdande- och övergångsbestämmelser
+                                              Denna författning12 träder i kraft den 21 april 2021. De allmänna råden
+
+                                          börjar gälla vid samma tidpunkt. Genom författningen upphävs respektive
+                                          upphör att gälla
+
+                                              1. 2 kap. 1 § Statens jordbruksverks föreskrifter (SJVFS 2002:98) om
+                                          förebyggande och bekämpning av epizootiska sjukdomar,
+
+                                              2. Statens jordbruksverks föreskrifter (SJVFS 2012:24) om
+                                          anmälningspliktiga djursjukdomar och smittämnen,
+
+                                              3. 4–12 §§ och de allmänna råden till 6 § Statens jordbruksverks
+                                          föreskrifter och allmänna råd (SJVFS 2007:17) om förebyggande åtgärder
+                                          mot överföring av högpatogen aviär influensa från vilda fåglar till fjäderfä
+                                          eller andra fåglar som hålls i fångenskap,
+
+                                              4. Statens jordbruksverks föreskrifter (SJVFS 2009:3) om obligatorisk
+                                              övervakning avseende aviär influensa hos fjäderfän,
+                                              5. 3 kap. 1–5 §§ Statens jordbruksverks föreskrifter (SJVFS 2014:4) om
+                                              djurhälsokrav för djur och produkter från vattenbruk, samt
+                                              6. Statens jordbruksverks föreskrifter (SJVFS 2003:33) om
+                                          tuberkulinundersökning av nötkreatur, svin, får, getter och kameldjur.
+
+                                              Denna författning13 träder i kraft den 1 januari 2025.
+
+                                              1. Denna författning14 träder i kraft den 1 januari 2026. De allmänna
+                                          råden ska börja gälla samma dag.
+
+                                              2. Bestämmelserna i 2 kap. 17, 18 och 20 §§ tillämpas första gången den
+                                          1 januari 2027.
+
+                                                             12 SJVFS 2021:10
+                                                             13 SJVFS 2024:30
+                                                             14 SJVFS 2025:10
+
+                                                 22
+Godkänd 2026-02-26 av Olof Johansson
+                                                       SJVFS 2026:3
+
+Denna författning15 träder i kraft den 10 april 2026.
+
+OLOF JOHANSSON
+
+                Emma Johansson
+                (Stöd- och samordningsenheten)
+
+                 15 SJVFS 2026:3
+
+                                                                                                                   23
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen
+som omfattas av anmälningsskyldighet
+
+Förklaringar till tecken och förkortningar i tabellerna:
+*= Anmälningsskyldigheten kräver både påvisande av smittämnet och förekomst
+av patologanatomiska/kliniska förändringar.
+**= Anmälningsskyldigheten gäller vid påvisande av antikroppar i ett enkelprov.
+a= Sjukdom i kategori A.
+f= Förtecknad sjukdom.
+Betydelse av första siffran i koden:
+
+   1. = Sjukdomar som omfattas av epizootilagen enligt Statens jordbruksverks
+föreskrifter (SJVFS 2023:15) om förebyggande och bekämpning av vissa
+djursjukdomar.
+
+   2. = Sjukdomar som omfattas av Statens jordbruksverks föreskrifter (SJVFS
+1999:101) om zoonotiska sjukdomar.
+
+   3. = Sjukdomar, utöver 1, som Jordbruksverket ska rapportera internationellt.
+   4. = Övriga sjukdomar.
+Betydelse av andra och tredje siffran i koden: Sjukdomsgrupp.
+Betydelse av fjärde, femte och sjätte siffran i koden: Sjukdom.
+
+Sjukdomar hos flera djurslag
+
+Kod                                          Sjukdom                      Smittämne
+
+1 00 001 a,f Mul- och klövsjuka (MK)                                      Aphtovirus (FMD-virus)
+
+1 00 002                                     Vesikulär stomatit (VS)      VS-virus
+
+1 00 003 a,f Rift Valley fever                                            RVF-virus
+
+3 00 004 f Blåtunga (bluetongue)                                          Blåtungevirus
+
+1 00 005 f Mjältbrand (anthrax)                                           Bacillus anthracis
+
+1 00 006 f Aujeszkys sjukdom (AD)                                         AD-virus
+
+1 00 007 f Rabies                                                         Lyssavirus
+
+1 00 008 f Paratuberkulos                                                 Mycobacterium avium
+                                                                          subsp. paratuberculosis
+
+1 00 009 f                                   Brucellos                    hos Brucella abortus
+
+                                             livsmedelsproducerande djur
+
+1 00 010 f                                   Brucellos                    hos B. melitensis
+
+                                             livsmedelsproducerande djur
+
+1 00 011 f                                   Brucellos                    hos B. ovis
+
+                                             livsmedelsproducerande djur
+
+1 00 012 f                                   Brucellos                    hos B. suis
+
+                                             livsmedelsproducerande djur
+
+                                         24
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                SJVFS 2026:3
+                                                                                        Bilaga 1
+
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+                                                                        anmälningsskyldighet
+
+Kod            Sjukdom                            Smittämne
+
+1 00 013       Transmissibla spongiforma          Prion (PrPSc)
+
+               encephalopatier (TSE) andra än
+
+               BSE hos nöt (1 01 050), scrapie
+
+               (1 02 065) och atypisk scrapie (1
+
+               02 066) hos får och get samt
+
+               CWD           hos      hjortdjur
+
+               (1 99 197)
+
+1 00 014 f Tuberkulos av bovin typ                Mycobacterium bovis
+
+1 00 015 f Tuberkulos av human typ                M. tuberculosis
+
+3 00 016 f     Tuberkulos av andra typer än M.                   tuberculosis
+               bovin- och human typ (1 komplexet
+               00 014), (1 00 015)
+
+1 00 017 a,f Boskapspest                          Rinderpestvirus
+
+2 00 018       Salmonellainfektion utom S.        Salmonella enterica
+               Gallinarum (2 05 110), S.
+               Pullorum (2 05 111), S. arizonae
+               (2 05 191) och S. enterica
+               subspecies diarizonae serovar
+               61:(k):1,5(7) (2 00 019)
+
+2 00 019       Salmonellainfektion med S. S. enterica                 subsp.
+                                                                     serovar
+               enterica subsp. diarizonae diarizonae
+
+               serovar 61:(k):1,5(7)              61:(k):1,5(7)
+
+** 3 00 020 f  West Nile fever hos andra West Nile-virus
+               djurslag än häst (1 03 020)
+
+** 3 00 021    Eastern                 equine EEE-virus
+
+               encephalomyelitis (EEE) hos
+
+               andra djurslag än häst (1 03 021)
+
+** 3 00 022    Japanese encephalitis (JE) hos JE-virus
+               andra djurslag än häst (1 03
+               0122)
+
+3 00 023 f     Echinococcos/alveolär              Echinococcus
+               echinococcos                       multilocularis
+
+3 00 024       Echinococcos/hydatidos             E. granulosus
+
+3 00 025       Echinococcos/cystisk               Echinococcus spp.
+               echinococcos orsakad av andra
+               arter än Echinococcus
+               multilocularis, (3 00 023) och E.
+               granulosus (3 00 024)
+
+** 4 00 026    Leptospiros                        Leptospira spp.
+
+3 00 027 f Q-feber                                Coxiella burnetii
+
+3 00 028       Trichinellos                       Trichinella spp.
+
+3 00 029       Tularemi                           Francisella tularensis
+
+3 00 030 f Epizootic haemorrhagic disease EHD-virus
+
+                                                                                                                            25
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+      Kod                                    Sjukdom                           Smittämne
+
+       3 00 031                              Crimean Congo haemorrhagic CCHF-virus
+       3 00 189 f                            fever
+
+       3 00 032                              Infektion med bovint herpes- Bovint herpesvirus typ 1
+       3 00 033                              virus 1 (IBR/IPV/IBP) hos hjort-
+       3 00 034                              och kameldjur
+       3 00 035 f
+       3 00 036 f                            Heartwater                        Ehrlichia ruminantium
+       4 00 037
+       4 00 038                              New world screwworm               Cochliomyia
+       4 00 039                                                                hominivorax
+** 4 00 009 f
+** 4 00 010 f                                Old world screwworm               Chrysomya bezziana
+** 4 00 011
+** 4 00 012 f                                Surra                             Trypanosoma evansi
+** 4 00 040
+       4 00 041                              Bovin virusdiarré                 BVD-virus
+
+       4 00 043                              Listerios                         Listeria monocytogenes
+
+       4 00 044                              Frasbrand (blackleg)              Clostridium chauveoi
+
+       4 00 045                              Botulism                          C. botulinum
+
+                                             Brucellos   hos       icke Brucella abortus
+
+                                             livsmedelsproducerande djur
+
+                                             Brucellos   hos       icke B. melitensis
+
+                                             livsmedelsproducerande djur
+
+                                             Brucellos   hos       icke B. ovis
+
+                                             livsmedelsproducerande djur
+
+                                             Brucellos   hos       icke B. suis
+
+                                             livsmedelsproducerande djur
+
+                                             Brucellos   hos       icke B. canis
+
+                                             livsmedelsproducerande djur
+
+                                             Shigatoxinbildande E.coli med     STEC (EHEC)
+                                             epidemiologisk koppling mellan
+                                             djur och människa, där STEC-
+                                             stam påvisats från djur och
+                                             människa med EHEC-infektion.
+
+                                             Meticillinresistenta              meticillinresistenta
+
+                                             Staphylococcus aureus (MRSA) Staphylococcus aureus
+
+                                             hos djur
+
+                                             Meticillinresistenta              S. pseudintermedius
+                                             Staphylococcus
+                                             pseudintermedius (MRSP) hos
+                                             djur
+
+                                             andra       meticillinresistenta  andra meticillinresistenta
+
+                                             koagulaspositiva stafylokocker    koagulapositiva
+
+                                             än S. aureus (4 00 043) och S.    stafylokocker än S.
+
+                                             pseudintermedius (4 00 044) hos   aureus        och      S.
+
+                                             djur                              pseudintermedius
+
+                                         26
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                SJVFS 2026:3
+                                                                                        Bilaga 1
+
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+                                                                        anmälningsskyldighet
+
+Kod          Sjukdom                         Smittämne
+
+4 00 046     ESBLCARBA                       bakterier tillhörande
+                                             familjen Enterobacterales
+1 00 001 a,f Mul- och klövsjuka (MK)         med produktion av
+                                             ESBLCARBA
+1 00 002     Vesikulär stomatit (VS)         Aphtovirus (FMD-virus)
+
+                                             VS-virus
+
+Sjukdomar hos nötkreatur
+
+Kod          Sjukdom                         Smittämne
+
+1 01 047 a,f Elakartad lungsjuka (CBPP)      Mycoplasma mycoides
+                                             subsp. mycoides, small
+                                             colony type (SC)
+
+1 01 048 a,f Lumpy skin disease              LSD-virus
+
+1 01 049 f   Infektion med bovint herpes-    Bovint herpesvirus typ 1
+1 01 050     virus 1 (IBR/IPV/IBP)           Prion (PrPSc)
+
+             Bovin spongiform encephalopati
+             (BSE)
+
+3 01 051     Anaplasmos                      Anaplasma marginale
+
+** 3 01 052  Babesios                        Babesia spp utom
+                                             Babesia divergens
+
+3 01 053 f   Bovin genital campylobacterios Campylobacter foetus
+                                                       subsp. Venerealis
+
+3 01 054 f Enzootisk bovin leukos (EBL) Bovint leukemivirus
+
+3 01 055     Hemorrhagisk septikemi          Pasteurella multocida
+                                             (vissa serotyper)
+
+3 01 056     Theilerios                      Theileria spp.
+
+3 01 057 f Tritrichomonos                    Tritrichomonas foetus
+
+3 01 058     Trypanosomos                    Trypanosoma         spp.
+
+                                             (Salivaria)
+
+4 01 059     Cysticerkos                     Taenia          saginata,
+
+                                             Cysticercus bovis
+
+4 01 060     Elakartad katarralfeber (MCF) Ovint herpesvirus typ 2
+
+4 01 061     Hypodermos                      Hypoderma bovis,
+                                             H. lineatum
+
+4 01 062     Klamydiainfektion               Chlamydophila spp.
+
+Sjukdomar hos får och get
+
+Kod          Sjukdom                         Smittämne
+
+1 02 063 a,f Peste des petits ruminants      PPR-virus
+
+                                                                                                                            27
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+Kod                                          Sjukdom                          Smittämne
+
+1 02 064 a,f Får- och getkoppor (sheep pox, Fårkoppvirus,
+
+                                             goat pox)                        getkoppvirus
+
+1 02 065                                     Scrapie                          Prion (PrPSc)
+
+1 02 066                                     Atypisk scrapie                  Prion (PrPSc)
+
+** 3 02 067                                  Caprine arthritis/encephalitis   CAE-virus
+
+3 02 068                                     Smittsam juverinflammation       Mycoplasma agalactiae
+
+3 02 069                                     a,f Smittsam                     M. capricolum subsp.
+                                                    pleuropneumoni/elakartad  capripneumoniae
+                                                    lungsjuka hos get
+
+** 3 02 070                                  Enzootisk abort hos får          Chlamydophila abortus
+
+3 02 071                                     Nairobi sheep disease            NSD-virus
+
+** 3 02 072                                  Maedi/Visna                      MV-virus
+
+4 02 073                                     Skabb                            Psoroptes spp., Sarcoptes
+                                                                              spp.
+
+4 02 074                                     Border disease                   BD-virus
+
+4 02 075                                     Fotröta                          Dichelobacter nodosus
+                                                                              virulenta stammar
+
+Sjukdomar hos hästdjur
+
+Kod                                          Sjukdom                          Smittämne
+
+1 03 020 f West Nile fever                                                    West Nile-virus
+
+1 03 021 f                                   Eastern                  equine EEE-virus
+
+                                             encephalomyelitis (EEE)
+
+1 03 022 f Japanese encephalitis (JE)                                         JE-virus
+
+1 03 076 a,f Afrikansk hästpest                                               AHS-virus
+
+1 03 077 f                                   Western                  equine WEE-virus
+
+                                             encephalomyelitis (WEE)
+
+1 03 078 f                                   Venezuelan               equine VEE-virus
+
+                                             encephalomyelitis (VEE)
+
+1 03 079                                     övriga virala encephaliter och
+                                             encephalomyeliter där särskild
+                                             kod saknas
+
+3 03 080 f                                   Contagious Equine Metritis Taylorella equigenitalis
+                                             (CEM)
+
+3 03 081 f Beskällarsjuka (dourine)                                           Trypanosoma
+                                                                              equiperdum
+
+3 03 082 f Infektiös anemi                                                    EIA-virus
+
+3 03 083                                     Influensa                        Hästinfluensavirus typ A
+
+** 3 03 084                                  Ekvin piroplasmos/theilerios     Theileria (Babesia) equi,
+
+** 3 03 085                                  Ekvin piroplasmos/babesios       Babesia caballi
+
+                                         28
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                SJVFS 2026:3
+                                                                                        Bilaga 1
+
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+                                                                        anmälningsskyldighet
+
+Kod                 Sjukdom                           Smittämne
+
+3 03 086            Virusabort (abortform)            Ekvint herpesvirus typ 1
+                                                      (EHV-1)
+
+3 03 087            Virusabort (centralnervös form) Ekvint herpesvirus typ 1
+                                                              (EHV-1)
+
+3 03 190            Infektion med ekvint herpesvirus  Ekvint herpesvirus typ 1
+                    typ 1 utom abortform (3 03 086)   (EHV-1)
+                    och centralnervös form (3 03
+                    087)
+
+3 03 088 a,f Rots (glanders)                          Burkholderia mallei
+
+3 03 089 f Virusarterit (EVA)                         EA-virus
+
+** 4 03 090         Hästkoppor (horse pox)            Hästkoppvirus
+
+4 03 091            Skabb                             Psoroptes spp., Sarcoptes
+                                                      spp.
+
+4 03 092            Kvarka                            Streptococcus equi subsp.
+                                                      equi
+
+** 4 03 093         Bornasjuka                        Bornavirus
+
+Sjukdomar hos gris
+
+Kod                 Sjukdom                           Smittämne
+
+1 04 094            Vesikulär svinsjuka (swine SVD-virus
+                    vesicular disease)
+
+1 04 095 a,f Afrikansk svinpest                       ASF-virus
+
+1 04 096 a,f Klassisk svinpest                        CSF-virus
+
+1 04 097 f          Porcine reproductive and PRRS-virus
+                    respiratory syndrome (PRRS)
+
+3 04 098            Cysticerkos                       Taenia         solium,
+
+                                                      Cysticercus cellulosae
+
+3 04 099            Transmissible gastroenteritis     TGE-virus
+
+3 04 100            Nipah-virus-encephalit            Nipah-virus
+
+4 04 101            Nyssjuka (atrofisk rinit)         toxinproducerande
+                                                      Pasteurella multocida
+
+* 4 04 102          Encephalit   orsakad           av Porcint teschovirus
+                    teschovirus
+
+4 04 103            Porcine epidemic diarrhoea        PED-virus
+
+4 04 104            Influensa                         Svininfluensavirus
+
+4 04 105            Pandemisk influensa A             Influensa A typ (H1N1)
+                                                      2009
+
+4 04 106            Tarmbrand                         Clostridium perfringens
+                                                      typ C
+
+                                                                                                                            29
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+Sjukdomar hos fåglar
+
+Kod                                          Sjukdom                     Smittämne
+
+1 05 107 a,f Newcastlesjuka hos fjäderfä och högpatogent
+
+                                             andra fåglar i fångenskap   paramyxovirus typ 1
+
+1 05 108 a,f Aviär influensa                                             HPAI-virus
+
+1 05 109 f                                   Aviär influensa hos fjäderfä och LPAI-virus typ H5 och
+
+                                             andra fåglar i fångenskap   H7
+
+** 2 05 110 f Hönstyfus                                                  Salmonella Gallinarum
+
+** 2 05 111 f Pullorumsjuka                                              S. Pullorum
+
+** 2 05 191 f Salmonella arizonae                                        S. arizonae
+
+3 05 112                                     Infektion med lågpatogent lågpatogent
+                                             paramyxovirus hos fjäderfä och Paramyxovirus-1
+                                             andra fåglar i fångenskap
+
+3 05 113                                     Duvparamyxovirus hos fåglar högpatogent
+
+                                             som lever i vilt tillstånd  paramyxovirus-typ 1
+
+                                                                         (PPMV-1)
+
+3 05 114                                     Infektion med lågpatogent lågpatogent
+                                             paramyxovirus hos fåglar som paramyxovirus-1
+                                             lever i vilt tillstånd
+
+3 05 115 f                                   Aviär influensa hos fåglar som LPAI-virus typ H5, H7
+
+                                             lever i vilt tillstånd      och H9
+
+3 05 116                                     Infektiös laryngotrakeit hos höns ILT-virus
+
+3 05 117                                     Virushepatit hos anka       Ankhepatitvirus
+
+* 3 05 118                                   Gumborosjuka (virulent form) IBD-virus
+
+3 05 119 f                                   Mycoplasmainfektion med M. Mycoplasma
+
+                                             gallisepticum               gallisepticum
+
+3 05 120 f                                   Papegojsjuka                Chlamydofila psittaci
+                                             (psittacos/ornithos)
+
+3 05 121                                     Aviär rhinotrakeit (ART)    Aviärt metapneumovirus
+
+3 05 122 f                                   Mycoplasmainfektion med M. Mycoplasma meleagridis
+                                             meleagridis
+
+3 05 192                                     Mycoplasmainfektion med M. Mycoplasma synoviae
+                                             synoviae
+
+3 05 193                                     Infektiös bronkit (IB)      IB-virus
+
+4 05 123                                     Virusenterit hos anka       Ankenteritvirus
+
+4 05 124                                     Poxvirusinfektion hos fjäderfä Poxvirus
+
+4 05 125                                     Egg drop syndrome           EDS-virus
+
+4 05 126                                     Campylobacterförekomst hos termofila Campylobacter
+
+                                             slaktfjäderfä               spp.
+
+                                         30
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                SJVFS 2026:3
+                                                                                        Bilaga 1
+
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+                                                                        anmälningsskyldighet
+
+Sjukdomar hos hardjur
+
+Kod                     Sjukdom                           Smittämne
+
+3 06 127                Myxomatos                         Myxomavirus
+3 06 128                Kaningulsot                       RVHD-virus
+
+Sjukdomar hos bin       Sjukdom                           Smittämne
+        Kod
+                        Lilla kupskalbaggen               skalbaggar av typen
+          3 07 129 f                                      Aethina tumida
+
+          3 07 130 f    Tropilaelapskvalster              Tropilaelaps spp.
+          3 07 131 f
+          3 07 132 f    Amerikansk yngelröta              Paenibacillus larvae
+          3 07 133
+                        Varroakvalster (Varroasjuka) Varroa destructor
+          3 07 134
+                        Acarapisosis (kvalstersjuka, Acarapis woodi
+                        trakékvalster)
+
+                        Europeisk yngelröta               Melissococcus plutonius
+
+Sjukdomar hos fisk      Sjukdom                           Smittämne
+        Kod
+                        Viral hemorrhagisk septikemi      VHS-virus
+          1 08 135 f
+          1 08 136      (VHS)                             SVC-virus
+          1 08 137 f                                      IHN-virus
+          1 08 138 f    Spring viraemia of carp (SVC)
+                                                          ILA-virus
+          1 08 139      Infektiös hematopoietisk nekros
+          3 08 140 a,f
+          3 08 141      (IHN)
+          3 08 142 f
+          3 08 143      Infektiös laxanemi (ILA)
+          3 08 144
+          3 08 194      (infectious salmon anaemia)
+          4 08 145
+                        (ISA)
+
+                        Infektiös pankreasnekros (IPN)    IPN-virus          utom
+                                                          genogrupp 2
+                        utom genogrupp 2 (4 08 152)       EHN-virus
+
+                        Epizootisk      hematopoietisk
+
+                        nekros (EHN)
+
+                        Infektion med Gyrodactylus        Gyrodactylus salaris
+
+                        salaris
+
+                        Koiherpesvirus (KHV)              Koiherpesvirus
+                                                          Aphanomyces invadans
+                        Epizootiskt ulcerativt syndrom
+
+                        (EUS)
+
+                        Red sea bream iridoviral disease  Red sea bream iridovirus
+
+                        (RSIVD)
+
+                        Infektion med salmonid            SA-virus
+
+                        alphavirus (SAV)
+
+                        Oncorhynchus          masou-      Oncorhynchus masou-
+                                                          virus
+                        virusinfektion
+
+                                                                                                                            31
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+Kod                                          Sjukdom                         Smittämne
+
+4 08 146                                     annan rabdovirusinfektion än    Rhabdovirus
+4 08 147                                     hemorrhagisk septikemi
+                                             annan herpesvirusinfektion hos  Herpesvirus
+4 08 148                                     laxfisk än Oncorhynchus masou-
+4 08 149                                     virusinfektion                  Renibacterium
+4 08 150                                     Renibakterios (BKD)             salmoninarum
+4 08 151                                                                     Tetracapsula
+4 08 152                                     Proliferativ njurinflammation   bryosalmonae/renicola
+4 08 153                                     (PKD)                           Yersinia ruckeri
+                                             Yersinios (ERM)                 Aeromonas salmonicida
+                                             Furunkulos (ASS)                subsp. Salmonicida
+                                                                             IPN-virus genogrupp 2
+                                             Infektiös pankreasnekros (IPN)  (tidigare serotyp ab)
+                                             genogrupp 2                     Iridovirus
+                                             Viral erythrocytisk nekros
+                                             (VEN) (piscine erythrocytic
+                                             necrosis) (PEN)
+
+Sjukdomar hos blötdjur
+
+Kod                                          Sjukdom                         Smittämne
+
+3 09 154 f Bonamios                                                          Bonamia ostreae
+
+3 09 155 f Bonamios                                                          B. exitiosa
+
+3 09 156 f Marteilios                                                        Marteilia refringens
+
+3 09 157                                     Infektion med Xenohaliotis Xenohaliotis
+
+                                             californiensis                  californiensis
+
+3 09 158                                     Infektion med abalone-liknande Abalone herpes-like virus
+
+                                             herpesvirus                     AbHV
+
+3 09 159 a,f Perkinsos                                                       Perkinsus marinus
+
+3 09 160                                     Perkinsos                       P. olseni
+
+4 09 161 a,f Mikrocytos                                                      Mikrocytos mackini
+
+4 09 162                                     Mikrocytos                      Bonamia roughleyi (f.d
+                                                                             Microcytos roughleyi)
+
+4 09 163                                     Haplosporidios                  Haplosporidium nelsoni,
+                                                                             H. costalis
+
+4 09 164                                     Iridovirus                      Iridovirus
+
+Sjukdomar hos kräftdjur
+
+Kod                                          Sjukdom                         Smittämne
+
+3 10 165 f                                   Vitprickig      kräftdjurssjuka White spot syndrome
+
+                                             (White spot disease) (WSD)      virus (WSSV)
+
+                                         32
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                SJVFS 2026:3
+                                                                                        Bilaga 1
+
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+                                                                        anmälningsskyldighet
+
+Kod              Sjukdom                         Smittämne
+
+3 10 166 a,f Yellowhead disease (YHD)            Yellowhead          virus
+
+                                                 genotyp 1 (YHV1)
+
+3 10 167 a,f Taura-syndrom (TS)                  Taura syndrome virus
+                                                 (TSV)
+
+3 10 168         Infectious hypodermal och Infectious hypodermal
+
+                 haematopoietic necrosis (IHHN) and         haematopoietic
+
+                                                 necrosis virus (IHHNV)
+
+3 10 169         Kräftpest                       Aphanomyces astaci
+
+3 10 170         Infektiös myonekros             Infectious myonecrosis
+                                                 virus (IMNV)
+
+3 10 171         White tail disease              Macrobrachium
+                                                 rosenbergii nodavirus
+                                                 (MrNV) and Extra small
+                                                 virus (XSV)
+
+3 10 172         Necrotising hepatopancreatitis  NHP-bakterie (NHPB)
+                                                 Hepatobacter penaei
+
+3 10 195         Acute hepatopancreatic necrosis Vibrio parahaemolyticus
+                 disease (AHPND)
+
+Sjukdomar hos amfibier
+
+Kod              Sjukdom                         Smittämne
+
+3 11 173         Infektion med Batrachochytrium Batrachochytrium
+3 11 196 f
+3 11 174         dendrobatidis                   dendrobatidis
+
+                 Infektion med Batrachochytrium Batrachochytrium
+
+                 salamandrivorans                salamandrivorans
+
+                 Infektion med ranavirus         Ranavirus
+
+Sjukdomar hos hund och katt
+
+      Kod        Sjukdom                         Smittämne
+
+** 3 12 175      Leishmanios                     Leishmania spp.
+       4 12 176
+                 Smittsam       leverinflammation CAV-1
+       4 12 177  (HCC)
+       4 12 178
+** 4 12 179      Dirofilarios                    Dirofilaria spp.
+** 4 12 180
+                 Valpsjuka                       Valpsjukevirus
+       4 12 181
+                 FeLV-infektion hos katt         FeLV
+
+                 Immunbristvirusinfektion hos FIV
+                 katt
+
+                 Fransk hjärtmask hos hunddjur Angiostrongylus vasorum
+
+                                                                                                                            33
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 1
+Förteckning över koder m.m. för djursjukdomar och smittämnen som omfattas av
+anmälningsskyldighet
+
+      Kod                                    Sjukdom                         Smittämne
+
+** 4 12 182                                  Babesios hos hund               Babesia canis
+** 4 12 183
+** 4 12 184                                  Babesios hos hund               B. gibsoni
+
+       4 12 185                              Monocytär ehrlichios (Canine Ehrlichia canis
+                                             monocytic ehrlichiosis) hos
+                                             hund och katt
+
+                                             Smittsamt venerisk tumör hos CTVT-celler
+                                             hund
+
+Övriga sjukdomar                             Sjukdom                         Smittämne
+        Kod
+                                             CWD hos hjortdjur               Prion (PrPSc)
+          1 99 197
+          1 99 186 F                         Filovirusinfektion hos primater Filovirus
+          3 99 187
+          4 99 188                           Kamelkoppor                     Kamelkoppvirus
+          4 99 999
+                                             Apkoppor                        Apkoppvirus
+(SJVFS 2025:10).
+                                             Djursjukdomar som normalt inte
+                                             förekommer i landet och som
+                                             inte har annan kod i denna
+                                             bilaga.
+
+                                         34
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                          SJVFS 2026:3
+                                                                                                  Bilaga 2
+
+Uppgifter som ska lämnas vid anmälan av klinisk misstanke om hästsjukdom (3 kap. 7 § 3
+                                                                                      jämförd med 22 §)
+
+Bilaga 2
+Uppgifter som ska lämnas vid anmälan av klinisk misstanke om
+hästsjukdom (3 kap. 7 § 3 jämförd med 22 §)
+
+1. Uppgifter om anmälande veterinär  postadress),        telefonnummer,
+   Namn, adress (postnummer och
+
+mobiltelefonnummer, e-postadress.
+
+2. Uppgifter om sjukdom
+   Misstänkt sjukdom, symptom
+
+3. Uppgifter om djurägare                                telefonnummer,
+   Namn, adress (postnummer och postadress),
+
+mobiltelefonnummer, e-postadress.
+   Anläggningens registreringsnummer, kommun, län.
+
+4. Uppgifter om djurets uppstallnings- eller vistelseplats (om annan än
+djurägarens adress)
+
+   Uppstallnings-/vistelseplats, ev. djurhållare, adress (postnummer och
+postadress), telefonnummer, mobiltelefonnummer, e-postadress.
+
+   Anläggningens registreringsnummer, kommun, län.
+
+5. Uppgifter om djuret/djuren
+   Djur med symptom: typ av hästdjur, ras/raser, antal.
+   Övriga djur i anläggningen: djurslag, ras, antal.
+
+6. Övriga uppgifter
+   Uppgifter om kontakter den närmast föregående tiden (tävlingar, transporter,
+
+inköp försäljning, djursjukhus eller annan veterinärinrättning etc.).
+   Om djuret är importerat, uppgift om från vilket land inom EU eller land
+
+utanför EU samt, om relevant, ort för tullkontroll eller karantän.
+   Uppgifter om isolering har rekommenderats. Om isolering har
+
+rekommenderats, från vilket datum samt om rekommendationen gäller hela
+djurstallet eller endast sjuka djur.
+Uppgift om provtagning har skett och i så fall vilket datum, provmaterial,
+provtagande veterinär och laboratorium.
+
+                                                                                                                            35
+Godkänd 2026-02-26 av Olof Johansson
+                                         SJVFS 2026:3
+                                         Bilaga 3
+                                         Uppgifter som ska lämnas vid anmälan av preliminär diagnos av ESBLCARBA, MRSA och
+                                         MRSP (3 kap. 7 § 4 jämförd med 23 §)
+
+                                Bilaga 3
+                                Uppgifter som ska lämnas vid anmälan av preliminär diagnos av
+                                ESBLCARBA, MRSA och MRSP (3 kap. 7 § 4 jämförd med 23 §)
+
+                                   1. Uppgifter om anmälande laboratorium eller veterinär ansvarig för
+                                   provtagningen
+
+                                       Utfärdande laboratories journalnummer, Statens veterinärmedicinska anstalts
+                                   uppdragsnummer om sådant finns.
+
+                                       Namn, adress (postnummer och postadress), telefonnummer,
+                                   mobiltelefonnummer, e-postadress, kontaktperson med direkttelefonnummer
+                                   och e-postadress.
+
+                                   2. Uppgifter om djurägare
+                                       Namn, adress (postnummer och postadress), telefonnummer,
+
+                                   mobiltelefonnummer, e-postadress.
+                                       Om relevant: anläggningens registreringsnummer, kommun, län.
+
+                                   3. Uppgifter om djurets uppstallnings- eller vistelseplats (om annan än
+                                   djurägarens adress)
+
+                                       Uppstallnings-/vistelseplats/fastighetsbeteckning, ev. djurhållare, adress
+                                   (postnummer och postadress), telefonnummer, mobiltelefonnummer, e-
+                                   postadress.
+
+                                       Anläggningens registreringsnummer, kommun, län.
+
+                                   4. Uppgifter om djuret
+                                       Djurslag, ras, namn och/eller ID-beteckning (fullständigt ID), ålder.
+
+                                   5. Uppgifter om övriga djur på anläggningen eller i hemmet
+                                       Djurslag, ras, antal.
+
+                                   6. Uppgifter om den behandlande veterinär som har meddelats (om aktuellt)
+                                       Namn, adress, telefonnummer, mobiltelefonnummer och e-postadress
+
+                                   7. Uppgifter om test
+                                       Ange det som är relevant av följande:
+                                       a) Isolat av bakterier tillhörande familjen Enterobacterales visar nedsatt
+
+                                   känslighet för karbapenemer vid testning med fenotypiska metoder,
+                                       b) isolat av Staphylococcus aureus visar nedsatt känslighet för oxacillin,
+
+                                   cefoxitin eller annan cefalosporin (ange vilken) vid testning med fenotypiska
+                                   metoder eller
+
+                                       c) isolat av Staphylococcus pseudintermedius visar nedsatt känslighet för
+                                   oxacillin, cefoxitin eller annan cefalosporin (ange vilken) vid testning med
+                                   fenotypiska metoder.
+
+                                         36
+Godkänd 2026-02-26 av Olof Johansson
+                                                                              SJVFS 2026:3
+                                                                                      Bilaga 4
+
+Uppgifter som ska lämnas vid anmälan av indexfall av salmonella (3 kap. 25 §)
+
+Bilaga 4
+Uppgifter som ska lämnas vid anmälan av indexfall av salmonella (3
+kap. 25 §)
+
+1. Uppgifter om anmälaren
+   Namn, tjänsteställe, adress (postnummer och postadress), telefonnummer,
+
+mobiltelefonnummer, e-postadress.
+
+2. Uppgifter om ärendet
+   Utfärdande laboratories journalnummer. Statens veterinärmedicinska anstalts
+
+uppdragsnummer om sådant finns.
+
+3. Uppgifter om djurägare                           telefonnummer,
+   Namn, adress (postnummer och postadress),
+
+mobiltelefonnummer, e-postadress.
+   Anläggningens registreringsnummer, kommun, län.
+
+4. Uppgifter om djurets uppstallnings- eller vistelseplats (om annan än
+djurägarens adress)
+
+   Uppstallnings-/vistelseplats, ev. djurhållare, adress (postnummer och
+postadress), telefonnummer, mobiltelefonnummer, e-postadress.
+
+   Anläggningens registreringsnummer, kommun, län.
+
+5. Uppgifter om djuret
+   Djurslag och om relevant, produktionstyp, art eller ras, kön, ålder. Namn
+
+och/eller ID-beteckning (fullständigt ID). Om samma diagnos ställts på flera djur
+i samma kull, flock eller besättning, ange antal.
+
+   Djurets status: ange om djuret lever, är avlivat, har självdött eller om uppgift
+om djurets status saknas.
+
+6. Uppgifter om eventuella övriga djur på anläggningen eller i hemmet
+   Djurslag, ras, antal.
+
+7. Uppgifter om provtagaren
+   Namn, adress (postnummer och postadress), telefonnummer,
+
+mobiltelefonnummer, e-postadress. Journalnummer om sådant finns.
+   Ange om provtagaren är djurägaren, veterinär eller djursjukhus, laboratorium,
+
+slakteri, destruktionsanläggning eller annan. Om annan, ange vem.
+
+8. Uppgifter om provtagningen
+   Provmaterial, ange vad.
+   Datum för provtagning. Ange om provet är taget med anledning av
+
+rutinprovtagning, slaktkontroll, införselvillkor, viltövervakning, misstanke om
+
+                                                                                                                            37
+Godkänd 2026-02-26 av Olof Johansson
+                                         SJVFS 2026:3
+                                         Bilaga 4
+                                         Uppgifter som ska lämnas vid anmälan av indexfall av salmonella (3 kap. 25 §)
+
+                                   sjukdom eller annan anledning. Vid misstanke om sjukdom ange orsak. Vid
+                                   annan anledning ange vilken.
+                                   9. Uppgifter om sjukdom och smittämne samt diagnos
+
+                                       Koden för sjukdomen eller smittämnet enligt bilaga 1.
+                                       Namn på sjukdomen och smittämnet.
+                                       Om typbestämd, ange typ.
+                                       Vid salmonelladiagnos ställd genom bakteriologisk odling anges typ av prov:
+                                   halsskinn från fjäderfä, obduktion, positiv odling från flera organ, lymfknuta,
+                                   träckprov, sockprov, miljöprov/dammprov eller annan typ av prov. Vid annan
+                                   typ ange vad.
+                                       Vid påvisande av antikroppar i enkelprov ange titer 1 värde samt datum.
+                                   10. Övriga uppgifter
+                                   Om djuret är importerat, uppgift om från vilket land inom EU eller land utanför
+                                   EU samt, om relevant, ort för tullkontroll eller karantän.
+
+                                         38
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                          SJVFS 2026:3
+                                                                                                  Bilaga 5
+
+Uppgifter som ska lämnas vid anmälan av indexfall av djursjukdomar eller smittämne hos
+                                                                      vattenlevande djur (3 kap. 25 §)
+
+Bilaga 5
+Uppgifter som ska lämnas vid anmälan av indexfall av
+djursjukdomar eller smittämne hos vattenlevande djur (3 kap. 25 §)
+
+1. Uppgifter om anmälaren
+   Namn, tjänsteställe, adress (postnummer och postadress), telefonnummer,
+
+mobiltelefonnummer, e-postadress.
+
+2. Uppgifter om ärendet
+   Utfärdande laboratories journalnummer. Statens veterinärmedicinska anstalts
+
+uppdragsnummer om sådant finns.
+
+3. Uppgifter om djurägare                           telefonnummer,
+   Namn, adress (postnummer och postadress),
+
+mobiltelefonnummer, e-postadress.
+   Anläggningens registreringsnummer, kommun, län.
+
+4. Uppgifter om djurens vistelseplats
+   Odlingens läge, vattensystem eller vattenområde, vattensystemets kod.
+   Om kassodling eller landbaserad odling.
+   Anläggningens registreringsnummer, kommun, län.
+
+5. Uppgifter om djuren
+   Ange det som är relevant av följande:
+   - odlad fisk, prydnadsfisk, vild fisk, odlade blötdjur, vilda blötdjur, odlade
+
+kräftdjur eller vilda kräftdjur samt
+   - art, om kombiodling även övriga arter, och ålder.
+   Djurens status: ange om djuret lever, är avlivat, har självdött eller om uppgift
+
+om djurets status saknas.
+
+6. Uppgifter om provtagaren
+   Namn, adress (postnummer och postadress), telefonnummer,
+
+mobiltelefonnummer, e-postadress. Journalnummer om sådant finns.
+   Ange om provtagaren är djurägaren, veterinär eller djursjukhus, laboratorium,
+
+slakteri, destruktionsanläggning eller annan. Om annan, ange vem.
+
+7. Uppgifter om provtagningen
+   Provmaterial, ange vad.
+
+Datum för provtagning. Ange om provet är taget med anledning av
+rutinprovtagning, slaktkontroll, införselvillkor, viltövervakning, misstanke om
+sjukdom eller annan anledning. Vid misstanke om sjukdom ange orsak. Vid
+annan anledning ange vilken.
+
+                                                                                                                            39
+Godkänd 2026-02-26 av Olof Johansson
+                                         SJVFS 2026:3
+                                         Bilaga 5
+                                         Uppgifter som ska lämnas vid anmälan av indexfall av djursjukdomar eller smittämne hos
+                                         vattenlevande djur (3 kap. 25 §)
+
+                                   8. Uppgifter om sjukdom och smittämne samt diagnos
+                                       Koden för sjukdomen eller smittämnet enligt bilaga 1.
+                                       Namn på sjukdomen och smittämnet.
+                                       Om typbestämd, ange typ.
+
+                                   Ange om diagnosen är ställd genom bakteriologisk odling, obduktion,
+                                   parasitologisk undersökning, mikroskopi, PCR, preparatundersökning,
+                                   påvisande av antikroppar i enkelprov, påvisande av antikroppar i parprov,
+                                   virusisolering eller annan undersökning. Om annan ange vilken.
+                                   9. Övriga uppgifter
+                                   Om djuret/en är importerat/de, uppgift om från vilket land inom EU eller land
+                                   utanför EU samt, om relevant, ort för tullkontroll eller karantän.
+
+                                         40
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                            SJVFS 2026:3
+                                                                                                                    Bilaga 6
+
+                   Uppgifter som ska lämnas vid anmälan av indexfall av djursjukdomar eller smittämne (3
+                                                                                                        kap. 24 och 25 §§)
+
+            Bilaga 6
+            Uppgifter som ska lämnas vid anmälan av indexfall av
+            djursjukdomar eller smittämne (3 kap. 24 och 25 §§)
+
+             1. Uppgifter om anmälare
+                 Namn, tjänsteställe, adress (postnummer och postadress), telefonnummer,
+
+             mobiltelefonnummer, e-postadress.
+
+             2. Uppgifter om ärendet
+                 Utfärdande laboratoriums journalnummer. Statens veterinärmedicinska
+
+             anstalts uppdragsnummer om sådant finns.
+
+             3. Uppgifter om djurägare
+                 Namn, adress (postnummer och postadress), telefonnummer,
+
+             mobiltelefonnummer, e-postadress.
+                 Anläggningens registreringsnummer om sådant finns, kommun, län.
+
+             4. Uppgifter om djurets uppstallnings- eller vistelseplats, alternativt
+             fyndplats (om annan än djurägarens adress)
+
+                 Uppstallnings-/vistelseplats eller fyndplats, ev. djurhållare, adress
+             (postnummer och postadress), telefonnummer, mobiltelefonnummer, e-
+             postadress.
+
+                 Anläggningens registreringsnummer om sådant finns, kommun, län.
+
+             5. Uppgifter om djuret
+                 Djurslag och om relevant, produktionstyp, art eller ras, kön, ålder. Namn
+
+             och/eller ID-beteckning (fullständigt ID). Om samma diagnos ställts på flera djur
+             i samma kull, flock eller bestättning, ange antal.
+
+                 Djurets status: ange om djuret lever, är avlivat, har självdött eller om uppgift
+             om djurets status saknas.
+
+             6. Uppgifter om eventuella övriga djur på anläggningen eller i hemmet
+                 Djurslag, ras, antal.
+
+             7. Uppgifter om provtagaren
+                 Namn, adress (postnummer och postadress), telefonnummer,
+
+             mobiltelefonnummer, e-postadress. Journalnummer om sådant finns.
+                 Ange om provtagaren är djurägaren, veterinär eller djursjukhus, laboratorium,
+
+             slakteri, destruktionsanläggning, bitillsynsman eller annan. Om annan, ange
+             vem.
+
+             8. Uppgifter om provtagningen
+                 Provmaterial, ange vad.
+
+                                                                                                                            41
+Godkänd 2026-02-26 av Olof Johansson
+                                         SJVFS 2026:3
+                                         Bilaga 6
+                                         Uppgifter som ska lämnas vid anmälan av indexfall av djursjukdomar eller smittämne (3
+                                         kap. 24 och 25 §§)
+
+                                       Datum för provtagning. Ange om provet är taget med anledning av
+                                   rutinprovtagning, slaktkontroll, införselvillkor, viltövervakning, misstanke om
+                                   sjukdom eller annan anledning. Vid misstanke om sjukdom ange orsak. Vid
+                                   annan anledning ange vilken.
+                                   9. Uppgifter om sjukdom och smittämne, symptom samt diagnos
+
+                                       Koden för sjukdomen eller smittämnet enligt bilaga 1.
+                                       Namn på sjukdomen och smittämnet.
+                                       Om typbestämd, ange typ.
+                                       Ange om uppgift om diagnosen är ställd genom bakteriologisk odling,
+                                   obduktion, parasitologisk undersökning, mikroskopi, PCR,
+                                   preparatundersökning, påvisande av antikroppar i enkelprov, påvisande av
+                                   antikroppar i parprov, virusisolering eller annan undersökning. Om annan ange
+                                   vilken.
+                                   10. Övriga uppgifter
+                                   Om djuret är importerat, uppgift om från vilket land inom EU eller land utanför
+                                   EU samt, om relevant, ort för tullkontroll eller karantän.
+
+                                         42
+Godkänd 2026-02-26 av Olof Johansson
+                                                                    SJVFS 2026:3
+                                                                            Bilaga 7
+
+                        Program för övervakning av sjukdomar (4 kap. 8 §)
+
+Bilaga 7
+Program för övervakning av sjukdomar (4 kap. 8 §)
+
+Program för övervakning av sjukdomar på anläggningar med höns och kalkoner
+utan krav på godkännande där avsikten är att samtidigt hålla fler än 1000
+avelsfjäderfän (4 kap. 4 § andra stycket 1)
+
+Med provtagning i nedanstående tabeller avses blodprov.
+
+Provtagning för Salmonella Pullorum och Salmonella Gallinarum
+
+Arter                   Tidpunkt          för Antal fåglar som ska
+                        provtagning             provtas per flock
+
+Höns (Gallus gallus)    Vid värpstart               60
+
+Kalkon      (Meleagris Vid värpstart                60
+
+gallopavo)
+
+Provtagning för Mycoplasma gallisepticum
+
+Arter                   Tidpunkt          för Antal fåglar som ska
+                        provtagning             provtas per flock
+
+Höns (Gallus gallus)    Vid 16 veckors ålder, vid 60
+                        värpstart och därefter var
+                        90:e dag
+
+Kalkon      (Meleagris Vid 20 veckors ålder, vid 60
+gallopavo)                   värpstart och därefter var
+                             90:e dag
+
+Provtagning för Mycoplasma meleagridis
+
+Arter                   Tidpunkt          för       Antal fåglar som ska
+                                                    provtas per flock
+Kalkon                  provtagning
+gallopavo)                                          60
+            (Meleagris  Vid 20 veckors ålder, vid
+                        värpstart och därefter var
+                        90:e dag
+
+Provtagning för Egg drop syndrome
+
+Arter                   Tidpunkt          för Antal fåglar som ska
+                        provtagning             provtas per flock
+Höns (Gallus gallus)
+                        Vid värpstart            30
+
+Program för övervakning av sjukdomar på godkända fjäderfäanläggningar
+enligt artikel 94.1 d i förordning (EU) 2016/429 (4 kap. 4 § andra stycket 3)
+
+                                                                                                                            43
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:3
+Bilaga 7
+Program för övervakning av sjukdomar (4 kap. 8 §)
+
+Utöver vad som anges i bilaga I del 4 punkt 2 i kommissionens delegerade
+förordning (EU) 2019/2035 ska provtagning ske i den omfattning som anges i
+tabellen nedan.
+
+Med provtagning avses blodprov.
+
+Provtagning för Egg drop syndrome
+
+Arter                                        Tidpunkt       för Antal fåglar som ska
+                                             provtagning          provtas per flock
+Höns (Gallus gallus)
+                                             Vid värpstart         30
+
+                                         44
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                           Östertälje Tryckeri AB, Skarpnäck, 2026
+
+                                                                                                                            45
+Godkänd 2026-02-26 av Olof Johansson
+

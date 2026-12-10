@@ -1,0 +1,820 @@
+Statens jordbruksverks                                                                                                          SJVFS 2025:29
+författningssamling
+                                                                                                                                Saknr L 152
+ISSN 1102–0970
+                                                                                                                                Utkom från trycket
+Statens jordbruksverks föreskrifter och allmänna råd om                                                                         den 7 november 2025
+djurförsöksetisk prövning;
+
+beslutade den 6 november 2025.
+
+   Statens jordbruksverk föreskriver1,2, med stöd av 4 kap. 2 §, 5 kap. 3 §, 7
+kap. 2, 10, 12 och 18 §§, samt 11 kap. 2 § djurskyddsförordningen
+(2019:66), följande.
+
+   Dessutom beslutar Jordbruksverket följande allmänna råd.
+
+INNEHÅLL
+1 kap. Inledande bestämmelser .................................................................2
+
+   Ömsesidigt erkännande ............................................................................5
+2 kap. De regionala djurförsöksetiska nämndernas organisation och
+arbetsform ...................................................................................................6
+
+   Beredningsgrupp ......................................................................................7
+   Nämndsammanträde och beredningsmöte................................................7
+3 kap. Den regionala djurförsöksetiska nämndens prövning.................8
+   Klassificering av djurförsökets svårhetsgrad ...........................................9
+   Den regionala djurförsöksetiska nämndens beslut .................................10
+   Ansökan om ändring av ett befintligt etiskt godkännande av djurförsök
+   ................................................................................................................11
+   Utvärdering i efterhand ..........................................................................12
+4 kap. Den regionala djurförsöksetiska nämndens möjlighet att
+meddela undantag.....................................................................................12
+   Undantag från bestämmelser om hållande av försöksdjur .....................14
+
+                 1 Europaparlamentets och rådets direktiv 2010/63/EU av den 22 september 2010 om skydd av djur som
+                 används för vetenskapliga ändamål (EUT L 276, 20.10.2010, s. 33, Celex 32010L0063).
+                 2 Anmälan har gjorts enligt Europaparlamentets och rådets direktiv (EU) 2015/1535 av den 9 september 2015
+                 om ett informationsförfarande beträffande tekniska föreskrifter och beträffande föreskrifter för
+                 informationssamhällets tjänster (EUT L 241, 17.9.2015, s. 1, ELI: http://data.europa.eu/eli/dir/2015/1535/oj,
+                 (Celex 32015L1535), anmälningsnummer 2025/0332/SE.
+
+                                                                                                                     1
+
+Godkänd 2025-11-06 av Anna Olofsson
+SJVFS 2025:29
+
+1 kap. Inledande bestämmelser
+
+1 § Grundläggande bestämmelser om etisk prövning av djurförsök finns i
+7 kap. djurskyddslagen (2018:1192) och 7 kap. djurskyddsförordningen
+(2019:66).
+
+2 § Föreskrifter om försöksdjursverksamhet finns i Statens jordbruksverks
+föreskrifter och allmänna råd (SJVFS 2025:28) om försöksdjursverksamhet.
+
+   Av 2 kap. 19–26 §§ samma föreskrifter framgår att vissa djurförsök får
+utföras utan etiskt godkännande av djurförsök.
+
+3 § I dessa föreskrifter används följande begrepp med nedan angiven
+
+betydelse.
+
+Begrepp                                             Betydelse
+
+3R-principen                                        Principen för att ersätta (replace)
+                                                    djurförsök med djurförsöksfria
+                                                    eller helt djurfria metoder, att
+                                                    minska (reduce) antalet djur i
+                                                    djurförsök och förfina (refine)
+                                                    användningen av djur i djurförsök
+                                                    för att minska deras lidande eller
+                                                    öka deras välfärd.
+
+Adjuvans                                            Medel som förstärker effekten av
+                                                    annan behandling eller
+                                                    motsvarande.
+
+Ascitesmetod                                        In vivo-teknik som innebär odling
+                                                    i bukhålan av hybridom med
+                                                    förmåga att bilda monoklonala
+                                                    antikroppar.
+
+Avbrytningspunkt                                    Den i förväg satta gränsen för ett
+                                                    djurs lidande då djuret av
+                                                    djurskyddsskäl ska tas ur ett
+                                                    djurförsök oavsett om försökets
+                                                    slutpunkt har uppnåtts.
+
+Destinationsuppfödning                              Uppfödning av djur avsedda för
+                                                    att användas i djurförsök.
+
+Djurförsök                                          Begreppet har i dessa föreskrifter
+                                                    samma betydelse som i 1 kap. 4 §
+                                                    djurskyddslagen (2018:1192).
+
+Etiskt godkännande av djurförsök                    Godkännande av ett djurförsök
+                                                    från etisk synpunkt av en regional
+                                                    djurförsöksetisk nämnd enligt 7
+
+                                                 2
+Godkänd 2025-11-06 av Anna Olofsson
+           Begrepp                                                SJVFS 2025:29
+           Expert
+           Föreståndare              Betydelse
+           Försöksdjur
+           Försöksdjursanläggning    kap. 9 § djurskyddslagen
+                                     (2018:1192).
+           Försöksdjursveterinär
+                                     Sådan person med särskild
+Godkänd 2025-11-06 av Anna Olofsson  kompetens som avses i 7 kap. 7 §
+                                     första stycket 2 djurskyddslagen
+                                     (2018:1192) och som är anställd
+                                     vid eller knuten till verksamhet
+                                     som avses i 7 kap. 2 § nämnda lag
+                                     för att utföra de uppgifter som
+                                     anges i dessa föreskrifter.
+
+                                     Sådan föreståndare som avses i 7
+                                     kap. 7 § första stycket 1
+                                     djurskyddslagen (2018:1192) och
+                                     som är anställd vid eller knuten till
+                                     verksamhet som avses i 7 kap. 2 §
+                                     nämnda lag för att utföra de
+                                     uppgifter som anges i dessa
+                                     föreskrifter.
+
+                                     Begreppet har i dessa föreskrifter
+                                     samma betydelse som i 1 kap. 3 §
+                                     djurskyddslagen (2018:1192).
+
+                                     En anläggning, byggnad, grupp av
+                                     byggnader eller andra lokaler för
+                                     försöksdjursverksamhet som
+                                     kräver tillstånd enligt 7 kap 2 §
+                                     djurskyddslagen (2018:1192) och
+                                     som har godkänts av
+                                     Jordbruksverket.
+                                     Försöksdjursanläggningar
+                                     inkluderar även laboratorielokaler
+                                     och andra utrymmen där
+                                     djurförsök utförs. Även utrymmen
+                                     som inte är helt slutna eller under
+                                     tak samt flyttbara anläggningar
+                                     omfattas av definitionen.
+
+                                     Sådan veterinär som avses i 7 kap.
+                                     7 § första stycket 2
+                                     djurskyddslagen (2018:1192) och
+                                     som är anställd vid eller knuten till
+                                     verksamhet som avses i 7 kap. 2 §
+                                     nämnda lag för att utföra de
+
+                                                                                    3
+SJVFS 2025:29               Betydelse
+
+Begrepp                     uppgifter som anges i dessa
+Försöksledare               föreskrifter.
+
+Generiska djurförsök        Den person som ska anges som
+Genetiskt modifierade djur  sökande på ett etiskt godkännande
+                            för djurförsök och som är anställd
+Hotade arter                vid eller knuten till verksamhet
+                            som avses i 7 kap. 2 §
+Hund                        djurskyddslagen (2018:1192) för
+Immunisering                att utföra de uppgifter som anges i
+Kalkon                      dessa föreskrifter.
+Lidande
+                            En serie standardiserade försök.
+
+                            Djur med förändrad arvsmassa där
+                            det genetiska materialet har
+                            ändrats genom gentekniska,
+                            kemiska eller andra liknande
+                            metoder inklusive avel med
+                            sådana djur.
+
+                            De arter som anges i bilaga A till
+                            rådets förordning (EG) nr 338/978
+                            av den 9 december 1996 om
+                            skyddet av arter av vilda djur och
+                            växter genom kontroll av handeln
+                            med dem3 och som inte omfattas
+                            av tillämpningsområdet för artikel
+                            7.1 i den förordningen.
+
+                            Djur tillhörande arten Canis lupus
+                            familiaris.
+
+                            Tillförsel av ett immunogent ämne
+                            det vill säga ett ämne som förmår
+                            inducera ett immunsvar och som
+                            ges i syfte att aktivera
+                            immunsystemet.
+
+                            Djur tillhörande arten Meleagris
+                            gallopavo.
+
+                            Fysiskt eller psykiskt lidande
+                            orsakat av t.ex. smärta, obehag,
+                            ångest, rädsla, bestående skada
+
+                                                             3 EGT L 61, 3.3.1997, s.1, ELI: http://data.europa.eu/eli/reg/1997/338/oj (Celex 31997R0338).
+
+                                                 4
+Godkänd 2025-11-06 av Anna Olofsson
+                                            SJVFS 2025:29
+
+Begrepp               Betydelse
+Populärvetenskaplig
+sammanfattning        eller förhindrande av att uttrycka
+Primat                naturligt beteende.
+Sedera
+Slutpunkt             Begreppet har i dessa föreskrifter
+                      samma betydelse som i 7 kap. 8 §
+Tamhöna               djurskyddsförordningen
+Tillståndshavare      (2019:66).
+Verksamhetstillstånd
+Zebrafink             Djur tillhörande ordningen
+                      Primates undantaget människor.
+
+                      Att ge läkemedel med lugnande
+                      effekt.
+
+                      Det planerade tillfället för
+                      avslutning av ett djurförsök när
+                      inga ytterligare observationer ska
+                      göras i försöket eller, när det gäller
+                      nya genetiskt modifierade
+                      djurstammar, när man inte längre
+                      kan observera eller förvänta sig att
+                      avkomman upplever lidande i lika
+                      stor eller större utsträckning än ett
+                      nålstick.
+
+                      Djur tillhörande arten Gallus
+                      gallus domesticus.
+
+                      Begreppet har i dessa föreskrifter
+                      samma betydelse som i 7 kap. 4 §
+                      1 djurskyddslagen (2018:1192).
+
+                      Begreppet har i dessa föreskrifter
+                      samma betydelse som de tillstånd
+                      som anges i 7 kap. 2 §
+                      djurskyddslagen (2018:1192).
+
+                      Djur       tillhörande  arten
+
+                      Taeniopygia guttata.
+
+Ömsesidigt erkännande
+
+4 § Av Europaparlamentets och rådets förordning (EU) 2019/515 av den
+19 mars 2019 om ömsesidigt erkännande av varor som är lagligen saluförda
+i en annan medlemsstat och om upphävande av förordning (EG) nr
+764/200862 följer att bestämmelserna i dessa föreskrifter inte gäller för
+varor som
+
+                                                                                                                     5
+Godkänd 2025-11-06 av Anna Olofsson
+                                                 SJVFS 2025:29
+
+                                              1. antingen är lagligen tillverkade eller saluförda i en annan medlemsstat
+                                          inom EU eller i Turkiet, eller
+
+                                              2. är lagligen tillverkade i ett EFTA-land som har undertecknat EES-
+                                          avtalet.
+
+                                              Bestämmelserna i dessa föreskrifter ska däremot gälla i de fall en behörig
+                                          myndighet i enlighet med Europaparlamentets och rådets förordning (EU)
+                                          2019/515 kan visa att varan i fråga inte uppnår en skyddsnivå som är
+                                          likvärdig med den som eftersträvas genom dessa föreskrifter.
+
+                                       2 kap. De regionala djurförsöksetiska nämndernas organisation
+                                       och arbetsform
+
+                                          1 § En regional djurförsöksetisk nämnd ska sammanträda så ofta det
+                                          behövs för att uppfylla kraven i dessa föreskrifter.
+
+                                          2 § En regional djurförsöksetisk nämnd ska fatta beslut i ett ärende senast
+                                          40 arbetsdagar efter att en fullständig och korrekt ansökan om etiskt
+                                          godkännande av djurförsök har kommit in till nämnden.
+
+                                          3 § Om det är motiverat av djurförsökets komplexitet eller
+                                          tvärvetenskapliga art, får den regionala djurförsöksetiska nämnden förlänga
+                                          den tidsperiod som avses i 2 §, med högst 15 arbetsdagar. Beslut om
+                                          förlängning och dess varaktighet ska motiveras och meddelas den sökande
+                                          innan den tidsperiod som avses i 2 § har löpt ut.
+
+                                          4 § En regional djurförsöksetisk nämnd ska så snart som möjligt meddela
+                                          sökanden
+
+                                              1. att den tagit emot ansökan om etiskt godkännande av djurförsök, och
+                                              2. när beslutet senast kommer att fattas under förutsättning att ansökan är
+                                          fullständig.
+
+                                          5 § En regional djurförsöksetisk nämnd ska kontrollera att ansökan om
+                                          etiskt godkännande av djurförsök innehåller de uppgifter som krävs enligt 2
+                                          kap. 13–17 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS
+                                          2025:28) om försöksdjursverksamhet.
+
+                                              Om ansökan är ofullständig eller felaktig ska den regionala
+                                          djurförsöksetiska nämnden så snart som möjligt underrätta sökanden om att
+                                          det behövs kompletterande uppgifter. Nämnden ska samtidigt meddela om
+                                          beslutet i ärendet kommer att fattas vid ett senare tillfälle.
+
+                                          6 § En regional djurförsöksetisk nämnd ska komplettera de
+                                          populärvetenskapliga sammanfattningarna med
+
+                                              1. den av nämnden fastställda svårhetsgraden,
+                                              2. eventuella tillägg eller ändringar som har beslutats, samt
+                                              3. eventuellt beslut om utvärdering i efterhand, inklusive vilka delar och
+                                          ur vilken aspekt.
+
+                                                 6
+Godkänd 2025-11-06 av Anna Olofsson
+                                                                                                   SJVFS 2025:29
+
+                Första stycket 2 gäller endast om tillägget eller ändringarna innebär att
+           de populärvetenskapliga sammanfattningarna annars skulle bli felaktiga.
+
+           7 § En regional djurförsöksetisk nämnd får kalla sökanden till
+           beredningsmöte och nämndens sammanträde för att inhämta upplysningar i
+           ärendet. Sökanden får delta vid mötet på distans.
+
+           8 § Tillståndshavare, föreståndare, försöksdjursveterinärer eller experter
+           som ansökan rör får närvara vid nämndens sammanträden och har rätt att
+           yttra sig.
+
+               Allmänna råd till 2 kap. 8 §
+               Tillståndshavare, föreståndare, försöksdjursveterinärer och experter
+               som har anmält att de avser att delta vid nämndens sammanträde bör få
+               ta del av ett komplett beslutsunderlag.
+
+           9 § En regional djurförsöksetisk nämnd ska föra protokoll vid sina
+           nämndsammanträden. Det ska framgå av protokollet vilka ärenden som har
+           behandlats och vilka beslut som har fattats.
+
+           10 § En kopia av protokollet enligt 9 § ska skickas till Jordbruksverket4.
+
+           Beredningsgrupp
+           11 § En beredningsgrupp i en regional djurförsöksetisk nämnd ska vara
+           sammansatt så att den består av lika många lekmän som forskare eller
+           representanter för dem som sköter försöksdjuren. Suppleanter får ingå i en
+           beredningsgrupp. Om nämnden anser att det finns särskilda skäl får en
+           beredningsgrupp ha en annan sammansättning. I sådana fall ska dock minst
+           en lekman och minst en forskare eller representant för de som sköter
+           försöksdjuren ingå.
+
+           12 § En beredningsgrupp ska ta fram ett motiverat förslag till beslut. Om
+           det är mer lämpligt får en beredningsgrupp i stället ta fram ett
+           beslutsunderlag där gruppen så långt det är möjligt har förberett ärendet
+           inför den regionala djurförsöksetiska nämndens sammanträde.
+
+           Nämndsammanträde och beredningsmöte
+           13 § Ledamöter som ska tjänstgöra vid ett sammanträde i den regionala
+           djurförsöksetiska nämnden ska före sammanträdet få tillgång till underlaget
+           enligt 12 §.
+
+                 4 Jordbruksverkets huvudkontor.
+
+                                                                                                                     7
+Godkänd 2025-11-06 av Anna Olofsson
+                                                 SJVFS 2025:29
+
+                                              Allmänna råd till 2 kap. 13 §
+                                               Ledamöterna bör ha tillgång till underlaget senast en vecka innan
+                                              nämndens sammanträde.
+
+                                          14 § En regional djurförsöksetisk nämnd ska informera Jordbruksverket5
+                                          om ansökningar och beslut om etiskt godkännande av djurförsök som är av
+                                          principiell betydelse.
+
+                                              Allmänna råd till 2 kap. 14 §
+                                              Ansökningar och beslut av principiell betydelse kan vara ärenden där
+                                              svåra etiska avvägningar eller bedömningar gjorts. Det kan också vara
+                                              ärenden som nämnden anser vara unika eller av en sådan karaktär att
+                                              nämnden anser att Jordbruksverket bör informeras.
+
+                                       3 kap. Den regionala djurförsöksetiska nämndens prövning
+
+                                          1 § En regional djurförsöksetisk nämnd ska vid prövningen av ansökan om
+                                          etiskt godkännande av djurförsök göra en lidande- och nyttoanalys av
+                                          försöket från etisk synpunkt där försöksdjurets lidande ska vägas mot den
+                                          förväntade nyttan som djurförsöket kan komma att resultera i för människor,
+                                          djur eller miljö.
+
+                                              Allmänna råd till 3 kap. 1 §
+                                              I de fall osäkerheten om konsekvenserna av ett djurförsök är stor bör den
+                                              regionala djurförsöksetiska nämnden endast godkänna att djurförsöket
+                                              utförs med ett mindre antal försöksdjur eller på annat sätt i begränsad
+                                              omfattning (pilotförsök).
+
+                                          2 § Den regionala djurförsöksetiska nämndens prövning ska säkerställa att
+                                          försökets syfte motiverar användningen av försöksdjur, samt att
+
+                                              1. djurförsöket är motiverat av vetenskapliga skäl,
+                                              2. djurförsöket sker av utbildningsskäl, eller
+                                              3. djurförsöket är lagstadgat.
+
+                                          3 § En regional djurförsöksetisk nämnd ska vid bedömningen av försöket
+                                          ta hänsyn till sakkunskap särskilt inom
+
+                                              1. för försöket relevanta vetenskapliga områden, däribland frågor om 3R,
+                                              2. utformning av djurförsök däribland den statistiska utformningen,
+                                              3. veterinärmedicinskt arbete inom försöksdjursvetenskap eller annat
+                                          veterinärmedicinskt kompetensområde, och
+                                              4. hållande och skötsel av de arter som avses att användas i djurförsöket.
+
+                                          4 § En regional djurförsöksetisk nämnd ska säkerställa att djurförsöket är
+                                          utformat så att det kan utföras på ett så skonsamt sätt som möjligt för
+                                          försöksdjuret samt så miljövänligt som möjligt.
+
+                                                             5 Jordbruksverkets huvudkontor.
+
+                                                 8
+Godkänd 2025-11-06 av Anna Olofsson
+                                                                                                   SJVFS 2025:29
+
+           Klassificering av djurförsökets svårhetsgrad
+
+           5 § Vid klassificeringen i svårhetsgrader enligt 7 kap. 10 §
+           djurskyddslagen (2018:1192) ska alla ingrepp på eller behandlingar av
+           försöksdjur inom ett definierat djurförsök beaktas.
+
+               Klassificeringen ska göras på grundval av de allvarligaste effekter som
+           det kan förväntas att ett enskilt försöksdjur kommer att uppleva efter att all
+           lämplig förfiningsteknik har tillämpats.
+
+           6 § Vid klassificeringen ska en regional djurförsöksetisk nämnd ta hänsyn
+           till typen av djurförsök samt i det enskilda fallet bedöma följande faktorer:
+
+               1. Typ av åtgärder och hantering av försöksdjuret.
+               2. Typ, intensitet, varaktighet, frekvens och eventuell kumulativ effekt
+           av det lidande som försöksdjuret orsakas i djurförsöket.
+               3. Mängden och arten av ingrepp som försöksdjuret kommer att utsättas
+           för.
+               4. Förhindrande av möjlighet att uttrycka naturligt beteende inbegripet
+           begränsningar i standarden för inhysning, hållande och skötsel av
+           försöksdjuret.
+
+           7 § I syfte att komma fram till en klassificering av djurförsöket ska den
+           regionala djurförsöksetiska nämnden ta hänsyn till följande faktorer:
+
+               1. Djurets art och genotyp.
+               2. Djurets utvecklingsgrad, ålder och kön.
+               3. Djurets erfarenhet av träning inför försöket.
+               4. Om djuret har använts i tidigare försök och den faktiska svårhetsgrad
+           det utsattes för då.
+               5. Vilka metoder som har använts för att minska eller eliminera lidande,
+           däribland förfining av inhysning, hållande och skötsel.
+               6. Djurförsökets avbrytnings- och slutpunkt.
+
+           8 § Djurförsök där försöksdjuret utan föregående användning kommer att
+           avlivas enbart i syfte att använda organ eller vävnader, ska klassificeras i
+           kategorin terminal med tillägget organ förutom i följande fall, då de ska
+           klassificeras i den svårhetsgrad de förväntas utsättas för:
+
+               1. Avlivningen ska utföras enligt ett etiskt godkännande av djurförsök
+           med en metod som inte ingår i Statens jordbruksverks föreskrifter och
+           allmänna råd (SJVFS 2025:28) om försöksdjursverksamhet.
+
+               2. Djuret kommer att genomgå en försöksåtgärd som innebär lidande
+           innan det avlivas.
+
+               3. Djuret är från en genetiskt förändrad djurstam med en avsedd och
+           uppvisad skadlig fenotyp.
+
+           9 § Djurförsök som ska utföras helt under allmän bedövning, från vilken
+           försöksdjuret inte kommer att återfå medvetandet, ska klassificeras i
+           kategorin terminal svårhet.
+
+                                                                                                                     9
+
+Godkänd 2025-11-06 av Anna Olofsson
+                                                 SJVFS 2025:29
+
+                                          10 § Följande djurförsök ska klassificeras i kategorin ringa svårhet
+                                              1. djurförsök som förväntas orsaka försöksdjuret en kort period av ringa
+
+                                          lidande, eller
+                                              2. djurförsök som inte innebär någon påtaglig försämring av
+
+                                          försöksdjurets välbefinnande eller allmäntillstånd.
+
+                                          11 § Följande djurförsök ska klassificeras i kategorin måttlig svårhet
+                                              1. försök som förväntas orsaka djuret en kort period av måttligt lidande,
+                                              2. försök som förväntas orsaka djuret en lång eller flera korta perioder av
+
+                                          ringa lidande, eller
+                                              3. försök som innebär en måttlig försämring av djurets välbefinnande
+
+                                          eller allmäntillstånd.
+
+                                          12 § Följande djurförsök ska klassificeras i kategorin avsevärd svårhet
+                                              1. djurförsök som förväntas orsaka försöksdjuret en kort period av svårt
+
+                                          lidande,
+                                              2. djurförsök som förväntas orsaka försöksdjuret en lång eller flera korta
+
+                                          perioder av måttligt lidande, eller
+                                              3. djurförsök som innebär en avsevärd försämring av försöksdjurets
+
+                                          välbefinnande eller allmäntillstånd.
+
+                                              13 § En regional djurförsöksetisk nämnd får godkänna flera generiska
+                                          djurförsök i grupp som genomförs av samma användare om dessa projekt är
+
+                                              1. avsedda att uppfylla lagstiftningskrav, eller
+                                              2. när dessa djurförsök använder djur för produktion eller diagnostik med
+                                          etablerade metoder.
+
+                                          Den regionala djurförsöksetiska nämndens beslut
+
+                                          14 § Ett beslut av en regional djurförsöksetisk nämnd ska innehålla:
+                                              1. Ställningstagandet.
+                                              2. Motivering till ställningstagandet.
+                                              3. Försöksledarens namn.
+                                              4. Uppgift om det verksamhetstillstånd som djurförsöket genomförs
+
+                                          inom.
+                                              5. Uppgift om den anläggning eller plats där djurförsöket ska
+
+                                          genomföras.
+                                              6. Giltighetstid för det djurförsöksetiska godkännandet.
+                                              7. Djurförsökets svårhetsgrad.
+                                              8. Eventuella särskilda villkor, särskilt om djurförsöket ska utvärderas i
+
+                                          efterhand och i så fall när utvärderingen ska göras.
+                                              9. Eventuella givna undantag från lagstiftningen.
+                                              10. Eventuell avvikande mening enligt 30 § förvaltningslagen
+
+                                          (2017:900).
+                                              11. Fastställd avgift enligt Statens jordbruksverks föreskrifter (SJVFS
+
+                                          2019:10) om avgifter i vissa djurskyddsärenden.
+
+                                                 10
+
+Godkänd 2025-11-06 av Anna Olofsson
+                                                                                                   SJVFS 2025:29
+
+               12. Hur beslutet i tillämpliga fall kan överklagas till den centrala
+           djurförsöksetiska nämnden.
+
+           15 § En regional djurförsöksetisk nämnd ska skicka beslutet enligt 14 §
+           till sökanden. Förutom till sökanden ska en kopia av beslutet samt en kopia
+           på tillhörande ansökan skickas till:
+
+               1. Tillståndshavaren.
+               2. Föreståndaren.
+               3. Berörda kontrollmyndigheter.
+               4. Den centrala djurförsöksetiska nämnden om djurförsöket ska
+           utvärderas i efterhand.
+
+           16 § Den regionala djurförsöksetiska nämnden ska skicka de
+           populärvetenskapliga sammanfattningarna för godkända djurförsök och
+           eventuella tillägg till Jordbruksverket6 för publicering så snart som möjligt.
+
+           17 § Ordföranden i en regional djurförsöksetisk nämnd får ensam besluta
+           om
+
+               1. rättelse av skrivfel eller liknande,
+               2. att ett ärende ska avvisas eller avskrivas, eller
+               3. skriftligt beslut om att inte lämna ut en handling eller beslut om att
+           lämna ut en handling med förbehåll.
+
+           Ansökan om ändring av ett befintligt etiskt godkännande av
+           djurförsök
+
+           18 § Vid ansökan om ändring av ett befintligt etiskt godkännande av
+           djurförsök enligt 7 kap. 9 § djurskyddslagen (2018:1192) som riskerar att
+           inverka negativt på försöksdjurens välfärd ska den regionala
+           djurförsöksetiska nämnden pröva ansökan med hänsyn till innehållet i det
+           befintliga etiska godkännandet av djurförsök.
+
+               Allmänna råd till 3 kap. 18 §
+               Om en ansökan om ändring av ett befintligt etiskt godkännande av
+               djurförsök innebär att ärendet blir svåröverskådligt bör den regionala
+               djurförsöksetiska nämnden avslå ansökan.
+
+           19 § Om ändringen av det befintliga etiska godkännandet av djurförsök
+           enligt 16 § påverkar innehållet i den populärvetenskapliga sammanfattning
+           som sökanden har skickat in enligt 2 kap. 13 och 14 §§ Statens
+           jordbruksverks föreskrifter och allmänna råd (SJVFS 2025:28) om
+           försöksdjursverksamhet ska den regionala djurförsöksetiska nämnden
+           begära att sökanden kompletterar den populärvetenskapliga
+           sammanfattningen.
+
+                 6 Jordbruksverkets huvudkontor.
+
+                                                                                                                   11
+Godkänd 2025-11-06 av Anna Olofsson
+                                                 SJVFS 2025:29
+
+                                          20 § I beslut om ändring av ett befintligt etiskt godkännande av djurförsök
+                                          enligt 18 § ska den regionala djurförsöksetiska nämnden ange en eventuell
+                                          ändrad klassificering av försökets svårhetsgrad enligt 7 kap. 10 §
+                                          djurskyddslagen (2018:1192).
+
+                                          21 § I beslut om ändring av ett befintligt etiskt godkännande av djurförsök
+                                          enligt 18 § ska den regionala djurförsöksetiska nämnden även besluta
+                                          omförsöket ska utvärderas i efterhand enligt 22–24 §§.
+
+                                          Utvärdering i efterhand
+
+                                          22 § I 7 kap. 10 § djurskyddslagen (2018:1192) anges att det vid
+                                          prövningen av ansökan om etiskt godkännande av djurförsök även ska
+                                          beslutas om djurförsöket ska utvärderas i efterhand. Bestämmelser om att
+                                          det är den centrala djurförsöksetiska nämnden som ska göra utvärderingen
+                                          finns i 7 kap. 13 § samma lag. Ytterligare bestämmelser om utvärderingen i
+                                          efterhand finns i 7 kap. 24 och 25 §§ djurskyddsförordningen (2019:66).
+
+                                          23 § En regional djurförsöksetisk nämnd ska besluta om att ett djurförsök
+                                          ska utvärderas i efterhand i följande fall:
+
+                                              1. Alla djurförsök där primater används.
+                                              2. Alla djurförsök som klassificeras i svårhetsgraden ”avsevärd”.
+                                              3. Övriga djurförsök som den regionala djurförsöksetiska nämnden
+                                          bedömer behöver utvärderas.
+
+                                              Allmänna råd till 3 kap. 23 § 3
+                                              Djurförsök enligt 23 § 3 kan exempelvis vara sådana där det finns behov
+                                              av att få ytterligare kunskap om hur de metoder som har använts har
+                                              inverkat på försöksdjuren. Även val av djurart kan vara skäl för att
+                                              utvärdera djurförsöket i efterhand.
+
+                                              Djurförsök där undantag enligt 4 kap. 5 § har medgetts bör utvärderas i
+                                              efterhand om detta kan bidra till kunskapsutveckling.
+
+                                          24 § Av 7 kap. 24 § djurskyddsförordningen (2019:66) framgår vad en
+                                          utvärdering i efterhand ska innehålla.
+
+                                              Om djurförsök ska utvärderas enligt 23 § 3 ska den regionala
+                                          djurförsöksetiska nämnden ange vilka frågeställningar utvärderingen ska
+                                          avse utöver det som anges i första stycket och när det är lämpligt vilken
+                                          dokumentation som ska samlas in.
+
+                                       4 kap. Den regionala djurförsöksetiska nämndens möjlighet att
+                                       meddela undantag
+
+                                          1 § Om det finns vetenskapliga skäl får den regionala djurförsöksetiska
+                                          nämnden medge undantag från följande bestämmelser i Statens
+
+                                                 12
+Godkänd 2025-11-06 av Anna Olofsson
+                                                                                                   SJVFS 2025:29
+
+           jordbruksverks föreskrifter och allmänna råd (SJVFS 2025:28) om
+           försöksdjursverksamhet:
+
+               1. Bestämmelsen att djurförsök ska utföras på en försöksdjursanläggning
+           (2 kap. 5 §).
+
+               2. Bestämmelsen att prov för genbestämning ska tas på ett sådant sätt att
+           skador på brosk- och skelettdelar undviks så långt det är möjligt (2 kap. 17
+           §).
+
+               3. Bestämmelsen att åtgärder ska vidtas för att minimera lidande vid
+           infångandet av vilda djur (8 kap. 6 §).
+
+               4. Bestämmelserna om vilka avlivningsmetoder som får användas
+           förutsatt att syftet med försöket inte kan uppnås om man använder en i 10
+           kap. angiven avlivningsmetod (10 kap.).
+
+               5. Bestämmelsen om vilka arter och grupper av arter som ska vara
+           destinationsuppfödda för att få användas i djurförsök (11 kap. 2 §).
+
+               6. Bestämmelsen att djur som har fångats i naturen inte får användas i
+           djurförsök (11 kap. 5 §).
+
+               7. Bestämmelsen att människoapa (Hominidae) och gibbon
+           (Hylobatidae) inte får användas i djurförsök (11 kap. 6 §).
+
+               8. Bestämmelsen att hotade arter och primater inte får användas i
+           djurförsök (11 kap. 7 §).
+
+           2 § En regional djurförsöksetisk nämnd får medge undantag från
+           bestämmelsen att herrelösa och förvildade tamdjur inte får användas i
+           djurförsök enligt 11 kap. 4 § Statens jordbruksverks föreskrifter och
+           allmänna råd (SJVFS 2025:28) om försöksdjursverksamhet under
+           förutsättning att det finns
+
+               1. ett väsentligt behov av studier om sådana djurs hälsa och
+           välbefinnande,
+
+               2. allvarliga hot mot miljön eller mot andra djurs eller människors hälsa,
+           eller
+
+               3. det finns vetenskapliga skäl som innebär att syftet med försöket endast
+           kan uppnås genom användning av ett herrelöst eller förvildat djur.
+
+           3 § En regional djurförsöksetisk nämnd får medge undantag från
+           bestämmelsen att ett försöksdjur som kan uppleva smärta när bedövningen
+           har avklingat, ska behandlas med smärtstillande metoder eller avlivas enligt
+           8 kap. 5 § Statens jordbruksverks föreskrifter och allmänna råd (SJVFS
+           2025:28) om försöksdjursverksamhet under förutsättning att
+
+               1. det är nödvändigt utifrån syftet med djurförsöket,
+               2. försöksdjuren inte utsätts för svårt lidande, samt
+               3. försöksdjurens lidande begränsas med lugnande medel i den
+           utsträckning det är möjligt.
+
+           4 § Av 9 kap. 6 § Statens jordbruksverks föreskrifter och allmänna råd
+           (SJVFS 2025:28) om försöksdjursverksamhet framgår att en regional
+
+                                                                                                                   13
+
+Godkänd 2025-11-06 av Anna Olofsson
+                                                 SJVFS 2025:29
+
+                                          djurförsöksetisk nämnd får medge undantag från bestämmelsen att
+                                          ascitesmetoden inte är tillåten under förutsättning att
+
+                                              1. ascitesmetoden är det enda sättet att häva en infektion i en in vitro-
+                                          kultur, eller
+
+                                              2. att upprepade försök att mångfaldiga antikroppen med in vitro-teknik
+                                          har misslyckats.
+
+                                          5 § Av 9 kap. 7 § Statens jordbruksverks föreskrifter och allmänna råd
+                                          (SJVFS 2025:28) om försöksdjursverksamhet framgår att en regional
+                                          djurförsöksetisk nämnd får medge undantag från bestämmelsen att vissa
+                                          djurförsök inte får genomföras under förutsättning att
+
+                                              1. EU:s lagstiftning kräver detta för att skydda djurs eller människors
+                                          hälsa eller miljön, och
+
+                                              2. testet genomförs enligt
+                                              a) de testmetoder som anges i en kommissionsförordning,
+                                              b) andra internationella testmetoder som har bedömts som lämpliga av
+                                          kommissionen eller kemikaliemyndigheten, eller
+                                              c) andra testmetoder om de uppfyller de villkor som anges i bilaga XI i
+                                          Europaparlamentets och rådets förordning (EG) nr 1907/2006 av den 18
+                                          december 2006 om registrering, utvärdering, godkännande och begränsning
+                                          av kemikalier (Reach), inrättande av en europeisk kemikaliemyndighet,
+                                          ändring av direktiv 1999/45/EG och upphävande av rådets förordning (EEG)
+                                          nr 793/93 och kommissionens förordning (EG) nr 1488/94 samt rådets
+                                          direktiv 76/769/EEG och kommissionens direktiv 91/155/EEG, 93/67/EEG,
+                                          93/105/EG och 2000/21/EG.7
+
+                                          Undantag från bestämmelser om hållande av försöksdjur
+
+                                          6 § En regional djurförsöksetisk nämnd får medge undantag från
+                                          bestämmelserna om hållande och skötsel listande enligt Statens
+                                          jordbruksverks föreskrifter och allmänna råd (SJVFS 2025:28) om
+                                          försöksdjursverksamhet under förutsättning att
+
+                                              1. försöksledaren har begärt och motiverat detta i ansökan om etiskt
+                                          godkännande av djurförsök,
+
+                                              2. det är nödvändigt med hänsyn till syftet med djurförsöket,
+                                              3. det finns vetenskapliga skäl, djurhälsoskäl, djurskyddsskäl eller
+                                          nationella eller internationella dokumentationskrav,
+                                              4. undantaget endast godkänns för tiden som djurförsöket pågår, och
+                                              5. bestämmelserna i 7 och 8 §§ följs.
+                                              Undantag enligt första stycket får ges för följande paragrafer:
+                                              1. 14 kap. 1–5 och 9–27 §§.
+                                              2. 15 kap. 3–4 §§, 5 § första stycket och 6–16 §§.
+                                              3. 16 kap. 3–11 §§.
+                                              4. 17 kap. 2–7 §§.
+
+                                                             7 EUT L 396, 30.12.2006, s. 1, ELI: http://data.europa.eu/eli/reg/2006/1907/oj (Celex 32006R1907).
+
+                                                 14
+
+Godkänd 2025-11-06 av Anna Olofsson
+                                                                                     SJVFS 2025:29
+
+   5. 18 kap. 2 §, 3 § första stycket och 4–10 §§.
+   6. 19 kap. 2–4 §§, 5 § första och tredje styckena och 6–8 §§.
+   7. 20 kap. 2–6 §§.
+   8. 21 kap. 3–10 och 12–14 §§.
+   9. 22 kap. 2–7 §§.
+   10. 23 kap. 2–13 §§.
+   11. 24 kap. 2–9 §§.
+   12. 25 kap. 2–5 och 7–18 §§.
+   13. 26 kap. 2–15 §§.
+
+7 § Undantag enligt 6 § andra stycket 6 får endast medges under
+förutsättning att
+
+   1. en hund som väger under 20 kg tillfälligt hålls individuellt på 2 m2,
+   2. en hund som väger över 20 kg tillfälligt hålls individuellt på 4 m2, och
+   3. en hund får inte hållas individuellt under mer än fyra timmar per dygn.
+
+8 § Undantag enligt 6 § andra stycket 10 får endast ges under förutsättning
+att följande minimimått gäller:
+
+   1. Par av zebrafinkar vid häckningsstudier hålls i utrymmen med lämplig
+berikning där golvytan är minst 0,5 m2 och höjden är minst 40 cm.
+
+   2. Tamhöna hålls i utrymmen med lämplig berikning och med en golvyta
+på minst 0,75 m2, under förutsättning att tätheten i tabell 35 i 23 kap. 7 §
+Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2025:28) om
+försöksdjursverksamhet följs.
+
+   3. Kalkon hålls i utrymmen med lämplig berikning och med en golvyta
+på minst 0,75 m2 och en höjd på minst 50 cm för fåglar under 0,6 kg, 75 cm
+för fåglar under 4 kg och 100 cm för fåglar över 4 kg. Detta gäller under
+förutsättning att tätheten i tabell 36 i 23 kap. 8 § Statens jordbruksverks
+föreskrifter och allmänna råd (SJVFS 2025:28) om försöksdjursverksamhet
+följs.
+
+Denna författning träder i kraft den 4 december 2025. De allmänna råden
+ska börja gälla samma dag.
+
+ANNA OLOFSSON
+
+               Camilla Ekenstierna
+               (Försöksdjursenheten)
+
+                                                                                                                   15
+Godkänd 2025-11-06 av Anna Olofsson
+                                     Östertälje Tryckeri AB, Skarpnäck, 2025
+                                                                              16
+
+Godkänd 2025-11-06 av Anna Olofsson
+

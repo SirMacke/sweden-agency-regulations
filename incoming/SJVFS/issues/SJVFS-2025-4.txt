@@ -1,0 +1,1962 @@
+Statens jordbruksverks                                                                                                           SJVFS 2025:4
+författningssamling
+                                                                                                                                 Utkom från trycket
+ISSN 1102–0970                                                                                                                   den 28 februari 2025
+                                                                                                                                 Omtryck
+Föreskrifter om ändring i Statens jordbruksverks
+föreskrifter (SJVFS 2021:47) om ekologisk produktion;
+
+beslutade den 27 februari 2025.
+
+   Statens jordbruksverk föreskriver1, med stöd av 17 § förordningen
+(2013:1059) om kontroll av ekologisk produktion och 15 § förordningen
+(2021:176) om avgifter för offentlig kontroll av livsmedel och vissa
+jordbruksprodukter, att 1 kap. 6 §, 2 kap. 9, 14 och 18 §§ och bilaga 2 till
+verkets föreskrifter (SJVFS 2021:47) om ekologisk produktion2 ska ha
+följande lydelse.
+
+   Författningen kommer därför att ha följande lydelse från och med den
+dag då dessa föreskrifter träder i kraft.
+
+INNEHÅLL
+1 kap. Gemensamma bestämmelser..........................................................3
+
+   Inledande bestämmelser ...........................................................................3
+   Definitioner ..............................................................................................4
+   Certifieringssystem för hållbart fiske .......................................................5
+   Anmälan till certifieringssystemet............................................................5
+   Undantag från kravet på certifiering vid försäljning av oförpackade
+   produkter till slutkonsumenter .................................................................5
+   Avgifter till Jordbruksverket ....................................................................6
+   Ömsesidigt erkännande ............................................................................6
+2 kap. Växtodling och insatsvaror inom växtodling ................................6
+   System för växtförökningsmaterial ..........................................................6
+   Registrering av växtförökningsmaterial i OXS ........................................6
+   Kategorier av växtförökningsmaterial i OXS...........................................7
+
+                 1 Anmälan har gjorts enligt Europaparlamentets och rådets direktiv (EU) 2015/1535 av den 9 september 2015
+                 om ett informationsförfarande beträffande tekniska föreskrifter och beträffande föreskrifter för informations-
+                 samhällets tjänster (EUT L 241, 17.9.2015, s. 1, ELI: http://data.europa.eu/eli/dir/2015/1535/oj, Celex
+                 32015L1535), anmälningsnummer 2024/0338/SE.
+                 2 Författningen senast omtryckt SJVFS 2023:27.
+
+                                                                                                                     1
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                              Ekologiskt heterogent material som får saluföras enligt artikel 13 i
+                                              förordning (EU) 2018/848......................................................................11
+                                              Undantag i katastrofsituationer ..............................................................12
+                                              Retroaktiv omställning för skiften med miljöersättning.........................12
+                                              Retroaktiv omställning för obehandlade skiften ....................................12
+                                              Förkortad omställning ............................................................................13
+                                              Insamlingssystem för hushållsavfall ......................................................13
+                                              Rengörings- och desinfektionsmedel i ekologisk växtodling.................13
+                                          3 kap. Djurhållning...................................................................................14
+                                              System för ekologiska djur.....................................................................14
+                                              Registrering av ekologiska djur..............................................................14
+                                              Rekrytering av icke-ekologiska djur i ekologisk besättning ..................14
+                                              Långsamt växande fjäderfä ....................................................................15
+                                              Domesticerade vaktlar............................................................................16
+                                              Vitaminer till idisslare ............................................................................17
+                                              Rastgårdar...............................................................................................17
+                                              Uppbundna nötkreatur............................................................................17
+                                              Avhorning eller avlägsnande av hornanlag ............................................17
+                                              Undantag i katastrofsituationer ..............................................................18
+                                          4 kap. Vattenbruk.....................................................................................18
+                                              System för vattenbruksyngel ..................................................................18
+                                              Registrering av ekologiska vattenbruksyngel.........................................18
+                                              Rekrytering av avelsdjur inom vattenbruk .............................................18
+                                              Samtidig produktion i ekologiska och icke-ekologiska
+                                              vattenbruksanläggningar ........................................................................19
+                                              Undantag i katastrofsituationer ..............................................................19
+                                          5 kap. Kontrollorgan ................................................................................19
+                                              Delegering av uppgifter inom offentlig kontroll och annan offentlig
+                                              verksamhet .............................................................................................19
+                                              Kontrollorganens avgifter för offentlig kontroll och annan offentlig
+                                              verksamhet .............................................................................................20
+                                              Val av officiellt laboratorium .................................................................20
+                                              Uppgiftslämning .....................................................................................20
+
+                                                 2
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+          BILAGOR
+           Bilaga 1 Anmälan till certifieringssystemet ...............................................22
+           Bilaga 2 Avgifter till Jordbruksverket ........................................................23
+           Bilaga 3 Ansökan om individuellt undantag för användning av icke-
+           ekologiskt utsäde ........................................................................................25
+           Bilaga 4 Ansökan om undantag från produktionsregler till följd av
+           katastrofsituationer .....................................................................................27
+           Bilaga 5 Ansökan om godkännande av retroaktiv omställningsperiod i
+           ekologisk växtodling för skiften med åtagande om miljöersättning...........29
+           Bilaga 6 Ansökan om godkännande av retroaktiv omställningsperiod av
+           obehandlade skiften och information från kontrollorganet ........................30
+           Bilaga 7 Ansökan om godkännande av förkortad omställning i ekologisk
+           växtodling ...................................................................................................32
+           Bilaga 8 Ansökan om godkännande av insamlingssystem för hushållsavfall
+
+                 34
+           Bilaga 9 Villkor för insmlingssystem för hushållsavfall ............................35
+           Bilaga 10 Medel för rengöring och desinfektion inom växtodling.............37
+           Bilaga 11 Ansökan om godkännande att få rekrytera icke-ekologisk
+           uppfödda avelsdjur till ekologisk besättning ..............................................38
+           Bilaga 12 Ansökan om godkännande att få sätta samman eller förnya en
+           flock med icke-ekologiska fjäderfän ..........................................................40
+           Bilaga 13 Ansökan om godkännande för att avhorna nötkreatur eller
+           avlägsna hornanlag på kalvar eller killingar...............................................41
+           Bilaga 14 Ansökan om godkännande att få föra in viltfångade eller icke-
+           ekologiska vattenbruksdjur avsedda för avel..............................................42
+           Bilaga 15 Underlag till statistiken ..............................................................43
+
+          1 kap. Gemensamma bestämmelser
+
+           Inledande bestämmelser
+
+           1 § Grundläggande bestämmelser om ekologisk produktion och kontroll
+           av ekologisk produktion finns i
+
+               1. Europaparlamentets och rådets förordning (EU) 2018/848 av den 30
+           maj 2018 om ekologisk produktion och märkning av ekologiska produkter
+           och om upphävande av rådets förordning (EG) nr 834/20073,
+
+               2. Europaparlamentets och rådets förordning (EU) 2017/625 av den 15
+           mars 2017 om offentlig kontroll och annan offentlig verksamhet för att
+           säkerställa tillämpningen av livsmedels- och foderlagstiftningen och av
+
+                 3 EUT L 150, 14.6.2018, s. 1, ELI: http://data.europa.eu/eli/reg/2018/848/oj (Celex 32018R0848).
+
+                                                                                                                     3
+Godkänd 2025-02-27 av Christina Nordin
+SJVFS 2025:4
+
+bestämmelser om djurs hälsa och djurskydd, växtskydd och
+växtskyddsmedel samt om ändring av Europaparlamentets och rådets
+förordningar (EG) nr 999/2001, (EG) nr 396/2005, (EG) nr 1069/2009, (EG)
+nr 1107/2009, (EU) nr 1151/2012, (EU) nr 652/2014, (EU) 2016/429 och
+(EU) 2016/2031, rådets förordningar (EG) nr 1/2005 och (EG) nr 1099/2009
+och rådets direktiv 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG och
+2008/120/EG och om upphävande av Europaparlamentets och rådets
+förordningar (EG) nr 854/2004 och (EG) nr 882/2004, rådets direktiv
+89/608/EEG, 89/662/EEG, 90/425/EEG, 91/496/EEG, 96/23/EG, 96/93/EG
+och 97/78/EG samt rådets beslut 92/438/EEG (förordningen om offentlig
+kontroll)4,
+
+   3. genomförandeakter och delegerade akter till de förordningar som
+anges i punkterna 1 och 2,
+
+   4. lagen (2013:363) om kontroll av ekologisk produktion, och
+   5. förordningen (2013:1059) om kontroll av ekologisk produktion.
+
+2 § Föreskrifterna riktar sig till
+   1. aktörer och aktörsgrupper som producerar, bereder eller distribuerar
+
+jordbruks- och vattenbruksprodukter som inte är livsmedel, samt vissa
+produkter som är nära kopplade till jordbruk enligt förteckningen i bilaga I
+till Europaparlamentets och rådets förordning (EU) 2018/848, och
+
+   2. kontrollorgan som bedriver eller vill bedriva verksamhet inom
+ekologisk produktion.
+
+Definitioner
+
+3 § De termer och begrepp som används i förordning (EU) 2018/848, samt
+i genomförandeakter och delegerade akter till den förordningen, har samma
+betydelse i dessa föreskrifter. Begreppen offentlig kontroll och annan
+offentlig verksamhet har samma betydelse som i artikel 2 i förordning (EU)
+2017/625.
+
+4 § I dessa föreskrifter används följande begrepp med nedan angiven
+betydelse.
+
+Begrepp       Betydelse
+
+Djurhållare   Aktör eller aktörsgrupp som har djurhållning.
+
+Grödgrupp     En grupp inom en art i OrganicXseeds som
+              beslutats av Jordbruksverket inför varje
+              kalenderår.
+
+Kulturtid     Tiden från plantering eller sådd till skörd eller
+              försäljning.
+
+Odlare        Aktör eller aktörsgrupp som har växtodling.
+
+                                                             4 EUT L 95, 7.4.2017 s. 1, ELI: http://data.europa.eu/eli/reg/2017/625/oj (Celex 32017R0625).
+
+                                                 4
+Godkänd 2025-02-27 av Christina Nordin
+                  SJVFS 2025:4
+
+Begrepp           Betydelse
+                  Aktör eller aktörsgrupp som har vattenbruk.
+Vattenbrukare
+(SJVFS 2023:27).
+
+Certifieringssystem för hållbart fiske
+
+4 a § Som hållbart fiske, enligt bilaga II del III punkten 3.1.3.1 c till
+Europaparlamentets och rådets förordning (EU) 2018/848 samt i bilaga III
+till kommissionens genomförandeförordning (EU) 2021/1165 av den 15 juli
+2021 om godkännande av vissa produkter och ämnen för användning i
+ekologisk produktion och om upprättande av förteckningar över dessa5,
+räknas fiske i enlighet med reglerna i ett av de följande certifieringssystemen
+
+   1. Marine Stewardship Council (MSC),
+   2. Naturland,
+   3. KRAV, och
+   4. MarinTrust. (SJVFS 2023:27).
+
+Anmälan till certifieringssystemet
+
+5 § Aktörer och aktörsgrupper som vill börja med ekologisk produktion
+ska anmäla sin verksamhet. Det framgår av artikel 34.1 i förordning (EU)
+2018/848.
+
+   Anmälan ska ges in till Jordbruksverket och innehålla de uppgifter som
+anges i bilaga 1.
+
+Undantag från kravet på certifiering vid försäljning av oförpackade
+produkter till slutkonsumenter
+
+6 § Aktörer som säljer andra oförpackade ekologiska produkter än foder
+direkt till slutkonsument undantas från kravet på certifiering enligt artikel
+35.2 i förordning (EU) 2018/848. Detta gäller under förutsättning att aktören
+inte
+
+   1. producerar, bereder eller lagrar annat än i anslutning till
+försäljningsplatsen, eller
+
+   2. importerar sådana produkter från ett tredjeland, och
+   3. inte har lagt ut sådan verksamhet på tredje part.
+Dessutom krävs att försäljningen inte
+   1. överstiger 5 000 kg per år, eller
+   2. motsvarar en årlig omsättning som överstiger 20 000 euro för
+oförpackade ekologiska produkter. (SJVFS 2025:4).
+
+                 5 EUT L 253, 16.7.2021, s. 13, ELI: http://data.europa.eu/eli/reg_impl/2021/1165/oj (Celex 32021R1165).
+
+                                                                                                                     5
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          Avgifter till Jordbruksverket
+
+                                          7 § Aktörer som anmäler sin verksamhet, ansöker om undantag eller
+                                          godkännande hos Jordbruksverket enligt 2–4 kap. ska betala en avgift till
+                                          verket enligt bilaga 2.
+
+                                          Ömsesidigt erkännande
+
+                                          8 § Varor som lagligen saluförs i en annan medlemsstat i Europeiska
+                                          unionen eller i Turkiet, eller som har sitt ursprung i och som lagligen saluförs
+                                          i en Eftastat som är part i EES-avtalet förutsätts vara förenliga med dessa
+                                          föreskrifter. Tillämpningen av dessa föreskrifter omfattas av Europaparla-
+                                          mentets och rådets förordning (EU) 2019/515 av den 19 mars 2019 om
+                                          ömsesidigt erkännande av varor som är lagligen saluförda i en annan
+                                          medlemsstat och om upphävande av förordning (EG) nr 764/20086. (SJVFS
+                                          2023:27).
+
+                                       2 kap. Växtodling och insatsvaror inom växtodling
+
+                                          System för växtförökningsmaterial
+
+                                          1 § OrganicXseeds Sverige7 (OXS) är det system som används i Sverige
+                                          för ekologiskt växtförökningsmaterial och växtförökningsmaterial under
+                                          omställning och som avses i artikel 26.2 a och bilaga II del 1 punkt 1.8.5.1 i
+                                          förordning (EU) 2018/848.
+
+                                          Registrering av växtförökningsmaterial i OXS
+
+                                          2 § Företag som saluför sådant ekologiskt växtförökningsmaterial och
+                                          växtförökningsmaterial under omställning som avses i 1 § till odlare i
+                                          Sverige, får registrera tillräcklig mängd av sådant material i OXS.
+
+                                          3 § Med tillräcklig mängd växtförökningsmaterial enligt 2 § avses att
+                                          företagets tillgängliga mängd av en sort av följande grödor ska vara minst
+
+                                              1. 500 kg för höstoljeväxter,
+                                              2. 3 ton för potatis,
+                                              3. 5 ton för blålupin,
+                                              4. 25 ton för spannmål och trindsäd,
+                                              5. 3 ton för fodermajs,
+                                              6. 1 ton vallfrö för foderändamål av
+                                              a) engelskt rajgräs - Lolium perenne,
+                                              b) hundäxing - Dactylis glomerata,
+                                              c) italienskt rajgräs - Lolium multiflorum,
+                                              d) lusern - Medicago sativa,
+
+                                                             6 EUT L 91, 29.3.2019, s. 1, ELI: http://data.europa.eu/eli/reg/2019/515/oj (Celex 32019R0515).
+                                                             7 https://jordbruksverket.se/
+
+                                                 6
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+               e) rajsvingel - Festulolium (Festuca ssp. x Lolium ssp.),
+               f) rödklöver - Trifolium pratense,
+               g) rödsvingel - Festuca rubra,
+               h) rörsvingel - Festuca arundinacea,
+               i) timotej - Phleum pratense,
+               j) vitklöver - Trifolium repens,
+               k) westerwoldiskt rajgräs - Lolium multiflorum var. westerwoldicum,
+               l) ängsgröe - Poa pratensis,
+               m) ängssvingel - Festuca pratensis, och
+               7. 200 kg av övriga arter av vallfrö avsett för foderändamål.
+               Växtförökningsmaterialet ska inte anses tillgängligt utan avregistreras
+           när företagets tillgängliga mängd understiger de mängder som anges i första
+           stycket. Registrerat växtförökningsmaterial av spannmål och trindsäd ska
+           dock avregistreras först när mängden understiger 15 ton.
+
+           4 § Företaget ska som underlag för Jordbruksverkets beslut enligt 7 och
+           11 §§ registrera växtförökningsmaterial enligt 2 § i OXS senast den
+
+               1. 20 oktober året innan vårsäsongen när det gäller arter avsedda för sådd,
+           sättning och plantering på våren, samt
+
+               2. 1 juni när det gäller lantbruksarter avsedda för sådd på hösten, samt
+           lantbruks- och trädgårdsarter avsedda för sättning och plantering på hösten.
+
+               Godkända blandningar enligt 12 § och blandningar som enbart innehåller
+           ekologiskt frö eller frö under omställning får dock registreras under hela
+           året. (SJVFS 2022:32).
+
+           5 § Registrerat växtförökningsmaterial enligt 4 § ska finnas tillgängligt för
+           beställning senast den
+
+               1. 1 december när det gäller arter avsedda för sådd, sättning och
+           plantering på våren, samt
+
+               2. 10 juni när det gäller lantbruksarter avsedda för sådd på hösten, samt
+           lantbruks- och trädgårdsarter avsedda för sättning och plantering på hösten.
+           (SJVFS 2022:32).
+
+           Kategorier av växtförökningsmaterial i OXS
+
+           6 § Växtförökningsmaterial enligt 2 § i OXS delas årligen in av
+           Jordbruksverket i följande kategorier på grödgruppsnivå enligt verkets
+           beslut. Innebörden av kategoriindelningen framgår av 7–13 §§.
+
+               1. Inget undantag.
+               2. Individuellt undantag.
+               3. Generellt undantag.
+               4. Godkänd blandning.
+
+                                                                                                                     7
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          Inget undantag
+
+                                          7 § Kategorin Inget undantag omfattar arter eller sorter för vilka
+                                          Jordbruksverket årligen har beslutat att det finns växtförökningsmaterial
+                                          enligt 2 § i sådan omfattning av de lämpligaste sorterna i en grödgrupp att
+                                          utbudet täcker efterfrågan för hela kalenderåret. Odlare ska använda
+                                          växtförökningsmaterial enligt 2 § inom denna grödgrupp.
+
+                                              Odlare får dock ansöka om undantag om det är motiverat att använda
+                                          icke-ekologiskt växtförökningsmaterial inom forskning, i tester i småskaliga
+                                          fältförsök, för produktinnovation eller i syfte att bevara sorter. Detta framgår
+                                          av bilaga II del I punkt 1.8.5.6 till förordning (EU) 2018/848. Villkoren
+                                          framgår av bilaga II del I punkterna 1.8.5.1, 1.8.5.3, 1.8.5.4 och 1.8.5.5
+                                          samma förordning. Odlaren ansöker om undantag hos sitt kontrollorgan.
+                                          Ansökan ska göras på det sätt och innehålla de uppgifter som anges i bilaga
+                                          3.
+
+                                          Individuellt undantag
+
+                                          8 § Kategorin Individuellt undantag innebär att växtförökningsmaterial
+                                          enligt 2 § inte är tillgängligt i tillräcklig mängd eller av tillräckligt hög
+                                          kvalitet för att tillgodose odlarens behov. Efter godkännande får odlaren
+                                          använda icke-ekologiskt växtförökningsmaterial. Detta och villkoren för
+                                          godkännandet framgår av bilaga II del I punkterna 1.8.5.1, 1.8.5.3–1.8.5.5,
+                                          1.8.5.8 och 1.8.6 till förordning (EU) 2018/848 och kan endast ges i följande
+                                          situationer:
+
+                                              1. Ingen sort av arten som aktören vill införskaffa är registrerad i OXS.
+                                              2. Ingen aktör som saluför växtförökningsmaterial enligt 2 § kan leverera
+                                          sådant material i tid för sådd eller plantering under förutsättning att odlaren
+                                          har beställt materialet i rimlig tid för att leverantören ska kunna leverera
+                                          materialet.
+                                              3. Odlaren kan visa att ingen av de i OXS registrerade sorterna av samma
+                                          art i den aktuella grödgruppen är lämplig och att ett undantag därför är
+                                          avgörande för dennes produktion framförallt på grund av odlingsför-
+                                          hållanden, mark- och klimatförhållandena och tekniska egenskaper.
+                                              4. Det är motiverat att använda icke-ekologiskt växtförökningsmaterial
+                                          inom forskning, i tester i småskaliga fältförsök, för produktinnovation eller
+                                          i syfte att bevara sorter.
+                                              Odlaren ansöker om individuellt undantag hos sitt kontrollorgan.
+                                          Ansökan ska göras på det sätt och innehålla de uppgifter som anges i bilaga
+                                          3 del A.
+                                              Den som ansöker om individuellt undantag inom forskning som ombud
+                                          för odlare ska dock skicka sin ansökan till Jordbruksverket. Ansökan ska
+                                          göras på det sätt och innehålla de uppgifter som anges i bilaga 3 del B.
+                                          (SJVFS 2022:32).
+
+                                                 8
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+           8 a § Enligt bilaga II del I punkt 1.8.6 till förordning (EU) 2018/848 får
+           aktörer använda icke-ekologiskt växtförökningsmaterial och släppa ut
+           sådant material på marknaden för användning i ekologisk produktion. Detta
+           gäller om moderplantor eller, i förekommande fall, andra växter avsedda för
+           produktion av växtförökningsmaterial som producerats i enlighet med punkt
+           1.8.2 i samma förordning inte är tillgängliga i tillräcklig mängd eller av
+           tillräckligt hög kvalitet. Dessutom ska övriga villkor i punkt 1.8.6 vara
+           uppfyllda.
+
+               Aktören ansöker om ett sådant individuellt undantag hos sitt
+           kontrollorgan. Ansökan ska göras på det sätt och innehålla de uppgifter som
+           anges i bilaga 3 del A. (SJVFS 2022:32).
+
+           9 § Kontrollorganet får bevilja odlare individuellt undantag enligt 8 § 1, 2
+           eller 3 för att använda icke-ekologiskt utsäde i grödgruppen matpotatis
+           under förutsättning att odlaren har beställt ekologiskt matpotatisutsäde eller
+           matpotatisutsäde under omställning. Beställningen ska
+
+               1. omfatta utsäde för att odla på minst
+               a) 20 procent år 2025,
+               b) 30 procent år 2026,
+               c) 35 procent år 2027,
+               d) 40 procent år 2028,
+               e) 45 procent år 2029, och
+               f) 50 procent år 2030 av matpotatisarealen under den odlingssäsong som
+           ansökan avser,
+               2. göras senast en månad före det datum odlaren vill att utsädet ska
+           levereras, och
+               3. ha bekräftats skriftligen av säljaren. (SJVFS 2025:4).
+
+           10 § Undantag för tester i småskaliga fältförsök och för produktinnovation
+           enligt 8 § 4 får högst omfatta 10 procent av grödans totala areal under den
+           odlingssäsong som ansökan avser. För potatis gäller utöver det villkoret
+           även en gräns på högst 500 kg potatis under odlingssäsongen. (SJVFS
+           2023:27).
+
+           10 a § Kontrollorganet får inte ge individuellt undantag enligt 8 eller 8 a §
+           för användning av icke-ekologiskt vegetativt förökningsmaterial för
+
+               1. växter med kortare kulturtid än ett år som förökas vegetativt genom
+           sticklingar om sticklingarna odlats ekologiskt kortare tid än en växtsäsong
+           när det gäller frilandsodling eller för växthusodling kortare tid än växtens
+           kulturtid,
+
+               2. växter med längre kulturtid än ett år om skörden säljs som ekologisk
+           samma kalenderår som växten planteras,
+
+               3. odling av snittblommor från blomsterlökar, eller
+               4. från och med den 1 januari 2026, odling av snittblommor från knölar,
+           rhizomer, rotskott, avläggare, bulber eller jordstammar.
+
+                                                                                                                     9
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                              Kontrollorganet får, om det finns särskilda skäl, ge undantag från första
+                                          stycket. (SJVFS 2022:32).
+
+                                          Generellt undantag
+
+                                          11 § Kategorin Generellt undantag gäller grödgrupper i OXS för vilka
+                                          Jordbruksverket årligen har beslutat om generellt undantag för användning
+                                          enligt bilaga II del I punkt 1.8.5.7 samt för användning och för att släppa ut
+                                          sådant material på marknaden enligt punkt 1.8.6 till förordning (EU)
+                                          2018/848.
+
+                                              Undantaget gäller dock inte för användning av icke-ekologiskt vegetativt
+                                          förökningsmaterial för
+
+                                              1. växter med kortare kulturtid än ett år som förökas vegetativt genom
+                                          sticklingar om sticklingarna odlats ekologiskt kortare tid än en växtsäsong
+                                          när det gäller frilandsodling eller för växthusodling kortare tid än växtens
+                                          kulturtid,
+
+                                              2. växter med längre kulturtid än ett år om skörden säljs som ekologisk
+                                          samma kalenderår som växten planteras,
+
+                                              3. odling av snittblommor från blomsterlökar, eller
+                                              4. från den 1 januari 2026, odling av snittblommor från knölar, rhizomer,
+                                          rotskott, avläggare, bulber eller jordstammar.
+                                              Jordbruksverket kan, om det finns särskilda skäl, ge undantag från andra
+                                          stycket. (SJVFS 2023:32).
+
+                                          Godkänd blandning
+
+                                          12 § Efter Jordbruksverkets godkännande får aktörer som marknadsför
+                                          växtförökningsmaterial enligt 2 § registrera tillgängliga blandningar där det
+                                          ingår icke-ekologiskt utsäde i OXS. Högsta tillåtna inblandning av icke-
+                                          ekologiskt utsäde är 30 viktsprocent. Sådana blandningar ingår i kategorin
+                                          Godkända blandningar. Aktören ansöker om godkännande hos
+                                          Jordbruksverket. Ansökan ska innehålla
+
+                                              1. namn och adress,
+                                              2. person- eller organisationsnummer,
+                                              3. e-postadress,
+                                              4. telefonnummer,
+                                              5. kontaktperson och dennes e-postadress eller telefonnummer,
+                                              6. kontrollorgan och kundnummer hos kontrollorganet, och
+                                              7. namn på blandningen eller blandningarna.
+                                              Om det icke-ekologiska utsädet i blandningen endast innehåller arter i en
+                                          eller flera grödgrupper med generellt undantag enligt 11 § gäller generellt
+                                          undantag för blandningen utan ansökan om godkännande, om den
+                                          registreras i OXS.
+
+                                          13 § Odlare får använda blandningar enligt 12 § utan att ansöka om
+                                          individuellt undantag.
+
+                                                 10
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+           Ekologiskt heterogent material som får saluföras enligt artikel 13 i
+           förordning (EU) 2018/848
+
+           14 § Den anmälan som leverantören ska göra enligt artikel 13.2 i
+           förordning (EU) 2018/848 ska göras hos Jordbruksverket. Bestämmelser om
+           vad anmälan ska innehålla finns i artikel 13.2 i förordning (EU) 2018/848
+           och i artikel 4.1 i kommissionens delegerade förordning (EU) 2021/1189 av
+           den 7 maj 2021 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2018/848 vad gäller produktion och saluföring av
+           växtförökningsmaterial från ekologiskt heterogent material av särskilda
+           släkten eller arter8. Anmälan ska även innehålla följande uppgifter:
+
+               1. Sökandens
+               a) namn och adress,
+               b) person- eller organisationsnummer,
+               c) e-postadress och
+               d) telefonnummer.
+               2. Det eller de kontrollorgan sökanden varit ansluten till under hela
+           förädlings- och produktionstiden.
+               3. Kontaktperson om annan än i punkt 1 samt dennes e-postadress och
+           telefonnummer.
+               4. Materialets benämning.
+               Leverantören ska skicka det representativa provet till Jordbruksverket på
+           verkets begäran. Det ska tas ut på det sätt Jordbruksverket anger och
+           innehålla den mängd verket begär. (SJVFS 2025:4).
+
+           14 a § Utsäde av ekologiskt heterogent material av höstvete får inte
+           innehålla sporer av stinksot (Tilletia caries) eller dvärgstinksot (Tilletia
+           contraversa). (SJVFS 2022:32).
+
+           14 b § Utsädesodlingar av ekologiskt heterogent material ska vara fria
+           från flyghavre (Avena fatua och Avena sterilis).
+
+               Utsäde av ekologiskt heterogent material får inte innehålla frön av
+           flyghavre i den uttagna provmängden. Utsädesprovet av utsäde av
+           ekologiskt heterogent material av stråsäd enligt bilaga 1 i
+           utsädesförordningen (2000:1330) får dessutom inte innehålla frön av
+           dårrepe (Lolium temulentum). (SJVFS 2022:32).
+
+           14 c § Utsädesparti av ekologiskt heterogent material som förs in i Sverige
+           ska åtföljas av ett officiellt dokument som intygar antingen
+
+               1. att partiet är odlat på ett fält som har varit fritt från flyghavre (Avena
+           fatua och Avena sterilis) och att ett prov om 1 kg från partiet är fritt från
+           flyghavre, eller
+
+               2. att ett prov om 3 kg från partiet är fritt från flyghavre.
+           (SJVFS 2022:32).
+
+                 8 EUT L 258, 20.7.2021, s. 18, ELI: http://data.europa.eu/eli/reg_del/2021/1189/oj (Celex 32021R1189).
+
+                                                                                                                   11
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          Undantag i katastrofsituationer
+
+                                          15 § Odlare kan ansöka om undantag enligt artiklarna 2.1 och 3 i
+                                          kommissionens delegerade förordning (EU) 2020/2146 av den 24 september
+                                          2020 om komplettering av förordning (EU) 2018/848 vad gäller
+                                          produktionsregler vid exceptionella omständigheter i ekologisk produktion9.
+                                          Villkoren framgår av de bestämmelserna. Detta gäller när det inte går att
+                                          använda ekologiskt växtförökningsmaterial eller växtförökningsmaterial
+                                          under omställning.
+
+                                              Odlaren ansöker om undantag hos Jordbruksverket. Ansökan ska
+                                          innehålla de uppgifter som anges i bilaga 4.
+
+                                          Retroaktiv omställning för skiften med miljöersättning
+
+                                          16 § Följande ersättningar ska anses vara sådana ersättningar som kan
+                                          ligga till grund för ett retroaktivt godkännande av tidigare perioder som en
+                                          del av omställningsperioden i enlighet med artikel 10.3 a i förordning (EU)
+                                          2018/848:
+
+                                              1. Miljöersättningarna för betesmarker och slåtterängar, fäbodar,
+                                          restaurering av betesmarker och slåtterängar, skötsel av våtmarker och
+                                          dammar och för skyddszoner som gränsar till mark i ekologiska
+                                          produktionsformer samt ersättningarna för omställning till ekologisk
+                                          produktion och ekologisk produktion enligt landsbygdsprogrammet för
+                                          programperiod 2014–2022, reglerat i förordningen (2015:406) om stöd för
+                                          landsbygdsutvecklingsåtgärder.
+
+                                              2. Miljöersättningarna för skötsel av betesmarker och slåtterängar,
+                                          fäbodar, skötsel av våtmarker och dammar samt miljöersättning för skydds-
+                                          zoner som angränsar till mark med ersättning för ekologisk produktion
+                                          enligt Sveriges strategiska plan för den gemensamma jordbrukspolitiken
+                                          2023–2027, reglerat i förordningen (2022:1826) om EU:s gemensamma
+                                          jordbrukspolitik.
+
+                                              Odlaren ansöker om retroaktivt godkännande hos Jordbruksverket för
+                                          berörda skiften. Ansökan ska innehålla de uppgifter som anges i bilaga 5.
+                                          (SJVFS 2023:27).
+
+                                          Retroaktiv omställning för obehandlade skiften
+
+                                          17 § Efter godkännande får även skiften räknas retroaktivt som skiften
+                                          under omställning om odlaren kan styrka att skiftena har varit natur- eller
+                                          jordbruksmark som under en period av minst tre år inte har behandlats med
+                                          produkter eller ämnen som inte är tillåtna i ekologisk produktion. Detta
+                                          framgår av artikel 10.3 b i förordning (EU) 2018/848.
+
+                                              Odlaren ska ge in sin ansökan om retroaktivt godkännande till sitt
+                                          kontrollorgan. Ansökan ska innehålla de uppgifter som anges i bilaga 6.
+
+                                                             9 EUT L 428, 18.12.2020 s. 5, ELI: http://data.europa.eu/eli/reg_del/2020/2146/oj (Celex 32020R2146).
+
+                                                 12
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+               Kontrollorganet ska ta fram det underlag som krävs enligt artikel 1.2
+           punkterna b-f i kommissionens förordning (EU) 2020/464 av den 26 mars
+           2020 om vissa tillämpningsföreskrifter för förordning (EU) 2018/848 vad
+           gäller de handlingar som krävs för retroaktivt godkännande av perioder för
+           omställning, produktion av ekologiska produkter och information som ska
+           tillhandahållas av medlemsstaterna10. Kontrollorganet ska ge in ansökan till
+           Jordbruksverket tillsammans med de uppgifter som kontrollorganet ska
+           lämna enligt bilaga 6.
+
+           Förkortad omställning
+
+           18 § Enligt bilaga II del I punkt 1.7.3 till förordning (EU) 2018/848 ska
+           den behöriga myndigheten kräva en ny omställningsperiod om skiften
+           behandlats med produkter eller ämnen som inte godkänts för ekologisk
+           produktion. Samma bestämmelse möjliggör dock beslut om förkortning av
+           perioden.
+
+               Aktören ansöker om en sådan förkortning hos Jordbruksverket. Ansökan
+           ska innehålla de uppgifter som anges i bilaga 7. För de aktörer som inte
+           omfattas av beslut om förkortad omställning gäller kravet på en ny
+           omställningsperiod. (SJVFS 2025:4).
+
+           Insamlingssystem för hushållsavfall
+
+           19 § Om ett insamlingssystem för hushållsavfall har godkänts av
+           Jordbruksverket, får odlare använda komposterat eller fermenterat
+           hushållsavfall från insamlingssystemet som gödselmedel i ekologisk
+           produktion. Förutsättningarna framgår av bilaga II till kommissionens
+           genomförandeförordning (EU) 2021/1165.
+
+               Sökanden ansöker om godkännande av insamlingssystemet hos
+           Jordbruksverket. Ansökan ska innehålla de uppgifter som anges i bilaga 8.
+
+           20 § Insamlingen ska vara begränsad till matavfall av vegetabiliskt och
+           animaliskt ursprung från restauranger, storkök och andra typer av kök,
+           inbegripet centralkök och hushållskök.
+
+           21 § Insamlingen ska följa de villkor som anges i bilaga 9 om inte
+           Jordbruksverket beslutar annat i samband med godkännandet av
+           insamlingssystemet.
+
+           Rengörings- och desinfektionsmedel i ekologisk växtodling
+
+           22 § Aktörer får använda de medel för rengöring och desinfektion av
+           byggnader och anläggningar för växtodling, däribland lagerutrymmen i ett
+           jordbruksföretag, som är listade i bilaga 10.
+
+                 10 EUT L98, 31.3.2020, s. 2, ELI: http://data.europa.eu/eli/reg_impl/2020/464/oj (Celex 32020R0464).
+
+                                                                                                                   13
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                       3 kap. Djurhållning
+
+                                          System för ekologiska djur
+
+                                          1 § OrganicXlivestock11 (OXL) är det system som används i Sverige för
+                                          ekologiska djur för avel som avses i artikel 26.2 b och bilaga II del II punkt
+                                          1.3.4.4 till förordning (EU) 2018/848.
+
+                                          Registrering av ekologiska djur
+
+                                          2 § Företag som marknadsför ekologiska djur för avel får registrera dessa
+                                          i OXL.
+
+                                          Rekrytering av icke-ekologiska djur i ekologisk besättning
+
+                                          3 § I avelssyfte får djurhållare rekrytera djur som inte är ekologiskt
+                                          uppfödda i de fall raser riskerar att försvinna från djurhållningen. Det är
+                                          tillåtet att rekrytera även sådana djur som har fått avkomma. Detta framgår
+                                          av bilaga II del II punkt 1.3.4.1 till förordning (EU) 2018/848.
+
+                                              Enligt 8 kap. 28 § förordningen (2015:406) om stöd för landsbygds-
+                                          utvecklingsåtgärder är renrasiga djur av följande raser av nötkreatur, får,
+                                          getter och grisar sådana raser som riskerar att försvinna från djurhållningen
+
+                                              1. fjällko, rödkulla, väneko, ringamålako, bohuskulla, svensk lågland,
+                                              2. dala pälsfår, fjällnäsfår, helsingefår, klövsjöfår, roslagsfår, svärdsjöfår,
+                                          värmlandsfår, åsenfår, gutefår, ryafår, svenskt finullsfår, gestrikefår,
+                                              3. svensk lantrasget, göingeget, jämtget, lappget, och
+                                              4. linderödssvin.
+                                              För kaniner är svensk pälskanin, gotlandskanin och mellerudskanin raser
+                                          som riskerar att försvinna från djurhållningen.
+
+                                          4 § Efter godkännande får djurhållare rekrytera unga icke-ekologiska djur
+                                          för avelssyften när en hjord eller besättning sätts samman för första gången.
+                                          Villkoren för godkännande framgår av bilaga II del II punkterna 1.3.4.4 och
+                                          1.3.4.4.1 till förordning (EU) 2018/848.
+
+                                              Djurhållaren ansöker om godkännande hos Jordbruksverket. Ansökan
+                                          ska innehålla de uppgifter som anges i bilaga 11.
+
+                                          5 § Efter godkännande får djurhållare förnya sina besättningar i avelssyfte
+                                          med icke-ekologiska vuxna handjur och icke-ekologiska hondjur som inte
+                                          fått ungar. Det framgår av bilaga II del II punkt 1.3.4.4.2 till förordning (EU)
+                                          2018/848. Enligt samma bestämmelse begränsas antal hondjur som får föras
+                                          in i besättningen under ett år till
+
+                                              1. högst 10 procent av andelen vuxna hästdjur eller nötkreatur och 20
+                                          procent av vuxna grisar, får, getter, kaniner och hjortdjur, och
+
+                                                             11 https://jordbruksverket.se/
+
+                                                 14
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+               2. högst ett djur per år för enheter med färre än 10 hästdjur, hjortdjur,
+           nötkreatur eller kaniner, eller med färre än fem grisar, får eller getter.
+
+               Villkoren för godkännande framgår av bilaga II del II punkt 1.3.4.4 och
+           1.3.4.4.2 till förordning (EU) 2018/848.
+
+               Djurhållaren ansöker om godkännande hos Jordbruksverket. Ansökan
+           ska innehålla de uppgifter som anges i bilaga 11.
+
+           6 § Efter godkännande får djurhållare förnya sina besättningar av får,
+           getter, grisar, hästdjur, nötkreatur, hjortdjur eller kaniner i avelssyfte med
+           upp till 40 procent. Enligt bilaga II del II punkt 1.3.4.4.3 till förordning (EU)
+           2018/848 ska något av följande villkor uppfyllas för att ansökan ska
+           godkännas
+
+               1. en väsentlig utökning av djurhållningen,
+               2. byte av djurras, eller
+               3. utveckling av en ny djurspecialisering.
+               Villkor för godkännande framgår av bilaga II del II punkterna 1.3.4.4 och
+           1.3.4.4.3 till förordning (EU) 2018/848.
+               Djurhållaren ansöker om godkännande hos Jordbruksverket. Ansökan
+           ska innehålla de uppgifter som anges i bilaga 11. (SJVFS 2022:32).
+
+           7 § Efter godkännande får djurhållare som ska sätta samman eller förnya
+           en flock fjäderfän och som inte hittar fjäderfän som möter djurhållarens
+           kvantitativa eller kvalitativa behov införliva icke-ekologiskt uppfödda
+           kycklingar eller andra fjäderfäungar som är yngre än tre dagar. Det framgår
+           av bilaga II del II punkt 1.3.4.3 till förordning (EU) 2018/848. Där finns
+           även villkoren för godkännande.
+
+               Djurhållaren ansöker om godkännande hos Jordbruksverket. Ansökan
+           ska innehålla de uppgifter som anges i bilaga 12.
+
+           Långsamt växande fjäderfä
+
+           8 § Slaktkycklinglinjer som har en genomsnittlig tillväxt på högst 45 gram
+           per dygn ska till och med den 1 januari 2032 räknas som långsamt växande
+           vid tillämpningen av bilaga II del II punkt 1.9.4.1 till förordning (EU)
+           2018/848. Därefter ska den högsta tillåtna genomsnittliga tillväxttakten vara
+           40 gram per dygn. Som långsamt växande fjäderfälinjer räknas även
+           skånegås, ölandsgås, svensk gul anka, svensk blå anka, blekingeanka och
+           svensk myskanka.
+
+                                                                                                                   15
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          Domesticerade vaktlar
+
+                                          8 a § Reglerna om domesticerade vaktlar kompletterar
+                                              1. reglerna för ekologisk animalieproduktion som framgår av del II i
+
+                                          bilaga II i förordning (EU) 2018/848, och
+                                              2. artiklarna 13, 15 och 16 i förordning (EU) 2020/464, i de delar de är
+
+                                          relevanta för vaktlar. (SJVFS 2023:27).
+
+                                          8 b § Djurhållare som redan har en åldersblandad flock med vaktlar får för
+                                          avelssyfte behålla djur äldre än tre dygn vid omställning till ekologisk
+                                          produktion. Dessa äldre djur ska skötas ekologiskt, men ägg och kött från
+                                          dem får inte certifieras som ekologiska produkter. (SJVFS 2023:27).
+
+                                          8 c § Vaktlar får inte saluföras som ekologiska om de slaktas före 56 dygns
+                                          ålder. (SJVFS 2023:27).
+
+                                          8 d § Den som håller vaktlar ska se till dessa minst en gång per dag.
+                                          Nykläckta, sjuka eller skadade djur samt djur som beter sig onormalt ska ha
+                                          tillsyn oftare. (SJVFS 2023:27).
+
+                                          8 e § Vaktlar ska hållas i par eller i grupp. Vaktlar som kortvarigt behöver
+                                          isoleras från gruppen ska hållas inom syn- och hörhåll från andra vaktlar.
+                                          (SJVFS 2023:27).
+
+                                          8 f § Vaktlar ska skötas så att de håller sig tillfredsställande rena. (SJVFS
+                                          2023:27).
+
+                                          8 g § Vaktlar ska ha tillgång till ett sandbad med ständig tillgång till
+                                          luckert material. Sandbadet ska vara så stort att flera vaktlar samtidigt kan
+                                          tillfredsställa sina beteendebehov såsom att picka, sprätta och sandbada.
+                                          (SJVFS 2023:27).
+
+                                          8 h § Vaktlar ska vara inhysta på ett sådant sätt att risken för att de kan
+                                          rymma är minimal. (SJVFS 2023:27).
+
+                                          8 i § Fjäderfähus för vaktlar ska ha gömslen jämnt fördelade i huset.
+                                          Gömslena ska finnas på golvnivå. Alla vaktlar ska samtidigt rymmas
+                                          antingen under gömslena i fjäderfähuset eller under skydden i rastgården.
+                                          Gömslen och skydd ska vara utformade så att det är möjligt att ha god tillsyn
+                                          över vaktlarna. (SJVFS 2023:27).
+
+                                          8 j § Fjäderfähus för vaktlar som hålls för äggproduktion eller avel ska ha
+                                          ett tillräckligt antal täckta reden i golvnivå. Redena ska vara försedda med
+                                          ett torrt och löst material. (SJVFS 2023:27).
+
+                                          8 k § Varje vaktel ska ha tillgång till minst 0,06 kvadratmeter tillgänglig
+                                          area i inomhusdelen av fjäderfähuset. Utomhus ska varje vaktel ha tillgång
+                                          till minst 0,5 kvadratmeter markyta. Vaktlar som hålls i flyttbara fjäderfähus
+
+                                                 16
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+           som flyttas minst en gång per vecka ska ha tillgång till minst 0,25
+           kvadratmeter markyta utomhus. (SJVFS 2023:27).
+
+           8 l § Luftföroreningarna i ett fjäderfähus med vaktlar får endast
+           tillfälligtvis överstiga följande värden
+
+               1. ammoniak: 10 ppm,
+               2. koldioxid: 3 000 ppm,
+               3. svavelväte: 0,5 ppm, och
+               4. organiskt damm: 10 mg/m³. (SJVFS 2023:27).
+
+           Vitaminer till idisslare
+
+           9 § Vid behov är det tillåtet att tillsätta syntetiska vitaminer A, D och E,
+           som är identiska med naturliga vitaminer, i fodret till idisslare. Ytterligare
+           villkor finns i bilaga III del B tabell 3 a till kommissionens genomförande-
+           förordning (EU) 2021/1165.
+
+           Rastgårdar
+
+           10 § Rastgårdsfållorna för fjäderfä ska lämnas tomma
+               1. under minst sex veckor mellan varje omgång värphöns eller
+
+           avelsfjäderfä, och
+               2. under minst två veckor mellan varje omgång för slaktkyckling och
+
+           annan matfågel.
+
+           11 § Nötkreatur, får och getter som har tillgång till bete under
+           betesperioden och som hålls i lösdrift behöver i enlighet med bilaga II del II
+           punkt 1.9.1.1 d i förordning (EU) 2018/848 inte ha tillgång till rastgårdar
+           utomhus under vintermånaderna. Med vintermånaderna avses den period när
+           vegetationen inte växer.
+
+           Uppbundna nötkreatur
+
+           12 § Djurhållare med högst 50 vuxna nötkreatur får hålla hondjur
+           uppbundna under stallperioden när förutsättningarna i bilaga II del II punkt
+           1.7.5 till förordning (EU) 2018/848 är uppfyllda.
+
+           Avhorning eller avlägsnande av hornanlag
+
+           13 § Efter godkännande får djurhållare låta avhorna nötkreatur eller
+           avlägsna hornanlag på kalvar och killingar. Det framgår av bilaga II del II
+           punkt 1.7.8 till förordning (EU) 2018/848. Där finns även villkoren för
+           godkännande.
+
+               Djurhållaren ansöker om godkännande hos Jordbruksverket. Ansökan
+           ska innehålla de uppgifter som anges i bilaga 13.
+
+                                                                                                                   17
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          Undantag i katastrofsituationer
+
+                                          14 § Djurhållare och biodlare kan ansöka om undantag i enlighet med
+                                          artiklarna 2.1 och 3 i kommissionens delegerade förordning (EU)
+                                          2020/2146. Detta gäller i följande fall.
+
+                                              1. Djurhållare eller biodlare behöver förnya eller sätta samman en ny
+                                          besättning med icke-ekologiska djur vid hög dödlighet bland djuren och
+                                          ekologiskt uppfödda djur finns inte att tillgå.
+
+                                              2. Djurhållare behöver utfodra djuren med icke-ekologiskt foder eller en
+                                          lägre andel grovfoder i den dagliga foderransonen så att djurens
+                                          näringsbehov tillgodoses även om produktionen av foder gått förlorad eller
+                                          om restriktioner införs.
+
+                                              3. Djurhållare behöver anpassa kraven på bete på ekologisk mark,
+                                          djurtätheten, utrymmeskrav inomhus eller utomhus om produktionsenheten
+                                          påverkats av en katastrof som gör att de normala reglerna inte kan följas.
+
+                                              4. Biodlare behöver utfodra bisamhällen om deras överlevnad är i fara
+                                          vid katastrofsituationer med undantag för klimatförhållanden.
+
+                                              5. Biodlare behöver flytta bisamhällen till en placering som inte uppfyller
+                                          kraven enligt bilaga II del II punkt 1.9.6.5. a och c till förordning (EU)
+                                          2018/848, om bisamhällets överlevnad är i fara av andra orsaker än
+                                          klimatförhållanden.
+
+                                              Djurhållare och biodlare ansöker om undantag hos Jordbruksverket.
+                                          Ansökan ska innehålla de uppgifter som anges i bilaga 4.
+
+                                       4 kap. Vattenbruk
+
+                                          System för vattenbruksyngel
+
+                                          1 § OrganicXlivestock12 (OXL) är det system som används i Sverige för
+                                          ekologiska vattenbruksyngel som avses i artikel 26.2 c i förordning (EU)
+                                          2018/848.
+
+                                          Registrering av ekologiska vattenbruksyngel
+
+                                          2 § Aktörer som marknadsför ekologiska vattenbruksyngel får registrera
+                                          dessa i OXL.
+
+                                          Rekrytering av avelsdjur inom vattenbruk
+
+                                          3 § Vattenbrukare får efter godkännande föra in viltfångade eller icke-
+                                          ekologiska vattenbruksdjur för avel. Det framgår av bilaga II del III punkt
+                                          3.1.2.1 d till förordning (EU) 2018/848. Där finns även villkor för djuren
+                                          och godkännandet.
+
+                                              Vattenbrukare ansöker om godkännande hos Jordbruksverket. Ansökan
+                                          ska innehålla de uppgifter som anges i bilaga 14.
+
+                                                             12 https://jordbruksverket.se/
+
+                                                 18
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                    SJVFS 2025:4
+
+           Samtidig produktion i ekologiska och icke-ekologiska
+           vattenbruksanläggningar
+
+           4 § Grundläggande bestämmelser om samtidigt ekologiskt och icke-
+           ekologiskt vattenbruk finns i artikel 9.7 och bilaga II del III punkt 1.2 till
+           förordning (EU) 2018/848. Följande minimiavstånd ska då följas.
+
+               1. Ekologiska produktionsenheter i rinnande vatten ska ligga minst 10
+           meter uppströms om icke-ekologiska enheter.
+
+               2. Avståndet mellan ekologiska och icke-ekologiska produktionsenheter
+           i hav och insjö ska vara minst 25 meter.
+
+           Undantag i katastrofsituationer
+
+           5 § Vattenbrukare kan ansöka om undantag i enlighet med artiklarna 2.1
+           och 3 i kommissionens delegerade förordning (EU) 2020/2146. Detta gäller
+           om vattenbrukare behöver förnya eller sätta samman ett nytt vattenbruks-
+           bestånd med icke-ekologiskt uppfödda vattenbruksdjur vid hög dödlighet
+           bland vattenbruksdjuren och ekologiskt uppfödda vattendjur inte finns att
+           tillgå.
+
+               Vattenbrukare ansöker om undantag hos Jordbruksverket. Ansökan ska
+           innehålla de uppgifter som anges i bilaga 4.
+
+          5 kap. Kontrollorgan
+
+           Delegering av uppgifter inom offentlig kontroll och annan offentlig
+           verksamhet
+
+           1 § Ett kontrollorgan som vill utföra kontrolluppgifter inom hela eller
+           delar av nedanstående sakområden ansöker hos Jordbruksverket om att få
+           kontrolluppgifter delegerade till sig. De olika sakområdena inom ekologisk
+           produktion är:
+
+               1. obearbetade växter och vegetabiliska produkter,
+               2. levande djur eller obearbetade animaliska produkter,
+               3. levande och obearbetade vattenbruksprodukter och alger,
+               4. bearbetade jordbruksprodukter för foderändamål,
+               5. andra produkter som förtecknas i bilaga I till förordning (EU)
+           2018/848 och som inte omfattas av föregående kategorier och som inte är
+           livsmedel,
+               6. distribution av ovan nämnda varor,
+               7. lagring av ovan nämnda varor,
+               8. import av ovan nämnda varor,
+               9. export av ovan nämnda varor, och
+               10. saluföring av ovan nämnda varor.
+
+           2 § Ett kontrollorgans ansökan om delegering av uppgiften att handlägga
+           och besluta ärenden om växtförökningsmaterial enligt 2 kap. 7 och 8 §§ ska
+           ges in till Jordbruksverket.
+
+                                                                                                                   19
+
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+
+                                          3 § Ett kontrollorgan som vill utöka sin verksamhet och utföra uppgifter
+                                          inom andra sakområden än de som Jordbruksverket redan har delegerat till
+                                          kontrollorganet, ska skicka in en ansökan om detta till Jordbruksverket.
+
+                                          4 § Ett kontrollorgan som avser att helt eller delvis upphöra att utföra
+                                          uppgifter som det fått delegerat till sig enligt 1 eller 2 §§ ska skriftligen
+                                          meddela detta till Jordbruksverket.
+
+                                          Kontrollorganens avgifter för offentlig kontroll och annan offentlig
+                                          verksamhet
+
+                                          5 § Ett kontrollorgan som Jordbruksverket har delegerat kontrolluppgifter
+                                          till ska ta ut avgifter för
+
+                                              1. offentlig kontroll, och
+                                              2. annan offentlig verksamhet.
+
+                                          6 § Grunderna för beräkningen av kontrollorganens avgifter för kontroll
+                                          får inte leda till skillnader i avgifterna beroende på avståndet mellan
+                                          företagens verksamhet och den geografiska utgångspunkten för kontroll-
+                                          organets personal.
+
+                                              Första stycket gäller inom kontrollorganets geografiska verksamhets-
+                                          område.
+
+                                          Val av officiellt laboratorium
+
+                                          7 § Kontrollorganet ska skicka de prover som tas inom ramen för det
+                                          ekologiska kontrollsystemet till ett laboratorium som Jordbruksverket har
+                                          utsett till officiellt laboratorium enligt artikel 37.1 i förordning (EU)
+                                          2017/625.
+
+                                          Uppgiftslämning
+
+                                          8 § Ett kontrollorgan som Jordbruksverket har delegerat offentlig kontroll
+                                          till ska årligen lämna uppgifter om ekologisk produktion till
+                                          Jordbruksverket. Uppgifterna som ska lämnas ska kunna användas
+
+                                              1. för statistikrapportering enligt EU:s förordningar,
+                                              2. som underlag för Sveriges officiella statistik, och
+                                              3. för informations- och utredningsändamål.
+                                              Uppgifterna ska lämnas in per aktör eller aktörsgrupp (kund-ID).
+
+                                          9 § De uppgifter som avses i andra och tredje stycket framgår av bilaga
+                                          15.
+
+                                              Uppgifterna ska avse ett kalenderår i taget och ska komma in till
+                                          Jordbruksverket senast den 15 mars året efter aktuellt kalenderår. De ska
+                                          avse förhållandena per kalenderår för samtliga aktörer och aktörsgrupper
+                                          som är anmälda till kontroll. Uppgifterna ska lämnas elektroniskt i det
+                                          format som Jordbruksverket meddelar kontrollorganet.
+
+                                                 20
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                      SJVFS 2025:4
+
+   Kontrollorganen ska lämna den information, de kompletteringar eller
+rättelser som Jordbruksverket ber om för att kunna slutföra sammanställ-
+ningen av de inlämnade uppgifterna.
+
+   1. Denna författning13 träder i kraft den 1 januari 2022, då verkets
+föreskrifter (SJVFS 2015:29) om ekologisk produktion och kontroll av
+ekologisk produktion ska upphöra att gälla.
+
+   2. Godkännande av insamlingssystem som har meddelats med stöd av
+verkets föreskrifter (SJVFS 2015:29) om ekologisk produktion och kontroll
+av ekologisk produktion ska anses vara meddelade med stöd av 2 kap. 19–
+21 §§ dessa föreskrifter.
+
+Denna författning14 träder i kraft den 27 mars 2025.
+
+CHRISTINA NORDIN
+
+                  Anne-Charlott Franzén
+                  (Växtregelenheten)
+
+                 13 SJVFS 2021:47.
+                 14 SJVFS:2025:4.
+
+                                                                                                                   21
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 1
+                                         Anmälan till certifieringssystemet
+
+                                BILAGA 1
+                                ANMÄLAN TILL CERTIFIERINGSSYSTEMET15
+                                   Aktören eller aktörsgruppen ska lämna följande uppgifter i anmälan:
+                                   1. Uppgifter om aktören eller aktörsgruppen
+
+                                       a) namn och adress,
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress, och
+                                       d) telefonnummer.
+                                   2. Namn på det kontrollorgan aktören eller aktörsgruppen har eller kommer att
+                                   ansluta sig till.
+                                   3. Uppgift om vilken verksamhet företaget bedriver.
+                                   4. Produktkategori enligt artikel 35. 7 i förordning (EU) 2018/848.
+                                   5. Uppgift om aktören eller aktörsgruppen omfattas av undantaget från kravet på
+                                   certifiering för försäljning av andra oförpackade ekologiska produkter än foder
+                                   direkt till slutkonsument enligt artikel 35.8 i förordning (EU) 2018/848.
+                                   6. Uppgift om aktören eller aktörsgruppen planerar att lägga ut ansvar för delar
+                                   av produktionen på annan aktör som inte är en certifierad aktör enligt artikel 34.3
+                                   i förordning (EU) 2018/848.
+                                   (SJVFS 2022:32).
+
+                                                   15 https://jordbruksverket.se/
+
+                                         22
+Godkänd 2025-02-27 av Christina Nordin
+                                                 SJVFS 2025:4
+                                                        Bilaga 2
+
+                                 Avgifter till Jordbruksverket
+
+BILAGA 2
+AVGIFTER TILL JORDBRUKSVERKET16
+
+Ansökan eller         Ärende                            Avgift per
+anmälan enligt                                          ansökan eller
+                      Anmälan till                      anmälan
+1 kap. 5 § och        certifieringssystemet             200 kr
+bilaga 1              Ansökan om individuellt           500 kr
+2 kap. 8 § och        undantag inom forskning           900 kr
+bilaga 3 del B        Ansökan om godkännande av         600 kr
+2 kap. 12 §           blandningar
+                      Ansökan om undantag i             1 400 kr
+2 kap. 15 §, 3 kap.   händelse av katastrofsituationer
+14 §, 4 kap. 5 § och                                    700 kr
+bilaga 4              Ansökan om godkännande av
+2 kap. 16 § och       retroaktiv omställning i          8 000 kr
+bilaga 5              ekologisk växtodling för skiften  10 000 kr
+                      med åtagande för
+2 kap. 17 § och       miljöersättning                   300 kr
+bilaga 6              Ansökan om godkännande av
+                      retroaktiv omställning för        300 kr
+2 kap. 18 § och       obehandlade skiften
+bilaga 7              Ansökan om godkännande av         200 kr
+2 kap. 19 § och       förkortad omställning
+bilaga 8              Ansökan om godkännande av
+                      insamlingssystem för
+3 kap. 4–6 §§ och     hushållsavfall
+bilaga 11             Ansökan om godkännande av
+                      att rekrytera icke-ekologiska
+3 kap. 7 § och        avelsdjur
+bilaga 12             Ansökan om godkännande av
+                      att sätta samman eller förnya en
+3 kap. 13 § och       flock med icke-ekologiska
+bilaga 13             fjäderfän
+                      Ansökan om godkännande för
+                      att avhorna eller avlägsna
+                      hornanlag på kalvar
+
+                   16 Ändringen innebär att avgiften för anmälan av heterogent material upphävs.
+
+                                                                                                                            23
+Godkänd 2025-02-27 av Christina Nordin
+SJVFS 2025:4
+Bilaga 2
+Avgifter till Jordbruksverket
+
+Ansökan eller                                Ärende                       Avgift per
+anmälan enligt                                                            ansökan eller
+                                                                          anmälan
+
+4 kap. 3 § och                               Ansökan om godkännande av    300 kr
+bilaga 14                                    att föra in icke-ekologiska
+                                             avelsdjur inom vattenbruk
+
+Aktörer som väljer faktura för betalning ska betala en avgift på 100 kronor
+per faktura. (SJVFS 2025:4).
+
+                                         24
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 3
+
+                                  Ansökan om individuellt undantag för användning av icke-ekologiskt utsäde
+
+            BILAGA 3
+            ANSÖKAN OM INDIVIDUELLT UNDANTAG FÖR
+            ANVÄNDNING AV ICKE-EKOLOGISKT UTSÄDE
+
+            A. Ansökan om individuellt undantag utom ansökningar som lämnas
+            av aktörer som ansöker om individuellt undantag inom forskning
+            som ombud för odlare
+
+             Sökanden ansöker om godkännande i OXS. Ansökan skickas automatiskt via
+             databasen till kontrollorganet. Om odlaren inte har tillgång till databasen ska
+             denne kontakta kontrollorganet. Sökanden ska lämna följande uppgifter i
+             ansökan:
+
+             1. Uppgifter om vad ansökan gäller
+                 a) ingen sort av arten finns registrerad i OXS,
+                 b) leverantören kan inte leverera beställt växtförökningsmaterial i tid för sådd
+
+             eller plantering,
+                 c) odling av en sort som inte finns registrerad i OXS om ingen av de
+
+             registrerade sorterna i samma grödgrupp är lämplig i sökandens odling,
+                 d) odling av en bevarandevärd sort som inte finns registrerad i OXS,
+                 e) testodling av en sort som inte finns registrerad i OXS i ett småskaligt
+
+             fältförsök,
+                 f) odling inom ramen för forskning, eller
+                 g) för produktinnovation.
+
+             2. Uppgift om ansökan avser saluföring av vegetativt växtförökningsmaterial.
+
+             3. Uppgifter om växtförökningsmaterialet
+                 a) sort,
+                 b) areal, och
+                 c) mängd.
+
+             4. Planerad tidpunkt för sådd.
+
+             5. Om ansökan gäller potatis, uppgifter om
+                 a) leverantör av ekologiskt utsäde, och
+                 b) den totala matpotatisarealen under den odlingssäsong som ansökan avser.
+
+             6. Om ansökan gäller testodling i småskalig försöksodling, uppgifter om
+                 a) arealen av grödan under den odlingssäsong som ansökan avser, och
+                 b) kg om ansökan avser potatis.
+
+             7. Skäl för ansökan
+                 a) motivering till varför ett undantag behövs, och
+
+                                                                                                                            25
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 3
+                                         Ansökan om individuellt undantag för användning av icke-ekologiskt utsäde
+
+                                       b) kontaktuppgifter till leverantören om ansökan gäller utsäde som inte kan
+                                   levereras i tid.
+                                B. Ansökan om individuellt undantag som avser forskning som
+                                lämnas av aktörer som ansöker om individuellt undantag inom
+                                forskning som ombud för odlare
+                                   Sökanden ska lämna följande uppgifter i ansökan:
+                                   1. Uppgifter om sökanden
+
+                                       a) namn och adress,
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer, och
+                                       e) kontaktperson och dennes e-postadress eller telefonnummer.
+                                   2. Uppgift om syftet med forskningen eller försöket
+                                   3. Uppgifter om växtförökningsmaterialet
+                                       a) art,
+                                       b) sort, och
+                                       c) mängd.
+                                   4. Uppgift om hos vilken odlare och var växtförökningsmaterialet ska odlas
+                                       Odlarens
+                                       a) namn,
+                                       b) adress, och
+                                       c) e-postadress.
+                                   (SJVFS 2022:32).
+
+                                         26
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 4
+
+                                Ansökan om undantag från produktionsregler till följd av katastrofsituationer
+
+            BILAGA 4
+            ANSÖKAN OM UNDANTAG FRÅN PRODUKTIONSREGLER
+            TILL FÖLJD AV KATASTROFSITUATIONER17
+
+             Sökanden ska lämna följande uppgifter i ansökan:
+
+             1. Uppgifter om sökanden
+                 a) namn och adress,
+                 b) person- eller organisationsnummer,
+                 c) e-postadress,
+                 d) telefonnummer,
+                 e) kontaktperson som ansvarar för växtodlingen, djurhållningen, biodlingen
+
+             eller vattenbruksdjuren och minst en kontaktuppgift till denne om annan
+             kontaktperson än i 1.a,
+
+                 f) det kontrollorgan aktören eller aktörsgruppen är ansluten till, och
+                 g) anläggningsnummer om sådant finns.
+
+             2. Uppgift om vad ansökan gäller
+                 a) använda icke-ekologiskt växtförökningsmaterial som är kemiskt
+
+             obehandlat för produktion av växter och andra växtprodukter än växtföröknings-
+             material om det inte finns ekologiskt växtförökningsmaterial eller växt-
+             förökningsmaterial under omställning att tillgå,
+
+                 b) förnyelse eller ny sammansättning av lantbruksdjur eller vattenbruksdjur
+             med icke-ekologiska djur vid hög dödlighet bland djuren och det inte finns
+             ekologiska djur att föra in samt djurart eller ras,
+
+                 c) förnyelse eller ny sammansättning av bigårdar med icke-ekologiska bin när
+             det inte finns ekologiska bisamhällen eller avläggare att föra in,
+
+                 d) anpassning av kravet på bete på ekologisk mark, utrymmeskrav inomhus
+             eller utomhus produktionsenhet påverkats vid en katastrof som gör att de normala
+             reglerna inte kan följas,
+
+                 e) användning av icke-ekologiskt foder eller en lägre andel grovfoder i den
+             dagliga foderransonen så att djurens näringsbehov tillgodoses om produktionen
+             av foder går förlorad eller om restriktioner införs,
+
+                 f) utfodring av ekologiska bin med ekologiskt producerad honung, ekologisk
+             sockerlösning, ekologiskt socker eller ekologiskt pollen om deras överlevnad är
+             i fara vid katastrofsituationer med undantag för klimatförhållanden, eller
+
+                 g) flytta bisamhällen till en placering som inte uppfyller kraven enligt bilaga
+             II del II punkt 1.9.6.5. a och c till förordning (EU) 2018/848, om bisamhällets
+             överlevnad är hotat.
+
+                   17 https://jordbruksverket.se/
+
+                                                                                                                            27
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 4
+                                         Ansökan om undantag från produktionsregler till följd av katastrofsituationer
+
+                                   3. Beskrivning av de omständigheter som har inträffat
+                                       a) om ansökan gäller djur som dött eller avlivats på grund av hälsoproblem,
+
+                                   vilken sjukdom eller vilka problem som är orsaken,
+                                       b) beskrivning av händelsen,
+                                       c) om ansökan gäller problem som har uppstått till följd av långvariga
+
+                                   exceptionella väderförhållanden, en beskrivning av väderförhållandena och vilka
+                                   effekter det har haft på verksamheten, och
+
+                                       d) andra skäl av betydelse om sådana finns.
+                                   4. Beskrivning av vidtagna åtgärder för att lösa situationen utan undantag.
+                                   5. Redogörelse för vad undantaget behöver omfatta
+
+                                       a) vilken tidsperiod undantaget behöver gälla, och
+                                       b) redogörelse inom vilket geografiskt område undantaget behöver gälla.
+                                   (SJVFS 2022:32).
+
+                                         28
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 5
+
+                      Ansökan om godkännande av retroaktiv omställningsperiod i ekologisk växtodling för
+                                                                             skiften med åtagande om miljöersättning
+
+            BILAGA 5
+            ANSÖKAN OM GODKÄNNANDE AV RETROAKTIV
+            OMSTÄLLNINGSPERIOD I EKOLOGISK VÄXTODLING FÖR
+            SKIFTEN MED ÅTAGANDE OM MILJÖERSÄTTNING18
+             Sökanden ska lämna följande uppgifter i ansökan:
+
+             1. Uppgifter om sökanden
+                 a) namn och adress,
+                 b) person- eller organisationsnummer,
+                 c) e-postadress,
+                 d) telefonnummer,
+                 e) det kontrollorgan företaget är anslutet till, och
+                 f) kundnummer för SAM-ansökan.
+
+             2. Skiften
+                 För varje skifte som ansökan avser ska sökanden ange
+                 a) blockid om det finns,
+                 b) skiftesnummer eller skiftesbeteckning,
+                 c) nummer på den karta där skiftet finns om det finns fler än en karta bifogade
+
+             till ansökan enligt punkt 3,
+                 d) areal,
+                 e) vilken miljöersättning varje skifte omfattas av, och
+                 f) för skiften som övertagits från annan odlare, kundnummer i SAM för
+
+             överlåtaren.
+
+             3. Bilagor
+                 Karta eller kartor över skiftena i ansökan. Skiftena i ansökan ska vara
+
+             markerade på kartan eller kartorna.
+             (SJVFS 2022:32).
+
+                   18 https://jordbruksverket.se/
+
+                                                                                                                            29
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 6
+                                         Ansökan om godkännande av retroaktiv omställningsperiod av obehandlade skiften och
+                                         information från kontrollorganet
+
+                                BILAGA 6
+                                ANSÖKAN OM GODKÄNNANDE AV RETROAKTIV
+                                OMSTÄLLNINGSPERIOD AV OBEHANDLADE SKIFTEN OCH
+                                INFORMATION FRÅN KONTROLLORGANET19
+
+                                Sökanden ska lämna följande uppgifter i ansökan:
+
+                                   1. Uppgifter om sökanden
+                                       a) namn och adress
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer,
+                                       e) det kontrollorgan företaget är anslutet till, och
+                                       f) kundnummer för SAM-ansökan om sådant finns.
+
+                                   2. Uppgifter om de skiften som ansökan avser
+                                       a) blockid om det finns,
+                                       b) skiftesnummer eller skiftesbeteckning,
+                                       c) nummer på den karta där skiftet eller skiftena finns om det finns fler än en
+
+                                   karta bifogade till ansökan,
+                                       d) areal,
+                                       e) vad som odlats de tre senaste kalenderåren samt under ansökansåret om
+
+                                   odlingssäsongen börjat innan ansökan skickas in. Grödkod bör anges om skiftena
+                                   finns med i en SAM-ansökan, och
+
+                                       f) för skiften som övertagits från annan odlare, kundnummer i SAM för
+                                   överlåtaren.
+
+                                   3. Bilagor
+                                       Karta eller kartor över skiftena i ansökan. Skiftena i ansökan ska vara
+
+                                   markerade på kartan eller kartorna. Om sökanden bifogar flera kartor ska de vara
+                                   numrerade.
+
+                                Kontrollorganet ska lämna följande uppgifter till Jordbruksverket:
+
+                                   1. En detaljerad riskanalys av att skiftena uppfyller kraven för omställning,
+
+                                   2. resultat från laboratorietester av jord- eller växtprover i berörda fall,
+
+                                   3. en kontrollrapport från kontroll på plats för att verifiera att skiftena uppfyller
+                                   villkoren för godkännande,
+
+                                   4. andra relevanta handlingar som har betydelse för Jordbruksverkets
+                                   godkännande, och
+
+                                                   19 https://jordbruksverket.se/
+
+                                         30
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 6
+
+                    Ansökan om godkännande av retroaktiv omställningsperiod av obehandlade skiften och
+                                                                                       information från kontrollorganet
+
+             5. ett skriftligt yttrande om ett retroaktivt godkännande av omställningsperioden
+             är motiverat för varje skifte och areal i ansökan samt
+             6. datum för när skiftena kan anses vara ekologiska. (SJVFS 2022:32).
+
+                                                                                                                            31
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 7
+                                         Ansökan om godkännande av förkortad omställning i ekologisk växtodling
+
+                                BILAGA 7
+                                ANSÖKAN OM GODKÄNNANDE AV FÖRKORTAD
+                                OMSTÄLLNING I EKOLOGISK VÄXTODLING20
+
+                                   Sökanden ska lämna följande uppgifter och dokument i ansökan:
+
+                                   1. Uppgifter om sökanden
+                                       a) namn och adress,
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer,
+                                       e) det kontrollorgan sökanden är anslutet till, och
+                                       f) kundnummer för SAM-ansökan om sådant finns.
+
+                                   2. Om ansökan gäller skiften som behandlats med en produkt som inte godkänts
+                                   för ekologisk produktion inom ramen för en bekämpningsåtgärd mot skadegörare
+                                   eller ogräs och invasiva arter som är föreskriven av Jordbruksverket eller annan
+                                   myndighet:
+
+                                   Uppgifter om behandlingen
+                                       a) beskrivning av den obligatoriska bekämpningen,
+                                       b) redogörelse för hur lång tid det tar innan det endast finns kvar en obetydlig
+
+                                   mängd rester av preparatet i jorden, och
+                                       c) om det rör sig om en flerårig gröda, redogörelse för hur lång tid det tar
+
+                                   innan det endast finns kvar en obetydlig mängd rester av preparatet i växten.
+
+                                   Bilagor
+                                       d) dokument som styrker att det handlar om en obligatorisk sjukdoms- eller
+
+                                   parasitbekämpning som är beslutad av Jordbruksverket eller av annan myndig-
+                                   het. Gäller det ett beslut från Jordbruksverket kan sökanden hänvisa till det
+                                   aktuella ärendet,
+
+                                       e) karta eller kartor över behandlade skiften. Skiftena ska vara markerade på
+                                   kartan eller kartorna, och
+
+                                       f) dokument som styrker nedbrytningsperioden eller resultat från provtagning
+                                   som visar att endast obetydliga mängder av substansen finns kvar.
+
+                                   3. Om ansökan gäller skiften som behandlats med en produkt som inte har
+                                   godkänts för ekologisk produktion inom ramen för vetenskapliga försök ska
+                                   ansökan innehålla följande uppgifter:
+
+                                                   20 https://jordbruksverket.se/
+
+                                         32
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 7
+
+                                    Ansökan om godkännande av förkortad omställning i ekologisk växtodling
+
+             Uppgifter om behandlingen
+                 a) beskrivning av försöket,
+                 b) redogörelse för hur lång tid det tar innan det endast finns kvar en obetydlig
+
+             mängd rester av preparatet i jorden, och
+                 c) om det rör sig om en flerårig gröda, redogörelse för hur lång tid det tar
+
+             innan det endast finns kvar en obetydlig mängd rester av preparatet i växten.
+             Bilagor
+
+                 d) försöks- och fältplan,
+                 e) karta eller kartor över de skiften som ingår i försöket. Skiftena ska vara
+             markerade på kartan eller kartorna, och
+                 f) dokument som styrker nedbrytningsperioden eller resultat från provtagning
+             som visar att endast obetydliga mängder av substansen finns kvar.
+
+                                                                                                                            33
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 8
+                                         Ansökan om godkännande av insamlingssystem för hushållsavfall
+
+                                BILAGA 8
+                                ANSÖKAN OM GODKÄNNANDE AV INSAMLINGSSYSTEM
+                                FÖR HUSHÅLLSAVFALL21
+                                   Sökanden ska lämna följande uppgifter i ansökan:
+                                   1.Uppgifter om sökanden
+
+                                       a) namn och adress
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer, och
+                                       e) kontaktperson och minst en kontaktuppgift till denne.
+                                   2. Uppgifter om insamlingssystemet
+                                       a) område och kommuner som insamlingen gäller,
+                                       b) från vilken verksamhet matavfallet samlas in,
+                                       c) vilka aktörer som ingår i insamlingssystemet och vilken funktion som är
+                                   ansvarig för respektive del av insamlingssystemet, och
+                                       d) till vilken anläggning matavfallet ska lämnas och om anläggningen är
+                                   certifierad enligt Certifierad återvinning eller någon annan motsvarande
+                                   standard.
+                                   3. Bilagor
+                                       a) Information som skickas till hushållen.
+                                       b) Beskrivning av insamlingssystemet som visar att systemet uppfyller
+                                   villkoren i bilaga 9.
+
+                                                   21 https://jordbruksverket.se/
+
+                                         34
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                    Bilaga 9
+
+                                                                       Villkor för insmlingssystem för hushållsavfall
+
+            BILAGA 9
+            VILLKOR FÖR INSMLINGSSYSTEM FÖR HUSHÅLLSAVFALL
+
+            A. Information
+
+             Den som har fått godkännandet är ansvarig för att
+                 1. hushållen och fastighetsägarna återkommande och om det finns brister i
+
+             sorteringen, informeras för att skapa motivation och för att ge kunskap att sortera
+             på ett riktigt sätt, samt får återkoppling på hur väl sorteringen lyckas,
+
+                 2. information om hur källsortering ska göras och vikten av att sortera rätt
+             finns tillgänglig i utrymmen för insamling och vid insamlingskärl som brukas av
+             många hushåll, och
+
+                 3. information om insamlingssystemet och biogas- eller
+             komposteringsanläggningen finns tillgänglig för allmänheten.
+
+            B. Rutiner för en säker insamlingskedja
+
+             Den som har fått godkännandet är ansvarig för att
+                 1. upprätta rutiner för hela insamlingskedjan, det vill säga hämtningen och
+
+             transporten från de olika insamlingskärlen i insamlingsturerna och till mottag-
+             ningen vid behandlingsanläggningen, för att spårbarheten bakåt i kedjan från
+             mottagning tillbaka till insamlingsområdet ska garanteras,
+
+                 2. bedöma vilka kritiska punkter som finns i insamlingskedjan och vidta
+             åtgärder för att inte brister ska uppstå, och
+
+                 3. övervaka att rutinerna följs.
+
+            C. Kontroll av avfallets kvalitet
+
+             Den som har fått godkännandet är ansvarig för att
+                 1. avfallets vikt eller volym registreras vid mottagning på anläggningen,
+                 2. kvaliteten på avfallet kontrolleras genom kontinuerlig visuell kontroll, dels
+
+             vid tömning av insamlingskärlet och dels vid tömningen i anläggningen efter
+             insamlingsrundan, samt vid tömning på omlastningsstation om det förekommer,
+
+                 3. det återkommande och om det finns brister i sortering av avfallet eller
+             kvalitén i det komposterade eller fermenterade hushållsavfallet, genomförs
+             planerade kvalitetskontroller i insamlingskedjan,
+
+                 4. det genomförs plockanalyser enligt de rutiner som har upprättats,
+                 5. det finns rutiner för snabb återkoppling bakåt i kedjan om felsortering
+             upptäcks, och
+                 6. det finns rutiner för hantering av felsorterat avfall.
+
+                                                                                                                            35
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 9
+                                         Villkor för insmlingssystem för hushållsavfall
+
+                                D. Dokumentation
+                                   Den som har fått godkännandet ska dokumentera
+
+                                       1. informationsinsatserna enligt punkt A,
+                                       2. rutiner, kritiska punkter och övervakning enligt punkt B,
+                                       3. ansvariga personer för övervakning av hela kedjan i insamlingssystemet
+                                   enligt punkt B, och
+                                       4. kontroller kopplade till avfallets kvalitet enligt punkt C.
+
+                                         36
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                   Bilaga 10
+
+                                                             Medel för rengöring och desinfektion inom växtodling
+
+            BILAGA 10
+            MEDEL FÖR RENGÖRING OCH DESINFEKTION INOM
+            VÄXTODLING
+             1. För bevattningsanläggningar får endast citronsyra användas för rengöring.
+             2. För rengöring och desinfektion av andra byggnader och anläggningar för
+             växtodling får följande medel användas:
+
+                 a) kalium- och natriumtvål
+                 b) vatten och ånga
+                 c) kalkmjölk
+                 d) kalk
+                 e) osläckt kalk
+                 f) väteperoxid
+                 g) linolja, lavendelolja och pepparmyntsolja
+                 h) citronsyra, perättiksyra, mjölksyra och ättiksyra
+                 i) alkohol.
+
+                                                                                                                            37
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 11
+                                         Ansökan om godkännande att få rekrytera icke-ekologisk uppfödda avelsdjur till ekologisk
+                                         besättning
+
+                                BILAGA 11
+                                ANSÖKAN OM GODKÄNNANDE ATT FÅ REKRYTERA ICKE-
+                                EKOLOGISK UPPFÖDDA AVELSDJUR TILL EKOLOGISK
+                                BESÄTTNING22
+
+                                   Sökanden ska lämna följande uppgifter i ansökan:
+
+                                   1. Uppgifter om sökanden
+                                       a) namn och adress
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer,
+                                       e) det kontrollorgan företaget är anslutet till, och
+                                       f) anläggningsnummer.
+
+                                   2. Uppgift om ansökan gäller rekrytering av
+                                       a) unga djur,
+                                       b) andel vuxna djur motsvarande 10 procent nötkreatur eller hästdjur eller 20
+
+                                   procent för övriga djurslag, eller ett djur i besättningar med högst 10 djur, eller
+                                       c) andel vuxna djur motsvarande högst 40 procent.
+
+                                   3. Uppgifter om de djur ansökan omfattar
+                                       a) djurslag,
+                                       b) ras
+                                       c) uppskattning av djurens ålder, för grisar anges istället uppskattad vikt,
+                                       d) om ansökan avser handjur eller hondjur, och
+                                       e) produktionsinriktning.
+
+                                   4. Om ansökan avser vuxna hanar och honor som inte fått ungar
+                                       a) antal vuxna djur i besättningen idag,
+                                       b) antal införda icke-ekologiska hondjur sedan den 1 januari innevarande år,
+
+                                   och
+                                       c) antal icke-ekologiska hondjur eller handjur sökanden avser att rekrytera.
+
+                                   5. Om det finns registrerade ekologiska djur i OXL ska djurhållaren ange skäl
+                                   för ansökan om att rekrytera icke-ekologiska djur.
+
+                                   6. Planerad tidpunkt för insättning av djuren.
+
+                                   7. Om ansökan avser rekrytering av djur upp till 40 procent, en detaljerad
+                                   beskrivning av skälen för ansökan och uppgift om ansökan avser
+
+                                       a) en väsentlig utökning av djurhållningen,
+
+                                                   22 https://jordbruksverket.se/
+
+                                         38
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                   Bilaga 11
+
+                 Ansökan om godkännande att få rekrytera icke-ekologisk uppfödda avelsdjur till ekologisk
+                                                                                                                  besättning
+
+                 b) byte av djurras, eller
+                 c) en ny djurspecialisering.
+             8. Uppgifter om besättningen vid väsentlig utökning av djurhållningen
+                 a) storleken på den planerade besättningen, och
+                 b) när sökanden beräknar att den planerade besättningsstorleken ska vara
+             uppnådd.
+             9. Uppgifter om byte av djurras
+                 a) den nuvarande rasen, och
+                 b) den ras djurhållaren planerar att byta till.
+             10. Uppgifter om ny djurspecialisering
+                 a) den nuvarande djurspecialiseringen, och
+                 b) den djurspecialisering djurhållaren planerar att byta till.
+             (SJVFS 2023:27).
+
+                                                                                                                            39
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 12
+                                         Ansökan om godkännande att få sätta samman eller förnya en flock med icke-ekologiska
+                                         fjäderfän
+
+                                BILAGA 12
+                                ANSÖKAN OM GODKÄNNANDE ATT FÅ SÄTTA SAMMAN
+                                ELLER FÖRNYA EN FLOCK MED ICKE-EKOLOGISKA
+                                FJÄDERFÄN23
+                                   Sökanden ska lämna följande uppgifter i ansökan:
+                                   1. Uppgifter om sökanden
+
+                                       a) namn och adress,
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer, och
+                                       e) det kontrollorgan företaget är anslutet till, och
+                                       f) anläggningsnummer.
+                                   2. Uppgifter om fjäderfäna
+                                       a) art
+                                       b) produktionsinriktning, och
+                                       c) antal fjäderfän per planerad insättning.
+                                   3. Skäl för ansökan.
+                                   4. Om det finns registrerade ekologiska fjäderfän i OXL ska djurhållaren ange
+                                   skäl för ansökan om att föra in icke-ekologiska fjäderfän.
+                                   5. Planerade datum för insättning.
+                                   (SJVFS 2023:27).
+
+                                                   23 https://jordbruksverket.se/
+
+                                         40
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                   Bilaga 13
+
+                  Ansökan om godkännande för att avhorna nötkreatur eller avlägsna hornanlag på kalvar
+                                                                                                              eller killingar
+
+            BILAGA 13
+            ANSÖKAN OM GODKÄNNANDE FÖR ATT AVHORNA
+            NÖTKREATUR ELLER AVLÄGSNA HORNANLAG PÅ
+            KALVAR ELLER KILLINGAR24
+             1. Uppgifter om sökanden
+
+                 a) namn och adress
+                 b) person- eller organisationsnummer,
+                 c) e-postadress,
+                 d) telefonnummer,
+                 e) kontaktperson som är ansvarig för djurhållningen och minst en
+             kontaktuppgift till denne,
+                 f) det kontrollorgan företaget är anslutet till, och
+                 g) anläggningsnummer.
+             2. Skäl för ansökan.
+
+                   24 https://jordbruksverket.se/
+
+                                                                                                                            41
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 14
+                                         Ansökan om godkännande att få föra in viltfångade eller icke-ekologiska vattenbruksdjur
+                                         avsedda för avel
+
+                                BILAGA 14
+                                ANSÖKAN OM GODKÄNNANDE ATT FÅ FÖRA IN
+                                VILTFÅNGADE ELLER ICKE-EKOLOGISKA
+                                VATTENBRUKSDJUR AVSEDDA FÖR AVEL25
+                                   Sökanden ska lämna följande uppgifter i ansökan:
+                                   1. Uppgifter om sökanden
+
+                                       a) namn och adress,
+                                       b) person- eller organisationsnummer,
+                                       c) e-postadress,
+                                       d) telefonnummer,
+                                       e) det kontrollorgan företaget är anslutet till, och
+                                       f) anläggningsnummer.
+                                   2. Uppgifter om vattenbruksdjuren
+                                       a) art och om relevant stam eller linje,
+                                       b) antal,
+                                       c) om de kommer att vara viltfångade eller föras in från en icke-ekologisk
+                                   vattenbruksanläggning, och
+                                       d) var vattenbruksdjuren ska fångas in eller från vilken vattenbruksanläggning
+                                   de ska rekryteras.
+                                   3. Skäl för ansökan.
+                                   4. Om det finns registrerade ekologiska vattenbruksdjur i OXL ska djurhållaren
+                                   ange skäl för ansökan om att köpa in icke-ekologiska djur.
+                                   (SJVFS 2022:32).
+
+                                                   25 https://jordbruksverket.se/
+
+                                         42
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                   Bilaga 15
+
+                                                                                                  Underlag till statistiken
+
+            BILAGA 15
+            UNDERLAG TILL STATISTIKEN
+
+             I denna bilaga redovisas de variabler för vilka kontrollorganen ska lämna
+             uppgifter årligen. Variablerna gröda, omställningsstatus och djurslag ska
+             redovisas med en kod som fastställs av Jordbruksverket inför varje
+             redovisningsår. Kommunkod och länskod ska följa de av Statistiska
+             centralbyråns fastställda koder för kommuner och län.
+
+            A. Registervariabler
+
+             Kundfil 1.
+                 1. Kund-ID hos kontrollorganet
+                 2. Organisationsnummer
+                 3. Kundnamn
+                 4. Kontaktperson
+                 5. Adressuppgifter
+                 6. Postnummer
+                 7. Postort
+                 8. Telefon
+                 9. E-post
+                 10. Kommunkod
+                 11. Länskod
+                 12. Land
+
+            B. Registervariabler
+
+             Kundfil 2, primärproduktion
+                 1. Uppgifter från kundfil 1
+                 2. Anläggningsnummer
+                 3. Kundnummer vid Jordbruksverket för SAM-ansökan
+
+            C. Antal företag
+                 1. Aktörer och aktörsgrupper med jordbruk
+                 2. Aktörer och aktörsgrupper med vattenbruk
+                 3. Aktörer och aktörsgrupper med livsmedelsförädling (inklusive produkter
+
+             av vattenbruk) eller framställning av foder. I livsmedelsförädling ingår
+             paketering och märkning.
+
+                 4. Importörer
+                 5. Exportörer
+
+             För varje kategori ska redovisas
+                 1. antalet vid årets början och antalet vid årets slut
+
+                                                                                                                            43
+Godkänd 2025-02-27 av Christina Nordin
+                                         SJVFS 2025:4
+                                         Bilaga 15
+                                         Underlag till statistiken
+
+                                       2. antalet som kommit till och antalet som fallit ifrån (frivilligt).
+
+                                D. i) Växtodling på friland
+
+                                   Arealer:
+                                       Redovisas per gröda och företag (kund-ID).
+
+                                   Variabler:
+                                       1. Kund-ID hos kontrollorganet
+                                       2. Gröda med grödkod
+                                       3. Areal (hektar)
+                                       4. Omställningsstatus
+
+                                D. ii) Växthus, arealer
+
+                                   Odlingsyta:
+                                       Redovisas per aktör eller aktörsgrupp (kund-ID).
+
+                                   Variabler:
+                                       1. Kund-ID vid kontrollorganet
+                                       2. Växthusyta, totalt (m2)
+                                       3. Växthusyta, ekologiskt (m2)
+                                       4. Växthusyta, ekologisk i avgränsad bädd (m2)
+                                       5. Var växthusytan i avgränsad bädd ekologiskt certifierad 28 juni 2017?
+
+                                   (Ja/nej)
+
+                                D. iii) Växthus, grödor
+
+                                   Odlingsyta:
+                                       Redovisas per gröda och aktör eller aktörsgrupp (kund-ID).
+
+                                   Variabler:
+                                       1. Kund-ID hos kontrollorganet
+                                       2. Gröda med grödkod
+                                       3. Odlingsyta (m2)
+                                       4. Omställningsstatus
+
+                                E. Djurhållning
+
+                                   Redovisas per aktör eller aktörsgrupp (kund-ID) och djurslag.
+
+                                   Variabler:
+                                       1. Kund-ID hos kontrollorganet
+                                       2. Djurslag
+                                       3. Antal
+                                       4. Omställningsstatus
+
+                                         44
+Godkänd 2025-02-27 av Christina Nordin
+                                                                                                            SJVFS 2025:4
+                                                                                                                   Bilaga 15
+
+                                                                                                  Underlag till statistiken
+
+            F. Vattenbruk
+             Redovisas per art eller inriktning och aktör eller aktörsgrupp (kund-ID).
+             Variabler:
+
+                 1. Kund-ID hos kontrollorganet
+                 2. Producerad volym (1 000 kg levandevikt)
+                 3. Omställningsstatus
+
+                                                                                                                            45
+Godkänd 2025-02-27 av Christina Nordin
+                                        Östertälje Tryckeri AB, Skarpnäck, 2025
+                                                                                 46
+
+Godkänd 2025-02-27 av Christina Nordin
+

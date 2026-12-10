@@ -1,0 +1,4619 @@
+Statens jordbruksverks  ISSN 1102-0970
+
+författningssamling
+
+Statens jordbruksverk
+551 82 Jönköping
+Tfn 036-15 50 00
+www.jordbruksverket.se
+
+Statens jordbruksverks föreskrifter om djurhållning i  SJVFS 2019:29
+djurparker m.m.;
+                                                       Saknr L 108
+beslutade den 28 mars 2019.
+                                                       Utkom från trycket
+                                                       den 29 mars 2019
+
+   Statens jordbruksverk föreskriver1, med stöd av 2 kap. 9, 14 och 18 §§ och 11 kap.
+2 § djurskyddsförordningen (2019:66) följande.
+
+INNEHÅLLSFÖRTECKNING
+
+1 KAP. GEMENSAMMA BESTÄMMELSER........................................................... 6
+   Inledande bestämmelser ........................................................................................... 6
+   Definitioner .............................................................................................................. 6
+   Godkännande............................................................................................................ 8
+   Allmänna bestämmelser ........................................................................................... 8
+   Djurutrymmen .......................................................................................................... 9
+   Buller ...................................................................................................................... 12
+   Foder och vatten ..................................................................................................... 12
+   Tillsyn och skötsel.................................................................................................. 12
+   Dispens ................................................................................................................... 12
+
+2 KAP. KLOAKDJUR OCH PUNGDJUR................................................................ 13
+   Allmänt................................................................................................................... 13
+   Myrpiggsvin ........................................................................................................... 13
+   Känguruer > 25 kg.................................................................................................. 13
+   Känguruer 10 - 25 kg ............................................................................................. 13
+   Känguruer < 10 kg.................................................................................................. 13
+   Vombat och pungdjävul ......................................................................................... 13
+   Koala ...................................................................................................................... 14
+   Övriga marklevande kloakdjur och pungdjur 1 - 5 kg ........................................... 14
+   Övriga marklevande pungdjur 0,25 - 1 kg ............................................................. 14
+   Övriga marklevande pungdjur < 0,25 kg ............................................................... 14
+
+1 Jfr Europaparlamentets och rådets direktiv 2006/123/EG av den 12 december 2006 om tjänster på den inre marknaden (EUT L
+376, 27.12.2006, s. 36, Celex 32006L0123).
+SJVFS 2019:29
+
+   Övriga trädlevande pungdjur 1 - 5 kg .................................................................... 14
+   Övriga trädlevande pungdjur 0,25 - 1 kg ............................................................... 15
+   Övriga trädlevande pungdjur < 0,25 kg ................................................................. 15
+3 KAP. SYDAMERIKANSKA TANDFATTIGA DÄGGDJUR, INSEKTSÄTARE,
+SPETSEKORRAR, PÄLSFLADDRARE, KLIPPGRÄVLINGAR, JORDSVIN,
+MYRKOTTAR OCH ELEFANTNÄBBMÖSS ........................................................ 15
+   Allmänt................................................................................................................... 15
+   Myrkottar > 4 kg, jordsvin och jättebälta............................................................... 15
+   Myrkottar < 4 kg .................................................................................................... 15
+   Bältor 1 - 15 kg ...................................................................................................... 16
+   Bältor < 1 kg .......................................................................................................... 16
+   Sengångare ............................................................................................................. 16
+   Jättemyrslok ........................................................................................................... 16
+   Tamanduor ............................................................................................................. 16
+   Dvärgmyrslok......................................................................................................... 16
+   Igelkottar ................................................................................................................ 17
+   Övriga insektsätare > 0,25 kg ................................................................................ 17
+   Övriga insektsätare < 0,25 kg ................................................................................ 17
+   Spetsekorrar............................................................................................................ 17
+   Pälsfladdrare........................................................................................................... 18
+   Klippgrävlingar ...................................................................................................... 18
+   Elefantnäbbmöss .................................................................................................... 18
+4 KAP. FLADDERMÖSS ......................................................................................... 18
+   Alla fladdermöss .................................................................................................... 18
+5 KAP. PRIMATER .................................................................................................. 19
+   Allmänt................................................................................................................... 19
+   Trädlevande halvapor > 5 kg ................................................................................. 19
+   Trädlevande halvapor 1,5 - 5 kg utom ringsvanslemurer ...................................... 19
+   Ringsvanslemur...................................................................................................... 19
+   Spökdjur och trädlevande halvapor < 1,5 kg och apor < 1 kg ............................... 20
+   Trädlevande apor 9 - 20 kg .................................................................................... 20
+   Trädlevande apor 5 – 9 kg...................................................................................... 20
+   Trädlevande apor 1 - 5 kg ...................................................................................... 20
+   Marklevande apor 5 - 20 kg utom babianer ........................................................... 21
+   Babianer ................................................................................................................. 21
+   Gibbonapor............................................................................................................. 21
+   Människoapor......................................................................................................... 21
+
+2
+                                                                           SJVFS 2019:29
+
+6 KAP. ROVDJUR OCH SÄLDJUR (UTOM DOMESTICERADE FORMER AV
+ILLER) ....................................................................................................................... 22
+
+   Allmänt................................................................................................................... 22
+   Kattdjur > 100 kg ................................................................................................... 22
+   Kattdjur 30 - 100 kg ............................................................................................... 22
+   Kattdjur 5 - 30 kg ................................................................................................... 23
+   Kattdjur < 5 kg ....................................................................................................... 23
+   Hunddjur och hyenor > 30 kg ................................................................................ 23
+   Hunddjur och hyenor 10 - 30 kg ............................................................................ 24
+   Hunddjur < 10 kg ................................................................................................... 24
+   Svartbjörn, brunbjörn och isbjörn .......................................................................... 24
+   Övriga björnar utom liten panda ............................................................................ 25
+   Övriga rovdjur, huvudsakligen trädlevande > 3 kg................................................ 25
+   Övriga rovdjur, huvudsakligen trädlevande < 3 kg................................................ 25
+   Övriga rovdjur, huvudsakligen marklevande > 5 kg.............................................. 26
+   Övriga rovdjur, huvudsakligen marklevande < 5 kg.............................................. 26
+   Uttrar > 20 kg, utom havsutter ............................................................................... 26
+   Uttrar < 20 kg ......................................................................................................... 27
+   Valross och sjöelefant ............................................................................................ 27
+   Öronsälar ................................................................................................................ 27
+   Övriga sälar ............................................................................................................ 28
+7 KAP. VALAR OCH SIRENDJUR ......................................................................... 28
+   Allmänt................................................................................................................... 28
+   Flasknosdelfin och vanlig tumlare ......................................................................... 28
+   Sirendjur ................................................................................................................. 28
+8 KAP. ELEFANTER ................................................................................................ 29
+   Allmänt................................................................................................................... 29
+   Afrikansk elefant och asiatisk elefant .................................................................... 29
+9 KAP. UDDATÅIGA OCH PARTÅIGA HOVDJUR (UTOM DOMESTICERADE
+FORMER) .................................................................................................................. 29
+   Allmänt................................................................................................................... 29
+   Vilda hästdjur ......................................................................................................... 29
+   Tapirer och dvärgflodhästar ................................................................................... 29
+   Noshörningar .......................................................................................................... 30
+   Svin och navelsvin ................................................................................................. 30
+   Flodhäst .................................................................................................................. 30
+   Giraff ...................................................................................................................... 31
+
+                                                                                                      3
+SJVFS 2019:29
+
+   Tropiska idisslare > 300 kg .................................................................................... 31
+   Tropiska idisslare 150 – 300 kg ............................................................................. 31
+   Tropiska idisslare 50 – 150 kg ............................................................................... 31
+   Tropiska idisslare 20 - 50 kg .................................................................................. 31
+   Tropiska idisslare 11 – 20 kg ................................................................................. 32
+   Tropiska idisslare < 11 kg ...................................................................................... 32
+   Nordliga och bergslevande idisslare > 50 kg ......................................................... 32
+   Nordliga och bergslevande idisslare < 50 kg ......................................................... 32
+10 KAP. DOMESTICERADE FORMER AV UDDATÅIGA OCH PARTÅIGA
+HOVDJUR ................................................................................................................. 33
+   Allmänt................................................................................................................... 33
+   Domesticerade former av hästdjur ......................................................................... 33
+   Domesticerade former av svin ............................................................................... 33
+   Domesticerade former av kameldjur ...................................................................... 34
+   Domesticerade former av nötkreatur utom watussi, zebu och dvärgzebu ............. 34
+   Watussi, zebu, dvärgzebu och andra domesticerade former av bufflar ................. 34
+   och oxdjur .............................................................................................................. 34
+   Domesticerade former av får.................................................................................. 35
+   Domesticerade former av getter ............................................................................. 35
+11 KAP. GNAGARE OCH HARDJUR (UTOM DOMESTICERADE FORMER). 35
+   Allmänt................................................................................................................... 35
+   Kapybara ................................................................................................................ 36
+   Bävrar ..................................................................................................................... 36
+   Stora jordpiggsvin .................................................................................................. 36
+   Stora trädpiggsvin och pakarana ............................................................................ 36
+   Maror...................................................................................................................... 37
+   Sumpbäver ............................................................................................................. 37
+   Rörråttor och pakor ................................................................................................ 37
+   Agutier.................................................................................................................... 37
+   Präriehundar och murmeldjur ................................................................................ 38
+   Övriga marklevande gnagare 1 - 5 kg .................................................................... 38
+   Övriga marklevande gnagare 0,25 - 1 kg ............................................................... 38
+   Övriga marklevande gnagare < 0,25 kg ................................................................. 38
+   Övriga trädlevande gnagare 1 - 5 kg ...................................................................... 39
+   Övriga trädlevande gnagare 0,25 - 1 kg ................................................................. 39
+   Övriga trädlevande gnagare < 0,25 kg ................................................................... 39
+   Harar....................................................................................................................... 39
+
+4
+                                                                           SJVFS 2019:29
+
+   Kaniner ................................................................................................................... 40
+   Pipharar .................................................................................................................. 40
+12 KAP. DOMESTICERADE FORMER AV ILLER, GNAGARE OCH HARDJUR
+.................................................................................................................................... 40
+   Domesticerade former av iller................................................................................ 40
+   Domesticerade former av gnagare.......................................................................... 40
+   Domesticerade former av hardjur........................................................................... 41
+13 KAP. ANDFÅGLAR, BURFÅGLAR, DOMESTICERADE FORMER AV
+HÖNSFÅGLAR OCH DUVOR ................................................................................ 42
+   Allmänt................................................................................................................... 42
+   Icke domesticerade former av andfåglar ................................................................ 42
+   Domesticerade former av andfåglar ....................................................................... 43
+   Domesticerade former av hönsfåglar ..................................................................... 43
+   Burfåglar1 och domesticerade former av duvor ..................................................... 44
+14 KAP. ÖVRIGA FÅGLAR .................................................................................... 44
+   Allmänt................................................................................................................... 44
+   Strutsartade fåglar .................................................................................................. 44
+   Pingviner ................................................................................................................ 45
+   Lommar och doppingar .......................................................................................... 45
+   Pelikaner, skarvar och ormhalsfåglar ..................................................................... 46
+   Marklevande hönsartade fåglar .............................................................................. 47
+   Storkartade fåglar ................................................................................................... 47
+   Rovfåglar ................................................................................................................ 48
+   Tranor trappar och värnfåglar ................................................................................ 49
+   Vadarfåglar och vattenlevande rallfåglar ............................................................... 50
+   Ugglor och skärrfåglar ........................................................................................... 51
+   Duvor, papegojor, gökfåglar, kolibrier, musfåglar, trogoner, blåkråkartade fåglar,
+   hackspettartade fåglar och tättingar........................................................................ 52
+15 KAP. KRÄLDJUR OCH GRODDJUR ................................................................ 52
+   Allmänt................................................................................................................... 52
+   Kräldjur .................................................................................................................. 53
+   Sköldpaddor ........................................................................................................... 54
+   Krokodildjur ........................................................................................................... 54
+   Groddjur ................................................................................................................. 55
+16 KAP. FISKAR OCH BLÄCKFISKAR ................................................................ 56
+   Fiskar ...................................................................................................................... 56
+   Bläckfiskar ............................................................................................................. 57
+BILAGA 1.................................................................................................................. 59
+
+                                                                                                      5
+SJVFS 2019:29
+
+   Taxonomiska referenser ......................................................................................... 59
+BILAGA 2.................................................................................................................. 60
+
+   Artförteckning ........................................................................................................ 60
+
+1 KAP. GEMENSAMMA BESTÄMMELSER
+
+Inledande bestämmelser
+
+1 § Grundläggande bestämmelser om hur djur ska hållas och skötas finns i
+djurskyddslagen (2018:1192) och djurskyddsförordningen (2019:66).
+
+2 § Bestämmelser om tillstånd för att visa vilda djur i djurparker finns i art-
+skyddsförordningen (2007:845).
+
+3 § Bestämmelser om transport av djur finns i Statens jordbruksverks föreskrifter och
+allmänna råd (SJVFS 2019:7) om transport av levande djur.
+
+   Bestämmelser om speciellt arrangerade föreställningar och uppträdanden i
+djurparker finns i Jordbruksverkets föreskrifter (SJVFS 2019:11) om användning av
+djur vid film-, video- och televisionsinspelning och föreställning eller annan
+förevisning som anordnas för allmänheten.
+
+4 § Denna författning innehåller föreskrifter om hur ryggradsdjur och bläckfiskar,
+som hålls i djurpark eller liknande anläggning för offentlig förevisning i minst sju
+dagar per år, ska hållas. Djurhållning vid cirkus, teater och liknande företag omfattas
+dock inte.
+
+   Där vedertagna svenska namn finns för arter och släkten används dessa, annars
+anges det vetenskapliga namnet.
+
+   Exempel på djurarter som ingår i de olika djurgrupper som anges i 2 – 16 kap. finns
+i bilaga 2 till denna författning.
+
+Definitioner
+
+5 § I dessa föreskrifter betyder:
+
+Bakhägn                            Ett djurutrymme där djur kan hållas en kortare
+                                   tid på ett för arten och årstiden acceptabelt sätt
+                                   utan direkt publik insyn.
+
+Burfåglar                          Fågelarter, utom rovfåglar och ugglor, som i
+                                   Sverige vanligtvis och av tradition föds upp
+                                   och hålls i bur för sällskap och hobby.
+
+Delbart hägn                       Ett hägn som ska kunna delas för kortare tid
+                                   då behov uppstår att skilja djuren åt.
+
+Djup                               Minsta vattendjupet på 50 procent av
+                                   minimiytan om inte annat anges.
+
+Djuphål                            En mindre/större del av bottenytan som måste
+                                   ha angivet djup för djuphål.
+
+6
+                            SJVFS 2019:29
+
+Djurutrymme                 Ett stall, en bur, ett terrarium, ett akvarium, en
+                            voljär eller en annan behållare, ett rum, en
+Flyghinder                  inhägnad eller ett annat avgränsat utrymme,
+                            där djur hålls.
+Frianläggning
+Höjd                        Buskar, träd, säckväv eller liknande mjuka
+Inomhusutrymme              hinder som förhindrar att fåglarna flyger in i
+Inomhusutrymme året om med  nätet eller motsvarande begränsning av
+visning                     voljären.
+Mjukgjort underlag
+Offentlig förevisning       Utomhusutrymme som ej är täckt av tak eller
+                            nät.
+Regn- och vindskydd
+                            Minsta höjd, från golv eller alternativt
+Reträttutrymme              biobädd till taket, på angiven minimiyta om
+Stall/nattkvarter           inte annat anges i 2-16 kap.
+Säsongsförvaring
+Termisk komfort             Inomhusutrymme där djur vistas regelbundet
+                            och/eller under längre tid, med eller utan
+                            publik visning.
+
+                            Inomhusutrymme där djuren inte har tillgång
+                            till utomhusutrymme och där arten får hållas
+                            inomhus året om.
+
+                            Sand, jord, torv, bark, spån, halmbädd eller
+                            liknande material som ger ett mjukt underlag.
+
+                            Djur som förevisas för allmänheten och där
+                            förevisningen sker med eller utan entréavgift i
+                            minst 7 dagar eller mer per år i en anläggning,
+                            affär, restaurang eller liknande lokal.
+
+                            En byggnad som ska ge skydd mot nederbörd
+                            och vind samt tillhandahålla en ren och torr
+                            viloplats. För hovdjur ska den normalt bestå
+                            av minst tre väggar och tak.
+
+                            Utrymme eller del av utrymme där djuren inte
+                            kan beröras av allmänheten.
+
+                            Inomhusutrymme med publik visning endast i
+                            guidad grupp, i direkt anslutning till
+                            utomhusutrymme.
+
+                            Där djuren hålls en begränsad tid utan publik
+                            visning, vanligen under vintern.
+
+                            Ett jämnvarmt djur har termisk komfort inom
+                            det temperaturintervall då djuret utan
+
+                                                                                     7
+SJVFS 2019:29
+
+                       svårighet kan upprätthålla sin värmebalans
+                       utan att öka värmeproduktionen i kroppen
+                       eller värmeavgivningen från kroppen.
+
+Tillflyktsställen      En plats där djuren kan hålla sig undan andra
+                       djur.
+
+Utomhusutrymme         Utomhusutrymme där djur vistas regelbundet
+                       med eller utan publik visning.
+
+Utrymme                Utrymme där djur vistas regelbundet utan
+                       specifikation om det är utomhus- eller
+                       inomhusutrymme med eller utan visning.
+
+Utrymme med visning    Utrymme inomhus eller utomhus där djuren
+                       visas för publik.
+
+Godkännande
+
+6 § Ansökan om godkännande för offentlig förevisning av djur enligt 3 kap. 6 §
+djurskyddsförordningen (2019:66) ska skickas eller lämnas in till länsstyrelsen.
+
+   Ansökan om godkännande ska innehålla följande uppgifter:
+    - sökandens namn, organisationsnummer eller personnummer och adress,
+    - vem som ansvarar för djurhållningen och dennes kompetens,
+    - situationsplan,
+    - detaljerad skalenlig planritning och beskrivning av varje djurutrymme,
+    - djurart och djurgrupp samt planerat djurantal för respektive djurutrymme,
+    - veterinär och ett av denne skriftligt åtagande, av vilket framgår att veterinären
+
+         svarar för de uppgifter som anges i 9 §,
+    - i de fall som anges i 10 § en djurparkszoolog och ett skriftligt åtagande av
+
+         denne, av vilket det framgår att zoologen svarar för de uppgifter som anges i
+         10 §.
+
+7 § För godkännande krävs att djurutrymmet har besiktigats.
+   Tre akvarier eller färre, där varje akvaries volym understiger 1 000 liter, behöver
+
+inget godkännande. Bestämmelserna i 16 kap. avseende fisk gäller dock även för dessa
+akvarier.
+
+Allmänna bestämmelser
+
+8 § Den som ansvarar för djurhållningen och för den övergripande skötseln av djuren
+vid anläggningen ska ha lämplig utbildning eller erfarenhet av aktuella djurslag och
+ska i de fall zoolog inte krävs svara för de uppgifter som anges i 10 §.
+
+9 § En veterinär ska finnas som svarar för sjukdomsförebyggande åtgärder,
+veterinärmedicinsk rådgivning och behandling, journalföring, rådgivning i djur-
+skydds- och smittskyddsfrågor, upprättande av hygienprogram, provtagningar,
+fodersammansättning och övriga skötselfrågor.
+
+   Veterinären ska besöka anläggningen regelbundet, dock minst varje kvartal.
+
+8
+                                                                           SJVFS 2019:29
+
+10 § En djurparkszoolog ska finnas på de djurparker som visar djur som återfinns i 2-
+9, 11, 14 och 15 kap. Zoologen ska svara för rådgivning gällande utformning och
+berikning av miljön, antal och sammansättning av djur i djurutrymmen, avel,
+djurskyddsfrågor, fodersammansättning och övriga skötselfrågor samt svara för
+förande av en uppdaterad djurförteckning. Djurparkszoologen ska ha en utbildning
+som omfattar minst 80 högskolepoäng i biologi med fördjupningskurser om minst 10
+högskolepoäng i etologi och 10 högskolepoäng i zoomorfologi/zoosystematik, eller
+motsvarande kunskaper.
+
+   Zoologen ska besöka djurparken regelbundet, dock minst varje halvår.
+
+11 § Veterinären och zoologen ska informeras före anskaffande eller avyttrande av
+djur. Veterinären ska också informeras omgående vid sjukdom och dödsfall hos djur.
+
+12 § Varje art av däggdjur eller fågel ska hållas i grupp om två eller flera individer så
+att en för djurarten socialt lämplig grupp skapas. Dock får ett djur hållas ensamt om
+det finns artspecifika, medicinska eller beteendemässiga skäl för detta. Vidare får
+enstaka djur hållas ensamma under kortare perioder om det finns avelsmässiga skäl för
+detta.
+
+   Ytterligare bestämmelser om hur djur får hållas finns i 2-16 kap.
+
+13 § Djurutrymmen ska utformas enligt artspecifika krav och berikas på ett sådant sätt
+att djuren har möjlighet att bete sig naturligt. Berikningen omfattar såväl fysiska
+egenskaper i djurets miljö som de dagliga skötselrutinerna.
+
+14 § Finns nöjesanordningar i anslutning till en djurpark får de inte vara belägna så
+nära djuranläggningen att nöjesanordningarna förorsakar djuren lidande. Det område
+som är avsett för djuren ska kunna stängas av från nöjesområdet.
+
+Djurutrymmen
+
+Måttföreskrifter
+
+15 § Djurutrymmen ska hålla minst de mått som anges i 2-16 kap. I de fall mått saknas
+för inomhusutrymmen som inte är avsedda för visning, gäller samma mått som för
+utrymmen för visning. Detta gäller inte bakhägn.
+
+   För utomhusutrymme med visning gäller samma mått och krav på utformning som
+för inomhusutrymme med visning om inget annat anges.
+
+16 § Djur som får hållas året om i inomhusutrymme får även visas i utomhusutrymme
+som inte uppfyller måttföreskrifterna om djuren har ständig tillgång till
+inomhusutrymmet.
+
+17 § Arter som saknar uppgifter om minimimått för inomhusutrymme med visning
+får inte visas publikt inomhus.
+
+18 § Om måttföreskrifterna anger utrymme per individ avses vuxna djur. I utrymmet
+får då dessutom finnas avkomma till dess de är avvanda och/eller självständiga. I de
+fall vikt anges avses medelvikten för vuxna djur. I de fall det föreligger en stor
+könsdifferens med avseende på medelvikten, räknas medelvikten på det storvuxna
+könet. Om inget annat anges gäller utrymmet för fler än ett djur.
+
+   Första stycket gäller inte djurarterna i 15 och 16 kap.
+
+                                                                                                      9
+SJVFS 2019:29
+
+19 § Om inte annat anges ska takhöjden inomhus vara minst 2,2 m.
+
+20 § Om inte annat anges i 2-14 kap. ska både inomhus- och utomhusutrymme finnas.
+
+21 § Utöver vad som anges i 2-16 kap. får nattaktiva djur i 2, 3, 5, 9 och 11 kap. visas
+inomhus året om.
+
+Utformning
+
+22 § Djurutrymmen ska vara utformade så att
+    1. de är rymningssäkra,
+    2. de är lätta att göra rena,
+    3. det finns godtagbara förutsättningar att rädda djuren vid brand,
+    4. risken för att djuren skadar sig minimeras,
+    5. djuren inte utsätts för rovdjursangrepp,
+    6. djur i angränsande utrymmen inte kan skada eller stressa varandra,
+    7. det finns möjlighet att avskilja eller behandla djur, samt
+    8. de kan inspekteras utan att djuren utsätts för onödig stress.
+   Visningsutrymmen ska vara konstruerade så att de är insynsskyddade från minst ett
+
+håll eller ha en storlek, utformning eller inredning som ger motsvarande skydd.
+Närmare bestämmelser om utrymmets utformning för vissa arter finns i 2-16 kap.
+
+23 § Stängsel ska vara utformat och anordnat på sådant sätt att djur som hålls inom
+stängslet under normala förhållanden inte skadas. Taggtråd får inte sättas upp på ett
+sådant sätt att djuren kan komma i kontakt med den.
+
+24 § Fönster och elektriska installationer som djuren kan nå ska vara försedda med
+lämpliga skydd eller vara utförda så att skaderisk inte föreligger.
+
+25 § Djur som vistas ute hela dygnet ska ha tillgång till vind- och regnskydd eller
+annan byggnad som ger dem skydd mot nederbörd och vind samt en torr och ren
+liggplats, där samtliga djur samtidigt kan söka skydd. Om inte annat anges i 2-14 kap.
+behöver djur som tas in i inomhusutrymme nattetid inte ha tillgång till sådant skydd.
+De ska dock ha tillgång till skugga under den varma årstiden.
+
+26 § Om allmänheten har möjlighet att beröra djuren ska djuren alltid ha tillgång till
+ett reträttutrymme. Hägn där allmänheten kan gå in i ska ha kontinuerlig övervakning
+och reträttutrymmet ska vara tydligt avgränsat, fritt tillgängligt för djuren samt ligga i
+anslutning till bolåda, stallutrymme eller annan form av skydd. Kontinuerlig
+övervakning behövs inte för hägn med enbart flygande fåglar.
+
+Behandlingsutrymme
+
+27 § För djur som behöver särskild vård ska ett tillräckligt antal närbelägna utrymmen
+finnas där de ska kunna tas om hand och till vilka allmänheten inte har tillträde.
+Utrymmena ska vara försedda med artificiellt ljus samt möjlighet till uppvärmning.
+Utrymmena ska vara anpassade till samtliga arter som hålls.
+
+10
+                                                                           SJVFS 2019:29
+
+Hygien
+
+28 § Terräng och markbeskaffenhet i utomhusutrymmen ska vara lämpliga för
+djurarten ifråga. Marken ska vara tillräckligt dränerad så att inte hela ytan blir blöt och
+söndertrampad under normala väderleksförhållanden. God hygien ska upprätthållas,
+särskilt runt utfodrings- och vattenplatser.
+
+29 § Vattnet i dammar och bassänger ska renas och ha en fungerande pump- och
+filteranläggning eller fungerande vattenomsättning så att en god hygien upprätthålls.
+
+30 § Golv, väggar och tak ska vara av lämpliga material och vara lätta att rengöra.
+
+Klimat
+
+31 § Ventilation, temperatur och luftfuktighet i inomhusutrymmen ska anpassas efter
+varje djurarts behov.
+
+32 § I ett inomhusutrymme får djur endast tillfälligtvis utsättas för luftföroreningar
+som överstiger följande värden.
+
+        - Ammoniak: 10 ppm
+        - Koldioxid: 3 000 ppm
+        - Svavelväte: 0,5 ppm
+        - Organiskt damm: 10 mg/m³
+
+33 § Vintertid får däggdjur och fåglar endast tillfälligtvis utsättas för mer än 80
+procent relativ luftfuktighet i värmeisolerade byggnader. Detta gäller inte arter som
+naturligt lever i regnskogs- eller vattenmiljö.
+
+   I oisolerade stallar får den relativa fuktigheten endast tillfälligtvis överstiga
+uteluftens relativa fuktighet med mer än 10 procentenheter.
+
+34 § Ventilationen ska vara så utformad att drag och stora temperaturskillnader
+undviks.
+
+Ljusförhållande
+
+35 § Inomhusutrymmen där däggdjur och fåglar hålls ska vara försedda med fönster
+eller andra ljusinsläpp för dagsljus. Detta gäller inte för nattaktiva djur som hålls under
+omvända dygnsrytmförhållanden under förutsättning att den artificiella belysningen är
+av dagsljuskvalitet för dagperioden.
+
+   Dessutom får arter vars livscykel är anpassad till, och vars välbefinnande är helt
+beroende av dygnsrytmer/fotoperioder som avviker från svenska förhållanden, särskilt
+sommartid, hållas med tidsstyrd belysning av dagsljuskvalitet.
+
+36 § Belysningen ska vara tillräcklig för att tillsyn och vård av djuren ska kunna ske.
+Belysningen ska anpassas till varje djurarts normala behov vad gäller dygnsrytm och
+intensitet. Möjligheter till dämpad belysning ska finnas under natten.
+
+   Belysningen får inte förorsaka djuren obehag.
+
+                                                                                                    11
+SJVFS 2019:29
+
+Buller
+
+37 § Djur får inte utsättas för buller av sådan nivå och frekvens att det påverkar
+djurens hälsa menligt. De får endast tillfälligtvis utsättas för mekaniskt buller
+överstigande 65 dBA.
+
+Foder och vatten
+
+38 § Utfodring och vattning, för de arter där det är möjligt, ska ske på ett sådant sätt
+att samtliga individer samtidigt har tillgång till foder och vatten.
+
+39 § Landlevande djur som hålls vid temperaturer överstigande 0°C ska ha fri tillgång
+till för djuret tjänligt dricksvatten. Djur som hålls vid lägre temperatur ska ges
+uppvärmt dricksvatten minst två gånger dagligen om de inte har tillgång till vatten i
+fryssäker automat, fryssäker källa eller motsvarande.
+
+40 § Djur ska dagligen ha tillgång till foder av för arten och årstiden lämplig
+sammansättning, struktur och mängd. Fiskar, groddjur, kräldjur samt köttätande
+däggdjur får utfodras med längre tidsintervall.
+
+Tillsyn och skötsel
+
+41 § Djur ska hållas på sådant sätt att tillsynen över djuren kan ske utan svårigheter.
+Tillsyn ska ske minst en gång dagligen.
+
+42 § Ströbäddar och bolådor ska hållas torra och rena. Djurutrymmen ska vara
+försedda med botten- och bomaterial av god hygienisk kvalitet i tillräcklig mängd och
+materialen ska vara anpassade efter djurarten.
+
+43 § Det ska finnas minst en särskild plats för rengöring av utrustning m.m. som
+kommit i kontakt med djur. Rengöring ska ske på ett sådant sätt att smittspridning
+förebyggs.
+
+   Rengöring av utrustning och föremål som kommit i kontakt med reptiler får inte
+ske på de platser där utrustning från andra djur hanteras.
+
+44 § Djur får inte hållas tjudrade annat än tillfälligtvis. Undantag ges för vissa djur
+inomhus enligt 10 kap. Djurens rörelsefrihet får inte begränsas genom att olika delar
+av djurets kropp binds samman.
+
+   För djur som hålls utomhus gäller vidare att dess rörelsefrihet inte får begränsas
+genom att en tyngd eller annat hindrande föremål fästes vid djuret.
+
+45 § Daglig utevistelse krävs för alla djur utom för arter som får hållas inomhus med
+visning året om och/eller kan hållas i säsongsförvaring enligt vad som anges i 2-16
+kap. Kravet på daglig utevistelse gäller dock inte vid väderleksförhållanden som
+innebär en uppenbar risk för djurens hälsa och välbefinnande.
+
+   Djur som förvaras i stall/nattkvarter ska dagligen rastas ute.
+
+Dispens
+
+46 § Om det finns särskilda skäl kan Jordbruksverket medge undantag från
+bestämmelserna i dessa föreskrifter.
+
+12
+                                   SJVFS 2019:29
+
+2 KAP. KLOAKDJUR OCH PUNGDJUR
+
+Allmänt
+
+1 § Alla arter får säsongsförvaras inomhus i utrymme alternativt inomhusutrymme
+med visning.
+
+Myrpiggsvin
+
+2 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:        2 m²/individ, dock minst 15 m².
+Stall/nattkvarter:                 2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:        20 m².
+Utrymmenas utformning:             Grävmöjligheter.
+
+Känguruer > 25 kg                    4 m²/individ, dock minst 50 m².
+                                     4 m²/individ, dock minst 24 m².
+3 § Utrymmeskrav enligt följande:    1 000 m².
+
+Inomhusutrymme med visning:          2 m²/individ, dock minst 50 m².
+Stall/nattkvarter:                   2 m²/individ, dock minst 12 m².
+Utomhusutrymme med visning:          500 m².
+
+Känguruer 10 - 25 kg               2 m²/individ, dock minst 50 m², höjd
+                                   3 m för trädkänguruer.
+4 § Utrymmeskrav enligt följande:  2 m²/individ, dock minst 6 m², höjd
+                                   3 m för trädkänguruer.
+Inomhusutrymme med visning:        100 m².
+Stall/nattkvarter:                 Klättermöjligheter för trädkänguruer.
+Utomhusutrymme med visning:
+                                     4 m²/individ, dock minst 50 m².
+Känguruer < 10 kg                    4 m²/individ, dock minst 8 m².
+                                     100 m².
+5 § Utrymmeskrav enligt följande:
+                                                                                     13
+Inomhusutrymme med visning:
+
+Stall/nattkvarter:
+
+Utomhusutrymme med visning:
+Utrymmenas utformning:
+
+Vombat och pungdjävul
+
+6 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:
+Stall/nattkvarter:
+Utomhusutrymme med visning:
+SJVFS 2019:29
+
+Utrymmenas utformning:                      Grävmöjligheter.
+
+Koala
+
+7 § Koala får hållas inomhus året runt.
+
+8 § Utrymmeskrav enligt följande:
+
+Utrymme:                                    50 m², höjd 3 m.
+Utrymmets utformning:                       Klättermöjligheter, tre insynsskyddade
+                                            sidor.
+
+Övriga marklevande kloakdjur och pungdjur 1 - 5 kg
+
+9 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 10 m².
+Stall/nattkvarter:                          2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:                 10 m².
+Utrymmenas utformning:                      Grävmöjligheter för näbbdjur och
+                                            Macrotis. Bassäng 10 m², djup
+                                            0,5 m för näbbdjur.
+
+Övriga marklevande pungdjur 0,25 - 1 kg
+
+10 § Arterna får hållas inomhus året runt.
+
+11 § Utrymmeskrav enligt följande:
+
+Utrymme:                                    4 m².
+Utrymmets utformning:                       Bassäng 1 m², djup 0,3 m för Chironectes.
+
+Övriga marklevande pungdjur < 0,25 kg
+
+12 § Arterna får hållas inomhus året runt.
+
+13 § Utrymmeskrav enligt följande:
+
+Utrymme:                                    2 m² om insynsskyddat ovanifrån, annars 4
+Utrymmets utformning:                       m².
+                                            Grävmöjligheter för pungmullvad.
+
+Övriga trädlevande pungdjur 1 - 5 kg
+14 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 10 m², höjd 3 m.
+Stall/nattkvarter:                          2 m²/individ, dock minst 6 m², höjd 3 m.
+
+14
+                                                                 SJVFS 2019:29
+
+Utomhusutrymme med visning:                 10 m².
+Utrymmenas utformning:                      Klättermöjligheter.
+
+Övriga trädlevande pungdjur 0,25 - 1 kg
+
+15 § Arterna får hållas inomhus året runt.
+
+16 § Utrymmeskrav enligt följande:
+
+Utrymme:                                    4 m².
+Utrymmets utformning:                       Klättermöjligheter.
+
+Övriga trädlevande pungdjur < 0,25 kg
+
+17 § Arterna får hållas inomhus året runt.
+
+18 § Utrymmeskrav enligt följande:          2 m² om insynsskyddat ovanifrån, annars
+Utrymme:                                    4 m², höjd 1,5 m.
+Utrymmets utformning:                       Klättermöjligheter.
+
+3 KAP. SYDAMERIKANSKA                       TANDFATTIGA          DÄGGDJUR,
+
+INSEKTSÄTARE,          SPETSEKORRAR,                             PÄLSFLADDRARE,
+
+KLIPPGRÄVLINGAR,             JORDSVIN,      MYRKOTTAR                        OCH
+
+ELEFANTNÄBBMÖSS
+
+Allmänt
+
+1 § Alla arter får säsongsförvaras inomhus i utrymme alternativt inomhusutrymme
+med visning.
+
+Myrkottar > 4 kg, jordsvin och jättebälta
+
+2 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 6 m²/individ, dock minst 50 m².
+Stall/nattkvarter:                          6 m²/individ, dock minst 12 m².
+Utomhusutrymme med visning:                 100 m².
+Utrymmenas utformning:                      Grävmöjligheter.
+
+Myrkottar < 4 kg
+
+3 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 10 m², höjd 3 m.
+Stall/nattkvarter:                          2 m²/individ, dock minst 6 m², höjd 3 m.
+Utomhusutrymme med visning:                 10 m², höjd 3 m.
+Utrymmenas utformning:                      Klättermöjligheter.
+
+                                                                             15
+SJVFS 2019:29
+
+Bältor 1 - 15 kg
+4 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                2 m²/individ, dock minst 10 m².
+Stall/nattkvarter:                         2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:                10 m².
+Utrymmenas utformning:                     Grävmöjligheter.
+
+Bältor < 1 kg
+5 § Arterna får hållas inomhus året runt.
+6 § Utrymmeskrav enligt följande:
+
+Utrymme:                                   4 m².
+Utrymmets utformning:                      Grävmöjligheter.
+
+Sengångare
+7 § Utrymmeskrav enligt följande:
+
+Utrymme:                                   Volym 75 m3 med minsta yta 15 m² och
+Utrymmets utformning:                      minsta höjd 3 m.
+                                           Klättermöjligheter i hela utrymmet med
+                                           markkontakt.
+
+Jättemyrslok
+8 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                6 m²/individ, dock minst 50 m².
+Stall/nattkvarter:                         6 m²/individ, dock minst 24 m².
+Utomhusutrymme med visning:                2 000 m².
+
+Tamanduor
+
+9 § Tamanduor får hållas inomhus året runt.
+
+10 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                2 m²/individ, dock minst 20 m², höjd 3 m.
+Stall/nattkvarter:                         2 m²/individ, dock minst 12 m², höjd 3 m.
+Utomhusutrymme med visning:                100 m², höjd 3 m.
+Utrymmenas utformning:                     Klättermöjligheter.
+
+Dvärgmyrslok
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                4 m².
+Utomhusutrymme med visning:                10 m².
+
+16
+                                                                 SJVFS 2019:29
+
+Utrymmenas utformning:                      Klättermöjligheter.
+
+Igelkottar
+
+12 § Tropiska arter får hållas inomhus året runt.
+
+13 § Arter som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång till
+bolåda.
+
+14 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 20 m².
+Stall/nattkvarter:                          2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:                 100 m².
+Utrymmenas utformning:                      Övervintringsmöjligheter för arter som går
+                                            i vinterdvala.
+
+Övriga insektsätare > 0,25 kg
+
+15 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 10 m².
+Stall/nattkvarter:                          2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:                 10 m².
+Utrymmenas utformning:                      Grävmöjligheter för snabelslidmöss.
+                                            Bassäng 1 m², djup 0,3 m för Potamogale.
+
+Övriga insektsätare < 0,25 kg
+
+16 § Arterna får hållas inomhus året runt.
+
+17 § Utrymmeskrav enligt följande:
+
+Utrymme:                                    2 m², höjd 1,5 m.
+Utrymmets utformning:                       Grävmöjligheter för Hemicentetes,
+                                            Microgale, guldmullvadar, mullvadar och
+                                            myskmöss. Bassäng 1 m², djup 0,3 m för
+                                            myskmöss.
+
+Spetsekorrar
+
+18 § Spetsekorrar får hållas inomhus året runt.
+
+19 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 5 m².
+Stall/nattkvarter:                          5 m².
+Utomhusutrymme med visning:                 10 m².
+Utrymmenas utformning:                      Klättermöjligheter.
+
+                                                                 17
+SJVFS 2019:29
+
+Pälsfladdrare
+
+20 § Pälsfladdrare får hållas inomhus året runt.
+
+21 § Utrymmeskrav enligt följande:
+
+Utrymme:                                      20 m², höjd 3 m.
+Utrymmets utformning:                         Klättermöjligheter.
+
+Klippgrävlingar
+
+22 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                   2 m²/individ, dock minst 20 m².
+Stall/nattkvarter:                            2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:                   100 m², höjd 3 m för Dendrohyrax.
+Utrymmenas utformning:                        Klättermöjligheter för Dendrohyrax.
+
+Elefantnäbbmöss
+
+23 § Elefantnäbbmöss får hållas inomhus året runt.
+
+24 § Utrymmeskrav enligt följande:
+
+Utrymme:                                      4 m².
+
+4 KAP. FLADDERMÖSS
+
+Alla fladdermöss
+
+1 § Alla arter får hållas inomhus året runt.
+
+2 § Utrymmeskrav enligt följande:
+
+Utrymme:                                      Vingspannet (i meter) i kvadrat,
+Utrymmets utformning:                         multiplicerat med 40. Minsta tillåtna
+                                              utrymme är dock 20 m². Höjd 3 m.
+                                              Längsta väggen eller diametern minst 10
+                                              gånger vingspannet, dock minst 5 m. Eko-
+                                              lokalisering hos vissa arter kräver
+                                              ljuddämpande väggmaterial och en
+                                              oregelbunden rumsform.
+
+   Arean beräknas genom att vingspannet mäts i meter och kvadreras, därefter
+multipliceras talet med 40 och avrundas till närmaste heltal.
+
+   Med vingspann avses största vuxna djuret mätt från vingspets till vingspets.
+
+18
+                                                                  SJVFS 2019:29
+
+Exempel:                 Längsta vägg  Area
+                         7m            20 m²
+      Vingspann          10 m          40 m²
+      0,7 m              13 m          68 m²
+      1,0 m              17 m          116 m²
+      1,3 m
+      1,7 m
+
+5 KAP. PRIMATER
+
+Allmänt
+
+1 § Bakhägn ska finnas.
+
+2 § Om inte annat anges ska minst hälften av ytan bestå av mjuk mark eller vara
+mjukgjord. Detta gäller såväl inomhus- som utomhusutrymmen.
+
+3 § Utomhusutrymmet ska vara utrustat med skydd för regn, vind och sol.
+
+4 § Viloplatserna ska vara så stora att aporna kan ligga utsträckta i hela sin längd.
+
+5 § Alla arter får säsongsförvaras i inomhusutrymme med visning.
+
+Trädlevande halvapor > 5 kg
+
+6 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:            Volym 150 m³ med minsta yta
+Utomhusutrymme med visning:            30 m² och minsta höjd 3 m.
+Utrymmenas utformning:                 200 m² i frianläggning alternativt 150 m³ i
+                                       bur, höjd 4 m.
+                                       Klätter- och hoppmöjligheter, upphöjda
+                                       viloplatser.
+
+Trädlevande halvapor 1,5 - 5 kg utom ringsvanslemurer
+
+7 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:            Volym 20 m³ med minsta yta 5 m² och
+Utomhusutrymme med visning:
+Utrymmenas utformning:                 minsta höjd 3m.
+
+                                       Volym 40 m³ med minst yta 10 m² och
+
+                                       minsta höjd 3 m.
+
+                                       Rikligt med klätter- och hoppmöjligheter,
+
+                                       vertikala och horisontella stammar eller
+
+                                       motsvarande,      boholkar, upphöjda
+
+                                       viloplatser.
+
+Ringsvanslemur
+
+8 § Utrymmeskrav enligt följande:
+
+                                                                                       19
+SJVFS 2019:29                       Volym 100 m3 med minsta yta
+                                    30 m² och minsta höjd 3 m.
+Inomhusutrymme med visning:         50 m², höjd 3 m.
+Utomhusutrymme med visning:         Rikligt med klätter- och hoppmöjligheter,
+Utrymmenas utformning:              vertikala och horisontella stammar eller
+                                    motsvarande, boholkar, upphöjda
+                                    viloplatser.
+
+Spökdjur och trädlevande halvapor < 1,5 kg och apor < 1 kg
+9 § Arterna får hållas inomhus året runt.
+
+10 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         Volym 10 m³ med minsta yta 3 m².
+Utomhusutrymme med visning:         Volym 20 m³ med minsta yta 5 m².
+Utrymmenas utformning:              Rikligt med klätter- och hoppmöjligheter,
+                                    vertikala stammar eller motsvarande,
+                                    boholkar.
+
+Trädlevande apor 9 - 20 kg
+
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m², höjd 5 m.
+Utomhusutrymme med visning:         350 m² i frianläggning alternativt 250 m³ i
+                                    bur, höjd 5 m.
+Utrymmenas utformning:              Rikligt med klätter- och hoppmöjligheter,
+                                    högt belägna viloplatser. I
+                                    utomhusutrymmet ska dessutom finnas
+                                    regn- och vindskydd.
+
+Trädlevande apor 5 – 9 kg
+
+12 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m², höjd 3 m.
+Utomhusutrymme med visning:         250 m² i frianläggning alternativt 150 m³ i
+                                    bur, höjd 4 m.
+Utrymmenas utformning:              Rikligt med klätter- och hoppmöjligheter,
+                                    högt belägna viloplatser. I
+                                    utomhusutrymmet ska dessutom finnas
+                                    regn- och vindskydd.
+
+Trädlevande apor 1 - 5 kg
+13 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         Volym 20 m³ med minsta yta 5 m² och
+                                    minsta höjd 3 m.
+
+20
+                                                         SJVFS 2019:29
+
+Utomhusutrymme med visning:         Volym 40 m³ med minsta yta 10 m² och
+Utrymmenas utformning:              minsta höjd 3 m.
+                                    Rikligt med klättermöjligheter, vertikala
+                                    stammar eller motsvarande, högt belägna
+                                    viloplatser, boholkar.
+
+Marklevande apor 5 - 20 kg utom babianer
+
+14 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m², höjd 3 m.
+Utomhusutrymme med visning:         200 m².
+Utrymmenas utformning:              Klättermöjligheter, nivåskillnader med
+                                    upphöjda viloplatser. I utomhusutrymmet
+                                    ska dessutom finnas vind- och regnskydd.
+
+Babianer
+
+15 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m², höjd 3 m.
+Utomhusutrymme med visning:         500 m².
+Utrymmenas utformning:              Upphöjda viloplatser. I utomhusutrymmet
+                                    ska dessutom finnas nivåskillnader samt
+                                    vind- och regnskydd.
+
+Gibbonapor
+
+16 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         Volym 250 m³ med minsta yta
+Utomhusutrymme med visning:
+Utrymmenas utformning:              30 m² och minsta höjd 5 m.
+
+                                    200 m² i frianläggning alternativt 250 m³ i
+
+                                    bur, höjd 5 m.
+
+                                    Rikligt med klättermöjligheter samt
+
+                                    utrymme         och          horisontella
+
+                                    greppanordningar för ”svinghopp”, högt
+
+                                    belägna skyddade viloplatser. I
+
+                                    utomhusutrymmet ska dessutom finnas
+
+                                    högt belägna vind- och regnskyddade
+
+                                    sittplatser.
+
+Människoapor
+
+17 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         Volym 1 000 m³ med minsta yta
+Utomhusutrymme med visning:         150 m² och minsta höjd 5 m.
+                                    500 m² i frianläggning alternativt
+                                    1 000 m³ i bur, höjd 5 m.
+
+                                                                        21
+SJVFS 2019:29                      Rikligt med klättermöjligheter, vilo-
+Utrymmenas utformning:             platser på olika nivåer, tillflyktsställen.
+                                   Minst två stycken vind- och regnskydd.
+
+6 KAP. ROVDJUR OCH SÄLDJUR (UTOM DOMESTICERADE FORMER
+AV ILLER)
+
+Allmänt
+
+1 § Bakhägn ska finnas.
+
+2 § Rovdjur som naturligt lever i kallt klimat får hållas utomhus enbart med tillgång
+till lyor eller skyddad lega.
+
+Kattdjur > 100 kg
+
+3 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:        100 m², höjd 3m. Utrymmet ska kunna
+                                   delas.
+Stall/nattkvarter:                 6 m²/individ, dock minst 24 m². Ut-
+                                   rymmet ska kunna delas.
+Utrymmenas utformning:             Upphöjda liggplatser på olika nivåer,
+                                   vertikala trädstammar.
+Utomhusutrymme med visning:        1 000 m².
+Utrymmets utformning:              Upphöjda liggplatser, vertikala stammar,
+                                   naturmark, alternativt minst hälften av
+                                   markytan mjukgjord.
+
+Kattdjur 30 - 100 kg
+
+4 § Trädleopard får säsongsförvaras i inomhusutrymme med visning.
+
+5 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:        50 m², höjd 3 m. Utrymmet ska kunna
+Stall/nattkvarter:                 delas.
+Utrymmenas utformning:             5 m²/individ, dock minst 20 m², höjd 3 m.
+Utomhusutrymme med visning:        Utrymmet ska kunna delas.
+Utrymmets utformning:              Upphöjda liggplatser på olika nivåer,
+                                   vertikala trädstammar, klättermöjligheter.
+                                   1 000 m² i frianläggning, alternativt 500
+                                   m² med höjd 5 m i bur.
+                                   Upphöjda liggplatser, naturmark,
+                                   alternativt minst halva markytan
+                                   mjukgjord, klättermöjligheter.
+
+22
+                                                               SJVFS 2019:29
+
+Kattdjur 5 - 30 kg
+
+6 § Arterna får säsongförvaras i inomhusutrymmet för visning.
+
+7 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         25 m², höjd 3 m. Utrymmet ska kunna
+Utrymmenas utformning:              delas.
+Stall/nattkvarter:                  Goda klättermöjligheter, högt belägna
+Utomhusutrymme med visning:         liggplatser.
+Utrymmets utformning:               4 m²/individ, dock minst 16 m². Utrymmet
+                                    ska kunna delas.
+                                    500 m² i frianläggning alternativt 300 m²
+                                    med höjd 3 m i bur.
+                                    Klättermöjligheter, högt belägna
+                                    liggplatser, naturmark alternativt minst
+                                    hälften av markytan mjukgjord.
+
+Kattdjur < 5 kg
+
+8 § Tropiska arter får hållas inomhus året runt.
+
+9 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året runt med        25 m², höjd 2,5 m. Utrymmet ska kunna
+visning:                            delas.
+                                    10 m², höjd 2,5 m. Utrymmet ska kunna
+Inomhusutrymme med visning:         delas.
+                                    Goda klättermöjligheter, högt belägna
+Utrymmenas utformning:              liggplatser.
+                                    2 m²/individ, dock minst 8 m².
+Stall/nattkvarter:                  250 m² i frianläggning, alternativt 200 m²
+Utomhusutrymme med visning:         med höjd 3 m i bur.
+                                    Goda klättermöjligheter, högt belägna
+Utrymmets utformning:               liggplatser, naturmark, alternativt minst
+                                    hälften av markytan mjukgjord.
+
+Hunddjur och hyenor > 30 kg
+
+10 § Brun hyena får säsongsförvaras i inomhusutrymme med visning.
+
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m² och höjd 3 m för hyena.
+Stall/nattkvarter:                  4 m²/individ, dock minst 16 m².
+Utomhusutrymme med visning:         2 000 m².
+Utrymmets utformning:               Tillgång till lya, upphöjda liggplatser,
+                                    naturmark, grävmöjligheter.
+
+                                                                   23
+SJVFS 2019:29
+
+Hunddjur och hyenor 10 - 30 kg
+
+12 § Jordvarg får säsongsförvaras i inomhusutrymme med visning.
+
+13 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         25 m², höjd 3 m.
+Stall/nattkvarter:                  4 m²/individ, dock minst 16 m².
+Utomhusutrymme med visning:         1 000 m².
+Utrymmets utformning:               Tillgång till lya, upphöjda liggplatser,
+                                    naturmark, grävmöjligheter.
+
+Hunddjur < 10 kg
+
+14 § Tropiska arter < 3 kg får hållas inomhus året runt.
+
+15 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året runt            50 m².
+med visning:                        25 m².
+Inomhusutrymme med visning:         4 m²/individ, dock minst 16 m².
+Stall/nattkvarter:                  600 m².
+Utomhusutrymme med visning:         Tillgång till lya, grävmöjligheter.
+Utrymmets utformning:
+
+Svartbjörn, brunbjörn och isbjörn
+
+16 § För vintersovande björnar får säsongsförvaring ske i utrymmet för stall/
+nattkvarter.
+
+17 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  1 box/vuxen individ om vardera
+                                    6 m² samt 1 extra box. Hona med ungar får
+Utrymmets utformning:               hållas i samma box.
+Utomhusutrymme med visning:         Klättermöjligheter.
+Utrymmets utformning:               1 500 m². Utrymmet ska kunna delas.
+                                    Minsta delen ska vara minst 500 m².
+                                    Svart- och brunbjörn: grävmöjligheter,
+                                    klättermöjligheter, tillgång till bassäng i
+                                    alla utrymmen.
+                                    Isbjörn: grävmöjligheter, damm med sim-
+                                    och dykmöjligheter i alla hägndelar, damm
+                                    600 m² och 3 m djup.
+                                    Om björnar hålls i två separata hägn får
+                                    vardera hägn inte understiga 1 000 m².
+
+24
+                                                   SJVFS 2019:29
+
+Övriga björnar utom liten panda
+
+18 § För säsongsförvaring av icke vintersovande björnar gäller samma mått och krav
+på utformning som gäller vid inomhusutrymme med visning. För vintersovande
+björnar får säsongsförvaring ske i utrymmet för stall/nattkvarter.
+
+19 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m², höjd 3 m.
+Stall/nattkvarter:                  1 box/vuxen individ om vardera
+                                    6 m² samt 1 extra box. Hona med ungar får
+Utomhusutrymme med visning:         hållas i samma box.
+Utrymmets utformning:               800 m². Hägnet ska kunna delas.
+                                    Den minsta delen ska vara minst 1/3 av den
+                                    totala ytan. Grävmöjligheter och
+                                    klättermöjligheter ska finnas samt tillgång
+                                    till bassäng i alla hägndelar. Om björnar
+                                    hålls i separata hägn får inget hägn
+                                    understiga 500 m².
+
+Övriga rovdjur, huvudsakligen trädlevande > 3 kg
+
+20 § Tropiska arter får hållas inomhus året runt.
+
+21 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året om med          50 m², höjd 3 m.
+visning:                            25 m², höjd 3 m.
+Inomhusutrymme med visning:         4 m²/individ, dock minst 16 m².
+Stall/nattkvarter:                  200 m², om bur: höjd 3 m.
+Utomhusutrymme med visning:         Rikligt med klättermöjligheter, högt
+Utrymmenas utformning:              belägna liggplatser, bohålor, naturmark
+                                    alternativt minst hälften av markytan
+                                    mjukgjord. Beroende på art ska
+                                    grävmöjligheter och/eller damm finnas.
+
+Övriga rovdjur, huvudsakligen trädlevande < 3 kg
+
+22 § Tropiska arter får hållas inomhus året runt.
+
+23 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året om med          50 m², höjd 3 m.
+visning:                            25 m², höjd 3 m.
+Inomhusutrymme med visning:         4 m²/individ, dock minst 16 m.
+Stall/nattkvarter:                  100 m², om bur: höjd 3 m.
+Utomhusutrymme med visning:         Rikligt med klättermöjligheter, högt
+Utrymmenas utformning:              belägna liggplatser och naturmark,
+                                    alternativt minst hälften av markytan
+
+                                                   25
+SJVFS 2019:29
+
+                                    mjukgjord. Beroende på art ska täckta
+                                    bolådor och grävmöjligheter finnas.
+
+Övriga rovdjur, huvudsakligen marklevande > 5 kg
+
+24 § Tropiska arter får hållas inomhus året runt.
+
+25 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året om med          100 m².
+visning:
+Inomhusutrymme med visning:         50 m².
+Stall/nattkvarter:
+Utomhusutrymme med visning:         4 m²/individ, dock minst 16 m².
+Utrymmenas utformning:
+                                    600 m².
+
+                                    Grävmöjligheter, naturmark alternativt
+
+                                    minst hälften av markytan mjukgjord,
+
+                                    gömställen, tillgång till lya,
+
+                                    klättermöjligheter.  Gäller          inte
+
+                                    stallutrymmet.
+
+Övriga rovdjur, huvudsakligen marklevande < 5 kg
+
+26 § Tropiska arter får hållas inomhus året runt.
+
+27 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme året om med          50 m².
+visning:                            25 m².
+Inomhusutrymme med visning:         4 m²/individ, dock minst 16 m².
+Stall/nattkvarter:                  100 m², om bur: höjd 2 m.
+Utomhusutrymme med visning:         Grävmöjligheter, gömställen, upphöjda
+Utrymmets utformning:               ligg-/sittplatser i terrängen, naturmark
+                                    alternativt minst hälften av markytan
+                                    mjukgjord. Gäller inte stallutrymmet.
+
+Uttrar > 20 kg, utom havsutter
+
+28 § Arterna får hållas inomhus året runt i inomhusutrymme med visning.
+
+29 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m².
+Utrymmets utformning:               Tillgång till damm och/eller rinnande
+                                    vatten, platser för pälsvård, gömställen,
+Utomhusutrymme med visning:         lyor.
+Utrymmets utformning:               400 m².
+                                    100 m² damm, alternativt rinnande vatten,
+                                    med djupdelar på 100 cm och lång
+                                    strandlinje, tillgång till platser för
+                                    pälsvård, gömställen, lyor.
+
+26
+                                    SJVFS 2019:29
+
+Uttrar < 20 kg
+
+30 § Tropiska arter får hållas inomhus året runt i inomhusutrymme med visning.
+
+31 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m².
+Utrymmets utformning:               Tillgång till damm och/eller rinnande
+                                    vatten, platser för pälsvård, gömställen,
+Stall/nattkvarter:                  tillgång till lyor.
+Utomhusutrymme med visning:         4 m²/individ, dock minst 16 m².
+Utrymmets utformning:               200 m².
+                                    30 m² damm med djupdelar på 100 cm,
+                                    alternativt rinnande vatten med
+                                    50 cm djupdelar, samt lång strandlinje,
+                                    platser för pälsvård, gömställen, tillgång
+                                    till lyor.
+
+Valross och sjöelefant
+
+32 § Utrymmeskrav enligt följande:
+
+Utomhusutrymme med visning:         400 m² damm med djuphål på minst 5 m,
+Utrymmets utformning:               landdel 100 m².
+                                    Varierande bottentopografi, avskilj-
+                                    ningsmöjligheter, liggutrymme för alla
+                                    individer samtidigt på landdelen. För
+                                    valross ska sandbotten finnas på någon del
+                                    av bottnen (kan vara fristående).
+
+Öronsälar
+
+33 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter med isfri utom-   Tillgång till varmutrymme med landdel på
+husdamm:                            4 m²/djur.
+Stall/nattkvarter med isbelagd
+eller torrlagd utomhusdamm:         100 m² bassäng, djupdel på 3 m. Landdel
+Utrymmenas utformning:              på 4 m²/individ, dock minst 20 m².
+                                    Landpartier med sand eller grus ska finnas.
+Utomhusutrymme med visning:         Sanden och gruset ska vara av sådan
+Utrymmets utformning:               kvalitet att den inte skadar sälarnas
+                                    matsmältning.
+                                    400 m² damm, djuphål minst 3 m,
+                                    landdel 200 m².
+                                    Varierande bottentopografi. Viloutrymme
+                                    för alla individer samtidigt på landdelen.
+
+                                                                                27
+SJVFS 2019:29
+
+Övriga sälar                                 400 m² damm, djuphål på 3 m, tillgång till
+34 § Utrymmeskrav enligt följande:           landutrymme för vila.
+Utomhusutrymme med visning:                  Varierande bottentopografi. Landdelen ska
+Utrymmets utformning:                        rymma alla individer samtidigt vid vila.
+                                             Avskiljningsmöjligheter.
+
+7 KAP. VALAR OCH SIRENDJUR
+
+Allmänt
+
+1 § Vattnets salthalt ska vara anpassad till den aktuella arten.
+
+2 § Djuren ska ha tillgång till direkt solljus sommartid.
+
+Flasknosdelfin och vanlig tumlare
+
+3 § Arterna får hållas inomhus året runt.
+
+4 § Utrymmeskrav enligt följande:
+
+Utrymme:                                     800 m² bassängyta för flasknosdelfin. 400
+Utrymmets utformning:                        m² bassängyta för tumlare. Bassängens
+                                             djup ska vara minst lika med den aktuella
+                                             artens kroppslängd. Djuphål med minst 2
+                                             gånger kroppslängden ska finnas. Djuren
+                                             ska ha tillgång till frostfritt utrymme
+                                             vintertid.
+                                             Bassängerna ska ha oregelbundna väggar
+                                             och vågdämpande kanter. Avskiljnings-
+                                             möjligheter. Inga bassängutrymmen får
+                                             vara mindre än 100 m².
+
+Sirendjur
+
+5 § Sirendjur får hållas inomhus året runt.
+
+6 § Utrymmeskrav enligt följande:
+
+Utrymme:                                     200 m² bassängyta. Bassängen ska ha
+                                             varierat djup där största djup ska vara
+                                             minst lika med artens kroppslängd.
+
+28
+                                                               SJVFS 2019:29
+
+8 KAP. ELEFANTER
+
+Allmänt
+
+1 § Djuren ska ha tillgång till dusch eller bassäng som är minst 1 m djup.
+
+2 § Bakhägn ska finnas.
+
+Afrikansk elefant och asiatisk elefant
+
+3 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:             50 m²/djur, dock minst 200 m², höjd 6 m.
+Utrymmets utformning:                   Golvet ska vara försett med golvvärme.
+                                        Avskiljningsmöjligheter där minsta
+Utomhusutrymme med visning:             utrymme ska vara 50 m²/djur.
+Utrymmets utformning:                   Skrubbställe.
+                                        4 000 m².
+                                        Mjuk markbeläggning, sand eller jord,
+                                        tillgång till skrubbställe.
+
+9 KAP. UDDATÅIGA OCH                    PARTÅIGA  HOVDJUR                   (UTOM
+DOMESTICERADE FORMER)
+
+Allmänt
+
+1 § Bakhägn ska finnas.
+
+2 § Hästdjur som naturligt lever i kallt klimat får hållas utomhus enbart med tillgång
+till vind- och regnskydd.
+
+Vilda hästdjur
+
+3 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                      6 m²/djur, dock minst 12 m².
+Inomhusutrymme med visning:             6 m²/djur, dock minst 12 m² för zebra.
+                                        Övriga arter får inte visas inomhus.
+Utomhusutrymme med visning:             2 500 m².
+Utrymmets utformning:                   Väl dränerat och fast underlag.
+                                        Skrubbställen.
+
+Tapirer och dvärgflodhästar
+
+4 § Arterna får säsongsförvaras i inomhusutrymme med visning.
+
+5 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:             50 m².
+
+                                                                            29
+SJVFS 2019:29
+
+Stall/nattkvarter:                  12 m²/djur, dock minst 24 m². Utrymmet
+Utrymmets utformning:               ska kunna delas.
+                                    Golvet ska vara försett med golvvärme.
+Utomhusutrymme med visning:         Badmöjlighet eller tillgång till egenstyrd
+Utrymmets utformning:               dusch.
+                                    500 m².
+                                    Tät undervegetation eller motsvarande
+                                    samt vindskydd. Damm 100 m² och 1,5 m
+                                    djup.
+
+Noshörningar
+
+6 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m²/djur.
+Utrymmets utformning:               Skrubbmöjlighet.
+Utomhusutrymme med visning:         4 000 m².
+Utrymmets utformning:               Gyttjebad, skrubbmöjlighet.
+
+Svin och navelsvin
+
+7 § Tropiska arter får säsongförvaras i inomhusutrymme med visning.
+
+8 § Vildsvin får hållas enbart utomhus med tillgång till vind- och regnskydd eller
+hyddor.
+
+9 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         50 m².
+Stall/nattkvarter:                  12 m²/familjegrupp.
+Utomhusutrymme med visning:         2 500 m².
+Utrymmenas utformning:              Bökmöjligheter, gyttjebad, tät under-
+                                    vegetation eller motsvarande med trånga
+                                    passager, material för bobyggnad.
+
+Flodhäst
+
+10 § Flodhäst får säsongsförvaras i inomhusutrymme med visning.
+
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         40 m²/djur, dock minst 200 m².
+Utrymmets utformning:
+                                    Uppvärmd bassäng 100 m² med djup 1,5
+Utomhusutrymme med visning:
+Utrymmets utformning:               m.
+
+                                    2 500 m².
+
+                                    Damm 200 m² och minst 1,5 m djup,
+
+                                    alternativt  fri             tillgång  till
+
+                                    inomhusbassängen.
+
+30
+                                                       SJVFS 2019:29
+
+Giraff
+
+12 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         25 m²/djur, dock minst 50 m², höjd
+Utrymmets utformning:               6 m.
+                                    Tillgång till djupströbädd eller golv försett
+Utomhusutrymme med visning:         med golvvärme. Högt placerade
+Utrymmets utformning:               utfodringsplatser.
+                                    4 000 m².
+                                    Högt placerade utfodringsplatser.
+
+Tropiska idisslare > 300 kg
+
+13 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         8 m²/djur, dock minst 12 m².
+Utomhusutrymme med visning:         3 000 m².
+Utrymmenas utformning:              Möjlighet att isolera handjur respektive
+                                    hondjur med kalv ska finnas.
+
+Tropiska idisslare 150 – 300 kg
+
+14 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         6 m²/djur, dock minst 12 m².
+Utomhusutrymme med visning:         3 000 m².
+Utrymmenas utformning:              Möjlighet att isolera handjur respektive
+                                    hondjur med kalv ska finnas.
+
+Tropiska idisslare 50 – 150 kg
+
+15 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  4 m²/djur, dock minst 6 m².
+Inomhusutrymme med visning:         6 m²/djur, dock minst 12 m² för bläsbock
+                                    och addaxantilop. 4 m²/ djur, dock minst
+Utomhusutrymme med visning:         24 m² för övriga arter.
+Utrymmenas utformning:              2 500 m².
+                                    Möjlighet att isolera handjur respektive
+                                    hondjur med kalv ska finnas. Siktbarriär
+                                    inomhus i gruppbox.
+
+Tropiska idisslare 20 - 50 kg
+
+16 § Arterna får säsongsförvaras i stall/nattkvarter.
+
+17 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/djur, dock minst 12 m².
+
+                                                                  31
+SJVFS 2019:29
+
+Utrymmets utformning:               Siktbarriärer, separat handjursbox om mer
+Utomhusutrymme med visning:         än ett könsmoget handjur.
+                                    1 000 m².
+
+Tropiska idisslare 11 – 20 kg
+
+18 § Arterna får säsongsförvaras i inomhusutrymme med visning.
+
+19 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/djur, dock minst 12 m².
+Inomhusutrymme med visning:         50 m²/familj.
+Utrymmets utformning:               Siktbarriärer.
+Utomhusutrymme med visning:         400 m².
+Utrymmenas utformning:              Tät undervegetation eller motsvarande.
+
+Tropiska idisslare < 11 kg
+
+20 § Arterna får säsongsförvaras i inomhusutrymme med visning.
+
+21 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/djur, dock minst 12 m².
+Inomhusutrymme med visning:         50 m²/familj.
+Utomhusutrymme med visning:         200 m².
+Utrymmenas utformning:              Tät undervegetation eller motsvarande.
+
+Nordliga och bergslevande idisslare > 50 kg
+
+22 § Utrymmeskrav enligt följande:
+
+Utomhusutrymme med visning:         3 000 m².
+Utrymmets utformning:               Flera olika vind- och regnskydd. Regn-
+                                    och vindskydd krävs inte för Cervus,
+                                    Odocoileus och älg. Myskoxe ska ha skydd
+                                    för regn och dessutom solskydd under den
+                                    varma årstiden. Fast, kuperad och väl
+                                    dränerad mark som medger
+                                    klättermöjligheter för bergslevande arter.
+                                    Fejningsmöjligheter. Sölgrop för Cervus.
+                                    Endast ett könsmoget handjur under
+                                    brunstperioden vid angivet mått.
+
+Nordliga och bergslevande idisslare < 50 kg
+
+23 § Utrymmeskrav enligt följande:
+
+Utomhusutrymme med visning:         1 000 m².
+Utrymmets utformning:
+                                    Flera olika vind- och regnskydd. Fast
+
+                                    kuperad och väl dränerad mark som
+
+                                    medger     klättermöjligheter           för
+
+32
+                                                     SJVFS 2019:29
+
+                                   bergslevande arter. Fejningsmöjligheter
+                                   och siktbarriärer. Endast ett könsmoget
+                                   handjur per utrymme.
+
+10 KAP. DOMESTICERADE FORMER AV UDDATÅIGA OCH PARTÅIGA
+HOVDJUR
+
+Allmänt
+
+1 § Djurens hovar alternativt klövar ska inspekteras regelbundet och verkas vid
+behov.
+
+2 § Djuren ska ges möjlighet att beta dagligen under vegetationsperioden. Med bete
+avses för getter och kameldjur buskar eller färskt hugget sly. För övriga djur avses
+gräs.
+
+   Beteskravet i första stycket gäller inte svin.
+
+Domesticerade former av hästdjur
+
+3 § Mellan spiltor eller boxar ska det finnas en avskiljningsanordning som hindrar
+djuren att skada varandra.
+
+4 § Om fölning sker i stall ska fölningsbox finnas.
+
+5 § Vid uppbindning i spilta eller box ska grimma eller halsrem och löpande grimskaft
+användas.
+
+   En grimma eller halsrem får inte bestå av material som kan skada djuret.
+
+6 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                 Bestämmelser avseende utrymmeskraven
+                                   finns i Statens jordbruksverks föreskrifter
+Inomhusutrymme med visning:        och allmänna råd (SJVFS 2019:17) om
+Utomhusutrymme med visning:        hästhållning. Mankhöjder som anges för
+                                   häst är tillämpbara även för åsna, mulåsna
+                                   och mula.
+                                   Bestämmelserna avseende utrymmeskrav
+                                   för boxar i ovanstående författning gäller.
+                                   250 m²/djur, arean kan fördelas på flera
+                                   hagar. Minsta area ska dock vara 500 m².
+
+Domesticerade former av svin
+
+7 § Grundläggande bestämmelser finns i 2 kap. 10 §, 3 kap. 2, 5 §§, 5 kap. 3, 4, 5, 11,
+13 och 14 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:20)
+om grishållning inom lantbruket m.m.
+
+8 § Grisar ska ha tillgång till en plats där de kan uppnå termisk komfort.
+
+9 § Utrymmeskrav enligt följande:
+
+                                                                            33
+SJVFS 2019:29
+
+Stall/nattkvarter:                  Bestämmelser avseende utrymmeskrav
+                                    finns i Statens jordbruksverks föreskrifter
+Inomhusutrymme med visning:         och allmänna råd (SJVFS 2019:20) om
+Utomhusutrymme med visning:         grishållning inom lantbruket m.m.
+Utrymmenas utformning:              Bestämmelser avseende utrymmeskrav
+                                    enligt ovan nämda föreskrifter gäller.
+                                    Dessutom ska djuren ha reträttmöjligheter.
+                                    250 m².
+                                    Möjlighet att böka samt sommartid
+                                    tillgång till gyttjebad och torra partier.
+
+Domesticerade former av kameldjur
+
+10 § Det ska finnas möjlighet att hålla könsmogen kamelhingst i separat hage.
+
+11 § Kamel, lama och alpacka får hållas utomhus med tillgång enbart till vind- och
+regnskydd.
+
+12 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         Dromedarer ska ha ett boxutrymme om 10
+Utomhusutrymme med visning:         m²/djur, dock minst 15 m².
+                                    2 500 m².
+
+Domesticerade former av nötkreatur utom watussi, zebu och dvärgzebu
+
+13 § Grundläggande bestämmelser finns i 2 kap. 5 och 6, 10 och 11, 13-18 §§, 3 kap.
+2-5, 7 §§, 4 kap. 8 och 9, 13 §§ och 5 kap. 2 och 3, 5, 16 §§ Statens jordbruksverks
+föreskrifter och allmänna råd (SJVFS 2019:18) om nötkreaturshållning inom
+lantbruket m.m.
+
+14 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  Bestämmelser avseende utrymmeskrav
+Inomhusutrymme med visning:         finns i Statens jordbruksverks föreskrifter
+Utomhusutrymme med visning:         och allmänna råd (SJVFS 2019:18) om
+                                    nötkreaturshållning inom lantbruket m.m.
+                                    Bestämmelser avseende utrymmeskrav för
+                                    boxar och lösdrift enligt ovan nämnda
+                                    föreskrifter gäller. Djuren ska dessutom ha
+                                    reträttmöjligheter.
+                                    250 m²/djur, arean kan fördelas på flera
+                                    hagar. Minsta arean ska dock vara 500 m².
+
+Watussi, zebu, dvärgzebu och andra domesticerade former av bufflar
+och oxdjur
+15 § Utrymmeskrav enligt följande:
+
+34
+                                                         SJVFS 2019:29
+
+Inomhusutrymme med visning:                 12 m²/djur. Dvärgzebu: 6 m²/djur, dock
+                                            minst 12 m².
+Utomhusutrymme med visning:                 2 500 m².
+Utrymmets utformning:                       Jak och vattenbuffel ska sommartid ha
+                                            tillgång till badmöjligheter eller
+                                            individstyrd dusch.
+
+Domesticerade former av får
+
+16 § Får ska hållas i lösdrift.
+
+17 § Får ska klippas minst en gång per år.
+
+18 § Vid lamningen ska ett avskilt utrymme kunna ordnas för tacka med lamm.
+
+19 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 Bestämmelser avseende utrymmeskrav
+Utomhusutrymme med visning:                 finns i Statens jordbruksverks föreskrifter
+                                            och allmänna råd (SJVFS 2019:21) om
+                                            fårhållning inom lantbruket m.m. Djuren
+                                            ska dessutom ha reträttmöjligheter.
+                                            125 m²/djur, dock minst 250 m².
+
+Domesticerade former av getter
+
+20 § Getter av ullras ska klippas minst en gång per år.
+
+21 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                          Bestämmelser avseende utrymmeskrav
+                                            finns i Statens jordbruksverks föreskrifter
+Inomhusutrymme med visning:                 och allmänna råd (SJVFS 2019:22) om
+                                            gethållning inom lantbruket m.m.
+Utrymmenas utformning:                      Bestämmelser avseende utrymmeskrav för
+Utomhusutrymme med visning:                 ströbädd enligt ovan nämnda föreskrifter
+Utrymmets utformning:                       gäller. Djuren ska dessutom ha reträtt-
+                                            möjligheter.
+                                            Klättermöjligheter.
+                                            50 m²/djur, dock minst 250 m².
+                                            Klättermöjligheter, foderhäckar.
+
+11 KAP. GNAGARE OCH HARDJUR (UTOM DOMESTICERADE
+FORMER)
+
+Allmänt
+
+1 § Alla arter ska ha bolåda om inget annat anges i detta kapitel.
+
+                                                                             35
+SJVFS 2019:29                      100 m².
+                                   Bassäng 20 m², djup 0,5 m.
+Kapybara                           Bolåda behövs inte.
+2 § Utrymmeskrav enligt följande:  20 m²/familj.
+Inomhusutrymme med visning:        Bassäng 2 m², djup 0,5 m.
+Utrymmets utformning:              Bolåda behövs inte.
+Stall/nattkvarter:                 20 m²/familj.
+Utrymmets utformning:              Bassäng 2 m², djup 0,5 m. Bolåda behövs
+Säsongsförvaring:                  inte.
+Utrymmets utformning:              200 m².
+Utomhusutrymme med visning:        Damm eller bassäng 100 m², djup 0,5 m.
+Utrymmets utformning:              Bolåda behövs inte.
+
+Bävrar                             20 m²/familj.
+3 § Utrymmeskrav enligt följande:  Bassäng 5 m², djup 0,5 m.
+Säsongsförvaring:                  300 m².
+Utrymmets utformning:              Damm eller bassäng med vattenyta 100
+Utomhusutrymme med visning:        m², djup 0,5 m. Strandlinje 40 m med
+Utrymmets utformning:              varierande kontur. Hydda (inte bolåda), 1
+                                   m² invändigt med ingång under vattnet.
+Stora jordpiggsvin                 Hålls fler än ett par ska flera hyddor finnas.
+4 § Utrymmeskrav enligt följande:  Grävmöjligheter samt bygg- och
+Inomhusutrymme med visning:        gnagmaterial ska finnas.
+Stall/nattkvarter:
+Säsongsförvaring:                  100 m².
+Utomhusutrymme med visning:        2 m²/individ, dock minst 12 m².
+Utrymmenas utformning:             2 m²/individ, dock minst 20 m².
+                                   600 m².
+Stora trädpiggsvin och pakarana    Grävmöjligheter. Bolåda behövs inte.
+5 § Utrymmeskrav enligt följande:
+Inomhusutrymme med visning:        20 m², höjd 3 m.
+Stall/nattkvarter:                 2 m²/individ, dock minst 6 m², höjd 3 m.
+Säsongsförvaring:                  2 m²/individ, dock minst 20 m².
+Utomhusutrymme med visning:        100 m², höjd 3 m.
+
+36
+                                                                SJVFS 2019:29
+
+Utrymmenas utformning:              Klättermöjligheter. Bolåda behövs inte.
+
+Maror
+
+6 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m².
+Stall/nattkvarter:                  2 m²/individ, dock minst 12 m².
+Säsongsförvaring:                   2 m²/individ, dock minst 20 m².
+Utomhusutrymme med visning:         200 m².
+Utrymmenas utformning:              Grävmöjligheter.
+
+Sumpbäver
+
+7 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         100 m².
+Utrymmets utformning:               Bassäng 20 m², djup 0,3 m. Bolåda behövs
+                                    inte.
+Stall/nattkvarter:                  2 m²/individ, dock minst 12 m².
+Utrymmets utformning:               Bassäng 6 m², djup 0,3 m. Bolåda behövs
+                                    inte.
+Säsongsförvaring:                   2 m²/individ, dock minst 20 m².
+Utrymmets utformning:               Bassäng 6 m², djup 0,3 m. Bolåda behövs
+                                    inte.
+Utomhusutrymme med visning:         200 m².
+Utrymmets utformning:               Damm eller bassäng 100 m², djup 0,3 m.
+                                    Bolåda behövs inte.
+
+Rörråttor och pakor
+
+8 § Arterna får hållas inomhus året runt i inomhusutrymme med visning.
+
+9 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 20 m².
+Stall/nattkvarter:                  2 m²/individ, dock minst 12 m².
+Utomhusutrymme med visning:         100 m².
+Utrymmenas utformning:              Grävmöjligheter för Agouti taczanowskii.
+                                    Bolåda behövs inte.
+
+Agutier
+
+10 § Agutier får säsongsförvaras i inomhusutrymme med visning.
+
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 50 m².
+Stall/nattkvarter:                  2 m²/individ, dock minst 12 m².
+Utomhusutrymme med visning:         200 m².
+
+                                                                             37
+SJVFS 2019:29
+
+Utrymmenas utformning:                  Bolåda behövs inte.
+
+Präriehundar och murmeldjur
+
+12 § Utrymmeskrav enligt följande:
+
+Säsongsförvaring:                       20 m²/familj.
+Utomhusutrymme med visning:             50 m²/familj.
+Utrymmets utformning:                   Grävmöjligheter. Bolåda behövs inte.
+
+Övriga marklevande gnagare 1 - 5 kg
+
+13 § Arterna får säsongsförvaras i inomhusutrymme med visning.
+
+14 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:             2 m²/individ, dock minst 20 m².
+Utrymmets utformning:                   Grävmöjligheter för ekorrbäver,
+                                        bisamråtta, hamsterråttor, rotråttor,
+Stall/nattkvarter:                      springhare och Lagostomus. Bassäng 5 m²,
+Utrymmets utformning:                   djup 0,3 m för bisamråtta.
+Utomhusutrymme med visning:             2 m²/individ, dock minst 6 m².
+Utrymmets utformning:                   Grävmöjligheter för arter som ovan.
+                                        Bassäng 3 m², djup 0,3 m för bisamråtta.
+                                        20 m².
+                                        Grävmöjligheter för arter som ovan.
+                                        Bassäng 5 m², djup 0,3 m för bisamråtta.
+
+Övriga marklevande gnagare 0,25 - 1 kg
+
+15 § Arterna får hållas inomhus året runt i utrymme.
+
+16 § Utrymmeskrav enligt följande:
+
+Utrymme:                                4 m².
+Utrymmets utformning:                   Grävmöjligheter för sislar, jordekorrar,
+                                        kindpåsråttor, hamstrar, bandicootråttor,
+                                        mullvadsråttor, rotråttor, blindråttor,
+                                        mullvadsgnagare, kamråttor och
+                                        lansråttor. Bassäng 2 m², djup 0,3 m för
+                                        Hydromys.
+
+Övriga marklevande gnagare < 0,25 kg
+
+17 § Arterna får hållas inomhus året runt i utrymme.
+
+18 § Utrymmeskrav enligt följande:
+
+Utrymme:                                2 m² om insynsskyddat ovanifrån, annars 4
+Utrymmets utformning:                   m².
+                                        Grävmöjligheter för alla utom Menetes,
+                                        Zapus, Clethrionomys, taggmöss,
+
+38
+                                                                SJVFS 2019:29
+
+                                        gräsmöss, äkta råttor, stenmöss, gräsråttor,
+                                        vitsvansad råtta, hjortråttor, storörade
+                                        möss, Bomullsråttor och pygmémöss.
+                                        Bassäng 1 m², djup 0,3 m för Arvicola.
+
+Övriga trädlevande gnagare 1 - 5 kg
+
+19 § Arterna får säsongsförvaras i inomhusutrymme med visning.
+
+20 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:             2 m²/individ, dock minst 10 m², höjd 3 m.
+Stall/nattkvarter:                      2 m²/individ, dock minst 6 m², höjd 3 m.
+Utomhusutrymme med visning:             10 m², höjd 3 m.
+Utrymmenas utformning:                  Klättermöjligheter.
+
+Övriga trädlevande gnagare 0,25 - 1 kg
+
+21 § Arterna får hållas inomhus året runt i utrymme.
+
+22 § Utrymmeskrav enligt följande:
+
+Utrymme:                                4 m².
+Utrymmets utformning:                   Klättermöjligheter.
+
+Övriga trädlevande gnagare < 0,25 kg
+
+23 § Arterna får hållas inomhus året runt i utrymme.
+
+24 § Utrymmeskrav enligt följande:
+
+Utrymme:                                2 m² om insynsskyddat ovanifrån, annars 4
+Utrymmets utformning:                   m², höjd 1,5 m.
+                                        Klättermöjligheter.
+
+Harar
+
+25 § Tropiska arter får hållas inomhus året runt i inomhusutrymme med visning.
+
+26 § Arter som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång till
+bohåla.
+
+27 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:             100 m².
+Stall/nattkvarter:                      2 m²/individ, dock minst 12 m².
+Säsongsförvaring:                       2 m²/individ, dock minst 20 m².
+Utomhusutrymme med visning:             200 m².
+
+                                                                                39
+SJVFS 2019:29
+
+Utrymmenas utformning:              Tät undervegetation eller motsvarande.
+
+Kaniner
+
+28 § Tropiska arter får hållas inomhus året runt i inomhusutrymme med visning.
+
+29 § Arter som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång till
+bohåla.
+
+30 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         20 m².
+Stall/nattkvarter:                  2 m²/individ, dock minst 6 m².
+Utomhusutrymme med visning:         50 m².
+Utrymmenas utformning:              Grävmöjligheter för Oryctolagus.
+
+Pipharar
+
+31 § Pipharar får hållas inomhus året runt i utrymme.
+
+32 § Utrymmeskrav enligt följande:
+
+Utrymme:                            4 m².
+Utrymmets utformning:               Grävmöjligheter.
+
+12 KAP. DOMESTICERADE FORMER AV ILLER, GNAGARE OCH
+HARDJUR
+
+Domesticerade former av iller
+
+1 § Grundläggande bestämmelser för hållande av tamiller finns i 7 kap. 1-10 §§
+Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15) om villkor för
+hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap och hobby.
+
+2 § Domesticerad iller får hållas inomhus året runt i utrymme.
+
+3 § Utrymmeskrav enligt följande:
+
+Säsongsförvaring:                   1 m²/djur, dock minst 5 m², höjd 1m.
+Utrymme:                            10 m².
+Utrymmets utformning:               Grävmöjligheter. I övrigt gäller 5-9 §§ i
+                                    det kapitel som nämns i 1 §.
+
+Domesticerade former av gnagare
+
+Allmänt
+
+4 § Grundläggande bestämmelser för hållande av kaniner och gnagare finns i 8 kap.
+2-4, 6 och 7, 13-19 och 22 §§ Statens jordbruksverks föreskrifter och allmänna råd
+
+40
+                                                     SJVFS 2019:29
+
+(SJVFS 2019:15) om villkor för hållande, uppfödning och försäljning m.m. av djur
+avsedda för sällskap och hobby.
+
+5 § Gnagare som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång
+till bolåda eller liknande.
+
+6 § Arterna får hållas inomhus året runt i utrymme.
+
+Utrymmeskrav
+
+Arter > 0,25 kg
+
+7 § Utrymmeskrav enligt följande:
+
+Säsongsförvaring:                   Bestämmelser avseende utrymmeskrav
+                                    finns i bilaga 1:4 till den i 4 § i ovan
+Utrymme:                            nämnda författning.
+Utrymmets utformning:               0,5 m²/djur, dock minst 3 m². Höjd 1m.
+                                    Minsta skyddade sida 2 m.
+                                    Bolåda ska finnas. I övrigt gäller 12-18 §§
+                                    i det kapitel som nämns i 4 §.
+
+Arter < 0,25 kg
+
+8 § Utrymmeskrav enligt följande:
+
+Säsongsförvaring:                   Bestämmelser avseende utrymmeskrav
+                                    finns i bilaga 1:4 till den i 4 § i ovan
+Utrymme:                            nämnda författning.
+Utrymmets utformning:               0,25 m²/djur dock minst 1,5 m². Höjd 1 m.
+                                    Minsta skyddade sida 1 m.
+                                    Bolåda ska finnas. Ökenråttor ska ha
+                                    grävmöjligheter. I övrigt gäller 12-18 §§ i
+                                    det kapitel som nämns i 4 §.
+
+Domesticerade former av hardjur
+
+Allmänt
+
+9 § Grundläggande bestämmelser för hållande av kaniner och gnagare finns i 8 kap.
+3, 4, 6, 7, 14, 15 och 22 §§ Statens jordbruksverks föreskrifter och allmänna råd
+(SJVFS 2019:15) om villkor för hållande, uppfödning och försäljning m.m. av djur
+avsedda för sällskap och hobby.
+
+Utrymmeskrav
+
+10 § Domesticerade former av hardjur får hållas inomhus året runt i utrymme.
+
+11 § Utrymmeskrav enligt följande:
+
+Säsongsförvaring:                   0,5 m²/djur dock minst 1 m², höjd 1m.
+
+                                                                              41
+SJVFS 2019:29
+
+Utrymme:                                1 m²/djur dock minst 5 m². Den kortaste
+Utrymmets utformning:                   skyddade sidan ska vara minst 2 m.
+
+                                        Grävmöjligheter, bolåda i publika
+                                        utrymmen.
+
+13 KAP. ANDFÅGLAR, BURFÅGLAR, DOMESTICERADE FORMER AV
+HÖNSFÅGLAR OCH DUVOR
+
+Allmänt
+
+1 § Fåglarna ska ha tillgång till värpreden eller ges motsvarande häckningsmöjlighet.
+
+2 § Betande andfåglar ska ges möjlighet att beta gräs dagligen under
+vegetationsperioden.
+
+3 § Fåglar får inte hållas på nätgolv.
+
+4 § Fåglar som hålls utomhus under vintern ska ha tillgång till frostfri viloplats. Dock
+kan vilda andfåglar som naturligt lever i kallt klimat hållas enbart utomhus med
+tillgång till ett frostfritt regn- och vindskydd alternativt tillgång till öppet vatten.
+
+5 § Andfåglar ska ha tillgång till bad året runt.
+
+6 § Med storleksmått avses medellängden för vuxna fåglar, från näbbspets till
+stjärtspets, inklusive eventuella förlängda fjädrar även om dessa bäres enbart under en
+del av året.
+
+Icke domesticerade former av andfåglar
+
+Andfåglar >100 cm längd
+
+7 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                      2 m²/fågel.
+Inomhusutrymme med visning:             2 m²/fågel, dock minst 15 m².
+Utomhusutrymme med visning:             10 m²/fågel, dock minst 300 m².
+Utrymmets utformning:                   200 m² damm. Ö eller flotte ska finnas.
+
+Andfåglar 60-100 cm längd
+
+8 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                      2 m²/fågel.
+Inomhusutrymme med visning:             2 m²/fågel, dock minst 15 m².
+Utomhusutrymme med visning:             10 m²/fågel, dock minst 300 m².
+Utrymmets utformning:                   100 m² damm. Ö eller flotte ska finnas.
+
+Andfåglar < 60 cm längd
+
+9 § Tropiska andfåglar < 40 cm får hållas inomhus året runt i inomhusutrymme med
+visning.
+
+42
+                                    SJVFS 2019:29
+
+10 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  0,3 m²/fågel.
+Inomhusutrymme med visning:         0,3 m²/fågel, dock minst 10 m².
+Utomhusutrymme med visning:         3 m²/fågel, dock minst 100 m².
+Utrymmets utformning:               50 m² damm.
+
+Domesticerade former av andfåglar
+
+Domesticerad gås och myskand
+
+11 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/fågel.
+Inomhusutrymme med visning:         2 m²/fågel, dock minst 15 m².
+Utomhusutrymme med visning:         10 m²/fågel, dock minst 100 m².
+Utrymmets utformning:               20 m² damm.
+
+Domesticerad and
+
+12 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  1 m²/fågel.
+Inomhusutrymme med visning:         1 m²/fågel, dock minst 10 m².
+Utomhusutrymme med visning:         3 m²/fågel, dock minst 50 m².
+Utrymmets utformning:               10 m² damm.
+
+Domesticerade former av hönsfåglar
+
+Allmänt
+
+13 § Fåglarna ska ha tillgång till sandbad och sittpinne. Samtliga fåglar ska samtidigt
+kunna sitta på pinne. Sittpinnar ska placeras så att ingen del av fågeln behöver vidröra
+vare sig golv, vägg eller tak.
+
+Arter > 60 cm längd
+
+14 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/fågel.
+Inomhusutrymme med visning:         2 m²/fågel, dock minst 50 m², höjd 2,5 m.
+Utomhusutrymme med visning:         100 m², höjd 2,5 m.
+
+Arter < 60 cm längd
+
+15 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  0,3 m²/fågel.
+Inomhusutrymme med visning:         0,3 m²/fågel, dock minst 25 m², höjd 2,5 m.
+                                    För vanliga tamhöns (Gallus gallus dom.)
+Utomhusutrymme med visning:         höjd 2,2 m.
+                                    50 m², höjd 2,5 m.
+
+                                                                     43
+SJVFS 2019:29
+
+Burfåglar1 och domesticerade former av duvor
+
+16 § Grundläggande bestämmelser om burfåglar finns i 6 kap. 3-5, 8, 10-18 §§ Statens
+jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15) om villkor för hållande,
+uppfödning och försäljning m.m. av djur avsedda för sällskap och hobby. För
+djurutrymmen som inte visas offentligt gäller, för burfåglar och duvor mindre än 20
+cm, bilaga 1:1 i samma föreskrifter. För arter större än 20 cm gäller samma mått som
+för visningsutrymmet.
+
+17 § Fåglarna får hållas inomhus året runt.
+
+18 § Fåglars flygförmåga får inte begränsas genom stäckning eller vingklippning eller
+motsvarande åtgärd.
+
+19 § Papegojor ska ha klättermöjligheter.
+
+20 § Utrymmeskrav enligt följande:
+
+    Fågelns längd    Minsta tillåtna       Minsta yta per  Minsta höjd
+                                                fågel           m2
+         cm                  yta                  m2
+                                                 0,5             2
+                             m2                    1            2,5
+                                                   2            3
+         <20                 4
+
+    20-40                    10
+
+         >40                 30
+
+1 Exempel på burfåglar finns i artlistan.
+
+14 KAP. ÖVRIGA FÅGLAR
+
+Allmänt
+
+1 § För fåglar som omfattas av 33-39 §§ och 43-59 §§ i detta kapitel gäller att deras
+flygförmåga inte får begränsas genom exempelvis stäckning eller vingklippning.
+Undantag gäller dock för sekreterarfågel och Bucorvus.
+
+2 § Med storleksmått avses medellängden för vuxna fåglar, från näbbspets till
+stjärtspets, inklusive eventuella förlängda fjädrar även om dessa bäres enbart under en
+del av året.
+
+Strutsartade fåglar
+
+Arter > 90 cm längd
+
+3 § Struts får inte användas som riddjur.
+
+4 § Kasuarer får säsongförvaras inomhus i inomhusutrymme med visning.
+
+5 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                10 m²/individ, dock minst 50 m², höjd 3 m
+                                           för struts.
+
+44
+                                                     SJVFS 2019:29
+
+Stall/nattkvarter:                  10 m²/individ.
+Utomhusutrymme med visning:         2 500 m².
+
+Arter < 90 cm längd
+
+6 § Arterna får hållas inomhus året runt i utrymme.
+
+7 § Utrymmeskrav enligt följande:
+
+Utrymme:                            10 m²/individ, dock minst 50 m².
+Utrymmets utformning:               Tät undervegetation eller motsvarande,
+                                    mjuk eller mjukgjord mark.
+
+Pingviner
+
+8 § Klimatanläggning med luftfiltrering krävs för inomhusutrymmen. Detta gäller inte
+Spheniscus.
+
+9 § Alla arter utom Spheniscus får hållas inomhus året runt i inomhusutrymme med
+visning. Spheniscus får säsongförvaras i inomhusutrymme med visning.
+
+Arter > 85 cm längd
+
+10 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 50 m².
+Utrymmets utformning:               Bassäng 20 m², djup 2 m på minst halva
+                                    ytan.
+Stall/nattkvarter:                  2 m²/individ, dock minst 25 m².
+Utrymmets utformning:               Bassäng 10 m², djup 2 m på minst halva
+                                    ytan.
+Utomhusutrymme med visning:         200 m².
+Utrymmets utformning:               Bassäng 100 m², djup 2 m på minst halva
+                                    ytan.
+
+Arter < 85 cm längd
+
+11 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 25 m².
+Utrymmets utformning:               Bassäng 5 m², djup 1 m på minst halva
+                                    ytan.
+Stall/nattkvarter:                  1 m²/individ, dock minst 25 m².
+Utrymmets utformning:               Bassäng 5 m², djup 1 m på minst halva
+                                    ytan.
+Utomhusutrymme med visning:         100 m².
+Utrymmets utformning:               Bassäng 50 m², djup 2 m på minst halva
+                                    ytan.
+
+Lommar och doppingar
+
+Arter > 50 cm längd
+
+                                                     45
+SJVFS 2019:29
+
+12 § Utrymmeskrav enligt följande:    1 m²/individ, dock minst 20 m².
+                                      Bassäng 5 m², djup 1 m.
+Inomhusutrymme med visning:           1 m²/individ, dock minst 10 m².
+Utrymmets utformning:                 Bassäng 5 m², djup 1 m.
+Stall/nattkvarter:                    100 m².
+Utrymmets utformning:                 Bassäng 75 m², djup 1 m.
+Utomhusutrymme med visning:
+Utrymmets utformning:                 0,5 m²/individ, dock minst 10 m².
+                                      Bassäng 5 m², djup 1 m.
+Arter < 50 cm längd                   0,5 m²/individ, dock minst 5 m².
+                                      Bassäng 5 m², djup 1 m.
+13 § Utrymmeskrav enligt följande:    50 m².
+                                      Bassäng 40 m², djup 1 m.
+Inomhusutrymme med visning:
+Utrymmets utformning:
+Stall/nattkvarter:
+Utrymmets utformning:
+Utomhusutrymme med visning:
+Utrymmets utformning:
+
+Pelikaner, skarvar och ormhalsfåglar
+
+Arter > 60 cm längd
+
+14 § Ormhalsfåglar får hållas inomhus året runt i inomhusutrymme med visning.
+
+15 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:           2 m²/individ, dock minst 75 m².
+Utrymmets utformning:                 Bassäng 50 m², djup 1 m.
+Stall/nattkvarter:                    2 m²/individ, dock minst 15 m².
+Utrymmets utformning:                 Bassäng 5 m², djup 1 m.
+Säsongsförvaring:                     2 m²/individ, dock minst 15 m².
+Utrymmets utformning:                 Bassäng 5 m², djup 1 m.
+Utomhusutrymme med visning:           150 m².
+Utrymmets utformning:                 Bassäng 100 m², djup 1 m.
+
+Arter < 60 cm längd
+
+16 § Dessa arter får hållas inomhus året runt i inomhusutrymme med visning.
+
+17 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:           1 m²/individ, dock minst 25 m².
+Utrymmets utformning:                 Bassäng 10 m², djup 1 m.
+Stall/nattkvarter:                    1 m²/individ, dock minst 12 m².
+Utrymmets utformning:                 Badmöjlighet.
+Säsongsförvaring:                     1 m²/individ, dock minst 15 m².
+Utrymmets utformning:                 Bassäng 5 m², djup 1 m.
+Utomhusutrymme med visning:           50 m².
+
+46
+                                                                  SJVFS 2019:29
+
+Utrymmets utformning:               Bassäng 40 m², djup 1 m.
+
+Marklevande hönsartade fåglar
+
+18 § Arter som betraktas som burfåglar behandlas i 13 kap. 16-20 §§.
+
+19 § Säsongsförvaring gäller endast tropiska arter.
+
+20 § Arter som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång till
+vind- och regnskydd.
+
+Arter > 60 cm längd
+
+21 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 50 m², höjd 3 m.
+Stall/nattkvarter:                  2 m²/individ, dock minst 15 m².
+Säsongsförvaring:                   2 m²/individ, dock minst 25 m².
+Utomhusutrymme med visning:         200 m², höjd 3 m.
+Utrymmets utformning:               Flyghinder för tjäder.
+
+Arter 25 - 60 cm längd
+
+22 § Alla tropiska arter får säsongförvaras i stall/nattkvarter.
+
+23 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         0,5 m²/individ, dock minst 25 m², höjd 2,5
+                                    m.
+Stall/nattkvarter:                  0,5 m²/individ, dock minst 10 m².
+Utomhusutrymme med visning:         100 m², höjd 2,5 m.
+Utrymmets utformning:               Flyghinder för orre.
+
+Arter < 25 cm längd
+
+24 § Arterna får hållas inomhus året runt i inomhusutrymme med visning.
+
+25 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         0,5 m²/individ, dock minst 6 m².
+Stall/nattkvarter:                  0,5 m²/individ, dock minst 4 m².
+Utomhusutrymme med visning:         50 m², höjd 2,5 m.
+
+Storkartade fåglar
+
+Flamingor
+
+26 § Flamingor får säsongförvaras i stall/nattkvarter.
+
+27 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 50 m², höjd 3 m.
+
+                                                                         47
+SJVFS 2019:29
+
+Utrymmets utformning:               Bassäng 15 m².
+Stall/nattkvarter:                  1 m²/individ, dock minst 15 m².
+Utrymmets utformning:               Badmöjlighet.
+Utomhusutrymme med visning:         100 m² och höjd 3 m i bur, alternativt 150
+                                    m² i frianläggning.
+Utrymmets utformning:               Damm eller bassäng 2 m²/individ, dock
+                                    minst 50 m² med största djup 0,3 m, samt
+                                    med lång grund strandlinje och lera för
+                                    bobygge.
+
+Övriga arter > 65 cm längd
+
+28 § Alla tropiska arter får säsongsförvaras i stall/nattkvarter.
+
+29 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 50 m², höjd 3 m.
+Utrymmets utformning:               Bassäng 10 m² (behövs inte för storkar).
+Stall/nattkvarter:                  2 m²/individ, dock minst 15 m².
+Utrymmets utformning:               Badmöjlighet (behövs inte för storkar).
+Utomhusutrymme med visning:         100 m² och höjd 4 m i bur, alternativt 150
+                                    m² i frianläggning.
+Utrymmets utformning:               Damm eller bassäng 50 m² med lång grund
+                                    strandlinje (behövs inte för storkar).
+
+Övriga arter < 65 cm längd
+
+30 § Arterna får hållas inomhus året runt i inomhusutrymme med visning.
+
+31 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 25 m², höjd 3 m.
+Utrymmets utformning:               Bassäng 8 m².
+Stall/nattkvarter:                  1 m²/individ, dock minst 12 m².
+Utrymmets utformning:               Badmöjligheter.
+Utomhusutrymme med visning:         50 m² och höjd 4 m i bur, alternativt 75 m²
+                                    i frianläggning.
+Utrymmets utformning:               Damm eller bassäng 10 m², med lång
+                                    grund strandlinje.
+
+Rovfåglar
+
+Allmänt
+
+32 § Rovfåglar som naturligt lever i kallt klimat får hållas enbart utomhus med
+tillgång till vind- och regnskydd.
+
+33 § Rovfåglar får säsongsförvaras i stall/nattkvarter.
+
+Arter > 60 cm längd
+
+34 § Utrymmeskrav enligt följande:
+
+48
+                                                        SJVFS 2019:29
+
+Stall/nattkvarter:                  10 m²/individ, dock minst 30 m², höjd 3 m.
+Utomhusutrymme med visning:         300 m², höjd 5 m på minst halva ytan.
+Utrymmets utformning:               Badmöjligheter.
+
+Arter 35 - 60 cm längd
+
+35 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  2 m²/individ, dock minst 15 m².
+Utomhusutrymme med visning:         200 m², höjd 3 m på minst halva ytan.
+Utrymmets utformning:               Badmöjligheter, flyghinder för falkar.
+
+Arter 20 - 35 cm längd
+
+36 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  1 m²/individ, dock minst 10 m².
+Utomhusutrymme med visning:         50 m², höjd 2,5 m på minst halva ytan.
+Utrymmets utformning:               Badmöjligheter, flyghinder för falkar.
+
+Arter < 20 cm längd
+
+37 § Arterna får hållas inomhus året runt i utrymme.
+
+38 § Utrymmeskrav enligt följande:
+
+Utrymme:                            10 m².
+Utrymmets utformning:               Badmöjligheter.
+
+Sekreterarfågel
+
+39 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                  10 m²/individ, dock minst 20 m².
+Utomhusutrymme med visning:         300 m² med höjden 4 m alternativt 1 000
+                                    m² i frianläggning.
+
+Tranor trappar och värnfåglar
+
+40 § Fåglarna får säsongsförvaras i stall/nattkvarter.
+
+Arter > 85 cm längd
+
+41 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 50 m², höjd 2,5
+                                    m.
+Stall/nattkvarter:                  2 m²/individ, dock minst 15 m², höjd 2,5
+                                    m.
+Utomhusutrymme med visning:         300 m², höjd 2,5 m i bur.
+Utrymmets utformning:               Damm eller bassäng 10 m².
+
+                                                                            49
+SJVFS 2019:29
+
+Arter < 85 cm längd
+
+42 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 25 m².
+Stall/nattkvarter:                  1 m²/individ, dock minst 10 m².
+Utomhusutrymme med visning:         50 m² och höjd 4 m i bur, alternativt 100
+                                    m² i frianläggning.
+
+Vadarfåglar och vattenlevande rallfåglar
+
+Alkor
+
+43 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         0,5 m²/individ, dock minst 50 m², höjd 3
+                                    m.
+Utrymmets utformning:               Bassäng 40 m², djup 2 m. Mycket god
+                                    ventilation och luftfiltrering.
+Stall/nattkvarter:                  0,5 m²/individ, dock minst 10 m².
+Utrymmets utformning:               Bassäng 5 m², djup 1 m. Mycket god
+                                    ventilation och luftfiltrering.
+Säsongsförvaring:                   0,5 m²/individ, dock minst 10 m², höjd 3
+                                    m.
+Utrymmets utformning:               Bassäng 5 m², djup 1 m. Mycket god
+                                    ventilation och luftfiltrering.
+Utomhusutrymme med visning:         50 m², höjd 3 m.
+Utrymmets utformning:               Bassäng 40 m², djup 2 m.
+
+Övriga arter > 50 cm längd
+
+44 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 50 m², höjd 3 m.
+Utrymmets utformning:               Bassäng 20 m².
+Stall/nattkvarter:                  1 m²/individ, dock minst 10 m².
+Utrymmets utformning:               Bassäng 3 m².
+Säsongsförvaring:                   1 m²/individ, dock minst 10 m².
+Utrymmets utformning:               Bassäng 3 m².
+Utomhusutrymme med visning:         50 m², höjd 3 m.
+Utrymmets utformning:               Damm eller bassäng 20 m².
+
+Övriga arter 25 - 50 cm längd
+
+45 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         0,5 m²/individ, dock minst 30 m², höjd 3
+                                    m.
+Utrymmets utformning:               Bassäng 10 m².
+Stall/nattkvarter:                  0,5 m²/individ, dock minst 10 m².
+Utrymmets utformning:               Badmöjlighet.
+
+50
+                                                                      SJVFS 2019:29
+
+Säsongsförvaring:                           0,5 m²/individ, dock minst 10 m².
+Utrymmets utformning:                       Bassäng 3 m².
+Utomhusutrymme med visning:                 30 m², höjd 3 m.
+Utrymmets utformning:                       Damm eller bassäng 10 m².
+
+Övriga arter < 25 cm längd
+
+46 § Arterna får hållas inomhus året runt i inomhusutrymme med visning.
+
+47 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 0,5 m²/individ, dock minst 10 m², höjd 3
+                                            m.
+Utrymmets utformning:                       Bassäng 3 m².
+Stall/nattkvarter:                          0,5 m²/individ, dock minst 4 m²
+Utrymmets utformning:                       Badmöjlighet.
+Säsongsförvaring:                           0,5 m²/individ, dock minst 4 m².
+Utrymmets utformning:                       Bassäng 1 m².
+Utomhusutrymme med visning:                 10 m², höjd 3 m.
+Utrymmets utformning:                       Damm eller bassäng 3 m².
+
+Ugglor och skärrfåglar
+
+Allmänt
+
+48 § Ugglor som naturligt lever i kallt klimat får hållas enbart utomhus med tillgång
+till bolåda eller vind- och regnskydd.
+
+49 § Ugglor och skärrfåglar får säsongsförvaras i stall/nattkvarter.
+
+Arter > 60 cm längd
+
+50 § Utrymmeskrav enligt följande:
+
+Stall/nattkvarter:                          10 m²/individ, dock minst 30 m², höjd 3 m.
+Utomhusutrymme med visning:                 100 m², höjd 4 m på minst halva ytan.
+Utrymmets utformning:                       Sandbad.
+
+Arter 30 - 60 cm längd
+
+51 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:                 2 m²/individ, dock minst 25 m², höjd 3 m.
+Stall/nattkvarter:                          2 m²/individ, dock minst 15 m².
+Utomhusutrymme med visning:                 50 m², höjd 3 m på minst halva ytan.
+Utrymmets utformning:                       Sandbad.
+
+Arter < 30 cm längd
+
+52 § Arterna får hållas inomhus året runt.
+
+53 § Utrymmeskrav enligt följande:
+
+                                                                               51
+SJVFS 2019:29
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 10 m², höjd 2,5
+                                    m.
+Stall/nattkvarter:                  1 m²/individ, dock minst 5 m².
+Utomhusutrymme med visning:         30 m², höjd 2,5 m på minst halva ytan.
+Utrymmets utformning:               Sandbad.
+
+Duvor, papegojor, gökfåglar, kolibrier, musfåglar, trogoner, blåkråkartade
+fåglar, hackspettartade fåglar och tättingar
+
+Allmänt
+
+54 § Arter som betraktas som burfåglar behandlas i 13 kap. 16-20 §§.
+
+55 § Arterna får hållas inomhus året runt i inomhusutrymme med visning alternativt i
+utrymme.
+
+56 § Fåglarna får säsongsförvaras i stall/nattkvarter alternativt utrymme.
+
+Arter > 40 cm längd
+
+57 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         2 m²/individ, dock minst 30 m², höjd 3 m.
+Stall/nattkvarter:                  2 m²/individ, dock minst 10 m².
+Utomhusutrymme med visning:         30 m², höjd 3 m.
+
+Arter 20 - 40 cm längd
+
+58 § Utrymmeskrav enligt följande:
+
+Inomhusutrymme med visning:         1 m²/individ, dock minst 10 m².
+Stall/nattkvarter:                  1 m²/individ, dock minst 4 m².
+Utomhusutrymme med visning:         10 m².
+
+Arter < 20 cm längd
+
+59 § Utrymmeskrav enligt följande:
+
+Utrymme:                            0,5 m²/individ, dock minst 4 m².
+
+15 KAP. KRÄLDJUR OCH GRODDJUR
+Allmänt
+1 § Kräldjur och groddjur får hållas inomhus året runt.
+
+52
+                                                        SJVFS 2019:29
+
+Kräldjur
+
+Allmänt
+
+2 § Ljusintensiteten och ljussammansättningen ska vara anpassad efter aktuell arts
+behov. Dagaktiva djur ska ha tillgång till UV-ljus.
+
+Ormar och ödlor
+
+3 § Grundläggande bestämmelser för hållande av ormar och ödlor finns i 9 kap. 1-4
+och 6-20 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15)
+om villkor för hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap
+och hobby. För djurutrymmen till vilka allmänheten inte har insyn gäller för ormar
+bilaga 1:5 och för ödlor bilaga 1:6 till samma föreskrifter.
+
+4 § Visningsutrymme för trädlevande ormar enligt följande, där ormens längd mäts
+från nosspetsen till svansspetsen:
+
+ormens längd  minsta tillåtna      minsta yta per       minsta höjd
+      cm            yta                  djur                m
+                    m²                   m²
+     <100           0,5                 0,12                 0,6
+  100 - 150         1,0                 0,27                 1,0
+                    1,5                  0,5                 1,2
+     >150
+
+5 § Visningsutrymme för marklevande ormar enligt följande, där ormens längd mäts
+från nosspetsen till svansspetsen:
+
+ormens längd  minsta tillåtna      minsta yta per       minsta höjd
+      cm            yta                  djur                m
+                    m²                   m²
+     <100           0,5                 0,12                 0,4
+  100 - 200         2,0                  0,5                 0,7
+  200 - 400         7,0                  2,0                 1,3
+                   15,0                  4,5                 1,5
+     >400
+
+6 § Visningsutrymme för ödlor av trädlevande och klipplevande arter enligt följande,
+där ödlans längd mäts från nosspetsen till svansspetsen, vid avbruten eller regenererad
+svans gäller uppskattat mått med ursprunglig svanslängd:
+
+ödlans längd  minsta tillåtna yta  minsta yta per djur  minsta höjd
+     cm                m2                   m2               m
+     <30              0,5                  0,12              0,7
+                      2,0                  0,75              1,4
+    30-75             4,0                   1,5              1,8
+   75-150             8,0                   2,5              2,2
+    >150
+
+                                                                     53
+SJVFS 2019:29
+
+7 § Visningsutrymme för ödlor av marklevande arter enligt följande, där ödlans längd
+mäts från nosspetsen till svansspetsen, vid avbruten eller regenererad svans gäller
+uppskattat mått med ursprunglig svanslängd:
+
+    ödlans längd    minsta tillåtna yta  minsta yta per djur  minsta höjd
+         cm                  m2                   m2               m
+         <30                0,7                  0,15              0,4
+                            2,5                   0,9             0,75
+        30-75               5,0                   2,0              1,0
+       75-150               10,0                  3,0              1,0
+      150-300               20,0                  4,5              1,5
+        >300
+
+8 § För havsormar (underfamiljer Hydrophiinae och Laticaudinae) gäller samma mått
+som för benfiskar i 16 kap. 4 §.
+
+Sköldpaddor
+
+9 § Grundläggande bestämmelser för hållande av sköldpaddor finns i 10 kap. 1, 2 och
+4-15 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15) om
+villkor för hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap och
+hobby. För djurutrymmen till vilka allmänheten inte har insyn gäller bilaga 1:7 till
+samma föreskrifter.
+
+10 § Visningsutrymme för land- och sumpsköldpaddor enligt följande, där
+sköldpaddans längd mäts i en rak linje från den främre till den bakre skalkanten:
+
+sköldpaddans längd  minsta tillåtna yta  minsta yta per djur  minsta höjd
+          cm                 m2                   m2               m
+         <10                1,0                   0,1              0,4
+                            4,0                   0,4              0,6
+        10-25               10,0                  1,4              0,8
+        25-50               20,0                  2,6              1,0
+         >50
+
+11 § Visningsutrymme för vattensköldpaddor enligt följande, där sköldpaddans längd
+mäts i en rak linje från den främre till den bakre skalkanten:
+
+sköldpaddans längd  Minsta tillåtna yta  Minsta yta per djur  Minsta höjd m
+          cm                 m2                   m2
+         <10                 1,0                 0,06               0,2
+                             4,0                  0,4               0,3
+        10-30                6,0                  1,0               0,4
+        30-50
+
+Krokodildjur
+
+12 § Grundläggande bestämmelser för hållande av glasögonkajmaner finns i 11 kap.
+3, 8 och 9 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15)
+om villkor för hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap
+och hobby. Dessa bestämmelser ska gälla även för övriga krokodildjur.
+
+54
+                                                        SJVFS 2019:29
+
+13 § Vattentemperaturen ska vara anpassad efter arten. Samtliga djur ska samtidigt
+kunna ligga på en uppvärmd landyta med olika temperaturer, som gradvis övergår i
+varandra, så att djuren kan välja att vistas på olika platser för att upprätthålla sin
+optimala kroppstemperatur.
+
+14 § För nykläckta och ungdjur av krokodildjur med en kroppslängd upp till en meter
+gäller bilaga 1:8 till den i 12 § nämnda författningen under förutsättning att det på
+anläggningen finns utrymmen som är godkända för att hålla exemplar av arten som
+vuxen.
+
+15 § Visningsutrymme för krokodildjur enligt följande, där krokodilens längd mäts
+från nosspetsen till svansspetsen:
+
+Krokodilens längd                   Minsta tillåtna vattenyta
+         Cm                                      m2
+       < 150                                     20
+                                                 40
+     150 – 250                                   60
+       > 250
+
+Groddjur
+
+16 § Grundläggande bestämmelser för hållande av groddjur finns i 12 kap. 1-3 och 5-
+14 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15) om
+villkor för hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap och
+hobby. För djurutrymmen till vilka allmänheten inte har insyn gäller bilaga 1:9 i
+samma föreskrifter.
+
+17 § Visningsutrymme för groddjur av trädlevande och marklevande arter enligt
+följande, där djurets längd för salamander mäts från nosspetsen till svansspetsen och
+djurets längd för grodor och paddor mäts från nosspetsen till ryggslutet.
+
+djurets längd      minsta tillåtna  minst yta per djur  minsta höjd
+salamander               yta                 m2              m
+                         m2
+      cm                                    0,05             0,4
+     <10                0,35                0,12             0,4
+     >10
+                         0,5
+
+   djurets längd   minsta tillåtna  minst yta per djur  minsta höjd
+grodor och paddor        yta                 m2              m
+                         m2
+         cm                                 0,05             0,4
+         <5             0,35                0,12             0,4
+         >5              0,5
+
+18 § Visningsutrymme för groddjur av halvalvakvatiska arter enligt följande, där
+djurets längd för salamander mäts från nosspetsen till svansspetsen och djurets längd
+för grodor och paddor mäts från nosspetsen till ryggslutet.
+
+   Minsta höjden mäts från landdelens yta till terrariets innertak om sådant finns.
+
+                                                                     55
+SJVFS 2019:29
+
+     djurets     minsta    minsta yta minsta   minsta     minsta
+      längd      tillåtna                       höjd      vatten-
+    salaman-               per djur vattenyta    m         djup
+       drar        yta
+       cm          m²      m²          m²        0,3        m
+       <10                                       0,3
+       >10        0,35     0,05        0,15                 0,1
+                   0,5                                     0,15
+                           0,07        0,25
+
+      djurets    minsta    minsta yta minsta   minsta     minsta
+       längd     tillåtna                       höjd      vatten-
+    grodor och             per djur vattenyta    m         djup
+      paddor       yta
+        cm         m²      m²          m²        0,3         m
+                                                 0,3
+         <5       0,35     0,05        0,15                  0,1
+         >5        0,5                                       0,15
+                           0,07        0,25
+
+19 § Visningsutrymme för groddjur av helakvatiska arter enligt följande, där djurets
+längd för salamander mäts från nosspetsen till svansspetsen och djurets längd för
+grodor och paddor mäts från nosspetsen till ryggslutet.
+
+       djurets   djurets          minsta        minsta      minsta
+        längd    längd            tillåtna     vattenyta  vattendjup
+    salamandrar  grodor          vattenyta     per djur
+     och mask-     och                                         m
+      groddjur   paddor             m²            m²
+         cm        cm
+         <10                     0,25          0,04       0,2
+       10 - 20     <5
+       20 - 60   5 – 10          0,5           0,085      0,2
+         >60
+                                 1,5           0,5        0,5
+
+                                 3,0           1,0        0,75
+
+16 KAP. FISKAR OCH BLÄCKFISKAR
+
+Fiskar
+
+Allmänt
+
+1 § Fiskar får hållas inomhus året runt.
+
+2 § Grundläggande bestämmelser för hållande av fiskar finns i 13 kap. 1-3, 5 och 7-
+10 §§ Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2019:15) om
+villkor för hållande, uppfödning och försäljning m.m. av djur avsedda för sällskap och
+hobby.
+
+3 § Ett akvarium ska innehålla en inredning och en botten som motsvarar det som
+finns i varje arts naturliga miljö.
+
+56
+                                    SJVFS 2019:29
+
+Benfisk
+
+4 § I visningsutrymmen får akvariets volym aldrig understiga 40 liter och vattenytans
+storlek får inte vara mindre än 7 dm². Kortaste sidan och minsta höjden ska vara minst
+lika lång som aktuell fiskarts längd, dock minst 0,25 m. Längden på akvariet ska vara
+minst 4 gånger fiskens längd.
+
+Broskfisk
+
+5 § För pelagiska broskfiskar över 0,3 m krävs att akvariet är runt eller minst sexsidigt
+och samtliga hörn > 90°.
+
+6 § Visningsutrymme för bottenvilande broskfiskar enligt följande, där fiskens längd
+är det fullvuxna djurets förväntade längd i fångenskap mätt från nosspetsen till den
+längsta stjärtfenslobens spets. Rockor kan mätas mellan vingspetsarna.
+
+   Djupet är det för fisken tillgängliga vattendjupet.
+
+fiskens längd  area  kortaste sida  djup
+
+m              m²    m              m
+
+0-1            10    2,0            1,0
+
+1 - 1,7        40    3,0            1,5
+
+1,7 - 2,5      100   4,0            2,0
+
+> 2,5          300   6,0            3,5
+
+7 § Visningsutrymme för pelagiska broskfiskar enligt följande, där fiskens längd är
+det fullvuxna djurets förväntade längd i fångenskap mätt från nosspetsen till den
+längsta stjärtfenslobens spets. Rockor kan mätas mellan vingspetsarna.
+
+   Djupet är det för fisken tillgängliga vattendjupet.
+
+fiskens längd  area  kortaste sida  djup
+
+m              m²    m              m
+
+0-1            40    2,0            2,0
+
+1 - 1,7        100   3,0            2,5
+
+1,7 - 2,5      200   5,0            3,0
+
+> 2,5          600   7,0            4,0
+
+8 § Yngel och ungfisk får dock hållas i mindre akvarier under förutsättning att det på
+anläggningen finns akvarier som är godkända för att hålla exemplar av arten som
+vuxna.
+
+Bläckfiskar
+
+9 § Ett akvarium ska innehålla en inredning och en botten som motsvarar det som
+finns i varje arts naturliga miljö. För åttaarmade bläckfiskar ska minst ett gömställe
+per individ finnas. Detta ska rymma hela djuret. Akvariet ska vara rymningssäkrat.
+
+10 § I publika utrymmen får akvariets volym aldrig understiga 40 liter och vattenytans
+storlek får inte vara mindre än 7 dm². För tioarmade bläckfiskar ska en sida av akvariet
+vara minst tre gånger bålens längd.
+
+                                          57
+SJVFS 2019:29
+
+   Denna författning träder i kraft den 1 april 2019, då Statens jordbruksverks
+föreskrifter (2009:92) om djurhållning i djurparker m.m., upphör att gälla.
+
+CHRISTINA NORDIN
+
+                  Helena Elofsson
+                  (Avdelningen för djurskydd och hälsa)
+
+58
+                                                                           SJVFS 2019:29
+
+Bilaga 1
+
+TAXONOMISKA REFERENSER
+Däggdjurens systematik och vetenskapliga nomenklatur följer:
+
+Wilson, D.E. & Reeder, D.M. (red.), Mammal species of the world. A taxonomic and
+geographic reference. 2 uppl. Smithsonian Institution Press, Washington, D.C. 1993.
+
+Fåglarnas systematik och vetenskapliga nomenklatur på familje- och ordningsnivå
+följer:
+
+Morony, J.J., Bock, W.J. & Farrand, J., Reference list of the birds of the world.
+American Museum of Natural History, New York, N.Y. 1975.
+
+Fåglarnas systematik och vetenskapliga nomenklatur på artnivå följer:
+
+Sibley, C.G. & Monroe, B.L., Distribution and taxonomy of birds of the world. Yale
+University Press, New Haven, Connecticut 1990.
+
+Sibley, C.G. & Monroe, B.L., A supplement to: Distribution and taxonomy of birds of
+the world. Yale University Press, New Haven, Connecticut 1993.
+
+Däggdjur och fåglar som omfattas av föreskrifterna
+Denna bilaga är indelad motsvarande föreskrifternas huvudkapitel 2 – 16. För varje
+kategori (t.ex. känguruer > 25 kg) listas djurslag (t.ex. jättekänguruer och vallaroer)
+som ingår med svenska och vetenskapliga namn.
+
+Vid varje djurgrupp återfinns sidhänvisning så att djurgruppen lättare ska återfinnas i
+kapitlen för utrymmesföreskrifterna.
+Förkortningen ”etc.” används i kolumnen med svenska namn för att ange att listningen
+av djurslag inom kategorin är exemplifierande. Saknas förkortningen är listningen av
+djurslag fullständig.
+Förkortningen ”etc.” används i kolumnen med vetenskapliga namn för att ange att
+listningen av släkten och/eller arter inom djurslaget är exemplifierande. Saknas
+förkortningen är listningen av arter respektive släkten fullständig.
+
+När vetenskapliga namn på hela släkten anges (t.ex. Tachyglossus, Sarcophilus och
+Dasyurus), avses att samtliga arter i resp. släkte ingår i djurslaget/kategorin. När
+vetenskapliga namn på arter anges (t.ex. Macropus antilopinus och Wallabia bicolor),
+avses att släktets arter återfinns i flera olika djurslag och/eller kategorier. I
+uppräkningar av flera arter inom samma släkte används förkortningar (t.ex. Macropus
+fuliginosus, M. giganteus, M. rufus).
+
+                                                                                                    59
+SJVFS 2019:29                                          Bilaga 2
+
+ARTFÖRTECKNING                2 kap. (s. 13)
+Kloakdjur och pungdjur
+Myrpiggsvin                   Tachyglossus, Zaglossus
+myrpiggsvin
+                              Macropus fuliginosus, M. giganteus,
+Känguruer > 25 kg             M. rufus
+jättekänguruer                Macropus antilopinus, M. robustus
+vallaroer
+                              Macropus agilis, M. bernardus, M.
+Känguruer 10 - 25 kg          dorsalis, M. parryi, M. rufogriseus,
+vallabyer, stora              Wallabia bicolour
+
+Känguruer < 10 kg             Dendrolagus
+trädkänguruer                 Lagorchestes, Macropus eugenii, M.
+vallabyer, små                irma, M. parma, Petrogale, Setonix,
+                              Thylogale etc.
+Vombat och pungdjävul
+pungdjävul                    Sarcophilus
+vombater                      Lasiorhinus, Vombatus
+
+Koala                         Phascolarctos
+koala
+                              Ornithorhynchus
+Övriga marklevande kloakdjur  Isoodon, Macrotis, Peroryctes etc.
+och pungdjur 1 - 5 kg
+näbbdjur                      Dasyurus
+punggrävlingar, stora         Aepyprymnus, Bettongia, Potorous
+
+pungmårdar
+råttkänguruer
+etc.
+
+Övriga marklevande pungdjur
+0,25 - 1 kg
+
+60
+                                    SJVFS 2019:29
+
+myrpungdjur                         Myrmecobius
+myskkänguru                         Hypsiprymnodon
+punggrävlingar, små                 Perameles etc.
+pungråttor, medelstora marklevande  Chironectes, Philander etc.
+etc.
+                                    Planigale etc.
+Övriga marklevande pungdjur         Caenolestes etc.
+< 0,25 kg                           Notoryctes
+                                    Dasycercus, Sminthopsis etc.
+dvärgpungmöss                       Monodelphis etc.
+inkanäbbmöss                        Antechinus etc.
+pungmullvad
+pungmöss                            Petauroides
+pungråttor, små marklevande         Phalanger, Spilocuscus,
+pungspetsekorrar                    Strigocuscus, Ailurops etc.
+etc.                                Didelphis etc.
+                                    Trichosurus
+Övriga trädlevande pungdjur         Pseudocheirus
+1 – 5 kg
+                                    Petaurus
+jätteflygfalanger                   Caluromys etc.
+kuskusar
+                                    Dromiciops
+pungråttor, stora                   Acrobates
+pungrävar                           Burramys
+ringsvansopossum                    Cercartetus
+etc.                                Gymnobelideus
+                                    Phascogale etc.
+Övriga trädlevande pungdjur         Marmosa etc.
+0,25 - 1 kg                         Tarsipes
+
+flygpungekorrar
+pungråttor, medelstora trädlevande
+etc.
+
+Övriga trädlevande pungdjur
+< 0,25 kg
+
+chiloepungråtta
+dvärgflygfalanger
+dvärgpungsovare
+dvärgsovarpungmöss
+Leadbeaters falanger
+pungmöss
+pungråttor, små trädlevande
+snabelpungdjur
+etc.
+
+                                                                  61
+SJVFS 2019:29                   3 kap. (s. 15)
+
+Sydamerikanska tandfattiga      Orycteropus
+däggjur, insektätare, spets-    Priodontes
+ekorrar, pälsfladdrare, klipp-  Manis crassicaudata, M.
+grävlingar, jordsvin, myr-      giganteus, M. pentadactyla,
+kottar och elefantnäbbmöss      M. temminckii
+
+Myrkottar > 4 kg, jordsvin och  Manis javanica, M. tetradactyla,
+jättebälta                      M. tricuspis
+jordsvin
+jättebälta                      Cabassous, Chaetophractus,
+myrkottar, stora                Dasypus, Euphractus, Tolypeutes,
+                                Zaedyus
+Myrkottar < 4 kg
+myrkottar, små                  Chlamyphorus
+
+Bältor 1 - 15 kg                Bradypus
+bältor, medelstora              Choloepus
+
+Bältor < 1 kg                   Myrmecophaga
+bältor, små (mantelbältor)
+                                Tamandua
+Sengångare
+tretåiga sengångare             Cyclopes
+tvåtåiga sengångare
+                                Atelerix, Erinaceus, Hemiechinus,
+Jättemyrslok                    Mesechinus
+jättemyrslok
+                                Echinosorex etc.
+Tamanduor                       Solenodon
+tamanduor
+
+Dvärgmyrslok
+dvärgmyrslok
+
+Igelkottar
+igelkottar
+
+Övriga insektätare > 0,25 kg
+råttigelkottar, stora
+snabelslidmöss
+
+62
+tanrekar, stora                                             SJVFS 2019:29
+etc.
+                                  Potamogale, Tenrec etc.
+Övriga insektätare < 0,25 kg
+guldmullvadar                     Chrysospalax, Eremitalpa etc.
+mullvadar                         Condylura, Talpa etc.
+myskmöss                          Desmana, Galemys
+näbbmöss                          Crocidura, Sorex, Suncus etc.
+råttigelkottar, små               Hylomys etc.
+tanrekar, små                     Echinops, Hemicentetes, Setifer,
+etc.                              Microgale etc.
+
+Spetsekorrar                      Anathana, Dendrogale, Ptilocercus,
+spetsekorrar                      Tupaia, Urogale
+
+Pälsfladdrare                     Cynocephalus
+pälsfladdrare
+                                  Dendrohyrax, Heterohyrax,
+Klippgrävlingar                   Procavia
+klippgrävlingar
+                                  Elephantulus, Macroscelides,
+Elefantnäbbmöss                   Petrodromus, Rhynchocyon
+elefantnäbbmöss
+                                  4 kap. (s. 18)
+Fladdermöss
+                                  ordn. Chiroptera
+Alla fladdermöss
+fladdermöss                       5 kap. (s. 19)
+
+Primater
+
+Trädlevande halvapor > 5 kg       Propithecus diadema
+diademsifaka                      Indri
+indri
+
+Trädlevande halvapor 1,5 - 5 kg,
+utom ringsvanslemur
+
+                                                       63
+SJVFS 2019:29                   Daubentonia
+                                Eulemur, Hapalemur, Varecia
+fingerdjur                      Propithecus verreauxi etc.
+lemurer                         Avahi
+sifakor, små
+ullmaki                         Lemur catta
+
+Ringsvanslemur                  Arctocebus
+ringsvanslemur (katta)          Cheirogaleus, Phaner
+                                Euoticus, Galago, Galagoides, Otolemur
+Spökdjur och trädlevande halv-  Callimico
+apor < 1,5 kg och apor < 1 kg   Leontopithecus
+björnmakier                     Loris, Nycticebus
+dvärgmakier                     Allocebus, Microcebus
+galagoer                        Perodicticus
+Goeldis tamarin                 Callithrix
+lejonapor                       Tarsius
+lorier                          Saguinus
+musmakier                       Lepilemur
+potto
+silkesapor                      Colobus, Procolobus pennantii etc.
+spökdjur                        Pygathrix, Semnopithecus,
+tamariner                       Trachypithecus johnii etc.
+vesslemakier                    Macaca assamensis, M. nemestrina etc.
+                                Cercocebus, Lophocebus
+Trädlevande apor 9 – 20 kg      Cercopithecus diana, C. neglectus etc.
+guerezor, stora                 Nasalis larvatus
+langurer, stora                 Lagothrix flavicauda
+                                Brachyteles
+makaker, stora trädlevande
+mangaber                        Procolobus badius, P. verus etc.
+markattor, stora                Presbytis, Trachypithecus auratus, T.
+näsapor, stora                  francoisi etc.
+ullapor, stora                  Macaca fascicularis, M. sinica, M. silenus
+ullspindelapa                   etc.
+                                Cercopithecus diana, C. neglectus etc.
+Trädlevande apor 5 – 9 kg       Nasalis concolor
+guerezor, små                   Ateles
+langurer, små                   Lagothrix lagotricha
+                                Alouatta
+makaker, små trädlevande
+                                Miopithecus
+markattor, stora
+näsapor, små
+spindelapor
+ullapor, små
+vrålapor
+
+Trädlevande apor 1 - 5 kg
+dvärgmarkattor
+
+64
+                                                  SJVFS 2019:29
+
+dödskalleapor                    Saimiri
+kapuciner                        Cebus
+markattor, små                   Cercopithecus cephus etc.
+nattapor                         Aotus
+plymsvansapor                    Pithecia
+sakier                           Chiropotes
+springapor                       Callicebus
+uakarier                         Cacajao
+
+Marklevande apor 5 - 20 kg utom  Erythrocebus
+babianer                         Chlorocebus
+husarapa                         Macaca arctoides, M. fuscata, M.
+grön markatta                    mulatta, M. nigra, M. sylvanus etc.
+makaker, marklevande             Allenopithecus
+
+sumpapa                          Papio
+                                 Mandrillus leucophaeus
+Babianer                         Theropithecus
+babian                           Mandrillus sphinx
+drill
+gelada                           Hylobates
+mandrill
+                                 Pan paniscus
+Gibbonapor                       Gorilla
+gibbonapor                       Pongo
+                                 Pan troglodytes
+Människoapor
+dvärgschimpans (bonobo)
+gorilla
+orangutang
+schimpans
+
+Rovdjur och säldjur (utom        6 kap. (s. 22)
+domesticerad form av iller)
+                                 Panthera leo
+Kattdjur > 100 kg                Panthera tigris
+lejon
+tiger                            Acinonyx
+Kattdjur 30 - 100 kg             Panthera onca
+gepard                           Panthera pardus
+jaguar                           Puma
+leopard                          Uncia
+puma                             Neofelis
+snöleopard
+trädleopard
+
+                                                                      65
+SJVFS 2019:29                      Oreailurus
+                                   Prionailurus viverrinus
+Kattdjur 5 - 30 kg                 Catopuma temminckii, Profelis
+bergskatt                          Herpailurus
+fiskarkatt                         Lynx
+guldkatter                         Leopardus pardalis
+jaguarundi                         Prionailurus bengalensis
+lodjur                             Leptailurus
+ozelot                             Felis chaus, F. silvestris etc.
+leopardkatt                        Caracal
+serval
+vildkatter, stora                  Oncifelis geoffroyi
+ökenlo                             Otocolobus
+                                   Leopardus wiedii
+Kattdjur < 5 kg                    Pardofelis
+Geoffroys katt                     Prionailurus rubiginosus
+manul                              Felis nigripes etc.
+margaykatt
+marmorkatt                         Crocuta, Parahyaena
+rostfläckig katt                   Canis lupus
+vildkatter, små
+etc.                               Lycaon
+                                   Cuon
+Hunddjur och hyenor > 30 kg        Canis familiaris
+hyenor, stora                      Hyaena, Proteles
+varg                               Chrysocyon
+                                   Canis latrans
+Hunddjur och hyenor 10 - 30 kg     Canis aureus etc.
+afrikansk vildhund
+dhol                               Nyctereutes
+dingo                              Alopex, Atelocynus, Cerdocyon,
+hyenor, små                        Dusicyon, Pseudalopex, Urocyon, Vulpes
+manvarg                            Speothos
+prärievarg                         Otocyon
+sjakaler
+etc.
+
+Hunddjur < 10 kg
+mårdhund
+rävar
+
+skogshund
+öronhund
+
+Svartbjörn, brunbjörn och isbjörn  Ursus arctos
+brunbjörn                          Ursus maritimus
+isbjörn                            Ursus americanus
+svartbjörn
+
+66
+Övriga björnar utom liten panda                            SJVFS 2019:29
+glasögonbjörn
+jättepanda                       Tremarctos
+kragbjörn                        Ailuropoda
+läppbjörn                        Ursus thibetanus
+malajbjörn                       Melursus
+                                 Helarctos
+Övriga rovdjur, huvudsakligen
+trädlevande > 3 kg               Arctictis
+binturong                        Cryptoprocta
+fossa                            Paguma
+maskpalmmård                     Ailurus
+mindre panda                     Martes pennanti etc.
+mårdar, stora                    Nasua, Nasuella
+näsbjörnar                       Procyon
+tvättbjörnar
+                                 Hemigalus
+Övriga rovdjur, huvudsakligen    Fossa
+trädlevande < 3 kg               Genetta
+bandad palmmård                  Poiana, Prionodon
+fanaloka                         Nandinia
+genetter                         Bassaricyon
+linsanger                        Arctogalidia
+leopardmård                      Potos
+olingoer                         Paradoxurus
+småtandad palmmård
+veckelbjörn                      Arctonyx, Meles, Mellivora, Taxidea
+äkta palmmårdar                  Gulo
+                                 Civettictis, Viverra
+Övriga rovdjur, huvudsakligen
+marklevande > 5 kg               Ictonyx, Poecilogale
+grävlingar, stora                Bassariscus
+järv                             Macrogalidia
+sibetkatter, stora               Galictis
+                                 Melogale, Mydaus
+Övriga rovdjur, huvudsakligen    Diplogale
+marklevande < 5 kg               Mustela putorius etc.
+bandillrar                       Viverricula
+cacomixtler                      Galidia, Galidictis, Mungotictis, Salanoia,
+celebespalmmård                  Atilax, Bdeogale, Crossarchus, Cynictis,
+grison                           Dologale, Galerella, Helogale, Herpestes,
+grävlingar, små
+Hoses palmmård                                                                   67
+illrar (ej tamiller)
+liten indisk sibetkatt
+manguster
+SJVFS 2019:29                   Ichne-umia, Liberiictis, Mungos, Para-
+                                cynictis, Rhynchogale, Suricata
+minkar                          Mustela vison etc.
+mårdar, små                     Martes martes etc.
+Owstons palmmård                Chrotogale
+sibetmangust                    Eupleres
+skunkar                         Conepatus, Mephitis, Spilogale
+tayra                           Eira
+tigeriller                      Vormela
+utterpalmmård                   Cynogale
+vattengenett                    Osbornictis
+vesslor                         Lyncodon, Mustela erminea, M. nivalis
+                                etc.
+Uttrar > 20 kg, utom havsutter
+afrikanska klolösa uttrar       Aonyx
+jätteutter                      Pteronura
+
+Uttrar < 20 kg                  Amblonyx, Lontra, Lutra, Lutrogale
+uttrar, små
+                                Mirounga
+Valross och sjöelefanter        Odobenus
+sjöelefanter
+valross                         Arctocephalus, Callorhinus
+                                Eumetopias, Neophoca, Otaria,
+Öronsälar                       Phocarctos, Zalophus
+pälssälar
+sjölejon                        Cystophora
+                                Halichoerus
+Övriga sälar                    Phoca groenlandica
+blåssäl                         Hydrurga
+gråsäl                          Phoca vitulina
+grönlandssäl                    Lobodon
+sjöleopard                      Monachus
+knubbsäl                        Ommatophoca
+krabbätarsäl                    Erignathus
+munksälar                       Leptonychotes
+Ross säl                        Phoca hispida
+storsäl
+weddellsäl
+vikare
+etc.
+
+68
+                                                    SJVFS 2019:29
+
+Valar och sirendjur             7 kap. (s. 28)
+
+Flasknosdelfin och vanlig       Tursiops truncatus
+tumlare                         Phocoena phocoena
+flasknosdelfin
+vanlig tumlare                  Dugong
+                                Trichechus
+Sirendjur
+dugong                          8 kap. (s. 29)
+manater
+                                Loxodonta africana
+Elefanter                       Elephas maximus
+
+Afrikansk elefant och asiatisk  9 kap. (s. 29)
+elefant
+afrikansk elefant               Equus onager etc.
+asiatisk elefant                Equus caballus
+                                Equus asinus
+Uddatåiga och partåiga          Equus burchellii etc.
+hovdjur (utom domestice-
+rade former)                    Tapirus
+                                Hexaprotodon
+Vilda hästdjur
+halvåsnor                       Ceratotherium, Dicerorhinus, Dice-ros,
+vildhäst (Przewalskis häst)     Rhinoceros
+vildåsna
+zebror                          Potamochoerus
+                                Babyrousa
+Tapirer och dvärgflodhästar     Catagonus, Pecari, Tayassu
+tapirer                         Hylochoerus
+dvärgflodhäst                   Sus
+                                Phacochoerus
+Noshörningar
+noshörningar                    Hippopotamus
+
+Svin och navelsvin                                                              69
+busksvin
+hjortsvin
+navelsvin (pekarier)
+skogssvin
+vildsvin
+vårtsvin
+
+Flodhäst
+flodhäst
+SJVFS 2019:29
+
+Giraff                           Giraffa
+giraff
+                                 Syncerus
+Tropiska idisslare > 300 kg      Bos javanicus
+afrikansk buffel                 Taurotragus
+banteng                          Bos frontalis
+elandantiloper                   Bos sauveli
+gaur                             Bubalus bubalis
+kouprey
+vattenbuffel, vild               Bubalus depressicornis
+                                 Cervus duvaucelii
+Tropiska idisslare 150 - 300 kg  Bubalus quarlesi
+anoa                             Tragelaphus buxtoni
+barasingahjort                   Tragelaphus eurycerus
+bergsanoa                        Kobus ellipsiprymnus
+bergsnyala                       Oryx gazella
+bongo                            Connochaetes
+ellipsvattenbock                 Alcelaphus
+gemsbock                         Sigmoceros
+gnuer                            Boselaphus
+koantilop                        Okapia
+Lichtensteins hartebeest         Hippotragus equinus
+nilgau                           Hippotragus niger
+okapi                            Oryx dammah
+roanantilop                      Cervus unicolor
+sabelantilop                     Tragelaphus strepsiceros
+sabeloryx                        Bubalus mindorensis
+sambarhjort
+större kudu                      Addax
+tamarau                          Oryx leucoryx
+                                 Axis axis
+Tropiska idisslare 50 – 150 kg   Damaliscus pygargus
+addaxantilop                     Tragelaphus scriptus
+arabisk oryx                     Cephalophus silvicultor etc.
+axishjort                        Gazella dama, G. granti etc.
+bläsbock                         Aepyceros
+buskbock                         Dama mesopotamica
+dykare, stora                    Cervus eldii
+gaseller, stora                  Tragelaphus imberbis
+impala                           Tragelaphus angasii
+iransk dovhjort                  Cervus mariannus, C. timorensis
+lyrhornshjort                    Redunca arundinum etc.
+mindre kudu
+nyala
+rusahjortar
+rörbockar, stora
+
+70
+                                                           SJVFS 2019:29
+
+sitatunga                            Tragelaphus spekii
+sumphjort                            Blastocerus
+sydlig serov                         Naemorhedus sumatraensis
+topi                                 Damaliscus lunatus
+vattenbockar, små                    Kobus leche, K. megaceros etc.
+
+Tropiska idisslare 20 - 50 kg        Cervus alfredi
+Alfreds hjort                        Redunca fulvorufula
+bergsrörbock                         Antilope
+besoarantilop                        Ammodorcas
+dibatag (lamagasell)                 Cephalophus dorsalis etc.
+dykare, medelstora                   Tetracerus
+fyrhornsantilop                      Gazella dorcas, G. leptoceros, G.
+gaseller, små                        thomsonii etc.
+                                     Litocranius
+gerenuk                              Muntiacus muntjak etc.
+muntjakhjortar, tropiska             Ozotocerus
+pampashjort                          Pelea
+råbocksantilop                       Mazama americana
+röd spetshjort                       Antidorcas
+springbock                           Axis porcinus
+svinhjort                            Elaphodus
+tofshjort
+                                     Cephalophus natalensis etc.
+Tropiska idisslare 11 - 20 kg        Sylvicapra
+dykare, små                          Oreotragus
+grådykare                            Ourebia
+klippspringare                       Mazama gouazoupira etc.
+oribi                                Raphicerus campestris
+spetshjortar, små                    Hyemoschus
+steenbok
+vattenmyskdjur                       Dorcatragus
+                                     Madoqua
+Tropiska idisslare < 11 kg           Neotragus
+beira                                Moschiola, Tragulus
+dik-dikar                            Cephalophus monticola etc.
+dvärgantiloper                       Raphicerus sharpei etc.
+dvärgmyskdjur (mushjortar)
+dykare, mycket små
+grysbokar
+
+Nordliga och bergslevande idisslare  Bison bison
+> 50 kg                              Pseudois
+bison                                Elaphurus
+blåfår                               Dama dama
+davidshjort                          Naemorhedus swinhoei
+dovhjort
+formosaserov
+
+                                                                        71
+SJVFS 2019:29
+
+får, vilda                        Ovis
+gaffelantilop                     Antilocapra
+getter, vilda (stenbockar)        Capra
+guanaco                           Lama guanicoe
+halvfår (tahrer)                  Hemitragus
+huemuler                          Hippocamelus
+jak, vild                         Bos grunniens
+japansk serov                     Naemorhedus crispus
+kamel, vild                       Camelus bactrianus
+kronhjort                         Cervus elaphus
+manfår                            Ammotragus
+myskoxe                           Ovibos
+ren                               Rangifer
+sikahjort                         Cervus nippon
+snöget                            Oreamnos
+takin                             Budorcas
+vikunja                           Vicugna
+visent                            Bison bonasus
+vitläppad hjort                   Cervus albirostris
+vitsvanshjort                     Odocoileus virginianus
+åsnehjort                         Odocoileus hemionus
+älg                               Alces
+
+Nordliga och bergslevande         Pantholops
+idisslare < 50 kg                 Rupicapra
+chiru                             Procapra
+gemsar                            Naemorhedus caudatus etc.
+getgaseller                       Moschus
+goraler                           Pudu
+myskdjur                          Capreolus
+puduer                            Muntiacus reevesi
+rådjur                            Saiga
+röd muntjak                       Hydropotes
+saiga
+vattenrådjur                      10 kap. (s. 33)
+
+Domesticerade former av udda-     Equus caballus dom.
+tåiga och partåiga hovdjur        Equus asinus dom. x E. caballus dom.
+                                  Equus asinus dom. x E. caballus dom.
+Domesticerade former av hästdjur  Equus asinus dom.
+häst
+mula                              Sus scrofa dom.
+mulåsna
+åsna
+
+Domesticerade former av svin
+svin
+
+72
+                                                         SJVFS 2019:29
+
+Domesticerade former av kameldjur  Lama pacos
+alpacka                            Camelus dromedarius
+dromedar                           Camelus bactrianus dom.
+kamel                              Lama glama
+lama
+
+Domesticerade former av nöt-       Bos taurus dom.
+kreatur utom watussi, zebu
+och dvärgzebu
+nötkreatur
+
+Watussi, zebu, dvärgzebu och       Bos taurus dom.
+andra domesticerade former         Bos taurus dom.
+av bufflar och oxdjur              Bos taurus dom.
+watussi                            Bos javanicus dom.
+zebu                               Bos frontalis dom.
+dvärgzebu                          Bos grunniens dom.
+baliboskap                         Bubalus bubalis dom.
+gayal
+jak
+vattenbuffel (kerabau)
+
+Domesticerade former av får        Ovis aries dom.
+får
+
+Domesticerade former av getter     Capra hircus dom.
+get
+
+Gnagare och hardjur                11 kap. (s. 35)
+(utom domesticerade former)
+                                   Hydrochaeris
+Kapybara                           Castor
+kapybara                           Hystrix
+                                   Erethizon
+Bävrar                             Dinomys
+bävrar
+
+Stora jordpiggsvin
+jordpiggsvin, stora
+
+Stora trädpiggsvin och pakarana
+nordamerikanskt trädpiggsvin
+pakarana
+
+                                                            73
+SJVFS 2019:29                Dolichotis
+
+Maror                        Myocastor
+maror
+                             Agouti
+Sumpbäver                    Thryonomys
+sumpbäver
+                             Dasyprocta
+Rörråttor och pakor
+pakor                        Marmota
+rörråttor                    Cynomys
+
+Agutier                      Ondatra
+agutier                      Geocapromys
+                             Aplodontia
+Präriehundar och murmeldjur  Cricetomys
+murmeldjur                   Atherurus
+präriehundar                 Rhizomys
+                             Pedetes
+Övriga marklevande gnagare   Lagidium, Lagostomus
+1 - 5 kg
+bisamråtta                   Bandicota
+bäverråttor, marklevande     Spalax microphthalmus etc.
+ekorrbäver                   Abrocoma
+hamsterråttor, stora         Chinchilla
+kvastpiggsvin                Cricetus
+rotråttor, stora             Xerus etc.
+springhare                   Ctenomys tucumanus etc.
+viscachor                    Cratogeomys, Geomys, Thomomys
+etc.                         bulbivorus etc.
+                             Proechimys etc.
+Övriga marklevande gnagare   Cavia, Galea, Kerodon etc.
+0,25 – 1 kg                  Bathyergus
+bandicootråttor              Myospalax
+blindråttor, stora           Ctenodactylus gundi
+chinchillaråttor             Cannomys, Tachyoryctes macro-cephalus
+chinchillor, vilda           etc.
+hamstrar, stora              Spermophilus beecheyi etc.
+jordekorrar, stora
+kamråttor, stora
+kindpåsråttor, stora
+
+lansråttor, marklevande
+marsvin, vilda
+mullvadsgnagare, stora
+mullvadsråttor
+nordafrikansk gundi
+rotråttor, mellanstora
+
+sislar, stora
+
+74
+skogsråttor                                               SJVFS 2019:29
+svansagutier
+vattenråttor, stora             Neotoma
+äkta råttor, stora marklevande  Myoprocta
+etc.                            Hydromys chrysogaster etc.
+                                Rattus norvegicus etc.
+Övriga marklevande gnagare
+< 0,25 kg                       Pseudomys
+australmöss                     Nannospalax etc.
+blindråttor, små                Sigmodon
+bomullsråttor                   Spalacopus etc.
+buskråttor, marklevande         Menetes etc.
+ekorrar, små marklevande        Perognathus etc.
+fickspringmöss                  Lemniscomys
+gräsmöss                        Arvicanthis
+gräsråttor                      Ctenodactylus vali, Pectinator etc.
+gundier, små                    Mesocricetus, Phodopus etc.
+hamstrar, små                   Saccostomus etc.
+hamsterråttor, små              Peromyscus
+hjortråttor                     Notomys
+hoppråttor                      Ammospermophilus, Tamias etc.
+jordekorrar, små                Ctenomys talarum etc.
+kamråttor, små                  Thomomys talpoides etc.
+kindpåsråttor, små              Dipodomys etc.
+känguruspringmöss               Dicrostonyx, Lemmus etc.
+lämlar                          Cryptomys, Georychus, Hetero-cephalus
+mullvadsgnagare, små            etc.
+                                Calomyscus
+mushamstrar                     Mus etc.
+möss                            Baiomys
+pygmémöss                       Tachyoryctes splendens etc.
+rotråttor, små                  Spermophilus tridecemlineatus etc.
+sislar, små                     Apodemus
+skogsmöss                       Arvicola, Clethrionomys, Microtus,
+sorkar                          Phaulomys etc.
+                                Allactaga, Jaculus, Zapus etc.
+springråttor                    Zyzomys
+stenmöss                        Phyllotis
+storörade möss                  Acomys
+taggmöss                        Liomys etc.
+taggspringmöss                  Malacothrix etc.
+trädmöss, marklevande           Mystromys
+vitsvansad råtta                Rattus argentiventer etc.
+äkta råttor, små marklevande    Desmodillus, Gerbillurus, Gerbillus,
+ökenråttor                      Meriones, Tatera etc.
+
+etc.                                                                            75
+
+Övriga trädlevande gnagare
+SJVFS 2019:29                   Phloeomys
+                                Chaetomys
+1 - 5 kg                        Capromys, Plagiodontia etc.
+barkråttor                      Ratufa
+borstträdpiggsvin               Aeromys, Petaurista etc.
+bäverråttor, stora trädlevande  Crateromys etc.
+ekorrar, stora                  Trichys
+flygekorrar, stora              Coendou, Echinoprocta, Sphiggurus
+jätteråttor
+långsvansat piggsvin            Octodon etc.
+trädpiggsvin, små               Mesocapromys etc.
+etc.                            Callosciurus, Funisciurus, Parax-erus
+                                palliatus, Sciurus, Sunda-sciurus
+Övriga trädlevande gnagare      hippurus etc.
+0,25 – 1 kg                     Echimys etc.
+buskråttor, trädlevande         Lophiomys
+bäverråttor, små trädlevande    Mesembriomys
+ekorrar, medelstora             Anomalurus
+
+lansråttor, stora               Sicista
+manråtta                        Micromys
+savannråttor                    Exilisciurus, Paraxerus cepapi,
+taggsvansekorrar, stora         Tamiasciurus, Sundasciurus tenuis etc.
+etc.                            Glaucomys, Petinomys, Pteromys,
+                                Pteromyscus etc.
+Övriga trädlevande gnagare      Ochrotomys
+< 0,25 kg                       Clyomys etc.
+buskmöss                        Graphiurus, Dryomys, Eliomys,
+dvärgmöss                       Muscardinus, Myoxus etc.
+ekorrar, små trädlevande        Idiurus etc.
+                                Dendromus etc.
+flygekorrar, små                Thamnomys
+                                Rattus rattus etc.
+guldmöss
+lansråttor, små                 Lepus
+sovmöss
+
+taggsvansekorrar, små
+trädmöss, trädlevande
+trädråttor
+äkta råttor, små trädlevande
+etc.
+
+Harar
+harar
+
+Kaniner
+
+76
+kaniner                                                  SJVFS 2019:29
+                               Brachylagus, Oryctolagus, Sylvilagus etc.
+Pipharar
+pipharar                       Ochotona
+                               12 kap. (s. 40)
+Domesticerade former av
+iller, gnagare och hardjur     Mustela putorius furo dom.
+
+Domesticerade former av iller  Rattus norvegicus dom.
+tamiller                       Octodon degus dom.
+                               Chinchilla lanigera dom.
+Domesticerade former av        Cavia porcellus
+gnagare                        Chinchilla brevicaudata dom.
+                               Phodopus dom.
+Arter > 0,25 kg                Mus musculus dom.
+brun råtta                     Lemniscomys barbarus dom.
+degu                           Mesocricetus auratus dom.
+liten chinchilla               Acomys cahirinus dom.
+marsvin                        Meriones unguiculatus dom.
+stor chinchilla
+                               Oryctolagus cuniculus dom.
+Arter < 0,25 kg                13 kap. (s. 42)
+dvärghamstrar
+husmus (labbmus)               Coscoroba, Cygnus
+strimmig gräsmus               Tadorna
+syrisk guldhamster
+taggmus                                                                        77
+vanlig ökenråtta (gerbil)
+
+Domesticerade former av har-
+djur
+kanin
+
+Andfåglar, burfåglar och
+domesticerade former av
+hönsfåglar och duvor
+
+Icke domesticerade former
+av andfåglar
+
+Andfåglar > 100 cm längd
+svanar
+
+Andfåglar 60 - 100 cm längd
+gravänder
+SJVFS 2019:29                 Anser anser
+                              Cereopsis
+grågås                        Branta canadensis
+hönsgås                       Alopochen
+kanadagås                     Anas melleri etc.
+nilgås                        Anseranas
+simänder, stora               Mergus merganser
+skatgås                       Anser fabalis
+storskrake
+sädgås                        Anas penelope
+etc.                          Aythya
+                              Somateria
+Andfåglar < 60 cm längd       Anas platyrhynchos
+bläsand                       Aix galericulata
+dykänder, små                 Branta ruficollis
+ejdrar                        Anas acuta
+gräsand
+mandarinand
+rödhalsad gås
+stjärtand
+etc.
+
+Domesticerade former av       Anser anser dom.
+andfåglar                     Cairina moschata dom.
+
+Domesticerad gås och myskand  Anas platyrhynchos dom.
+tamgås
+tam myskand                   Pavo cristatus dom.
+                              Meleagris gallopavo dom.
+Domesticerad and
+tamanka                       Numida meleagris dom.
+                              Phasianus colchicus dom.
+Domesticerade former av       Gallus gallus dom.
+hönsfåglar
+
+Arter > 60 cm längd
+domesticerad påfågel
+tamkalkon
+
+Arter < 60 cm längd
+domesticerad hjälmpärlhöna
+jaktfasan
+tamhöns
+
+Burfåglar och domesticerade
+former av duvor
+
+78
+skrattduva                                               SJVFS 2019:29
+
+tamduva (brevduva, stadsduva)  ”Streptopelia risoria” = S. roseo-grisea
+burfåglar                      dom.
+                               Columba livia dom.
+      Exempel på burfåglar:    Definieras som i Statens jordbruksverks
+      afrikansk silvernäbb     föreskrifter och allmänna råd (SJVFS
+      alexanderparakit         2019:15) om villkor för hållande, upp-
+      bandfink                 födning och försäljning m.m. av djur
+      beostare                 avsedda för sällskap och hobby, (dvs.
+      blågul ara               främst arter ur ordningarna hönsfåglar,
+      blåpannad amazon         duvfåglar, papegojor och tättingar).
+      blåryggad bladfågel
+      ceresastrild             Lonchura cantans
+      diamantduva              Psittacula eupatria
+      dominikaneränka          Amadina fasciata
+      Goffins kakadua          Gracula religiosa
+      gouldsamadin             Ara ararauna
+      grå astrild              Amazona aestiva
+      gråblå astrild           Irena puella
+      grönvingad ara           Neochmia modesta
+      gulnackad amazon         Geopelia cuneata
+      halsbandsparakit         Vidua macroura
+      helenaastrild            Cacatua goffini
+      indigofink               Chloebia gouldiae
+      jako                     Estrilda troglodytes
+      kanariefågel             Estrilda caerulescens
+      kinesisk dvärgvaktel     Ara chloropterus
+      kortstjärtad bältesfink  Amazona auropalliata
+      mindre gultofskakadua    Psittacula krameri
+      mindre soldatara         Estrilda astrild
+      mjölnaramazon            Passerina cyanea
+      morhuvad papegoja        Psittacus erithacus
+      mozambiksiska            Serinus canaria
+      muskotfink               Coturnix chinensis
+      måsfink                  Poephila cincta
+      nandayparakit            Cacatua sulphurea
+      nymfparakit              Ara militaris
+      orangekindad astrild     Amazona farinosa
+      oryxvävare               Poicephalus senegalus
+      pennantrosella           Serinus mozambicus
+      plommonhuvad parakit     Lonchura punctulata
+      praktrosella             Lonchura striata dom.
+      prinsessparakit          Nandayus nenday
+                               Nymphicus hollandicus
+                               Estrilda melpoda
+                               Euplectes orix
+                               Platycercus elegans
+                               Psittacula cyanocephala
+                               Platycercus eximius
+                               Polytelis alexandrae
+
+                                                                               79
+SJVFS 2019:29                     Passerina ciris
+                                  Trichoglossus haematodus
+      påvefink                    Padda oryzivora
+      regnbågslori                Agapornis roseicollis
+      risfågel                    Amandava amandava
+      rosenhuvad dvärgpapegoja    Agapornis fischeri
+      röd tigerfink               Uraeginthus bengalus
+      rödhuvad dvärgpapegoja
+      rödkindad fjärilsfink       Leiothrix lutea
+      rödnäbbad mesia (kinesisk   Cyanoramphus novaezelandiae
+      näktergal)                  Pycnonotus jocosus
+      rödpannad kakariki          Copsychus malabaricus
+      rödörad bulbyl              Copsychus saularis
+      shamatrast                  Aratinga solstitialis
+      skatnäktergal               Cacatua galerita
+      solparakit                  Agapornis personatus
+      större gultofskakadua       Lonchura malacca
+      svarthuvad dvärgpapegoja    Pionites melanocephala
+      svarthuvad munia            Psephotus haematonotus
+      svarthuvad vitbukspapegoja  Brotogeris jugularis
+      sångparakit                 Neophema pulchella
+      toviparakit                 Estrilda rhodopyga
+      turkosparakit               Melopsittacus undulatus
+      tygelastrild                Amazona amazonica
+      undulat                     Poephila guttata
+      venezuelaamazon             Serinus leucopygius
+      zebrafink
+      ädelsångare                 14 kap. (s. 44)
+
+Övriga fåglar                     Dromaius
+                                  Casuarius
+Strutsartade fåglar               Rhea
+                                  Struthio
+Arter > 90 cm längd
+emu                               Apteryx
+kasuarer
+nanduer                           Aptenodytes forsteri
+struts                            Aptenodytes patagonicus
+
+Arter < 90 cm längd
+kivier
+
+Pingviner
+
+Arter > 85 cm längd
+kejsarpingvin
+kungspingvin
+
+Arter < 85 cm längd
+
+80
+humboldtpingvin                                                 SJVFS 2019:29
+klipphopparpingvin
+etc.                                  Spheniscus humboldtii
+                                      Eudyptes chrysocome
+Lommar och doppingar
+                                      Podiceps major
+Arter > 50 cm längd                   Gavia
+jättedopping                          Podiceps cristatus
+lommar                                Aechmophorus
+skäggdopping
+svandoppingar                         Tachybaptus ruficollis
+                                      Podiceps auritus
+Arter < 50 cm längd
+smådopping
+svarthakedopping
+etc.
+
+Pelikaner, skarvar och ormhalsfåglar
+
+Arter > 60 cm längd                   Anhinga
+ormhalsfåglar                         Pelecanus
+pelikaner                             Phalacrocorax carbo
+storskarv
+etc.
+
+Arter < 60 cm längd                   Phalacrocorax niger
+småskarv
+etc.
+
+Marklevande hönsartade fåglar         Argusianus, Catreus, Chrysolophus,
+                                      Crossoptilon, Lophophorus, Lop-hura
+Arter som betraktas som burfåglar     nycthemera, Phasianus, Rheinardia,
+behandlas i 13 kap.                   Syrmaticus etc.
+                                      Crax, Mitu, Ortalis poliocephala, Pauxi,
+Arter > 60 cm längd                   Penelope etc.
+fasaner, stora                        Agriocharis, Meleagris
+                                      Afropavo, Pavo
+hockohöns, stora                      Acryllium
+                                      Cariama, Chunga
+kalkoner, vilda                       Alectura, Leipoa
+påfåglar, vilda                       Tetrao urogallus
+pärlhöns, stora
+seriemafåglar
+storfothöns, stora
+tjäder
+
+                                                           81
+SJVFS 2019:29               Mesitornis etc.
+                            Ithaginis etc.
+etc.                        Pterocles etc.
+                            Thinocorus etc.
+Arter 25 - 60 cm längd      Rollulus
+duvrallar                   Nothocrax, Ortalis vetula etc.
+fasaner, små                Bonasa
+flyghöns                    Rhynochetos
+frösnäppor                  Tetrao tetrix
+hjälmvaktel                 Guttera, Numida etc.
+hockohöns, små              Alectoris, Perdix etc.
+järpar                      Lagopus
+kagu                        Eurypyga
+orre                        Megapodius, Talegalla etc.
+pärlhöns, små               Eudromia, Tinamus etc.
+rapphöns                    Arborophila
+ripor                       Dendrortyx etc.
+solrall                     Psophia
+storfothöns, små
+stubbstjärthöns, stora      Pedionomus
+sånghöns                    Turnix
+tandvaktlar, stora          Taoniscus etc.
+trumpetarfåglar             Colinus, Cyrtonyx, Philortyx etc.
+etc.                        Ammoperdix, Coturnix, Perdicula etc.
+
+Arter < 25 cm längd         Phoenicopterus
+halsbandsspringhöns
+springhöns                  Ardea, Botaurus, Casmerodius albus,
+stubbstjärthöns, små        Tigrisoma etc.
+tandvaktlar, små            Geronticus, Theristicus, Thres-kiornis etc.
+vaktlar                     Ajaia, Platalea
+etc.                        Ciconia, Leptoptilos, Mycteria etc.
+                            Balaeniceps
+Storkartade fåglar
+                            Ardeola, Bubulcus, Butorides,
+Flamingoer                  Cochlearius, Egretta garzetta,
+flamingoer                  Ixobrychus, Nycticorax etc.
+                            Eudocimus, Plegadis etc.
+Övriga arter > 65 cm längd  Scopus
+hägrar, stora
+
+ibisar, stora
+skedstorkar
+storkar
+träskonäbb
+
+Övriga arter < 65 cm längd
+hägrar, små
+
+ibisar, små
+skuggfågel
+
+82
+Rovfåglar                                         SJVFS 2019:29
+
+Arter > 60 cm längd     Pandion
+fiskgjuse               Aegypius, Gypaetus, Gypohierax, Gyps,
+Gamla Världens gamar    Necrosyrtes, Neophron, Torgos etc.
+                        Ichthyophaga ichthyaetus
+gråhuvad fiskörn        Haliaeetus
+havsörnar               Accipiter gentilis, Polyboroides etc.
+hökar, stora            Gymnogyps, Vultur
+kondorer                Cathartes, Coragyps, Sarcoramphus
+Nya Världens gamar      Milvus milvus
+röd glada               Buteo rufinus, Geranoaetus, Harpy-
+vråkar, stora           haliaetus etc.
+                        Aquila, Circaetus, Hieraeetus fasciatus,
+örnar, stora            Harpia, Pithecophaga, Polemaetus,
+                        Spizaetus tyrannus etc.
+etc.
+                        Pernis
+Arter 35 - 60 cm längd  Daptrius, Milvago, Phalcoboenus,
+bivråkar                Polyborus
+caracaror               Falco biarmicus, F. Peregrinus, F.
+                        rusticolus, Micrastur etc.
+falkar, stora           Aviceda jerdoni, Chelictinia, Elanus
+                        leucurus, Haliastur, Milvus migrans,
+glador, medelstora      Rostrhamus etc.
+                        Accipiter cooperi, Melierax etc.
+hökar, medelstora       Circus
+kärrhökar               Ichthyophaga humilis
+mindre fiskörn          Butastur, Buteo buteo, B. lagopus,
+vråkar, små             Buteogallus, Leucopternis, Parabuteo, etc.
+                        Hieraeetus pennatus, Spilornis, Spizaetus
+örnar, små              nanus, Terathopius etc.
+
+etc.                    Falco columbarius, F. tinnunculus,
+                        Polihierax insignis, Spiziapteryx etc.
+Arter 20 - 35 cm längd  Aviceda leuphotes, Elanus caeruleus etc.
+falkar, små             Accipiter nisus, Micronisus etc.
+
+glador, små             Microhierax, Polihierax semitorquatus
+hökar, små
+etc.                                                                    83
+
+Arter < 20 cm längd
+dvärgfalkar
+SJVFS 2019:29                   Sagittarius
+
+Sekreterarfågel                 Balearica, Grus
+sekreterarfågel                 Ardeotis kori, A. nigriceps, Neotis
+                                denhami, Otis etc.
+Tranor, trappar och värnfåglar  Anhima, Chauna
+Arter > 85 cm längd
+tranor                          Ardeotis arabs, Chlamydotis, Eupodotis,
+trappar, stora                  Neotis nuba, Tetrax etc.
+
+värnfåglar                      Uria
+                                Fratercula
+Arter < 85 cm längd             Alca
+trappar, små
+                                Hydrophasianus
+Vadarfåglar och vattenlevande   Catharacta, Stercorarius
+rallfåglar                      Larus argentatus, L. marinus etc.
+                                Eulabeornis castaneoventris, Fulica
+Alkor                           gigantea, Gallirallus australis etc.
+grisslor                        Aramus
+lunnefåglar                     Heliopais, Podica
+tordmule                        Numenius arquata etc.
+etc.                            Burhinus giganteus, B. grallarius etc.
+                                Sterna caspia etc.
+Övriga arter > 50 cm längd
+jakanor, stora                  Dromas
+labbar                          Ibidorhyncha
+måsar, stora                    Actophilornis etc.
+rallar, stora                   Larus minutus, L. ridibundus,
+                                Rissa etc.
+ralltrana                       Pluvialis apricaria, Vanellus spinosus, V.
+simrallar, stora                vanellus etc.
+snäppor, stora                  Amaurornis phoenicurus, Aramides, Crex,
+tjockfotar, stora               Fulica atra, Gallicrex, Galli-nula
+tärnor, stora                   chloropus, Gallirallus philip-pensis,
+etc.                            Porphyrio, Rallina eurizo-noides, Rallus
+                                aquaticus etc.
+Övriga arter 25 - 50 cm längd
+hägerpipare
+ibisnäbb
+jakanor, medelstora
+måsar, små
+
+pipare, stora
+
+rallar, medelstora
+
+84
+                                                      SJVFS 2019:29
+
+saxnäbbar                   Rynchops
+simrallar, små
+skärfläckor                 Heliornis
+slidnäbbar
+snäppor, medelstora         Recurvirostra
+
+strandskator                Chionis
+styltlöpare
+tjockfotar, små             Bartramia, Catoptrophorus, Gallinago
+tärnor, medelstora
+vadarsvalor, stora          media, Limnodromus, Limosa, Numenius
+ökenlöpare, stora
+etc.                        phaeopus, Philomachus,    Scolopax
+
+Övriga arter < 25 cm längd  rusticola, Tringa nebularia, Tringa
+jakanor, små
+pipare, små                 totanus etc.
+rallar, små
+                            Haematopus
+rallbeckasiner
+snäppor, små                Himantopus etc.
+
+tärnor, små                 Burhinus oedicnemus etc.
+vadarsvalor, små
+                            Gygis, Larosterna, Sterna hirundo etc.
+ökenlöpare, små
+etc.                        Glareola pratincola etc.
+Ugglor och skärrfåglar
+                            Rhinoptilus cinctus etc.
+Arter > 60 cm längd
+fiskugglor                  Irediparra, Jacana, Microparra etc.
+fiskuvar, stora             Charadrius, Vanellus cayanus etc.
+fjälluggla                  Amaurornis bicolor, Coturnicops
+jättehökuggla               noveboracensis, Gallinula angul-ata,
+lappuggla                   Laterallus, Porzana, Rallina fasciata,
+uvar, stora                 Rallus limicola, Sarothrura etc.
+                            Rostratula
+Arter 30 – 60 cm längd      Arenaria, Calidris, Lymnocryptes,
+fiskuvar, små               Numenius minutus, Phalaropus, Scolopax
+glasögonuggla               minor, Tringa glareola, T. hypoleucos etc.
+grodmunnar, stora           Chlidonias, Sterna albifrons etc.
+hornuggla                   Cursorius, Pluvianus, Rhinoptilus
+hökugglor, medelstora       africanus etc.
+jorduggla                   Glareola lactea, Stiltia etc.
+
+                            Scotopelia
+                            Ketupa blakistoni etc.
+                            Nyctea
+                            Ninox strenua
+                            Strix nebulosa
+                            Bubo bubo, B. lacteus etc.
+
+                            Ketupa zeylonensis etc.
+                            Pulsatrix
+                            Batrachostomus auritus, Podargus etc.
+                            Asio otus
+                            Ninox connivens, Surnia etc.
+                            Asio flammeus
+
+                                                                            85
+SJVFS 2019:29                      Strix aluco
+                                   Caprimulgus ruficollis etc.
+kattuggla                          Steatornis
+nattskärror, stora                 Sceloglaux
+oljefågel                          Strix uralensis
+skrattuggla                        Nyctibius griseus etc.
+slaguggla                          Phodilus, Tyto
+tandnattskärror, stora             Bubo virginianus etc.
+tornugglor
+uvar, små                          Otus
+etc.                               Batrachostomus javensis etc.
+                                   Ninox boobook etc.
+Arter < 30 cm längd                Micrathene
+dvärguvar                          Athene
+grodmunnar, små                    Caprimulgus europaeus, Chordeiles etc.
+hökugglor, små                     Speotyto
+kaktusuggla                        Aegolius
+minervaugglor                      Glaucidium
+nattskärror, små                   Nyctibius bracteatus etc.
+prärieuggla                        Aegotheles
+pärlugglor
+sparvugglor                        Columba guinea, Ducula aenea, Goura
+tandnattskärror, små               cristata, Otidiphaps etc.
+ugglegrodmunnar                    Centropus senegalensis, Eudynamys
+etc.                               scolopacea, Scythrops novae-hollandiae
+                                   etc.
+Duvor, papegojor, gökfåglar,       Leptosomus
+kolibrier, musfåglar, trogoner,    Dryocopus martius etc.
+blåkråkartade fåglar, hack-        Anthochaera paradoxa etc.
+spettartade fåglar och tättingar   Cephalopterus etc.
+                                   Corvus corax, Urocissa erythror-hyncha
+Arter som betraktas som burfåglar  etc.
+behandlas i 13 kap.                Dacelo novaeguineae etc.
+                                   Menura
+Arter > 40 cm längd                Uratelornis
+duvor, stora                       Baryphthengus ruficapillus etc.
+                                   Corcorax melanoramphos
+gökar, stora
+
+gökblåkråka
+hackspettar, stora
+honungsätare, stora
+kotingar, stora
+kråkfåglar, stora
+
+kungsfiskare, stora
+lyrfåglar
+markblåkråkor, stora
+motmoter, stora
+murarkråka
+
+86
+                                                    SJVFS 2019:29
+
+näshornsfåglar, stora        Buceros bicornis, Bucorvus leadbeateri,
+
+papegojor, stora             Ceratogymna           brevis,   Tockus
+
+paradisfåglar, stora         erythrorhynchus etc.
+trupialer, stora
+tukaner, stora               Anodorhynchus, Ara rubrogenys,
+
+turakoer, stora              Calyptorhynchus, Probosciger
+törnkråkor, stora
+vävare, stora                Paradisaea apoda etc.
+zigenarfågel
+etc.                         Psarocolius decumanus etc.
+
+Arter 20 - 40 cm längd       Andigena laminirostris, Ramphastos toco
+biätare, stora
+bladfåglar, stora            etc.
+blomsterpickare, stora
+blåkråkor                    Corythaeola, Musophaga violacea etc.
+brednäbbar, stora
+bulbyler, stora              Gymnorhina, Strepera
+drongoer
+duvor, medelstora            Euplectes progne etc.
+
+flikkråkor                   Opisthocomus
+gyllingar
+gärdsmygar, stora            Merops apiaster etc.
+gökar, medelstora            Chloropsis sonnerati etc.
+                             Paramythia
+hackspettar, medelstora      Coracias etc.
+                             Psarisomus dalhousiae etc.
+honungsätare, medelstora     Pycnonotus goiavier etc.
+härfåglar                    Dicrurus etc.
+härmtrastar                  Caloenas nicobarica, Geopelia striata,
+jakamarer, stora             Ptilinopus perlatus, Streptopelia turtur,
+juveltrastar, stora          Zenaida macroura etc.
+kardinaler, stora            Callaeas, Creadion
+kotingar, medelstora         Oriolus etc.
+kråkfåglar, medelstora       Campylorhynchus turdinus etc.
+                             Coccyzus americanus, Cuculus canorus,
+kungsfiskare, medelstora     Guira guira etc.
+lärkor, stora                Colaptes auratus, Dendrocopos major
+lövsalsfåglar                etc.
+madagaskartörnskator, stora  Entomyzon
+markblåkråkor, små           Upupa
+motmoter, medelstora         Mimus etc.
+musfåglar                    Galbula ruficauda etc.
+myrfåglar, stora             Pitta guajana etc.
+                             Pheucticus aureoventris etc.
+                             Procnias nudicollis etc.
+                             Cyanocitta cristata, Garrulus glan-darius,
+                             Nucifraga caryocatactes etc.
+                             Ceryle rudis, Halcyon leucocephala etc.
+                             Certhilauda curvirostris etc.
+                             Ailuroedus etc.
+                             Vanga curvirostris etc.
+                             Brachypteracias squamigera etc.
+                             Eumomota superciliosa etc.
+                             Colius etc.
+                             Taraba major etc.
+
+                                                                             87
+SJVFS 2019:29              Coracina novaehollandiae etc.
+                           Tockus camurus etc.
+nålfåglar, stora           Amazona leucocephala, Ara nobilis,
+näshornsfåglar, små        Aratinga acuticaudata, Cacatua
+papegojor, medelstora      sanguinea, Eclectus, Lorius lory, Pionus,
+                           Poicephalus robustus, Psittacula roseata,
+paradisfåglar, medelstora  Trichoglossus flavoviridis etc.
+ralltrastar, stora         Parotia carolae etc.
+sidensvansar, stora        Pteroptochos tarnii etc.
+skatlärkor, små            Hypocolius etc.
+skratthärfåglar            Grallina, Struthidea
+skäggökar, stora           Phoeniculus etc.
+snårfåglar, stora          Megalaima chrysopogon etc.
+solfåglar, stora           Atrichornis clamosus
+starar, stora              Arachnothera robusta etc.
+timalior, stora            Cosmopsarus regius, Sturnus roseus etc.
+trastar, stora             Garrulax leucolophus etc.
+trogoner                   Zoothera sibirica etc.
+trupialer, små             Harpactes etc.
+trädklättrare, stora       Icterus galbula etc.
+trögfåglar, stora          Dendrocolaptes certhia etc.
+tukaner, små               Monasa nigrifrons etc.
+                           Pteroglossus torquatus, Selenidera culik
+turakoer, små              etc.
+tyrannflugsnappare, stora  Tauraco leucolophus etc.
+törnkråkor, små            Pitangus sulphuratus etc.
+törnskator, stora          Cracticus
+ugnfåglar, stora           Laniarius ferrugineus etc.
+vävare, medelstora         Upucerthia dumetaria etc.
+ärlor stora                Bubalornis niger, Vidua paradisaea etc.
+etc.                       Motacilla aguimp etc.
+
+Arter < 20 cm längd        Philepitta etc.
+asitier                    Erythrura, Pyrenestes etc.
+astrilder                  Climacteris
+australträdkrypare         Merops pusillus etc.
+biätare, små               Aegithina tiphia etc.
+bladfåglar, små            Dicaeum hirundinaceum etc.
+blomsterpickare, små       Eurylaimus ochromalus etc.
+brednäbbar, små            Pycnonotus squamatus etc.
+bulbyler, små              Columbina passerina etc.
+duvor, små                 Rhabdornis
+filippinträdkrypare        Fringilla, Pyrrhula etc.
+finkar                     Niltava davidi etc.
+flugsnappare, små          Tiaris olivacea etc.
+fältsparvar, små           Zosterops etc.
+glasögonfåglar             Troglodytes troglodytes etc.
+gärdsmygar, små
+
+88
+gökar, små                                           SJVFS 2019:29
+hackspettar, små
+hawaiihonungsfåglar        Chrysococcyx lucidus etc.
+honungsvisare              Jynx torquilla etc.
+honungsätare, små          Hemignathus etc.
+jakamarer, små             Indicator etc.
+juveltrastar, små          Myzomela obscura etc.
+järnsparvar                Jacamaralcyon etc.
+klättersmygar              Pitta versicolor etc.
+kolibrier                  Prunella
+kotingar, små              Xenicus etc.
+kråkfåglar, små            Amazilia, Calypte, Selasphorus etc.
+kungsfiskare, små          Pachyramphus viridis etc.
+lärkor, små                Pseudopodoces humilis etc.
+madagaskartörnskator, små  Alcedo atthis, Ispidina picta etc.
+manakiner                  Alauda arvensis etc.
+motmoter, små              Hypositta etc.
+myggätare                  Chiroxiphia, Pipra etc.
+myrfåglar, små             Hylomanes momotula etc.
+nålfåglar, små             Conopophaga
+nötväckor                  Thamnophilus doliatus etc.
+palmtrast                  Lalage sueurii etc.
+papegojor, små             Sitta etc.
+paradisfåglar, små         Dulus
+pungmesar                  Forpus, Loriculus, Micropsitta etc.
+ralltrastar, små           Cicinnurus regius etc.
+sidensvansar, små          Remiz etc.
+skogsångare                Scytalopus unicolor etc.
+skäggökar, små             Bombycilla garrulus etc.
+snårfåglar, små            Dendroica etc.
+solfåglar, små             Eubucco bourcierii etc.
+starar, små                Atrichornis rufescens
+stjärtmesar                Nectarinia jugularis etc.
+strömstarar                Lamprotornis superbus etc.
+svalstarar                 Aegithalos etc.
+sångare                    Cinclus
+tangaror                   Artamus
+                           Sylvia atricapilla etc.
+timalior, små              Cyanerpes cyaneus, Tangara chilensis
+todifåglar                 etc.
+trädklättrare, små         Minla ignotincta etc.
+trädkrypare                Todus
+trögfåglar, små            Glyphorhynchus spirurus etc.
+tyrannflugsnappare, små    Certhia etc.
+törnskator, små            Bucco macrodactylus etc.
+ugnfåglar, små             Sayornis phoebe etc.
+vassnäbb                   Lanius ludovicianus etc.
+vireosångare               Furnarius minor etc.
+vävare, små                Oxyruncus
+växtmejare                 Vireo etc.
+                           Euplectes afer, Ploceus cucullatus etc.
+                           Phytotoma
+
+                                                                           89
+SJVFS 2019:29
+
+äkta mesar              Parus etc.
+ärlor, små              Motacilla alba etc.
+etc.
+
+Kräldjur och groddjur   15 kap. (s. 52)
+
+De vanligaste kräl- och groddjuren finns listade i Statens jordbruksverks
+föreskrifter och allmänna råd (SJVFS 2019:15) om villkor för hållande, upp-
+födning och försäljning m.m. av djur avsedda för sällskap och hobby.
+
+Fiskar och bläckfiskar  16 kap. (s. 56)
+
+Exempel på bottenvilande broskfiskar
+amhajar (sköterskehajar)
+brunhaj
+darrocka
+citronhaj
+gitarrfisk
+havsängel
+hundhaj
+knaggrocka
+klorocka
+leopardhaj
+pigghaj
+sandtigerhaj
+småfläckig rödhaj
+slätrocka
+stingrocka
+svartfenad revhaj
+sötvattenrocka
+tigerhaj
+tjurhaj
+vitfenad revhaj
+örnrocka
+
+Exempel på pelagiska broskfiskar
+blåhaj
+hammarhajar (eftersom hammarhajar behöver simma konstant så klassas dessa arter
+som pelagiska)
+håkärring
+makrillhajar
+oceanic whitetip
+silkeshaj
+vithaj
+
+90
+

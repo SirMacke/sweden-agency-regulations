@@ -1,0 +1,2709 @@
+       Statens jordbruksverks                                                                                                SJVFS 2026:8
+       författningssamling
+                                                                                                                             Saknr JK 3
+            ISSN 1102–0970
+                                                                                                                             Utkom från trycket
+         Föreskrifter om ändring i Statens jordbruksverks                                                                    den 22 maj 2026
+         föreskrifter och allmänna råd (SJVFS 2021:13) om                                                                    Omtryck
+         registrering, godkännande, spårbarhet, förflyttning,
+         införsel samt export med avseende på djurhälsa;
+
+           beslutade den 21 maj 2026.
+
+               Statens jordbruksverk föreskriver, med stöd av 3 och 21 §§ förordningen
+           (1994:1830) om införsel av levande djur m.m. samt 2 kap. 15 a och 18 §§
+           förordningen (1994:1716) om fisket, vattenbruket och fiskerinäringen, i
+           fråga om verkets föreskrifter och allmänna råd (SJVFS 2021:13) om
+           registrering, godkännande, spårbarhet, förflyttning, införsel samt export
+           med avseende på djurhälsa1
+
+               dels att 3 kap. 2–8 §§ ska upphöra att gälla vid utgången av juni 2026,
+               dels att rubrikerna närmast före 3 kap. 2 och 8 §§ ska utgå vid utgången
+           av juni 2026,
+               dels att 1 kap. 2 §, 3 kap. 1 §, 4 kap. 1, 2, 4 och 5 §§ samt 5 kap. 1 § ska
+           ha följande lydelse,
+               dels att det ska införas fyra nya paragrafer, 4 kap. 2 a–2 d §§, av följande
+           lydelse.
+               Författningen kommer därför att ha följande lydelse från och med den
+           dag då denna författning träder i kraft.
+
+          INNEHÅLL
+           1 kap. Inledande bestämmelser .................................................................3
+
+               Definitioner ..............................................................................................3
+           2 kap. Landlevande djur och avelsmaterial från landlevande djur.......4
+
+               Registrering av anläggningar, transportörer, aktörer som genomför
+               uppsamling, antal djur samt aktörer som för in vissa djur till Sverige.....4
+               Spårbarhet.................................................................................................7
+               Identitetshandlingar för nötkreatur och hästdjur ....................................11
+               Journalföring ..........................................................................................13
+               Rapportering av uppgifter om förflyttningar m.m..................................13
+
+                 1 Författningen senast omtryckt SJVFS 2025:37.
+
+                                                                                                                     1
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              Rapportering av uppgifter gällande nötkreatur ......................................13
+                                              Rapportering av uppgifter gällande får och getter..................................14
+                                              Rapportering av uppgifter gällande grisar..............................................15
+                                              Förflyttning.............................................................................................15
+                                              Bestämmelser om rengöring och desinficering av transportmedel ........23
+                                              Införsel från tredjeland och export .........................................................23
+                                              Identifieringsmärken ..............................................................................24
+                                              Införseltillstånd för vissa djur och visst avelsmaterial ...........................24
+                                              Införsel av hov- och klövdjur .................................................................25
+                                              Införsel av avelsmaterial ........................................................................26
+                                          3 kap. Vattenlevande djur........................................................................27
+                                              Förutsättningar för registrering och godkännande av
+                                              vattenbruksanläggningar ........................................................................27
+                                              Register över vattenbruksanläggningar ..................................................29
+                                              Journalföring och spårbarhet ..................................................................29
+                                              Förflyttningar mellan medlemsstater och mellan zoner eller
+                                              anläggningskretsar inom Sverige ...........................................................30
+                                              Införsel av vattenlevande djur till Sverige från tredjeland .....................35
+                                          4 kap. Sällskapsdjur .................................................................................38
+                                              Allmänna bestämmelser .........................................................................38
+                                              Villkor för införsel av hundar, katter och illrar från Norge....................40
+                                              Villkor för förflyttning och införsel av andra sällskapsdjur än hund, katt
+                                              och iller...................................................................................................41
+                                          5 kap. Övriga bestämmelser ....................................................................42
+                                              Ikraftträdande- och övergångsbestämmelser..........................................43
+
+                                       Bilagor
+                                          Bilaga 1 Raslista .........................................................................................46
+                                          Bilaga 2 Koder som används vid identifiering och registrering av djur.....47
+                                          Bilaga 3 Provtagning avseende salmonella av daggamla kycklingar,
+                                          avelsfjäderfän samt fjäderfän avsedda för slakt..........................................48
+                                          Bilaga 4 Provtagning avseende värphöns ...................................................50
+
+                                                 2
+Godkänd 2026-05-21 av Olof Johansson
+                                                  SJVFS 2026:8
+
+1 kap. Inledande bestämmelser
+
+1 § Dessa föreskrifter innehåller kompletterande bestämmelser till Euro-
+paparlamentets och rådets förordning (EU) 2016/429 av den 9 mars 2016
+om överförbara djursjukdomar och om ändring och upphävande av vissa
+akter med avseende på djurhälsa (”djurhälsolag”)2 samt till denna förordning
+antagna genomförandeförordningar och delegerade förordningar.
+
+   Förutom bestämmelserna i dessa föreskrifter finns i annan lagstiftning
+bestämmelser om utrotningshotade arter av vilda djur och växter, om
+förebyggande och hantering av introduktion och spridning av invasiva
+främmande arter om skyddsåtgärder mot växtskadegörare och om skydds-
+åtgärder mot smittsamma djursjukdomar. (SJVFS 2021:33).
+
+1 a § Varor som lagligen saluförs i en annan medlemsstat i Europeiska
+unionen eller i Turkiet, eller som har sitt ursprung i och som lagligen saluförs
+i en EFTA-stat som är part i EES-avtalet förutsätts vara förenliga med dessa
+föreskrifter. Tillämpningen av dessa föreskrifter omfattas av förordning
+(EU) 2019/515 av den 19 mars 2019 om ömsesidigt erkännande av varor
+som är lagligen saluförda i en annan medlemsstat.3 (SJVFS 2024:22).
+
+Definitioner
+
+2 §4 Om inte något annat anges i andra stycket betyder ord och uttryck i
+
+dessa föreskrifter samma sak som i Europaparlamentets och rådets för-
+
+ordning (EU) 2016/429 och underakter till denna.
+
+I dessa föreskrifter avses med:
+
+Begrepp                          Betydelse
+
+Egen anläggning                  Anläggning på vilken man är regi-
+                                 strerad som aktör som driver
+                                 anläggning
+
+Moderdjur                        Ett hondjur som har gett avkomma
+                                 eller är dräktigt.
+
+Reservmärke                      Ett öronmärke som är förpräglad
+                                 med anläggningens registrerings-
+                                 nummer och på vilken i förekom-
+                                 mande fall individnummer och
+                                 kontrollsiffra ska markeras på för
+                                 hand.
+
+WOAH                             Världsorganisationen för djur-
+                                 hälsa, vars uppdrag bl.a. består av
+
+2 EUT L 84, 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj (Celex 32016R0429).
+3 EUT L 91, 29.3.2019, s 1, ELI: http://data.europa.eu/eli/reg/2019/515/oj (Celex 32019R0515).
+4 Ändringen innebär att definitionerna av begreppen odlingstillstånd, främmande art, mynningsområde,
+odling, polyploida organismer, sluten vattenbruksanläggning och upptagningsområde tas bort.
+
+                                                                                                                     3
+Godkänd 2026-05-21 av Olof Johansson
+SJVFS 2026:8                                                                                                   Betydelse
+
+Begrepp                                                                                                        att fastställa internationella stan-
+FEI                                                                                                            darder inom djurhälsa.
+Inlandszon
+                                                                                                               Det internationella ridsport-
+Kustzon                                                                                                        förbundet Fédération Équestre
+                                                                                                               Internationale.
+
+                                                                                                               Det svenska inlandet med sjöar
+                                                                                                               och vattendrag. För vattendrag
+                                                                                                               som mynnar i havet räknas till
+                                                                                                               inlandszon vattendraget ned till
+                                                                                                               det vandringshinder för laxfisk
+                                                                                                               som avses under definitionen för
+                                                                                                               kustzon.
+
+                                                                                                               Den svenska kusten ut till territo-
+                                                                                                               rialvattengränsen. För vattendrag
+                                                                                                               som mynnar i havet avgränsas
+                                                                                                               kustzon mot inlandszon vid första
+                                                                                                               definitiva vandringshindret för
+                                                                                                               laxfisk. Om det i dom eller beslut
+                                                                                                               från Mark- och miljödomstolen
+                                                                                                               eller dess föregångare stadgas att
+                                                                                                               vildfångad laxfisk ska flyttas över
+                                                                                                               ett vandringshinder, räknas kust-
+                                                                                                               zon upp till det första vandrings-
+                                                                                                               hindret som laxfisk inte flyttas
+                                                                                                               över. (SJVFS 2026:8).
+
+2 kap. Landlevande djur och avelsmaterial från landlevande
+djur
+
+Registrering av anläggningar, transportörer, aktörer som genomför
+uppsamling, antal djur samt aktörer som för in vissa djur till Sverige
+
+1 §5 Aktörer har enligt artikel 84 i Europaparlamentets och rådets förord-
+ning (EU) 2016/429 en skyldighet att registrera vissa anläggningar.
+Anmälan om registrering behöver inte göras för anläggningar som enbart
+håller bin.
+
+   Registreringsskyldigheter för vissa transportörer och aktörer som genom-
+för uppsamling oberoende av en anläggning framgår av artikel 87 och 90 i
+ovan nämnda förordning.
+
+                                                             5 Ändringen innebär att tredje stycket tas bort.
+
+                                                 4
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           2 § En anmälan om registrering av de verksamheter som avses 1 § första
+           och andra stycket ska göras hos Jordbruksverket och innehålla följande
+           uppgifter:
+
+               1. De uppgifter som anges i artiklarna 84, 87 och 90 i Europaparlamentets
+           och rådets förordning (EU) 2016/429 beroende på vad som är tillämpligt.
+
+               2. De uppgifter som Jordbruksverket behöver registrera enligt artiklarna
+           18, 19 och 20 i kommissionens delegerade förordning (EU) 2019/2035 av
+           den 28 juni 2019 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2016/429 vad gäller bestämmelser om anläggningar som
+           håller landlevande djur och kläckerier samt om spårbarhet för vissa hållna
+           landlevande djur och kläckägg.6
+
+               3. Aktörens eller transportörens person-, samordnings- eller organisa-
+           tionsnummer.
+
+               4. Aktörens eller transportörens kontaktuppgifter.
+               5. Uppgifter om län och kommun där anläggningen är belägen om
+           anmälan avser registrering av anläggning.
+               Om anmälan om registrering av anläggning görs på annat sätt än genom
+           Jordbruksverkets e-tjänst ska aktören markera anläggningens geografiska
+           läge på en karta som bifogas anmälan. På kartan ska anges aktörens person-
+           , samordnings- eller organisationsnummer. (SJVFS 2025:37).
+
+               Allmänna råd till 2 kap. 2 §
+               Den karta som avses i tredje stycket bör vara en blockkarta eller en
+               utskrift från internet. (SJVFS 2025:37).
+
+           2 a § Anmälan enligt 2 § ska undertecknas på papper eller elektroniskt.
+           Om en elektronisk underskrift används så ska den uppfylla kraven på
+           avancerad elektronisk underskrift enligt artikel 3 i Europaparlamentets och
+           rådets förordning (EU) nr 910/2014 av den 23 juli 2014 om elektronisk
+           identifiering och betrodda tjänster för elektroniska transaktioner på den inre
+           marknaden och om upphävande av direktiv 1999/93/EG7. (SJVFS 2025:37).
+
+           3 § Har upphävts genom (SJVFS 2025:37).
+
+           4 § Aktörer som håller avelsdjur av gräsänder och fasaner för vidmakt-
+           hållande av stammen av fjädervilt ska senast den 25 februari varje år anmäla
+           antalet avelsdjur som finns på anläggningen till Jordbruksverket för
+           registrering.8
+
+           5 § Aktörer som tar emot fjäderfä, kläckägg eller hov- och klövdjur från
+           andra länder på sin anläggning ska registrera sig hos Jordbruksverket senast
+
+                 6 EUT L 314, 5.12.2019, s. 115, ELI: http://data.europa.eu/eli/reg_del/2019/2035/oj (Celex 32019R2035).
+                 7 EUT L 257, 28.8.2014, s. 73, ELI: http://data.europa.eu/eli/reg/2014/910/oj (Celex 32014R0910).
+                 8 Mer information om hur anmälan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                     5
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          30 dagar före beräknat datum för första införseltillfälle.9 Registreringen
+                                          gäller i två år.
+
+                                              Första stycket gäller inte aktörer som driver cirkusar, tar emot hästar eller
+                                          driver anläggningar som är godkända enligt artikel 94.1 a i Europa-
+                                          parlamentets och rådets förordning (EU) 2016/429.
+
+                                          6 § Aktörer ska betala en årlig avgift om 120 kronor per registrerad
+                                          anläggning till Jordbruksverket.10 (SJVFS 2025:37).
+
+                                          7 § Avgift för anmälan om registrering enligt 5 § första stycket ska betalas
+                                          med 150 kronor när anmälan ges in. Betalning av avgiften ska göras till
+                                          Jordbruksverket.11 (SJVFS 2024:22).
+
+                                          Godkännande av anläggningar och status som avgränsad anläggning
+
+                                          8 § Ansökan om godkännande av anläggningar i enlighet med artikel 94.1
+                                          i Europaparlamentets och rådets förordning (EU) 2016/429 ska göras till
+                                          Jordbruksverket och ska innehålla de uppgifter som anges i artikel 96.1 i
+                                          samma förordning.12 Ansökningar om godkännande av anläggningar för
+                                          avelsmaterial från nötkreatur, grisar, får, getter och hästdjur ska även
+                                          innehålla de uppgifter som anges i artikel 3 i kommissionens genom-
+                                          förandeförordning (EU) 2020/999 av den 9 juli 2020 om fastställande av
+                                          tillämpningsföreskrifter för Europaparlamentets och rådets förordning (EU)
+                                          2016/429 vad gäller godkännande av anläggningar för avelsmaterial och
+                                          spårbarhet för avelsmaterial från nötkreatur, grisar, får, getter och hästdjur.13
+
+                                              Komplett ansökan om godkännande som anläggning för avelsmaterial
+                                          ska ha getts in till Jordbruksverket senast 90 dagar före den dag då
+                                          verksamheten vid anläggningen planeras att starta.
+
+                                          9 § Uppfödare av humlor ska ansöka om godkännande av produktions-
+                                          anläggning för humlor hos Jordbruksverket. Ansökan ska innehålla de
+                                          uppgifter som framgår av artikel 96.1 i Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 och bilaga 1 del 7 i kommissionens delegerade
+                                          förordning (EU) 2019/2035. Utöver de uppgifter som framgår av artikel 96.1
+                                          ska också e-postadress och telefonnummer till den berörda aktören uppges i
+                                          ansökan.
+
+                                              Aktörer ska, vid ändringar på en produktionsanläggning för humlor som
+                                          medför att sådana uppgifter som anmälts inte längre kommer att vara
+                                          fullständiga eller riktiga, komma in med uppgifter om ändringar till Jord-
+                                          bruksverket. Uppgifterna ska ha kommit in senast 15 dagar efter det att
+                                          ändringarna har genomförts. Detsamma gäller om verksamheten upphör.
+
+                                                             9 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             10 Mer information om hur betalning ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             11 Mer information om hur betalning ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             12 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             13 EUT L 221, 10.7.2020, s. 99, ELI: http://data.europa.eu/eli/reg_impl/2020/999/oj (Celex 32020R0999).
+
+                                                 6
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           10 § Aktörer som driver anläggningar och vill få status som avgränsad
+           anläggning ska enligt artikel 95 a i Europaparlamentets och rådets förord-
+           ning (EU) 2016/429 ansöka om godkännande hos Jordbruksverket. Ansökan
+           om godkännande ska innehålla de uppgifter som anges i artikel 96 i samma
+           förordning.14
+
+           11 § Aktörer ska när ansökan om godkännande enligt 8–10 §§ ges in betala
+           en avgift på 12 200 kronor till Jordbruksverket.15 Om avgiften inte betalas,
+           tas ärendet inte upp till prövning.
+
+           Spårbarhet
+
+           Identifieringsmärken
+
+           12 § Bestämmelser om aktörers användning av identifieringsmärken och
+           metoder för identifiering av hållna nötkreatur, får, getter, grisar, hjortdjur
+           och kameldjur finns i artiklarna 38–41, 45–48, 52–55 och 73 i kommis-
+           sionens delegerade förordning (EU) 2019/2035. Renar som omfattas av
+           rennäringslagen (1971:437) ska dock märkas enligt den lagen.
+
+               De tidsfrister för när identifieringsmärken senast ska anbringas som
+           enligt artiklarna 13–16 i kommissionens genomförandeförordning (EU)
+           2021/520 ska fastställas av medlemsstaten bestäms till
+
+               1. 20 dagar efter födseln på nötkreatur,
+               2. sex månader efter födseln på får och getter,
+               3. nio månader efter födseln på grisar, hjortdjur och kameldjur.
+               På hjortdjur, vildsvin och mufflonfår får identifieringsmärken anbringas
+           vid en senare tidpunkt än som anges i andra stycket om de hålls under
+           extensiva förhållanden där de inte är vana vid regelbunden mänsklig kontakt
+           i vilthägn som godkänts enligt 41 a § jaktförordningen (1987:905). Märkena
+           ska dock anbringas innan djuren lämnar anläggningen. (SJVFS 2024:22).
+
+           12 a § Identifieringsmärken för hållna nötkreatur, får, getter, grisar,
+           kameldjur och hjortdjur får ersättas enligt de villkor som anges i artikel 19.2
+           i kommissionens genomförandeförordning (EU) 2021/520.
+
+               Identifieringsmärke som har blivit oläsbart eller förlorats ska ersättas
+           genom ansökan enligt 22 § så snart som möjligt och senast inom en tidsfrist
+           på en månad från dess att identifieringsmärket blev oläsbart eller förlorades.
+           För djur som hålls utomhus utan möjlighet till uppstallning på den plats där
+           de hålls och som har ett kvarvarande läsbart identifieringsmärke är tids-
+           fristen tre månader.
+
+               Under tidsfristen i andra stycket får djur märkas med ett reservmärke.
+           Detta gäller under förutsättning att följande villkor är uppfyllda:
+
+               1. Djuret ska ha fötts på anläggningen.
+
+                 14 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 15 Mer information om hur betalning ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                     7
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              2. Djuret får inte märkas med mer än ett reservmärke och reservmärket
+                                          ska ersätta ett identifieringsmärke som har blivit oläsbart eller förlorats.
+
+                                              3. Reservmärket ska synligt, läsbart och outplånligt visa djurets identi-
+                                          tetskod eller i tillämpliga fall det unika registreringsnumret för djurets
+                                          födelseanläggning i enlighet med kommissionens delegerade förordning
+                                          (EU) 2019/2035. (SJVFS 2024:22).
+
+                                          12 b § Ett av de konventionella öronmärkena för hållna nötkreatur som
+                                          avses i artikel 38.1 i förordning (EU) 2019/2035 får ersättas med ett elek-
+                                          troniskt öronmärke. Detta får ske på de villkor som finns angivna i artikel
+                                          41 i kommissionens delegerade förordning (EU) 2019/2035 samt de krav
+                                          som regleras i 13 §.
+
+                                              Det elektroniska öronmärket för hållna får och getter som avses i artikel
+                                          45.2 b i förordning (EU) 2019/2035 får ersättas med ett konventionellt
+                                          öronmärke. Detta får ske på de villkor som finns angivna i artikel 48 i
+                                          förordning (EU) 2019/2035 samt de krav som regleras i 13 §. (SJVFS
+                                          2024:22).
+
+                                          12 c § Den tatuering på hållna grisar som avses i artikel 55.1 i förordning
+                                          (EU) 2019/2035 är godkänd och tilldelas anläggningar med grisar enligt
+                                          artikel 55.2 i samma förordning under förutsättning att grisarna märks enligt
+                                          artikel 52.1 b i förordning (EU) 2019/2035. (SJVFS 2024:22).
+
+                                          13 § Identitetskoden för hållna nötkreatur, får, getter, kameldjur och hjort-
+                                          djur ska bestå av två delar där den första delen ska vara en landskod. Den
+                                          andra delen ska vara en unik kod bestående av högst tolv siffror. Detta
+                                          framgår av artikel 12 i kommissionens genomförandeförordning (EU)
+                                          2021/520.
+
+                                              Den andra delen av identitetskoden ska bestå av
+                                              1. födelseanläggningens registreringsnummer,
+                                              2. individnummer, och
+                                              3. för nötkreatur även en kontrollsiffra.
+                                              För injicerbara transpondrar till kameldjur och hjortdjur kan istället den
+                                          andra delen av identitetskoden bestå av
+                                              1. siffran noll,
+                                              2. tillverkarkoden enligt ICAR16, och
+                                              3. individnummer. (SJVFS 2024:22).
+
+                                          13 a § Individnummer får återanvändas för nötkreatur, får och getter. Det
+                                          förutsätter att nuvarande och tidigare aktörer har rapporterat in korrekta
+                                          uppgifter om det djur som tidigare hade det aktuella numret. Dessutom gäller
+                                          följande:
+
+                                              1. För nötkreatur får individnummer återanvändas först tre år efter det
+                                          tidigare nötkreaturet avlidit.
+
+                                                             16 The International Committee for Animal Recording (ICAR).
+
+                                                 8
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               2. För får och getter får individnummer återanvändas först när det tidi-
+           gare fåret eller geten avlidit och minst 20 år har passerat sedan individnumret
+           först beställdes åt det djuret. (SJVFS 2024:22).
+
+           13 b § Den injicerbara transpondern till papegojor som anges i artikel 76.1
+           i kommissionens delegerade förordning (EU) 2019/2035 ska visa en alfa-
+           numerisk kod. För djur som märks i Sverige ska den alfanumeriska koden
+           innehålla tolv numeriska tecken som ska bestå av
+
+               1. den tresiffriga landskoden för Sverige enligt ISO-standard 3166-1,
+               2. siffran noll,
+               3. tillverkarkoden enligt ICAR, och
+               4. individnummer. (SJVFS 2024:22).
+
+           13 c § Den injicerbara transpondern till hundar, katter och illrar som anges
+           i artikel 70 i kommissionens delegerade förordning (EU) 2019/2035 ska för
+           djur som märks i Sverige bestå av
+
+               1. den tresiffriga landskoden för Sverige enligt ISO-standard 3166-1,
+               2. siffran noll,
+               3. tillverkarkoden enligt ICAR, och
+               4. individnummer.
+               Den injicerbara transpondern ska dessutom motsvara kraven som anges i
+           bilaga II del 2.2 och 4 a i kommissionens genomförandeförordning (EU)
+           2021/520. Testerna ska ha genomförts vid provtagningscentraler som ackre-
+           diterats i överensstämmelse med ISO/IEC-standard 17025. (SJVFS
+           2024:22).
+
+           14 § Nötkreatur som tas in från en annan medlemsstat ska märkas med
+           svensk identitetskod i enlighet med bilaga 2. Den ursprungliga identitets-
+           märkningen får inte avlägsnas.
+
+               Sambandet mellan den utländska och den svenska identiteten ska
+           meddelas till Jordbruksverket.17
+
+           15 § Nötkreatur samt får och getter som föds på en anläggning där de inte
+           kommer att hållas stadigvarande ska märkas med det registreringsnummer
+           som hör till den anläggning där moderdjuret hålls stadigvarande. Detta
+           registreringsnummer ersätter det registreringsnummer som anges i 13 §
+           första stycket 1.
+
+           16 § Aktörer som håller grisar och som driver anläggningar i en distri-
+           butionskedja medges undantag från kraven i artikel 52 i kommissionens
+           delegerade förordning (EU) 2019/2035. Undantaget innebär att aktörer kan
+           identifiera grisarna på den sista anläggningen i distributionskedjan i stället
+           för på födelseanläggningen, så länge djuren förflyttas inom kedjan och inom
+
+                 17 Mer information om hur sambandet meddelas finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+
+                                                                                                                     9
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          landet. Undantaget förutsätter att aktören på den sista anläggningen inom
+                                          distributionskedjan anmäler till Jordbruksverket vilka anläggningar som
+                                          ingår i kedjan.18 Vidare krävs följande:
+
+                                              1. Vid transport inom distributionskedjan får endast grisar från en och
+                                          samma anläggning transporteras tillsammans.
+
+                                              2. Grisar som transporteras mellan olika anläggningar inom distribu-
+                                          tionskedjan ska efter mottagande hållas åtskilda från övriga grisar som finns
+                                          på anläggningen.
+
+                                              3. Den sista anläggningen i distributionskedjan får ta emot grisar från
+                                          högst tre andra anläggningar som också ingår i distributionskedjan. (SJVFS
+                                          2024:22).
+
+                                          17 § I artikel 81.2 i kommissionens delegerade förordning (EU)
+                                          2019/2035 finns regler vad gäller spårbarhet för vissa djur som har sitt
+                                          ursprung i medlemsstaterna och som förs in till unionen från tredjeländer
+                                          eller territorier.
+
+                                              Aktörer som driver anläggningar som håller sådana djur som avses i
+                                          första stycket kan ansöka om att identifieringsmärken ska tilldelas deras
+                                          anläggning. Ansökan ska göras till Jordbruksverket och ska innehålla
+                                          uppgifter som styrker djurets ursprungliga identitet.19
+
+                                          18 § Tillverkares ansökningar om godkännande av identifieringsmärken
+                                          ska göras till Jordbruksverket. Ansökan ska innehålla
+
+                                              1. namn och kontaktuppgifter till tillverkaren,
+                                              2. en beskrivning av hur märket visar djurets identitetskod alternativt det
+                                          unika registreringsnumret för antingen djurets födelseanläggning eller den
+                                          sista anläggningen i en distributionskedja, samt
+                                              3. uppgifter om hur identifieringsmärket uppfyller kraven i kommis-
+                                          sionens genomförandeförordning (EU) 2021/520.20 (SJVFS 2024:22).
+
+                                          19 §21 I kommissionens delegerade förordning (EU) 2019/2035 anges flera
+                                          möjligheter till undantag från identifieringskrav och vilka krav som i så fall
+                                          ska vara uppfyllda:
+
+                                              1. Aktörer som driver avgränsade anläggningar och aktörer som håller
+                                          nötkreatur för kulturella, historiska, fritidsrelaterade, vetenskapliga eller
+                                          idrottsliga ändamål får enligt artikel 39 undantas från de krav på identifi-
+                                          ering som föreskrivs i artikel 38.1 a. Konventionella öronmärken kan med
+                                          ett sådant undantag enligt artikel 38.2 b ersättas med en elektronisk identi-
+                                          fierare som godkänts av Jordbruksverket.
+
+                                              2. Aktörer som driver avgränsade anläggningar och aktörer som håller
+                                          får och getter för kulturella, fritidsrelaterade eller vetenskapliga ändamål får
+
+                                                             18 Mer information om hur anmälan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             19 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             20 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             21 Ändringen innebär att punkten 4 upphävs.
+
+                                                 10
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           enligt artikel 47 undantas från de krav på identifiering som föreskrivs i
+           artikel 45.2. De identifieringsmärken som avses i den sistnämnda artikeln
+           kan med ett sådant undantag enligt artikel 45.4 b ersättas med en elektronisk
+           identifierare som godkänts av Jordbruksverket.
+
+               3. Aktörer som driver avgränsade anläggningar och aktörer som håller
+           grisar för kulturella, fritidsrelaterade eller vetenskapliga ändamål får enligt
+           artikel 54 undantas från de krav på identifiering som föreskrivs i artikel 52.1.
+           De identifieringsmärken som avses i den sistnämnda artikeln kan med ett
+           sådant undantag i enlighet med artikel 52.3 ersättas med en elektronisk
+           identifierare som godkänts av Jordbruksverket. (SJVFS 2024:22).
+
+           20 § Ansökan om undantag och tillstånd enligt 19 § ska göras till Jord-
+           bruksverket och ska innehålla uppgifter om den fysiska eller juridiska
+           person som ansvarar för djuren. Ansökan ska även innehålla uppgift om
+           vilken avgränsad anläggning som avses alternativt om det ändamål som
+           djuren hålls för.22 (SJVFS 2024:22).
+
+           21 § Aktörer som håller får eller getter ges tillstånd att ersätta de identifi-
+           eringsmärken som förtecknas i bilaga III led c–f i kommissionens
+           delegerade förordning (EU) 2019/2035 med ett konventionellt öronmärke
+           eller ett konventionellt karledsband som förtecknas i bilaga III led a eller b
+           i samma förordning. Identifieringsmärkena får dock inte ersättas om djuren
+           är avsedda att förflyttas till en annan medlemsstat.
+
+               Aktörer som håller får och getter som efter gödning på en annan anlägg-
+           ning ska transporteras till ett slakteri i Sverige innan de uppnår 12 månaders
+           ålder, får ersätta de identifieringsmärken som anges i artikel 45.2 i
+           kommissionens delegerade förordning (EU) 2019/2035 med åtminstone ett
+           konventionellt öronmärke eller ett konventionellt karledsband som förteck-
+           nas i bilaga III leden a och b i samma förordning. Märkningen ska synligt,
+           läsbart och outplånligt visa det unika registreringsnumret för födelse-
+           anläggningen eller djurets identifieringskod.
+
+           22 § Aktörer som håller nötkreatur, får, getter, grisar, hjortdjur och kamel-
+           djur kan få identifieringsmärken tilldelade sin anläggning av Jordbruks-
+           verket. Beställning sker genom tillverkare vars identifieringsmärken har
+           godkänts av Jordbruksverket. Om djuren har tagits in från ett tredjeland eller
+           territorium, eller om nötkreatur har tagits in från en annan medlemsstat, görs
+           dock beställningen direkt hos Jordbruksverket.
+
+           Identitetshandlingar för nötkreatur och hästdjur
+
+           23 § I en ansökan om identitetshandling för nötkreatur enligt artikel 112 b
+           i Europaparlamentets och rådets förordning (EU) 2016/429 ska djurens
+           fullständiga identitetsnummer anges. Ansökan ska ha kommit in till
+
+                 22 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                   11
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          Jordbruksverket senast sju dagar innan djuren förflyttas till en annan med-
+                                          lemsstat.
+
+                                              Aktören ska betala en avgift till Jordbruksverket om 150 kronor för varje
+                                          utfärdad identitetshandling.
+
+                                          24 § Ansökan om identitetshandling för hästdjur som föds i Sverige ska
+                                          göras senast
+
+                                              1. den 31 december om fölet föddes mellan den 1 januari och den 30 juni
+                                          samma år, eller
+
+                                              2. inom sex månader om fölet föddes mellan den 1 juli och den
+                                          31 december.
+
+                                              Ansökan ska göras till en avelsorganisation eller ett sådant organ som
+                                          avses i 25 §23. (SJVFS 2025:37).
+
+                                          25 § Jordbruksverket får enligt artikel 108.5 c i Europaparlamentets och
+                                          rådets förordning (EU) 2016/429 utse organ som ska utfärda identitets-
+                                          handlingar för hållna hästdjur. Ett skriftligt bemyndigande att utfärda sådana
+                                          handlingar kommer att innehålla en beskrivning av vilka uppgifter som det
+                                          utfärdande organet ska utföra och under vilka villkor organet får utföra dem.
+
+                                              En juridisk person som vill bemyndigas att utfärda identitetshandlingar
+                                          för hållna hästdjur kan ansöka om detta hos Jordbruksverket.24 Ansökan ska
+                                          innehålla följande uppgifter:
+
+                                              1. Namn, adress, e-postadress, telefonnummer och organisationsnummer
+                                              2. En redogörelse som visar hur det ansökande organet uppfyller följande
+                                          krav:
+                                              a) Ett utfärdande organ ska ha den sakkunskap, utrustning och infra-
+                                          struktur som krävs för att utfärda identitetshandlingar.
+                                              b) Ett utfärdande organ ska ha tillräckligt stort antal av för ändamålet väl
+                                          kvalificerad och erfaren personal.
+                                              c) Ett utfärdande organ ska vara opartiskt och fritt från intressekonflikter
+                                          när det gäller utfärdande av identitetshandlingar.
+
+                                          26 § En avelsorganisation som erkänts i enlighet med Europaparlamentets
+                                          och rådets förordning (EU) 2016/1012 av den 8 juni 2016 om avelstekniska
+                                          och genealogiska villkor för avel, handel med och införsel till unionen av
+                                          renrasiga avelsdjur, hybridavelsgrisar och avelsmaterial från dem och om
+                                          ändring av förordning (EU) nr 652/2014, rådets direktiv 89/608/EEG och
+                                          90/425/EEG och om upphävande av vissa akter med avseende på djuravel
+                                          (förordningen om djuravel)25, och som bemyndigats att utfärda identitets-
+                                          handlingar enligt 25 §, kan begränsa utfärdandet och hanteringen till att
+                                          endast avse hästdjur som omfattas av ett för avelsorganisationen godkänt
+
+                                                             23 Mer information om till vilka organisationer ansökan kan göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se
+                                                             24 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             25 EUT L 171, 29.6.2016, s. 66, ELI: http://data.europa.eu/eli/reg/2016/1012/oj (Celex 32016R1012).
+
+                                                 12
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           avelsprogram. En sådan avelsorganisation får dock inte neka att utfärda en
+           identitetshandling med motiveringen att den sökande inte är medlem i
+           organisationen.
+
+           27 § Ett organ som har bemyndigats att utfärda identitetshandlingar enligt
+           25 § ska ta ut en avgift som motsvarar den kostnad utfärdandet medför.
+
+           Journalföring
+
+           28 § Aktörer som för sådana journaler som avses i artiklarna 102–105 i
+           Europaparlamentets och rådets förordning (EU) 2016/429 ska spara dessa i
+           minst fem år. (SJVFS 2024:22).
+
+           29 § Anläggningar som håller andra djurarter än nötkreatur, gris, får, get,
+           fjäderfä och hägnat vilt undantas, avseende dessa andra djurarter, från kravet
+           att journalföra de uppgifter som anges i artikel 102.1 i Europaparlamentets
+           och rådets förordning (EU) 2016/429.
+
+               Transportörer som utför transporter inom landet som inte omfattas av
+           rådets förordning (EG) nr 1/2005 av den 22 december 2004 om skydd av
+           djur under transport och därmed sammanhängande förfaranden och om
+           ändring av direktiven 64/432/EEG och 93/119/EG och förordning (EG) nr
+           1255/9726 undantas avseende dessa transporter från kravet på att journalföra
+           de uppgifter som anges i artikel 104.1 i Europaparlamentets och rådets
+           förordning (EU) 2016/429.
+
+           30 § Journalföring enligt artiklarna 102 i Europaparlamentets och rådets
+           förordning (EU) 2016/429 och 22–23 i kommissionens delegerade för-
+           ordning 2019/2035 ska föras kronologiskt på anläggningar som håller
+           nötkreatur, får, getter och grisar. Uppgifterna ska registreras i journalen
+           inom 48 timmar från att förändringen har inträffat.
+
+               När nötkreatur, får, getter eller grisar flyttas mellan en aktörs egna an-
+           läggningar inom landet som utgör beten, behöver händelserna bara noteras i
+           den journal som förs på anläggningen där djuren hålls stadigvarande. Detta
+           gäller under förutsättning att det på betena inte hålls nötkreatur, får, getter
+           eller grisar som tillhör någon annan aktör.
+
+           Rapportering av uppgifter om förflyttningar m.m.
+
+           31 § Rapportering av uppgifter till Jordbruksverket enligt 32–37 §§ ska
+           undertecknas på papper eller elektroniskt av aktören eller dennes ombud.
+
+           Rapportering av uppgifter gällande nötkreatur
+
+           32 § Rapportering av uppgifter om nötkreatur enligt artiklarna 102.4 och
+           112 d i Europaparlamentets och rådets förordning (EU) 2016/429 ska ske
+
+                 26 EUT L 3, 5.1.2005, s. 1, ELI: http://data.europa.eu/eli/reg/2005/1/oj (Celex 32005R0001).
+
+                                                                                                                   13
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          antingen till Jordbruksverket eller till en organisation som har utsetts av
+                                          Jordbruksverket.27
+
+                                              Aktörer som håller nötkreatur och som för journal behöver inte rappor-
+                                          tera förflyttningar av djur mellan egna anläggningar som ligger inom samma
+                                          eller angränsande kommuner. Detta gäller inte för aktörer som bedriver
+                                          slakteriverksamhet.
+
+                                              Aktörer som inte omfattas av rapporteringsundantaget enligt andra
+                                          stycket och som tillfälligt förflyttar djur från sin anläggning ska rapportera
+                                          djuren som tillfälligt ute. Aktörer som tar emot sådana djur på sin anläggning
+                                          ska antingen journalföra händelsen eller rapportera djuren som tillfälligt
+                                          inne.
+
+                                              Rapportering ska ske senast sju dagar efter förändringen av djur-
+                                          innehavet. En kalvs födelse ska rapporteras senast sju dagar efter märkning.
+
+                                              För slaktade djur på ett slakteri ska rapportering av uppgifter ske enligt
+                                          Statens jordbruksverks föreskrifter (SJVFS 2016:25) om slakteriers rappor-
+                                          tering avseende slaktade djur. (SJVFS 2024:22).
+
+                                          33 § Vid rapportering ska, förutom de uppgifter som räknas upp i artikel
+                                          42 i kommissionens delegerade förordning (EU) 2019/2035, djurets kön och
+                                          orsaken till förändringen av djurinnehavet på anläggningen anges. Om
+                                          orsaken är födsel ska rapporteringen även innehålla uppgifter om
+
+                                              1. födelsedatum,
+                                              2. moderdjurets identitetsnummer, och
+                                              3. kalvens ras (koder angivna i bilaga 1 ska användas).
+                                              Vid förflyttning av nötkreatur till och från Sverige och vid införsel eller
+                                          export ska uppgift om avsändar- eller mottagarland rapporteras i enlighet
+                                          med bilaga 2 istället för anläggningens registreringsnummer. Om ett djur
+                                          ändrar identitetsnummer enligt artikel 81 i kommissionens delegerade
+                                          förordning (EU) 2019/2035 ska aktören även rapportera in det nya identi-
+                                          tetsnumret.
+
+                                          34 § När kalvar föds på en annan anläggning än den som moderdjuret
+                                          stadigvarande hålls på ska kalven rapporteras med det registreringsnummer
+                                          som den märkts med i enlighet med 15 §.
+
+                                          Rapportering av uppgifter gällande får och getter
+
+                                          35 § Rapportering av förflyttningar av får och getter enligt artikel 113 i
+                                          Europaparlamentets och rådets förordning (EU) 2016/429 ska ske antingen
+                                          till Jordbruksverket eller till en organisation som har utsetts av Jordbruks-
+                                          verket.28 Rapportering ska ske senast 7 dagar efter mottagande eller
+                                          avsändande av djuren.
+
+                                                             27 Mer information om hur rapportering ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             28 Mer information om hur rapportering ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 14
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               Vid förflyttning av får och getter till och från Sverige och vid införsel
+           eller export ska uppgift om avsändar- eller mottagarland rapporteras i
+           enlighet med bilaga 2 istället för anläggningens registreringsnummer.
+
+               Aktörer som håller får och getter behöver inte rapportera förflyttningar
+           mellan egna anläggningar som ligger inom samma eller angränsande
+           kommuner. Detta gäller inte för aktörer som bedriver slakteriverksamhet.
+
+               För slaktade djur på ett slakteri ska rapportering av uppgifter ske enligt
+           Statens jordbruksverks föreskrifter (SJVFS 2016:25) om slakteriers rappor-
+           tering avseende slaktade djur.
+
+           Rapportering av uppgifter gällande grisar
+
+           36 § Rapportering om den anläggning där grisar hålls enligt artikel 115 c
+           i Europaparlamentets och rådets förordning (EU) 2016/429 ska ske antingen
+           till Jordbruksverket eller till en organisation som utsetts av Jordbruksverket.
+           Rapportering ska ske senast sju dagar efter förflyttning av djuren.
+
+               Aktörer som håller grisar behöver inte rapportera förflyttningar av grisar
+           mellan egna anläggningar som ligger inom samma eller angränsande kom-
+           muner. Detta gäller inte för aktörer som bedriver slakteriverksamhet.
+
+               För slaktade grisar på ett slakteri ska rapportering av uppgifter ske enligt
+           Statens jordbruksverks föreskrifter (SJVFS 2016:25) om slakteriers rappor-
+           tering avseende slaktade djur.
+
+           37 § Aktörer som tar emot grisar från en annan medlemsstat, tredjeland
+           eller territorium ska rapportera uppgifter om adressen till den anläggning
+           varifrån grisarna kommer samt nummer på det hälsointyg som åtföljer grisen
+           eller gruppen av grisar.
+
+               Aktörer som skickar grisar till en annan medlemsstat, tredjeland eller
+           territorium ska rapportera uppgifter om mottagande land samt nummer på
+           det hälsointyg som åtföljer grisen eller gruppen av grisar.
+
+               Vid rapportering enligt första och andra styckena behöver de uppgifter
+           som anges i artikel 56.b ii i kommissionens delegerade förordning (EU)
+           2019/2035 inte rapporteras.
+
+           Förflyttning
+
+           Förflyttning av fjäderfä
+
+           38 § Daggamla kycklingar som är avsedda att ingå i flockar av avels-
+           fjäderfä eller i flockar av fjäderfä för produktion ska vid förflyttning till
+           Sverige härröra från kläckägg från avelsfjäderfä som genomgått prov enligt
+           följande:
+
+               1. Flocken som de daggamla kycklingarna härrör från ska isoleras under
+           en period på 15 dagar före avsändandet.
+
+                                                                                                                   15
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              2. Det mikrobiologiska provet ska omfatta och visa på negativt resultat
+                                          vad gäller samtliga serotyper av salmonella. Provtagningsmetod och antal
+                                          prover som ska tas framgår av bilaga 3.
+
+                                              Daggamla kycklingar som omfattas av första stycket ska åtföljas av intyg
+                                          enligt artikel 5 i kommissionens beslut 2003/644/EG av den 8 september
+                                          2003 om fastställande av tilläggsgarantier avseende salmonella för försän-
+                                          delser av avelsfjäderfä och daggamla kycklingar till Finland och Sverige
+                                          som är avsedda att ingå i flockar av avelsfjäderfä eller fjäderfä för
+                                          produktion.29
+
+                                          39 § Avelsfjäderfä ska vid förflyttning till Sverige ha genomgått ett
+                                          mikrobiologiskt prov genom provtagning i ursprungsflocken enligt följande:
+
+                                              1. Flocken som djuren härrör från ska isoleras under en period på
+                                          15 dagar före avsändandet.
+
+                                              2. Det mikrobiologiska provet ska omfatta och visa på negativt resultat
+                                          vad gäller samtliga serotyper av salmonella. Provtagningsmetod och antal
+                                          prover som ska tas framgår av bilaga 3.
+
+                                              Avelsfjäderfä som är avsedda att sändas till Sverige ska åtföljas av intyg
+                                          enligt artikel 3 i kommissionens beslut 2003/644/EG.
+
+                                          40 § Värphöns ska vid förflyttning till Sverige ha genomgått en mikrobio-
+                                          logisk kontroll genom provtagning i ursprungsflocken. För provtagningen
+                                          gäller att flocken som djuren härrör från ska vara
+
+                                              1. isolerad under en period på två veckor före avsändandet,
+                                              2. provtagen tidigast 10 dagar före avsändandet, och
+                                              3. provtagen med negativt resultat vad gäller invasiva salmonellasero-
+                                          typer enligt bilaga 4.
+                                              Värphöns som är avsedda att sändas till Sverige ska åtföljas av intyg
+                                          enligt artikel 3 i kommissionens beslut 2004/235/EG av den 1 mars 2004 om
+                                          fastställande av tilläggsgarantier avseende salmonella för försändelser av
+                                          värphöns till Finland och Sverige.30
+
+                                          41 § Fjäderfän avsedda för slakt ska vid förflyttning till Sverige ha
+                                          kontrollerats genom mikrobiologisk provtagning genom urval i ursprungs-
+                                          anläggningen med negativt resultat vad gäller salmonella.31 Flocken ska
+                                          provtas inom 14 dagar före slakt. Provtagningen ska utföras enligt bilaga 3.
+
+                                              Fjäderfän avsedda för slakt som är avsedda att sändas till Sverige ska
+                                          åtföljas av ett intyg enligt artikel 3 i rådets beslut 95/410/EG av den 22 juni
+
+                                                             29 EUT L 228, 12.09.2003, s 29, ELI: http://data.europa.eu/eli/dec/2003/644/oj (Celex 32003D0644).
+                                                             30 EUT L 72, 11.3.2004, s. 86, ELI: http://data.europa.eu/eli/dec/2004/235/oj (Celex 32004D0235).
+                                                             31 Jämför artikel 9.3 i Europaparlamentets och rådets förordning (EG) nr 2160/2003 av den 17 november 2003
+                                                             om bekämpning av salmonella och vissa andra livsmedelsburna zoonotiska smittämnen. EUT L 325,
+                                                             12.12.2003, s. 1, ELI: http://data.europa.eu/eli/reg/2003/2160/oj (Celex 32003R2160).
+
+                                                 16
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           1995 som fastställer regler för mikrobiologisk provtagning i ursprungs-
+           anläggningen av fjäderfä för slakt avsedda för Finland och Sverige.32, 33
+
+           42 § De krav som föreskrivs i 38–41 §§ är inte tillämpliga för flockar som
+           omfattas av ett kontrollprogram för salmonella som enligt kommissionen
+           erkänts motsvara det som genomförs av Sverige.
+
+           Förflyttning av vilda landlevande djur
+
+           43 § Krav på godkännande av förflyttningar av vilda landlevande djur
+           framgår av artikel 155.1 e Europaparlamentets och rådets förordning (EU)
+           2016/429. Krav på föranmälan och aktörernas skyldighet att anmäla
+           förflyttningar av vilda landlevande djur framgår av artikel 104 och 105 i
+           kommissionens delegerade förordning (EU) 2020/688 av den 17 december
+           2019 om komplettering av Europaparlamentets och rådets förordning (EU)
+           2016/429 vad gäller djurhälsokrav för förflyttningar av landlevande djur och
+           kläckägg inom unionen.34 Ansökan om godkännande av förflyttningen och
+           anmälan av förflyttningen ska göras till Jordbruksverket.35
+
+           43 a § Till och med den 20 april 2028 är förflyttningar av frilevande
+           vildsvin förbjudna
+
+               1. inom hela Sveriges territorium,
+               2. från hela Sveriges territorium till
+               a) andra medlemsstater inom Europeiska unionen, och
+               b) tredjeländer.
+               Med begreppet frilevande vildsvin i första stycket avses vilda djur av
+           arten Sus scrofa ssp. Förrymda tamgrisar (Sus scrofa domestica) omfattas
+           inte. (SJVFS 2024:3).
+
+           44 § Har upphävts genom (SJVFS 2024:18).
+
+           Förflyttning av ren mellan Sverige och Norge36
+
+           44 a § Förflyttning av tamren mellan Sverige och Norge inom sådan
+           renskötselrätt som tillkommer aktörer av samisk härkomst får, genom
+           undantag från artikel 126.1 d i Europaparlamentets och rådets förordning
+           (EU) 2016/429, ske utan djurhälsointyg och förhandsanmälan enligt
+           artiklarna 143 och 152 i samma förordning. Djurhälsokraven i artiklarna
+           126.2 och artikel 130 i nämnda förordning samt i artikel 26 i kommissionens
+           delegerade förordning (EU) 2020/688 behöver inte vara uppfyllda. Djur som
+           förflyttas utan transportmedel i syfte att djuren ska beta enligt punkt 1 nedan
+
+                 32 EUT L 243, 11.10.1995, s. 25, ELI: http://data.europa.eu/eli/dec/1995/410/oj (Celex 31995D0410).
+                 33 Jämför artikel 9.3 i Europaparlamentets och rådets förordning (EG) nr 2160/2003.
+                 34 EUT L 174, 3.6.2020, s. 140, ELI: http://data.europa.eu/eli/reg_del/2020/688/oj (Celex 32020R0688).
+                 35 Mer information om hur en anmälan ska göras finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+                 36 Se även avtal den 30 september 2021 mellan Sverige, Norge och Finland.
+
+                                                                                                                   17
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          behöver heller inte åtföljas av egenförsäkran enligt artikel 151 i den först
+                                          nämnda förordningen. Undantagen gäller under förutsättning att övriga
+                                          djurhälsokrav för förflyttning är uppfyllda och syftet med förflyttningen är
+                                          att djuren ska
+
+                                              1. beta inom ett renskötselområde som delas av svenska och norska
+                                          samer och därefter återföras till ursprungsstaten, eller
+
+                                              2. delta i en utställning, idrotts- och kulturevenemang eller liknande
+                                          evenemang inom svenskt och norskt renskötselområde och därefter återföras
+                                          till ursprungsstaten inom tio dagar från första gränspassagen.
+
+                                              Djur som förflyttas mellan renskötselområden i Sverige och Norge för att
+                                          delta i en utställning, idrotts- och kulturevenemang eller liknande evene-
+                                          mang ska åtföljas av dokumentation om evenemanget.
+
+                                              Undantag vad gäller djurhälsointyg, förhandsanmälan och djurhälsokrav
+                                          i enlighet med första stycket gäller även om förflyttningen sker mellan olika
+                                          områden i Norge och som innebär transitering med transportmedel genom
+                                          Sverige och Finland utan att stanna. (SJVFS 2021:33).
+
+                                          Förflyttning av häst mellan Norge och Sverige i närheten av gränsen för
+                                          vissa ändamål37
+
+                                          44 b § Förflyttning av häst mellan Sverige och Norge i närheten av grän-
+                                          sen får ske utan djurhälsointyg och förhandsanmälan enligt artiklarna 143.1
+                                          och 152 i Europaparlamentets och rådets förordning (EU) 2016/429.
+                                          Villkoren i 44 c § ska vara uppfyllda.
+
+                                              De delar av Sverige och Norge som räknas som i närheten av gränsen
+                                          enligt första stycket är:
+
+                                              1. i Norge: kommunerna Bamle, Skien, Kongsberg, Øvre Eiker, Modum,
+                                          Ringerike, Søndre Land, Nordre Land, Lillehammer, Øyer, Ringebu, Stor-
+                                          Elvdal, Alvdal, Tynset, Rennebu, Orkanger, Ørland, Åfjord, Osen,
+                                          Flatanger, Nærøysund samt alla kommuner öster om dessa, samt Oslo,
+                                          Nordland och Finnmarks län,
+
+                                              2. i Sverige: kommunerna Kiruna, Gällivare, Jokkmokk, Arjeplog,
+                                          Sorsele, Storuman, Vilhelmina och Dorotea samt Jämtlands, Dalarnas,
+                                          Värmlands och Västra Götalands län. (SJVFS 2024:3).
+
+                                          44 c § Förflyttning av häst enligt 44 b § är tillåten under följande
+                                          förutsättningar:
+
+                                              1. Ursprungsanläggningen och destinationsanläggningen är belägna i
+                                          närheten av gränsen. Ursprungsanläggningen är den anläggning där hästen
+                                          hålls normalt sett och är registrerad.
+
+                                              2. Syftet med förflyttningen är att hästen ska användas för rekreations-
+                                          ändamål eller delta i en utställning, idrotts- eller kulturevenemang eller
+                                          liknande evenemang eller arbeta eller beta i närheten av gränsen i enlighet
+
+                                                             37 Se även avtal den 10 februari 2023 mellan Sverige och Norge.
+
+                                                 18
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           med undantagen i artikel 139.1 i Europaparlamentets och rådets förordning
+           (EU) 2016/429.
+
+               3. Hästen har inte kommit i kontakt med hästar med smittsam sjukdom
+           under de senaste 15 dagarna före förflyttningen och efter att den lämnat
+           ursprungsanläggningen.
+
+               4. Utöver de uppgifter som krävs i den egenförsäkran som hästen ska
+           åtföljas av i enlighet med artikel 151 i Europaparlamentets och rådets
+           förordning (EU) 2016/429 ska aktören skriftligen försäkra att hästen inte
+           kommit i kontakt med hästar med smittsam sjukdom under de senaste
+           15 dagarna före förflyttningen.
+
+               5. Hästen återförs till ursprungslandet inom tio dagar från att den korsat
+           gränsen första gången. För bete gäller istället 30 dagar. (SJVFS 2024:3).
+
+           Förflyttning av registrerade hästdjur mellan Sverige, Danmark, Finland,
+           Norge och Estland
+
+           44 d § Registrerade hästdjur får flyttas från en anläggning i Sverige till en
+           anläggning i Danmark, Finland, Norge eller Estland utan att de åtföljs av ett
+           djurhälsointyg om samtliga nedanstående förutsättningar är uppfyllda:
+
+               1. Förflyttningen sker från anläggningen där hästdjuret vanligtvis hålls
+           och är registrerat enligt den centrala hästdatabasen.38
+
+               2. Hästdjuret ska delta i utställningar, idrotts- eller kulturevenemang eller
+           liknande evenemang i Danmark, Finland, Norge eller Estland.
+
+               3. Hästdjuret uppfyller hälsokraven för förflyttningar i artiklarna 124–
+           127 och 130 i Europaparlamentets och rådets förordning (EU) 2016/429 och
+           i artikel 22 i kommissionens delegerade förordning (EU) 2020/688.
+
+               4. Förflyttningen är registrerad i TRACES NT39 (EU:s gemensamma
+           digitala system för att spåra och övervaka sändningar av bland annat levande
+           djur) genom ett handelsdokument (DOCOM) där den anläggning där
+           evenemanget äger rum anges som destination. DOCOM ska åtfölja häst-
+           djuret under hela resan.
+
+               5. Hästdjuret ska ha återvänt till ursprungsanläggningen inom 10 dagar
+           från avresedatumet.
+
+               Hästdjur som har flyttats i enlighet med första stycket får återvända till
+           ursprungsanläggningen utan djurhälsointyg med stöd av det ursprungliga
+           DOCOM. (SJVFS 2025:37).
+
+           44 e § Registrerade hästdjur får flyttas från en anläggning i Danmark,
+           Finland, Norge eller Estland till en anläggning i Sverige utan att de åtföljs
+           av ett djurhälsointyg om samtliga nedanstående förutsättningar är uppfyllda:
+
+               1. Förflyttningen sker från anläggningen där hästdjuret vanligtvis hålls
+           och är registrerat enligt den centrala hästdatabasen.40
+
+                 38 Artikel 109.1 d i Europaparlamentets och rådets förordning (EU) 2016/429.
+                 39 Artikel 133.4 i Europaparlamentets och rådets förordning (EU) 2017/625.
+                 40 Artikel 109.1 d i Europaparlamentets och rådets förordning (EU) 2016/429.
+
+                                                                                                                   19
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              2. Hästdjuret ska delta i utställningar, idrotts- eller kulturevenemang eller
+                                          liknande evenemang i Sverige.
+
+                                              3. Hästdjuret uppfyller hälsokraven för förflyttningar i artiklarna 124–
+                                          127 och 130 i Europaparlamentets och rådets förordning (EU) 2016/429 och
+                                          i artikel 22 i kommissionens delegerade förordning (EU) 2020/688.
+
+                                              4. Förflyttningen är registrerad i TRACES NT41 (EU:s gemensamma
+                                          digitala system för att spåra och övervaka sändningar av bland annat levande
+                                          djur) genom ett handelsdokument (DOCOM) där den anläggning där
+                                          evenemanget äger rum anges som destination. DOCOM ska åtfölja häst-
+                                          djuret under hela resan.
+
+                                              5. Hästdjuret ska ha återvänt till ursprungsanläggningen inom 10 dagar
+                                          från avresedatumet.
+
+                                              Hästdjur som har flyttats i enlighet med första stycket får återvända till
+                                          ursprungsanläggningen utan djurhälsointyg med stöd av det ursprungliga
+                                          DOCOM. (SJVFS 2025:37).
+
+                                          Förflyttning av får, getter och grisar
+
+                                          45 § Det förflyttningsdokument som ska åtfölja får och getter enligt artikel
+                                          113.1 b och grisar enligt artikel 115 b i Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 kan vid transport till slakteri utgöras av
+                                          intransportsedlar godkända av Jordbruksverket.42
+
+                                          Förflyttning av nötkreatur och grisar till anläggning som omfattas av det
+                                          svenska obligatoriska salmonellakontrollprogrammet
+
+                                          46 § Nötkreatur och grisar som inte omfattas av det svenska obligatoriska
+                                          salmonellakontrollprogrammet eller ett likvärdigt program ska, för att få
+                                          föras in bland andra djur på en anläggning som omfattas av det svenska
+                                          programmet, hållas isolerade och under denna tid provtas med negativt
+                                          resultat avseende förekomst av salmonella. Två omgångar träckprov ska tas
+                                          med minst två veckors intervall. Om salmonella påvisas genom bakterio-
+                                          logisk odling får djuren inte tas ut ur isoleringen.
+
+                                              Bestämmelserna om isolering i första stycket gäller även om det inte
+                                          finns några grisar eller nötkreatur i aktörens anläggning sedan tidigare.
+
+                                              Utformningen av isoleringen och provtagningen ska ske i enlighet med
+                                          Jordbruks-verkets anvisningar. Provtagningen ska utföras av veterinär som
+                                          utses av Jordbruksverket.
+
+                                              Den veterinär som har anlitats för provtagningarna enligt tredje stycket
+                                          ska skicka proverna till ett laboratorium för analys. Veterinären ska försäkra
+                                          sig om att det laboratorium som utför analysen följer standarden EN ISO
+                                          6579-1 samt är ackrediterat för uppgiften i enlighet med samma standard.
+
+                                                             41 Artikel 133.4 i Europaparlamentets och rådets förordning (EU) 2017/625.
+                                                             42 Mer information om mallen för förflyttningsdokument finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 20
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           Förflyttning av avelsmaterial och donatordjur
+
+           47 § Sändningar av sperma från får och getter som inte har samlats,
+           bearbetats och lagrats i godkända anläggningar för avelsmaterial får i vissa
+           fall och efter förhandsgodkännande flyttas till Sverige från andra medlems-
+           stater. Detta framgår av artikel 13 i kommissionens delegerade förordning
+           (EU) 2020/686 av den 17 december 2019 om komplettering av
+           Europaparlamentets och rådets förordning (EU) 2016/429 vad gäller
+           godkännande av anläggningar för avelsmaterial och spårbarhets- och
+           djurhälsokrav för förflyttning av avelsmaterial från vissa hållna landlevande
+           djur inom unionen.43
+
+               En ansökan om att flytta sådana sändningar som avses i första stycket till
+           Sverige ska göras till Jordbruksverket. Ansökan ska innehålla information
+           om aktuella aktörer samt en redogörelse för hur kraven i artikel 13 i den
+           delegerade förordningen uppfylls.
+
+           48 § Ansökan om godkännande enligt artikel 19 i kommissionens dele-
+           gerade förordning (EU) 2020/686 om undantag från djurhälsokraven för
+           nötkreatur, grisar, får, getter och hästdjur som är donatordjur och som avses
+           förflyttas mellan spermasamlingsstationer ska göras till Jordbruksverket.
+           Ansökan ska innehålla uppgifter om ursprunglig och mottagande sperma-
+           samlingsstation samt vilka djurslag som avses förflyttas. Om förflyttningen
+           gäller donatorhästdjur ska ansökan även innehålla uppgift om hästarna har
+           genomgått ett sådant testprogram som anges i artikel 19.1.44
+
+           49 § Det är tillåtet att utföra de laboratorietester i karantänsstall som anges
+           i artikel 25 i kommissionens delegerade förordning (EU) 2020/686. I artikel
+           25.2 i samma förordning anges villkor för sådana tester. Aktörer som
+           utnyttjar denna möjlighet ska ange detta i anläggningens standarddrifts-
+           rutiner som hänvisas till i artikel 3.1 b v i kommissionens genomförande-
+           förordning (EU) 2020/999.
+
+           50 § Ansökan om förhandsgodkännande av en sändning av avelsmaterial
+           till en genbank i enlighet med artikel 45 i kommissionens delegerade
+           förordning (EU) 2020/686 ska göras till Jordbruksverket och ska innehålla
+
+               1. uppgifter om avsändande och mottagande genbank samt om det avels-
+           material som omfattas av ansökan,
+
+               2. en garanti från den aktör som driver den mottagande genbanken i
+           Sverige att avelsmaterialet endast ska användas för ex situ-bevarande och
+           hållbar användning av genetiska resurser från sådana hållna landlevande
+           djur för vilka genbanken har inrättats, samt
+
+                 43 EUT L 174, 3.6.2020, s. 1, ELI: http://data.europa.eu/eli/reg_del/2020/686/oj (Celex 32020R0686).
+                 44 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                   21
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              3. en beskrivning från den aktör som driver den mottagande genbanken
+                                          hur den kan säkerställa att avelsmaterialet inte riskerar att sprida mul- och
+                                          klövsjuka, infektion med boskapspest eller andra förtecknade sjukdomar.45
+
+                                          51 § Ansökan om undantag för förflyttning av avelsmaterial från Sverige
+                                          till genbanker i en annan medlemsstat enligt artikel 45 i kommissionens
+                                          delegerade förordning (EU) 2020/686 ska göras till Jordbruksverket och ska
+                                          innehålla
+
+                                              1. uppgifter om avsändande och mottagande genbank samt om det
+                                          avelsmaterial som omfattas av ansökan, och
+
+                                              2. ett skriftligt förhandsgodkännande från destinationsmedlemsstatens
+                                          behöriga myndighet, ställt till den aktör som driver den avsändande
+                                          anläggningen, om att den myndigheten godtar sändningen av det i artikeln
+                                          särskilt angivna avelsmaterialet.46
+
+                                          Särskilda bestämmelser om förflyttningar av djur och avelsmaterial för
+                                          vetenskapliga ändamål
+
+                                          52 § Ansökan om tillstånd för förflyttningar för vetenskapliga ändamål av
+                                          avelsmaterial till Sverige enligt artikel 165 i Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 och artikel 44.2 i kommissionens delegerade
+                                          förordning (EU) 2020/686 ska göras till Jordbruksverket. Ansökan ska
+                                          innehålla uppgifter om
+
+                                              1. destination och ursprungsplats,
+                                              2. det vetenskapliga ändamålet,
+                                              3. riskreducerande åtgärder under förflyttning och på destinationen
+                                          avseende de förtecknade sjukdomar som avses i artikel 9.1 d i förordning
+                                          (EU) 2016/429,
+                                              4. de medlemsstater genom vilka avelsmaterialet kommer att passera,
+                                          samt
+                                              5. ett säkerställande från den aktör som driver den destinations-
+                                          anläggning som ska ta emot avelsmaterialet att denne endast kommer att
+                                          använda avelsmaterialet för vetenskapliga ändamål under sådana för-
+                                          hållanden som förhindrar spridning av de förtecknade sjukdomar som avses
+                                          i artikel 9.1 d i Europaparlamentets och rådets förordning (EU) 2016/429.47
+                                              Ansökan om undantag för förflyttning till en annan medlemsstat av
+                                          sådant avels-material som avses i första stycket enligt artikel 44.1 i
+                                          kommissionens delegerade förordning (EU) 2020/686 ska göras till
+                                          Jordbruksverket. En sådan ansökan ska innehålla ett skriftligt förhands-
+                                          godkännande från den behöriga myndigheten i destinationsmedlemsstaten
+                                          om att sändningen av avelsmaterial godtas.48
+
+                                                             45 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             46 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             47 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             48 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                 22
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           53 § Ansökan om tillstånd för förflyttning av hållna landlevande djur till
+           Sverige för vetenskapliga ändamål i enlighet med artikel 138 i Europa-
+           parlamentets och rådets förordning (EU) 2016/429 ska göras till Jordbruks-
+           verket. Ansökan ska innehålla uppgifter om
+
+               1. destination och ursprungsplats,
+               2. det vetenskapliga ändamålet,
+               3. riskreducerande åtgärder under förflyttning och på destinationen
+           avseende de förtecknade sjukdomar som avses i artikel 9.1 d i Europaparla-
+           mentets och rådets förordning (EU) 2016/429, och
+               4. de medlemsstater genom vilka de landlevande djuren eller avelsmate-
+           rialet kommer att passera.49
+
+           Bestämmelser om rengöring och desinficering av transportmedel
+
+           54 § I artikel 4 b i kommissionens delegerade förordning (EU) 2020/688
+           ställs krav på att vissa transportmedel som används för transport av hållna
+           landlevande djur eller kläckägg ska rengöras och desinficeras. Kraven gäller
+           inte transporter
+
+               1. inom en anläggning om
+               a) de transporterade djuren hålls på anläggningen och transporten utförs
+           av den aktör som driver anläggningen, och
+               b) de transportmedel som används för transport av hållna landlevande
+           djur rengörs och desinfekteras innan de lämnar anläggningen, eller
+               2. mellan anläggningar inom Sverige om
+               a) anläggningarna tillhör samma distributionskedja som har anmälts
+           enligt 16 §, och
+               b) de transportmedel som har använts för transport av hållna landlevande
+           djur rengörs och desinfekteras i slutet av varje dag
+
+           Införsel från tredjeland och export
+
+           55 § Allmänna krav för införsel till Europeiska unionen av djur och
+           avelsmaterial från tredjeländer eller territorier finns i artikel 229 i Europa-
+           parlamentets och rådets förordning (EU) 2016/429. För vissa arter och
+           kategorier av djur samt visst avelsmaterial finns även krav angivna i
+           kommissionens delegerade förordning (EU) 2020/692 av den 30 januari
+           2020 om komplettering av Europaparlamentets och rådets förordning (EU)
+           2016/429 vad gäller bestämmelser för införsel till unionen samt förflyttning
+           och hantering efter införsel av sändningar av vissa djur, avelsmaterial och
+           produkter av animaliskt ursprung.50
+
+           56 § Fjäderfä ska vid införsel till Sverige från tredjeländer eller territorier
+           uppfylla kraven i 38–41 §§.
+
+                 49 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 50 EUT L 174, 3.6.2020, s. 379, ELI: http://data.europa.eu/eli/reg_del/2020/692/oj (Celex 32020R0692).
+
+                                                                                                                   23
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          Identifieringsmärken
+
+                                          57 § Nötkreatur som förs in från tredjeländer eller territorier ska märkas
+                                          med identifieringsmärken som innehåller den aktuella landskod som anges
+                                          i bilaga 2 följt av de uppgifter som anges i 13 § första stycket 2 och 3. Den
+                                          ursprungliga identitetsmärkningen får inte avlägsnas. Sambandet mellan den
+                                          utländska och den svenska identiteten ska meddelas till Jordbruksverket.51
+
+                                              Får och getter som förs in från tredjeländer eller territorier ska märkas
+                                          med identifieringsmärken som innehåller den aktuella landskoden som
+                                          anges i bilaga 2 följt av de uppgifter som anges i 13 § första stycket 2. Den
+                                          ursprungliga identitetsmärkningen får inte avlägsnas. Identiteten ska
+                                          registreras i anläggningens journal så att sambandet mellan den utländska
+                                          och den svenska identiteten framgår tydligt.52
+
+                                          58 § Grisar som förs in från tredjeländer eller territorier ska märkas med
+                                          identifieringsmärken som innehåller den aktuella landskod som anges i
+                                          bilaga 2. Den ursprungliga identitetsmärkningen får inte avlägsnas.
+
+                                              Identiteten ska registreras i anläggningens journal så att sambandet
+                                          mellan den utländska och den svenska identiteten framgår tydligt.53
+
+                                          Införseltillstånd för vissa djur och visst avelsmaterial
+
+                                          59 § Vid införsel till Sverige från tredjeländer eller territorier av arter och
+                                          kategorier av djur samt avelsmaterial som inte omfattas av regleringen i
+                                          kommissionens delegerade förordning (EU) 2020/692 krävs införseltillstånd
+                                          från Jordbruksverket. Jordbruksverkets kommer vid sin prövning att, om
+                                          nödvändigt enligt artikel 230.2 i Europaparlamentets och rådets förordning
+                                          (EU) 2016/429, avgöra om sändningen kommer från ett sådant tredjeland
+                                          eller territorium från vilket införsel till unionen ska tillåtas. Jordbruksverket
+                                          kommer även att göra en riskvärdering varvid kraven i artikel 234.1 samt de
+                                          faktorer som anges i artiklarna 235 och 236 kommer att beaktas. Tillstånd
+                                          kan förenas med villkor.
+
+                                              Tillstånd krävs inte för hardjur, gnagare och för sådana djurarter som
+                                          regleras i 62 § dessa föreskrifter.
+
+                                          60 § En ansökan om införseltillstånd ska ha kommit in till Jordbruksverket
+                                          senast 30 dagar före den planerade införseln och ska innehålla följande
+                                          uppgifter:
+
+                                              1. vilka djur eller vilket avelsmaterial ansökan avser,
+                                              2. antal/mängd av djur eller avelsmaterial,
+                                              3. de berörda djurens ålder och kön,
+
+                                                             51 Mer information om hur sambandet meddelas finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             52 Mer information om hur sambandet meddelas finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             53 Mer information om hur sambandet meddelas finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 24
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               4. djurens eller donatordjurens identifieringsmärke,
+               5. de berörda djurens eller avelsmaterialets ursprung,
+               6. typen av anläggning i fråga och typen av produktion på ursprungs-
+           platsen och destinationen,
+               7. avsändarlandet eller avsändarterritoriet,
+               8. avsedd destination,
+               9. den avsedda användningen av de berörda djuren eller avelsmaterialet,
+               10. eventuella riskreducerande åtgärder som finns i de tredjeländer eller
+           territorier som är ursprungs- eller transiteringsländer eller som kommer att
+           vidtas efter de berörda djurens eller avelsmaterialets ankomst till Sverige,
+           samt
+               11. beräknat införseldatum och införselort.
+
+           61 § Avgift för ansökan om införseltillstånd ska betalas med 900 kronor.
+           Avgiften ska betalas i samband med att ansökningen lämnas till Jordbruks-
+           verket. Om avgiften inte betalas tas ärendet inte upp till prövning.
+
+           62 § Utöver de krav som framgår av artikel 229 i Europaparlamentets och
+           rådets förordning (EU) 2016/429 gäller följande för införsel av andra reptiler
+           och groddjur än salamandrar till Sverige från tredjeländer eller territorier.
+           Sådana djur får endast föras in till Sverige om;
+
+               1. djuren är uppfödda och har sedan födseln hållits i fångenskap samt
+           åtföljs av en försäkran från avsändaren som intygar att så är fallet,
+
+               2. en officiell veterinär har utfört en klinisk besiktning av sändningen
+           inom 24 timmar före tidpunkten för lastning för avsändande och därefter har
+           utfärdat ett sådant djurhälsointyg som ska åtfölja sändningen i enlighet med
+           artikel 237 i Europaparlamentets och rådets förordning (EU) 2016/429, och
+
+               3. det av djurhälsointyget framgår att djuren vid besiktningen inte
+           uppvisade några sjukdomssymptom.
+
+           63 § Utöver de krav som framgår av artikel 229 i Europaparlamentets och
+           rådets förordning (EU) 2016/429 gäller följande för införsel av sperma från
+           hund till Sverige från tredjeländer eller territorier. Av det djurhälsointyg som
+           ska åtfölja sändningen i enlighet med artikel 237 ska det, utöver de uppgifter
+           som anges i artikel 238, framgå att
+
+               1. hunden vid tillfället för spermainsamlingen har veterinärundersökts
+           och därvid befunnits frisk och inte misstänks överföra någon smittsam
+           sjukdom, och
+
+               2. spermaförpackningen har förslutits av veterinär och märkts med
+           hundens identitetsuppgifter såsom de anges i intyget (ID-nr eller signale-
+           ment).
+
+           Införsel av hov- och klövdjur
+
+           64 § Enligt artikel 26 i kommissionens delegerade förordning (EU)
+           2020/692 ska hov- och klövdjur förutom hästar som förs in för tävlingar,
+
+                                                                                                                   25
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          kapplöpningar och hästrelaterade kulturevenemang efter införsel till Sverige
+                                          från tredjeländer eller territorier vistas på sin destinationsanläggning i minst
+                                          30 dagar efter ankomsten till anläggningen. Nötkreatur, får, getter, grisar,
+                                          hjortdjur, kameldjur samt övriga hov- och klövdjur på destinations-
+                                          anläggningen som har haft direkt eller indirekt kontakt med de införda
+                                          djuren får inte förflyttas till en annan besättning inom landet förrän minst
+                                          30 dagar har passerat från införseltillfället.
+
+                                          65 § Ansökan om tillstånd för införsel från ett tredjeland av hov- och
+                                          klövdjur avsedda för avgränsade anläggningar enligt artikel 28 i kommis-
+                                          sionens delegerade förordning (EU) 2020/692 ska göras till Jordbruksverket.
+                                          Ansökan ska innehålla uppgifter om
+
+                                              1. vilken avgränsad anläggning sändningen kommer från,
+                                              2. förflyttningen från den avgränsade ursprungsanläggningen till den
+                                          avgränsade anläggningen i Sverige, och
+                                              3. vilka åtgärder som kommer att vidtas för att säkerställa att sändningen
+                                          inte utgör någon risk för Europeiska unionen.54
+                                              Jordbruksverket kan enligt artikel 31 i ovan angiven förordning tillåta
+                                          undantag från vissa av de krav som anges i artikel 28. Vilka krav som i så
+                                          fall ska vara uppfyllda anges i artikel 31 och 32.
+
+                                          Införsel av avelsmaterial
+
+                                          66 § Ansökan om att få ta in sändningar av sperma, oocyter och embryon
+                                          från nötkreatur, grisar, får, getter och hästdjur från avgränsade anläggningar
+                                          i tredjeländer eller territorier enligt artikel 95 i kommissionens delegerade
+                                          förordning (EU) 2020/692 ska göras till Jordbruksverket. Ansökan ska
+                                          innehålla uppgifter om
+
+                                              1. vilken avgränsad anläggning sändningen kommer från och vilken
+                                          avgränsad anläggning avelsmaterialet är avsett att transporteras till,
+
+                                              2. vilka åtgärder som kommer att vidtas för att säkerställa att sändningen
+                                          inte utgör någon risk för unionen, och
+
+                                              3. hur kraven i artiklarna 95–97 kommer att uppfyllas.55
+
+                                          67 § Ansökan om att få ta in sändningar av sperma, oocyter och embryon
+                                          från andra arter än nötkreatur, grisar, får, getter, hästdjur samt fjäderfä och
+                                          fåglar i fångenskap från avgränsade anläggningar i enlighet med artikel 117
+                                          i kommissionens delegerade förordning (EU) 2020/692 ska göras till Jord-
+                                          bruksverket. Ansökan ska innehålla uppgifter om
+
+                                              1. vilken avgränsad anläggning sändningen kommer från och vilken
+                                          avgränsad anläggning avelsmaterialet är avsett att transporteras till,
+
+                                              2. vilka åtgärder som kommer att vidtas för att säkerställa sändningen
+                                          inte utgör någon risk för unionen, och
+
+                                                             54 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                                                             55 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                 26
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               3. hur kraven i artiklarna 117–119 kommer att uppfyllas.56
+
+          3 kap. Vattenlevande djur
+           1 § Grundläggande bestämmelser för vattenlevande djur finns, förutom de
+           som om nämns i 1 kap. 1 §, i Europaparlamentets och rådets förordning (EG)
+           nr 853/2004 av den 29 april 2004 om fastställande av särskilda hygienregler
+           för livsmedel av animaliskt ursprung.57 (SJVFS 2026:8).
+
+           2 § Har upphävts genom (SJVFS 2026:8).
+
+           3 § Har upphävts genom (SJVFS 2026:8).
+
+           4 § Har upphävts genom (SJVFS 2026:8).
+
+           5 § Har upphävts genom (SJVFS 2026:8).
+
+           6 § Har upphävts genom (SJVFS 2026:8).
+
+           7 § Har upphävts genom (SJVFS 2026:8).
+
+           8 § Har upphävts genom (SJVFS 2026:8).
+
+           Förutsättningar för registrering och godkännande av
+           vattenbruksanläggningar
+           9 § Anmälan om registrering för att driva vattenbruksanläggningar enligt
+           artikel 172 i Europaparlamentets och rådets förordning (EU) 2016/429 ska
+           göras till Jordbruksverket.58
+
+               En anmälan om registrering ska ha kommit in till Jordbruksverket senast
+           15 dagar innan verksamheten är planerad att påbörjas.
+
+           9 a § De typer av vattenbruksanläggningar som anges i artikel 3 i kommis-
+           sionens genomförandeförordning (EU) 2021/2037 av den 22 november
+           2021 om bestämmelser för tillämpning av Europaparlamentets och rådets
+           förordning (EU) 2016/429 vad gäller undantag för aktörer från skyldigheten
+           att registrera vattenbruksanläggningar och skyldigheten att föra journal59
+           undantas från kravet på registrering i artikel 172.1 i Europaparlamentets och
+           rådets förordning (EU) 2016/429. (SJVFS 2021:38).
+
+                 56 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 57 EUT L 139, 30.4.2004, s. 55, ELI: http://data.europa.eu/eli/reg/2004/853/oj (Celex 32004R0853).
+                 58 Mer information om hur anmälan om registrering ska göras finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+                 59 EUT L 416, 23.11.2021, s. 80, ELI: http://data.europa.eu/eli/reg_impl/2021/2037/oj (Celex 32021R2037).
+
+                                                                                                                   27
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          10 § Ansökan om godkännande för vissa typer av vattenbruksanlägg-
+                                          ningar enligt artikel 176 och 177 i Europaparlamentets och rådets förordning
+                                          (EU) 2016/429 ska göras till Jordbruksverket.60
+
+                                              En ansökan om godkännande ska ha kommit in till Jordbruksverket tre
+                                          månader innan verksamheten är planerad att påbörjas.
+
+                                              Ansökan om undantag från kravet på godkännande av vattenbruks-
+                                          anläggningar enligt artikel 3 i kommissionens delegerade förordning (EU)
+                                          2020/691 av den 30 januari 2020 om komplettering av Europaparlamentets
+                                          och rådets förordning (EU) 2016/429 vad gäller bestämmelser för vatten-
+                                          bruksanläggningar och transportörer av vattenlevande djur61 ska göras till
+                                          Jordbruksverket.62
+
+                                          11 § Anmälan om registrering eller ansökan om godkännande ska utöver
+                                          uppgifterna som krävs i artikel 172 och 180 i Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 och bilaga I till kommissionens delegerade
+                                          förordning (EU) 2020/691 innehålla:
+
+                                              1. information om anmälan avser en ny ansökan eller ändring av
+                                          befintliga uppgifter om registrering eller godkännande,
+
+                                              2. kontaktperson och kontaktuppgifter, samt
+                                              3. adress om annan än anläggningen.
+
+                                          12 § Ansökan om status som avgränsad anläggning enligt artikel 178 i
+                                          Europaparlamentets och rådets förordning (EU) 2016/429 ska göras till
+                                          Jordbruksverket.63
+
+                                              En ansökan om godkännande ska ha kommit in till Jordbruksverket tre
+                                          månader innan verksamheten är planerad att påbörjas.
+
+                                          13 § Ansökan om godkännande av karantänsanläggning av vattenlevande
+                                          djur enligt artikel 176 i Europaparlamentets och rådets förordning (EU)
+                                          2016/429 ska göras till Jordbruksverket.64
+
+                                              En ansökan om godkännande ska ha kommit in till Jordbruksverket tre
+                                          månader innan verksamheten är planerad att påbörjas.
+
+                                          14 § Ansökan om godkännande av livsmedelsanläggningar för sjukdoms-
+                                          kontroll av vattenlevande djur enligt artikel 179 i Europaparlamentets och
+                                          rådets förordning (EU) 2016/429 och artikel 11 i kommissionens delegerade
+                                          förordning (EU) 2020/691 ska göras till Jordbruksverket.65
+
+                                                             60 Mer information om hur ansökan om godkännande ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             61 EUT L 174, 3.6.2020, s. 345, ELI: http://data.europa.eu/eli/reg_del/2020/691/oj (Celex 32020R0691).
+                                                             62 Mer information om hur ansökan om undantag ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             63 Mer information om hur ansökan om status som avgränsad anläggning ska göras finns på Jordbruksverkets
+                                                             webbplats www.jordbruksverket.se.
+                                                             64 Mer information om hur ansökan om godkännande ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             65 Mer information om hur ansökan om godkännande ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 28
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               En ansökan om godkännande ska ha kommit in till Jordbruksverket tre
+           månader innan verksamheten är planerad att påbörjas.
+
+           15 § Aktörer ska betala en avgift för anmälan enligt 9 § och för ansökan
+           enligt 10 och 12–14 §§ enligt följande:
+
+               1. Aktörer som har en eller en grupp av anläggningar registrerade hos
+           Jordbruks-verket ska betala en årlig avgift om 120 kronor för varje regi-
+           strerad anläggning eller grupp av anläggningar. Betalning av avgiften ska
+           göras till Jordbruksverket.
+
+               2. Avgift för ansökan om godkännande av en anläggning eller en grupp
+           av anläggningar enligt 10 och 12–14 §§ ska betalas med 12 200 kronor.
+           Betalning ska ske till Jordbruksverket när ansökan ges in.66 Om avgiften för
+           en ansökan om godkännande av en anläggning eller en grupp av anlägg-
+           ningar inte betalas, tas ärendet inte upp till prövning. (SJVFS 2024:22).
+
+           Register över vattenbruksanläggningar
+
+           16 § Aktörer ska lämna följande uppgifter till registret som hålls av
+           Jordbruksverket utöver de uppgifter som krävs enligt artikel 172.1 b i
+           Europaparlamentets och rådets förordning (EU) 2016/429:
+
+               1. anläggningens vattenförsörjnings- och avloppssystem i tillämpliga
+           fall, samt
+
+               2. den period under vilken vattenbruksdjur hålls på vattenbruksanlägg-
+           ningen om den inte är permanent i drift, inklusive uppgifter om
+           säsongsbunden drift eller drift vid särskilda tillfällen, i förekommande fall.67
+
+               Uppgifterna i första stycket ska lämnas samtidigt som uppgifterna lämnas
+           enligt artikel 172.1 b i Europaparlamentets och rådets förordning (EU)
+           2016/429.
+
+           17 § Aktörer ska, vid ändringar på en vattenbruksanläggning, som medför
+           att sådana uppgifter som anmälts inte längre kommer att vara fullständiga
+           eller riktiga, komma in med information om ändringar till Jordbruksverket.68
+           Detsamma gäller om verksamheten upphör.
+
+           Journalföring och spårbarhet
+
+           18 § Aktörer, som driver vattenbruksanläggningar som omfattas av regi-
+           streringskravet i enlighet med artikel 173 eller kravet på godkännande i
+           enlighet med artikel 181.1 i Europaparlamentets och rådets förordning (EU)
+           2016/429, ska utöver journalföringskraven i artikel 186 i Europaparla-
+           mentets och rådets förordning (EU) 2016/429 och artiklarna 22–34 i
+           kommissionens delegerade förordning (EU) 2020/691 journalföra förflytt-
+           ningar av vattenbruksdjur inom anläggningen.
+
+                 66 Mer information om hur betalning ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 67 Mer information om hur uppgifter lämnas finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 68 Mer information om hur information lämnas finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+
+                                                                                                                   29
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          19 § Skyldigheten att journalföra de uppgifter som anges i punkt 1 c, d och
+                                          e i artikel 186 i Europaparlamentets och rådets förordning (EU) 2016/429
+                                          ska inte gälla för vattenbruksanläggningar av följande typer:
+
+                                              1. hobbyverksamhet med vattenlevande djur,
+                                              2. zoobutiker med vattenlevande djur,
+                                              3. akvarium som finns på restauranger och naturrum m.m. som har
+                                          offentlig förevisning i enlighet med 3 kap. 6 § djurskyddsförordningen
+                                          (2019:66),
+                                              4. anläggningar som håller Garra rufa för behandling, samt
+                                              5. extensiva dammar där vattenbruksdjur hålls för direkt användning som
+                                          livsmedel eller för utsättning i naturen.
+                                              En förutsättning för att undantaget ska gälla är att vattenbruksanlägg-
+                                          ningar inte förflyttar vattenbruksdjur till eller från en annan medlemsstat
+                                          eller tredjeland.
+
+                                          20 § Aktörer, inklusive transportörer, ska spara journaler i minst 5 år.
+
+                                          Förflyttningar mellan medlemsstater och mellan zoner eller
+                                          anläggningskretsar inom Sverige
+
+                                          Åtgärder för att minimera att sjukdom sprids vid förflyttningar mellan
+                                          anläggningar i Sverige
+
+                                          21 § Om smitta av annan sjukdom än förtecknad sjukdom69 konstateras
+                                          hos vattenlevande djur får djuren inte flyttas mellan anläggningar i Sverige
+                                          utan att aktören har vidtagit de åtgärder som krävs för att sjukdomen inte ska
+                                          spridas till andra vattenlevande djur. Detta gäller även vid misstanke om
+                                          sjukdom.
+
+                                          Förflyttningar mellan medlemsstater och mellan zoner eller
+                                          anläggningskretsar
+                                          22 § Enligt artikel 193.3 i Europaparlamentets och rådets förordning (EU)
+                                          2016/429 får den behöriga myndigheten på destinationen godkänna en änd-
+                                          ring av användningen av vattenlevande djur till ett annat ändamål än det
+                                          ursprungligen avsedda. Ansökan om godkännande ska göras till Jordbruks-
+                                          verket och ska innehålla uppgifter om:
+
+                                              1. destination och ursprungsplats,
+                                              2. art,
+                                              3. vad avsikten var med användningen av de vattenlevande djuren innan
+                                          flytt,
+                                              4. vad avsikten är med användningen av de vattenlevande djuren efter
+                                          flytt, samt
+
+                                                             69 Förtecknade sjukdomar hos vattenlevande djur finns i bilaga II i kommissionens delegerade förordning
+                                                             (EU) 2018/1629 av den 25 juli 2018 om ändring av förteckningen över sjukdomar i bilaga II till
+                                                             Europaparlamentets och rådets förordning (EU) 2016/429.
+
+                                                 30
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               5. de riskreducerande åtgärder som har vidtagits för att inte äventyra
+           hälsostatusen hos de vattenlevande djuren på destinationen.70
+
+               En ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+           planerad förflyttning.
+
+               Första stycket gäller inte vid förflyttning inom Sverige där syftet med
+           användningen av vattenlevande djur ändras till att sättas ut i naturen.71
+
+           23 § Enligt artikel 198 i Europaparlamentets och rådets förordning (EU)
+           2016/429 får medlemsstaterna tillåta aktörerna att flytta vattenbruksdjur till
+           en vattenbruksanläggning i zoner eller anläggningskretsar för vilka ett utrot-
+           ningsprogram har inrättats för kategori B- och C-sjukdom, från andra zoner
+           eller anläggningskretsar för vilka ett sådant program också har inrättats för
+           samma förtecknade sjukdomar. Ansökan om tillstånd ska göras till Jord-
+           bruksverket och ska innehålla uppgifter om
+
+               1. destination och ursprungsplats,
+               2. art, och
+               3. de riskreducerande åtgärderna som är vidtagna för att inte äventyra
+           hälso-statusen hos de vattenlevande djuren på destinationen.72
+               En ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+           planerad förflyttning.
+               Om förflyttningen sker till en annan medlemsstat ska även dokumen-
+           tation åtfölja ansökan som visar att de behöriga myndigheterna i destina-
+           tionsmedlemsstaten och i förekommande fall de medlemsstater genom vilka
+           djuren passerar har gett sitt samtycke till denna förflyttning.
+
+           24 § Enligt artikel 201.2 i Europaparlamentets och rådets förordning (EU)
+           2016/429 får medlemsstaterna tillåta aktörerna att flytta levande vatten-
+           bruksdjur avsedda att användas som livsmedel till zoner eller anläggnings-
+           kretsar för vilka ett utrotnings-program har inrättats för kategori B- och C-
+           sjukdom, från andra zoner eller anläggningskretsar för vilka ett sådant
+           program också har inrättats för samma förtecknade sjukdomar.
+
+               Ansökan om tillstånd ska göras till Jordbruksverket och ska innehålla
+           uppgifter om:
+
+               1. destination och ursprungsplats,
+               2. art och
+               3. de riskreducerande åtgärderna som är vidtagna för att inte äventyra
+           hälsosta-tusen hos de vattenlevande djuren på destinationen.73
+               En ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+           planerad förflyttning.
+
+                 70 Mer information om hur en ansökan ska göras finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+                 71 Utsättning av vattenlevande djur i naturen regleras av Havs- och vattenmyndigheten.
+                 72 Mer information om hur ansökan ska göras finns på Jordbruksverkets webbplats www.jordbruksverket.se.
+                 73 Mer information om hur en ansökan ska göras finns på Jordbruksverkets webbplats
+                 www.jordbruksverket.se.
+
+                                                                                                                   31
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          25 § Enligt artikel 204 i Europaparlamentets och rådets förordning (EU)
+                                          2016/429 får den behöriga myndigheten på destinationsorten, om den be-
+                                          höriga myndigheten på ursprungsorten samtycker, tillåta förflyttning av
+                                          vattenlevande djur för vetenskapliga ändamål till sitt territorium även om
+                                          dessa förflyttningar inte uppfyller kraven i avsnitten 1–3 (artiklarna 191–
+                                          202), med undantag för artiklarna 191.1, 191.3, 192, 193 och 194. Ansökan
+                                          om tillstånd ska göras till Jordbruksverket och ska innehålla uppgifter om:
+
+                                              1. destination och ursprungsplats,
+                                              2. art,
+                                              3. de riskreducerande åtgärderna som ska vidtas och har vidtagits för att
+                                          inte äventyra hälsostatusen hos de vattenlevande djuren under transporten
+                                          och på destinationen avseende kategori D-sjukdomar, och
+                                              4. de medlemsstater genom vilka de vattenlevande djuren kommer att
+                                          passera.74
+                                              En ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+                                          planerad förflyttning.
+
+                                          Särskilda bestämmelser avseende sjukdomar hos vattenlevande djur för
+                                          vilka Sverige har vidtagit nationella åtgärder enligt artikel 226 i Europa-
+                                          parlamentets och rådets förordning (EU) 2016/429
+
+                                          26 § Bestämmelserna i 27–32 §§ ska tillämpas i fråga om vårviremi hos
+                                          karp (SVC), infektiös pankreasnekros (IPN) och renibakterios (BKD), vid
+                                          införsel av vattenlevande djur och produkter av animaliskt ursprung från
+                                          andra vattenlevande djur än levande vattenlevande djur, till de område i
+                                          Sverige som framgår av bilagorna I och II i kommissionens genomförande-
+                                          beslut (EU) 2021/260 av den 11 februari 2021 om godkännande av
+                                          nationella åtgärder för att begränsa effekterna av vissa sjukdomar hos
+                                          vattenlevande djur i enlighet med artikel 226.3 i Europaparlamentets och
+                                          rådets förordning (EU) 2016/429 och om upphävande av kommissionens
+                                          beslut 2010/221/EU.75
+
+                                          27 § Förflyttning av fisk från kustzon till inlandszon är förbjuden.
+
+                                          28 § Med undantag från 27 § får nybefruktad eller ögonpunktad rom från
+                                          vildfångad laxartad fisk som har fångats eller sumpats i kustzon, nedanför
+                                          vandringshinder för aktuell art, flyttas till kläckeri i inlandszon om:
+
+                                              1. den vildfångade laxartade fisken genomgått provtagning enligt a och
+                                          b nedan med negativt resultat:
+
+                                              a. All fisk som används för romproduktion provtas med avseende på IPN
+                                          genom organprovtagning. Maximal poolning 10 fiskar.
+
+                                              b. All honfisk provtas individuellt för BKD genom organprovtagning.
+                                          Om all fisk i odlingen kommer att planteras ut i kustområde kan provtag-
+
+                                                             74 Mer information om hur en ansökan ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+                                                             75 EUT L 59, 19.2.2021, s. 1, ELI: http://data.europa.eu/eli/dec_impl/2021/260/oj (Celex 32021D0260).
+
+                                                 32
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           ningsnivån för BKD reduceras till individuell provtagning av 50 procent av
+           honfisken.
+
+               2. rommen desinfekterats i buffrad jodoforlösning i minst 10 minuter och
+           med minst 100 ppm fri jod, och
+
+               3. kläckeriet som tar emot rommen, i avvaktan på ett negativt skriftligt
+           prov-resultat enligt punkt 1, håller rommen i ett utrymme som är avskilt från
+           annan verksamhet samt, om inte frånloppsvattnet mynnar i kustområde, låter
+           desinfektera alternativt infiltrera det utgående vattnet så att det är fritt från
+           smitta som kan överföras till vattenlevande djur.
+
+           29 § Med undantag från 27 § får tillstånd lämnas för ål av arten Anguilla
+           anguilla som har genomgått provtagning avseende smittsam sjukdom enligt
+           en metod som Jordbruksverket godkänt. Ål som har förts in i landet ska
+           dessutom ha hållits i karantän på sätt som Jordbruksverket har godkänt.
+
+           30 § Vattenlevande djur av mottagliga arter enligt bilaga III i kommis-
+           sionens genomförandebeslut (EU) 2021/260 samt produkter av dessa får
+           föras in i eller transiteras genom Sverige om de kommer från en med-
+           lemsstat, zon eller anläggningskrets som förklarats fri från de aktuella
+           sjukdomarna.
+
+               Sändningen ska åtföljas av ett djurhälsointyg som utfärdats i enlighet
+           med förlaga till djurhälsointyg i kommissionens genomförandeförordning
+           (EU) 2020/2236 av den 16 december 2020 om fastställande av tillämpnings-
+           föreskrifter för Europaparlamentets och rådets förordningar (EU) 2016/429
+           och (EU) 2017/625 vad gäller förlagor till djurhälsointyg för införsel till
+           unionen och förflyttningar inom unionen av sändningar av vattenlevande
+           djur och av vissa produkter av animaliskt ursprung från vattenlevande djur
+           samt officiellt intygande avseende sådana intyg, och om upphävande av
+           förordning (EG) nr 1251/200876 och som i enlighet med artikel 13.2 c i
+           kommissionens delegerade förordning (EU) 2020/990 av den 28 april 2020
+           om komplettering av Europaparlamentets och rådets förordning (EU)
+           2016/429 vad gäller djurhälsokrav och krav avseende utfärdande av intyg
+           för förflyttningar av vattenlevande djur och produkter av animaliskt
+           ursprung från vattenlevande djur inom unionen77 visar att nödvändiga
+           hälsogarantier är uppfyllda.
+
+           31 § Införsel från en medlemsstat, zon eller anläggningskrets som inte
+           förklarats sjukdomsfri enligt kommissionens genomförandebeslut (EU)
+           2021/260 får ske om
+
+               1. avsändande anläggningen har genomgått minst två hälsoinspektioner
+           per år under de senaste två åren,
+
+               2. 30 stycken fiskar per avsändande anläggning har provtagits minst en
+           gång per år för SVC, IPN och BKD,
+
+                 76 EUT L 442, 30.12.2020, s. 410, ELI: http://data.europa.eu/eli/reg_impl/2020/2236/oj (Celex 32020R2236).
+                 77 EUT L 221, 10.7.2020, s. 42, ELI: http://data.europa.eu/eli/reg_del/2020/990/oj (Celex 32020R0990).
+
+                                                                                                                   33
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              3. den senaste provtagningen har gjorts inom en och en halv månad innan
+                                          införsel till Sverige, och
+
+                                              4. samtliga provresultat enligt punkterna 2 och 3 har varit negativa.
+                                              Provtagning och diagnostik av SVC-virus ska ske i enlighet med kapitlet
+                                          om SVC i WOAH:s Manual of Diagnostic Tests for Aquatic Animals.78
+                                          Provtagning och diagnostik av IPN-virus ska ske i enlighet med del II,
+                                          kapitel 1, avsnitt 5 i bilaga VI i kommissionens delegerade förordning (EU)
+                                          2020/689 av den 17 december 2019 om komplettering av Europaparla-
+                                          mentets och rådets förordning (EU) 2016/429 vad gäller bestämmelser om
+                                          övervakning, utrotningsprogram och sjukdomsfri status för vissa förteck-
+                                          nade sjukdomar och nya sjukdomar.79 Provtagning och diagnostik av BKD-
+                                          bakterien ska ske i enlighet med vetenskapligt vedertagen metodik som
+                                          Jordbruksverket beslutat.
+                                              Proverna ska undersökas i ett laboratorium som använder de diagnos-
+                                          metoder och förfaranden som godkänts av Europeiska unionens referens-
+                                          laboratorium för den aktuella sjukdomen. (SJVFS 2022:23).
+
+                                          32 § Ingående vatten till avsändande anläggning ska, naturligt eller genom
+                                          behandling, vara fritt från smitta som kan överföras till vattenlevande djur.
+
+                                          33 § Dokumentation som visar att villkoren i 31 och 32 §§ är uppfyllda
+                                          ska följa sändningen samt visas upp vid kontroll.
+
+                                          Särskilda bestämmelser om förflyttning mellan medlemsstater för
+                                          utsättning i naturen
+
+                                          34 § Enligt artikel 198 i Europaparlamentets och rådets förordning (EU)
+                                          2016/429 får medlemsstaterna tillåta aktörerna att flytta vattenbruksdjur för
+                                          utsättning i naturen till zoner eller anläggningskretsar i en medlemsstat för
+                                          vilka ett utrotningsprogram har inrättats för kategori B- och C-sjukdom, från
+                                          andra zoner eller anläggningskretsar i en annan medlemsstat för vilka ett
+                                          sådant program också har inrättats för samma förtecknade sjukdomar. An-
+                                          sökan om tillstånd ska göras till Jordbruksverket och ska innehålla uppgifter
+                                          om:
+
+                                              1. destination och ursprungsplats,
+                                              2. art, och
+                                              3. de riskreducerande åtgärderna som är vidtagna för att inte äventyra
+                                          hälsostatusen hos de vattenlevande djuren på destinationen.80
+                                              En ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+                                          planerad förflyttning.
+
+                                                             78 WOAHs Manual of Diagnostic Tests for Aquatic Animlas finns publicerad på WOAH:s webbplats
+                                                             www.woah.org.
+                                                             79 EUT L 174, 3.6.2020, s. 211, ELI: http://data.europa.eu/eli/reg_del/2020/689/oj (Celex 32020R0689).
+                                                             80 Mer information om hur en ansökan ska göras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 34
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               Vid förflyttning till en annan medlemsstat ska även dokumentation
+           åtföljas ansökan där de behöriga myndigheterna i destinationsmedlems-
+           staten och, i förekommande fall, de medlemsstater genom vilka djuren
+           passerar, har gett sitt samtycke till denna förflyttning.
+
+           35 § Vid förflyttning av vattenlevande djur som ska sättas ut i naturen i
+           Sverige måste dessa härröra från en medlemsstat som förklarats sjukdomsfri
+           i enlighet med artikel 36.1 eller artikel 37.1 i Europaparlamentets och rådets
+           förordning (EU) 2016/429 när det gäller de sjukdomar i kategori B och C i
+           samma förordning för vilka den art av vattenlevande djur som ska flyttas är
+           en förtecknad art, oavsett hälsostatusen i det område där de vattenlevande
+           djuren ska sättas ut i naturen.
+
+           36 § Aktörer som ska sätta ut vattenlevande djur i naturen i Sverige ska
+           söka tillstånd hos länsstyrelsen enligt 2 kap. 16 § förordningen (1994:1716)
+           om fisket, vattenbruket och fiskerinäringen.
+
+           Införsel av vattenlevande djur till Sverige från tredjeland
+
+           Särskilda bestämmelser avseende sjukdomar hos vattenlevande djur för
+           vilka Sverige har vidtagit nationella åtgärder enligt artikel 226 i
+           Europaparlamentets och rådets förordning (EU) 2016/429
+
+           37 § Bestämmelserna i 38–44 §§ ska tillämpas i fråga om vårviremi hos
+           karp (SVC), infektiös pankreasnekros (IPN) och renibakterios (BKD) vid
+           införsel av vattenlevande djur och produkter av animaliskt ursprung från
+           andra vattenlevande djur än levande vattenlevande djur till de område i
+           Sverige som framgår av bilagorna I och II i kommissionens genomförande-
+           beslut (EU) 2021/260.
+
+           38 § Vattenlevande djur av mottagliga arter enligt bilaga XXIX i kommis-
+           sionens delegerade förordning (EU) 2020/692 av den 30 januari 2020 om
+           komplettering av Europaparlamentets och rådets förordning (EU) 2016/429
+           vad gäller bestämmelser för införsel till unionen samt förflyttning och
+           hantering efter införsel av sändningar av vissa djur, avelsmaterial och pro-
+           dukter av animaliskt ursprung81 inklusive regnbåge (Oncorhynchus mykiss)
+           för IPN samt produkter av dessa får föras in i eller transiteras genom Sverige
+           om de kommer från ett sjukdomsfritt tredjeland, territorium, zon eller
+           anläggningskrets däri. Dessutom ska kraven i artiklarna 166–174 och 176 i
+           samma förordning vara uppfyllda.
+
+               Sändningen ska åtföljas av ett djurhälsointyg som utfärdats i enlighet
+           med förlaga till djurhälsointyg i kommissionens genomförandeförordning
+           (EU) 2020/2236 och som visar att djurhälsokraven är uppfyllda.
+
+                 81 EUT L 174, 3.6.2020, s. 379, ELI: http://data.europa.eu/eli/reg_del/2020/692/oj (Celex 32020R0692).
+
+                                                                                                                   35
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          39 § Införsel av vattenlevande djur av mottagliga arter enligt bilaga XXIX
+                                          i kommissionens delegerade förordning (EU) 2020/692 inklusive regnbåge
+                                          (Oncorhynchus mykiss) för IPN samt produkter av dessa från ett tredjeland
+                                          eller territorium eller zon eller anläggningskrets däri som inte är fritt från
+                                          SVC, IPN och BKD får ske om kraven i artiklarna 166–174 och 176 samma
+                                          förordning är uppfyllda och sändningen uppfyller villkoren i 40–44 §§.
+
+                                          40 § Djuren ska komma från en anläggning i avsändarlandet där
+                                              1. avsändande anläggning har genomgått minst två hälsoinspektioner per
+
+                                          år under de senaste två åren,
+                                              2. 30 stycken fiskar per avsändande anläggning har provtagits minst en
+
+                                          gång per år för SVC, IPN och BKD,
+                                              3. den senaste provtagningen har gjorts inom en och en halv månad innan
+
+                                          införsel till Sverige och
+                                              4. samtliga provresultat enligt punkterna 2 och 3 har varit negativa.
+                                              Provtagning och diagnostik av SVC-virus ska ske i enlighet med kapitlet
+
+                                          om SVC i WOAH:s Manual of Diagnostic Tests for Aquatic Animals.
+                                          Provtagning och diagnostik av IPN-virus ska ske i enlighet med del II kapitel
+                                          1 avsnitt 5 i bilaga VI i kommissionens delegerade förordning (EU)
+                                          2020/689. Provtagning och diagnostik av BKD-bakterien ska ske i enlighet
+                                          med vetenskapligt vedertagen metodik som Jordbruksverket beslutat.
+
+                                              Proverna ska undersökas i ett laboratorium som använder de diagnos-
+                                          metoder och förfaranden som godkänts av Europeiska unionens
+                                          referenslaboratorium för den aktuella sjukdomen. (SJVFS 2022:23).
+
+                                          41 § Ingående vatten till anläggningen i avsändarlandet som djuren
+                                          kommer från ska, naturligt eller genom behandling, vara fritt från smitta som
+                                          kan överföras till vattenlevande djur.
+
+                                          42 § Vattenlevande djur som ska förflyttas får inte ha vaccinerats mot de
+                                          sjukdomar som avses i 37 §.
+
+                                          43 § Det ska finnas naturliga eller konstgjorda barriärer mot närliggande
+                                          vattendrag som hindrar vattenlevande djur från att komma in i eller lämna
+                                          den avsändande anläggningen, inbegripet åtgärder mot översvämning eller
+                                          infiltration av vatten från närliggande vattendrag.
+
+                                          44 § Dokumentation som visar att villkoren 3943 §§ är uppfyllda ska
+                                          följa sändningen samt visas upp vid kontroll.
+
+                                          Särskilda bestämmelser om införsel till Sverige från tredjeland av icke
+                                          förtecknade arter
+
+                                          45 § Vattenlevande djur av icke förtecknade arter får endast föras in till
+                                          Sverige från tredjeländer som
+
+                                              1. är medlemmar av Världsorganisationen för djurens hälsa (WOAH),
+                                          eller
+
+                                                 36
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+               2. är desamma som förtecknas i bilaga XXI i kommissionens genom-
+           förandeförordning (EU) 2021/404 av den 24 mars 2021 om fastställande av
+           förteckningar över tredjeländer, territorier eller zoner däri från vilka djur,
+           avelsmaterial och produkter av animaliskt ursprung får föras in till unionen
+           i enlighet med Europaparlamentets och rådets förordning (EU) 2016/429.82
+           (SJVFS 2022:23).
+
+           46 § Sändningar av de djur som avses i 45 §
+               1. ska åtföljas av ett djurhälsointyg, som motsvarar det som finns i bilaga
+
+           II i kommissionens genomförandeförordning (EU) 2020/2236, som är
+           utfärdat av en officiell veterinär,
+
+               2. ska uppfylla samtliga krav i djurhälsointyget som inte enbart är
+           tillämpliga för förtecknade arter, och
+
+               3. får endast föras in till unionen om följande gäller för djuren i sänd-
+           ningen:
+
+               a) djuren är inte djur som ska avlivas inom ramen för ett nationellt
+           program som genomförs i ursprungstredjelandet eller ursprungsterritoriet
+           för att utrota sjukdomar,
+
+               b) djuren visade inte några symtom på överförbara sjukdomar vid
+           tidpunkten för lastning för avsändande till Sverige, samt
+
+               c) djuren har sitt ursprung i en anläggning som vid tidpunkten för
+           avsändande från anläggningen till Sverige inte omfattades av nationella
+           restriktioner av djurhälsoskäl eller på grund av onormal dödlighet vars orsak
+           inte har kunnat fastställas. (SJVFS 2022:23).
+
+           47 § Sändningar av vattenlevande djur av icke förtecknade arter får endast
+           föras in till Sverige från tredjeländer om de vattenlevande djuren i sänd-
+           ningen uppfyller följande krav:
+
+               1. De har inte lossats, flyttats till ett annat transportmedel eller lossats
+           från sin behållare vid transport med flyg, båt, järnväg eller på väg, och det
+           vatten i vilket de transporteras har inte bytts i ett tredjeland som inte
+           uppfyller villkoren i 45 §.
+
+               2. De har inte transporterats under förhållanden som har äventyrat deras
+           hälsa, särskilt
+
+               a) ska de, i tillämpliga fall, ha lastats och transporterats i vatten som inte
+           försämrar deras hälsa,
+
+               b) ska transportmedlet och behållarna ha utformats på ett sådant sätt att
+           deras hälsa inte äventyras under transporten, och
+
+               c) ska behållaren eller brunnbåten ha rengjorts och desinficerats före
+           lastning för avsändande till Sverige.
+
+               3. Från lastningen på ursprungsanläggningen fram till ankomsten till
+           Sverige får de inte ha transporterats i samma vatten eller behållare eller
+
+                 82 EUT L 114, 31.3.2021, s. 1, ELI: http://data.europa.eu/eli/reg_impl/2021/404/oj (Celex 32021R0404).
+
+                                                                                                                   37
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          brunnbåt som vattenlevande djur med sämre hälsa eller som inte var avsedda
+                                          för införsel till Sverige.
+
+                                              4. Efter införseln till Sverige ska sändningar av vattenlevande djur av
+                                          icke för-tecknade arter
+
+                                              a) transporteras direkt till destinationen, och
+                                              b) hanteras på lämpligt sätt för att säkerställa att naturliga vatten inte för-
+                                          orenas. (SJVFS 2022:23).
+
+                                          Utsättning i naturen av vattenlevande djur från tredjeland
+
+                                          48 § Aktörer som för in vattenlevande djur från tredjeland för utsättning i
+                                          naturen ska söka tillstånd hos länsstyrelsen enligt 2 kap. 16 § förordningen
+                                          (1994:1716) om fisket, vattenbruket och fiskerinäringen. (SJVFS 2022:23).
+
+                                       4 kap. Sällskapsdjur
+
+                                          Allmänna bestämmelser
+
+                                          1 § Detta kapitel innehåller bestämmelser om förflyttningar utan kommer-
+                                          siellt syfte av sällskapsdjur från Europeiska unionen, tredjeländer eller
+                                          territorier till Sverige såsom dessa definieras i artikel 4.11 och 4.14 i
+                                          Europaparlamentets och rådets förordning (EU) 2016/429. Tillämpliga
+                                          bestämmelser finns även i del I och del VI i samma förordning och i följande
+                                          förordningar
+
+                                              1. kommissionens delegerade förordning (EU) 2026/131 av den 20
+                                          januari 2026 om komplettering av Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 vad gäller djurhälsokrav vid förflyttning av
+                                          sällskapsdjur utan kommersiellt syfte83,
+
+                                              2. kommissionens delegerade förordning (EU) 2019/2035 av den 28 juni
+                                          2019 om komplettering av Europaparlamentets och rådets förordning (EU)
+                                          2016/429 vad gäller bestämmelser om anläggningar som håller landlevande
+                                          djur och kläckerier samt om spårbarhet för vissa hållna landlevande djur och
+                                          kläckägg84,
+
+                                              3. kommissionens delegerade förordning (EU) 2019/2122 av den 10
+                                          oktober 2019 om komplettering av Europaparlamentets och rådets
+                                          förordning (EU) 2017/625 vad gäller vissa kategorier av djur och varor som
+                                          är undantagna från offentlig kontroll vid gränskontrollstationer, särskild
+                                          kontroll av passagerares personliga bagage och små sändningar av varor
+                                          som sänds till fysiska personer och som inte är avsedda att släppas ut på
+                                          marknaden och om ändring av kommissionens förordning (EU) nr
+                                          142/201185,
+
+                                              4. kommissionens delegerade förordning (EU) 2020/688 av den 17
+                                          december 2019 om komplettering av Europaparlamentets och rådets
+
+                                                             83 EUT L, 2026/131, 27.3.2026, ELI: http://data.europa.eu/eli/reg_del/2026/131/oj (Celex 32026R0131).
+                                                             84 EUT L 314, 5.12.2019, s. 115, ELI: http://data.europa.eu/eli/reg_del/2019/2035/oj, (Celex 32019R2035).
+                                                             85 EUT L 321, 12.12.2019, s. 45, ELI: http://data.europa.eu/eli/reg_del/2019/2122/oj, (Celex 32019R2122).
+
+                                                 38
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           förordning (EU) 2016/429 vad gäller djurhälsokrav för förflyttningar av
+           landlevande djur och kläckägg inom unionen86, och
+
+               5. kommissionens delegerade förordning (EU) 2020/692 av den 30
+           januari 2020 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2016/429 vad gäller bestämmelser för införsel till unionen
+           samt förflyttning och hantering efter införsel av sändningar av vissa djur,
+           avelsmaterial och produkter av animaliskt ursprung87.
+
+               Bestämmelser om införsel och förflyttning av djur som inte omfattas av
+           detta kapitel finns i Europaparlamentets och rådets förordning (EU)
+           2016/429, till denna förordning antagna genomförandeförordningar och
+           delegerade förordningar samt i nationella bestämmelser som kompletterar
+           nämnda förordningar. (SJVFS 2026:8).
+
+           Införselorter
+
+           2 §88 Införsel av sällskapsdjur från andra tredjeländer och territorier än de
+           som anges i bilaga I till kommissionens genomförandeförordning (EU)
+           2026/636 av den 20 mars 2026 om antagande av förteckningar över
+           tredjeländer eller territorier som uppfyller vissa villkor för förflyttningar av
+           sällskapsdjur utan kommersiellt syfte89 får endast ske via flygplatserna
+           Stockholm-Arlanda och Göteborg-Landvetter. (SJVFS 2026:8).
+
+           2 a § Jordbruksverket kan bevilja undantag från kravet på införsel via
+           Stockholm-Arlanda eller Göteborg-Landvetter enligt 2 § för hundar som
+           förflyttas av militärpersonal, brottsbekämpande personal eller sök- och
+           räddningsteam. Detta framgår av artikel 15 i kommissionens delegerade
+           förordning (EU) 2026/131.
+
+               Av artikel 15 i kommissionens delegerade förordning (EU) 2026/131
+           framgår att ansökan om ett sådant undantag ska göras av ägaren, en
+           auktoriserad person eller den ansvariga enheten, samt att undantag måste ha
+           beviljats innan införseln kan ske. Ansökan om undantag ska göras skriftligen
+           till Jordbruksverket. Beslut om undantag kan förenas med villkor. (SJVFS
+           2026:8).
+
+           2 b § En ansökan enligt 2 a § för sök- och räddningshundar som inte tillhör
+           militära eller brottsbekämpande myndigheter ska, utöver vad som följer av
+           förvaltningslagen (2017:900), innehålla
+
+               1. hundens identitetsnummer,
+               2. önskad införselort,
+               3. önskat införseldatum, och
+               4. avsändningsland.
+
+                 86 EUT L 174, 3.6.2020, s. 140, ELI: http://data.europa.eu/eli/reg_del/2020/688/oj, (Celex 32020R068).
+                 87 EUT L 174, 3.6.2020, s. 379, ELI: http://data.europa.eu/eli/reg_del/2020/692/oj, (Celex 32020R0692).
+                 88 Ändringen innebär bland annat att andra stycket tas bort.
+                 89 EUT L, 2026/636, 27.3.2026, ELI: http://data.europa.eu/eli/reg_impl/2026/636/oj (Celex 32026R0636).
+
+                                                                                                                   39
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              Ansökan ska ha kommit in till Jordbruksverket senast tre arbetsdagar
+                                          innan hunden önskas föras in i landet. (SJVFS 2026:8).
+
+                                          2 c § En ansökan enligt 2 a § för hundar som tillhör militära eller
+                                          brottsbekämpande myndigheter ska, utöver vad som följer av
+                                          förvaltningslagen (2017:900), innehålla
+
+                                              1. hundens identitetsnummer,
+                                              2. önskad införselort,
+                                              3. önskat införseldatum,
+                                              4. avsändningsland, och
+                                              5. i de fall sökande tillhör annan myndighet än svenska myndigheter,
+                                          samtycke från myndighetens svenska motsvarighet. (SJVFS 2026:8).
+
+                                          2 d § Militära eller brottsbekämpande myndigheter kan för myndighetens
+                                          hundar skriftligen ansöka hos Jordbruksverket om ett undantag enligt 2 a §
+                                          som gäller för flera införseltillfällen under en begränsad tid, dock längst ett
+                                          år. En ansökan ska, utöver vad som följer av förvaltningslagen (2017:900),
+                                          innehålla
+
+                                              1. vilken myndighet som ansöker om undantag,
+                                              2. lista över de platser där införsel önskas ske,
+                                              3. tidsperioden när undantaget önskas gälla, och
+                                              4. i de fall sökande tillhör annan myndighet än svenska myndigheter,
+                                          samtycke från myndighetens svenska motsvarighet.
+                                              Ansökan ska ha kommit in till Jordbruksverket senast 30 dagar innan
+                                          första önskade införseltillfället. (SJVFS 2026:8).
+
+                                          Hantering av dokument
+
+                                          3 § Införselhandlingar ska sparas i sex månader efter införseltillfället och
+                                          kunna uppvisas i original vid offentlig kontroll.
+
+                                          Villkor för införsel av hundar, katter och illrar från Norge
+
+                                          4 § Hundar, katter och illrar får föras in till Sverige från Norge under
+                                          förutsättning att
+
+                                              1. de är identitetsmärkta enligt artikel 7 i kommissionens delegerade
+                                          förordning (EU) 2026/131,
+
+                                              2. de har ett pass enligt artikel 11 i kommissionens delegerade förordning
+                                          (EU) 2026/131, och
+
+                                              3. de inte har förts in till Norge i strid med norsk lagstiftning. (SJVFS
+                                          2026:8).
+
+                                                 40
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           Villkor för förflyttning och införsel av andra sällskapsdjur än hund,
+           katt och iller
+
+           Förflyttning och införsel av fåglar
+
+           5 §90 Högst fem fåglar får föras in som sällskapsdjur till Sverige från andra
+           medlemsstater, Andorra, Färöarna, Grönland, Island, Liechtenstein,
+           Monaco, Norge, San Marino, Schweiz eller Vatikanstaten.
+
+               Vid införsel av fler än fem fåglar från sådana länder som anges i första
+           stycket ska bestämmelserna i del IV och V i Europaparlamentets och rådets
+           förordning (EU) 2016/429 samt underakter till denna tillämpas. (SJVFS
+           2026:8).
+
+           Förflyttning och införsel av gnagare
+
+           6 § Högst fem gnagare får föras in till Sverige från andra medlemsstater,
+           tredjeländer eller territorier under förutsättning att de är uppfödda i och
+           sedan födseln hållits i fångenskap.
+
+               Vid införsel av fler än fem gnagare ska bestämmelserna i del IV och V i
+           Europaparlamentets och rådets förordning (EU) 2016/429 samt underakter
+           till denna tillämpas.
+
+           Förflyttning och införsel av kaniner
+
+           7 § Högst fem kaniner får föras in till Sverige från andra medlemsstater,
+           tredjeländer eller territorier, under förutsättning att de är uppfödda i och
+           sedan födseln hållits i fångenskap.
+
+               När fler än fem kaniner förs in ska bestämmelserna i del IV och V i
+           Europaparlamentets och rådets förordning (EU) 2016/429 samt underakter
+           till denna tillämpas.
+
+           Förflyttning och införsel av kräldjur och groddjur
+
+           8 § Högst fem groddjur och kräldjur får föras in till Sverige från andra
+           medlemsstater, tredjeländer eller territorier, under förutsättning att djuren är
+           uppfödda i och sedan födseln hållits i fångenskap.
+
+               När fler än fem groddjur och kräldjur förs in ska bestämmelserna i del IV
+           och V i Europaparlamentets och rådets förordning (EU) 2016/429 samt
+           underakter till denna tillämpas.
+
+           Förflyttning och införsel av ryggradslösa djur
+
+           9 § Ryggradslösa djur får föras in till Sverige som sällskapsdjur från andra
+           medlemsstater, tredjeländer eller territorier.
+
+                 90 Ändringen innebär att tredje stycket tas bort.
+
+                                                                                                                   41
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                          Förflyttning och införsel av vattenlevande prydnadsdjur
+
+                                          10 § Vattenlevande prydnadsdjur får föras in till Sverige som sällskaps-
+                                          djur från andra medlemsstater, tredjeländer eller territorier under förutsätt-
+                                          ning att
+
+                                              1. djuren endast används i icke-kommersiella akvarier utan kontakt med
+                                          naturliga vattendrag,
+
+                                              2. djuren inte tillhör en förtecknad art för en förtecknad sjukdom som
+                                          avses i artikel 9.1 d i Europaparlamentets och rådets förordning (EU)
+                                          2016/429 eller en art för vilken Sverige har vidtagit nationella åtgärder enligt
+                                          artikel 226 i samma förordning,
+
+                                              3. djuren inte har visat några symtom på sjukdom och det inte har före-
+                                          kommit någon onormal dödlighet vars orsak inte har kunnat fastställas i
+                                          avsändaranläggningen eller i livsmiljön djuren kommer ifrån de senaste
+                                          72 timmarna före avsändning och
+
+                                              4. alla nödvändiga åtgärder vidtas för att se till att djuren transporteras
+                                          direkt från ursprungsplatsen till den slutliga destinationen.
+
+                                              Införsel eller förflyttning av vattenlevande prydnadsdjur som sällskaps-
+                                          djur och som inte uppfyller kraven i första stycket 2 får ske om följande krav
+                                          är uppfyllda:
+
+                                              1. djurägaren vidtar förebyggande åtgärder för att säkerställa att införseln
+                                          eller förflyttningen av de vattenlevande prydnadsdjuren inte utgör en risk
+                                          för att förtecknade sjukdomar som avses i artikel 9.1 d, nya sjukdomar och
+                                          sjukdomar för vilken Sverige har vidtagit nationella åtgärder enligt artikel
+                                          226 i Europaparlamentets och rådets förordning (EU) nr 2016/429 sprids till
+                                          vattenlevande djur på destinationen,
+
+                                              2. djuren transporteras på ett sådant sätt att transporten inte orsakar
+                                          potentiell spridning av förtecknade sjukdomar som avses i artikel 9.1 d under
+                                          transporten och på destinationen, och
+
+                                              3. när det gäller införsel från ett tredjeland eller territorium, att djuren
+                                          kommer från ett land som uppfyller kraven för införsel av vattenlevande djur
+                                          i enlighet med artikel 170 i kommissionens delegerade förordning (EU) nr
+                                          2020/692.
+
+                                       5 kap. Övriga bestämmelser
+
+                                          1 §91 Om det finns särskilda skäl kan Jordbruksverket medge undantag från
+                                          bestämmelserna i 2 kap. 4–7, 12–15, 23 och 59–64 §§, 3 kap. 9–14, 18, 20–
+                                          27, 31–35 och 37–47 §§ samt 4 kap. 2 b–2 d, 6–8 och 10 §§.
+
+                                              Om det finns särskilda skäl kan Jordbruksverket besluta att en lägre avgift
+                                          ska betalas än den som anges i 2 kap. 11 § och 3 kap. 15 § första stycket 2.
+                                           (SJVFS 2026:8).
+
+                                                             91 Ändringen innebär bland annat att tredje stycket tas bort.
+
+                                                 42
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                    SJVFS 2026:8
+
+           Ikraftträdande- och övergångsbestämmelser
+               1. Denna författning92 träder i kraft den 21 april 2021. Det allmänna rådet
+
+           ska börja gälla samma dag.
+               2. Anläggningar och aktörer som har tillstånd enligt 2 kap. 16 § förord-
+
+           ningen (1994:1716) om fisket, vattenbruket och fiskerinäringen före den
+           21 april 2021 ska anses vara registrerade respektive godkända i enlighet med
+           Europaparlamentets och rådets förordning (EU) nr 2016/429 om överförbara
+           djursjukdomar och om ändring och upphävande av vissa akter med avseende
+           på djurhälsa (”djurhälsolag”).
+
+               3. Genom författningen upphävs
+               a) Statens jordbruksverks föreskrifter (SJVFS 1996:24) om införsel av
+           vissa djur samt sperma, ägg och embryon från vissa djur (saknr. J 11),
+               b) Statens jordbruksverks föreskrifter (SJVFS 2006:42) om djurhälso-
+           regler för import och transitering av vissa levande hov- och klövdjur (saknr.
+           J 11a),
+               c) Statens jordbruksverks föreskrifter (SJVFS 2011:49) om införsel av
+           sällskapsdjur och hund- och kattsperma samt hundar, katter och illrar av-
+           sedda för handel (saknr. J 13),
+               d) Statens jordbruksverks föreskrifter (SJVFS 2018:42) om införsel av
+           hästdjur (saknr. J 17),
+               e) Statens jordbruksverks föreskrifter (SJVFS 1998:70) om införsel av
+           nöt-kreatur och svin (saknr. J 18),
+               f) Statens jordbruksverks föreskrifter (SJVFS 1994:224) om införsel av
+           får och getter (saknr. J 20),
+               g) Statens jordbruksverks föreskrifter (SJVFS 2002:67) om införsel av
+           embryon och sperma från nötkreatur samt sperma från gris (saknr. J 21),
+               h) Statens jordbruksverks föreskrifter (SJVFS 1994:223) om införsel av
+           fjäderfä och kläckägg (saknr. J 22),
+               i) Lantbruksstyrelsens kungörelse med anvisningar för fjäderfäkarantän
+           (LSFS 1980:8) (saknr. J 27),
+               j) Statens jordbruksverks föreskrifter (SJVFS 1996:25) om veterinära
+           kontroller m.m. vid handel med länder som ingår i Europeiska unionen (EU)
+           (saknr. J 29),
+               k) Statens jordbruksverks föreskrifter (SJVFS 2004:19) om in- och ut-
+           försel av produkter av animaliskt ursprung och andra produkter som kan
+           sprida smittsamma sjukdomar till djur (saknr. J 30),
+               l) Statens jordbruksverks föreskrifter (SJVFS 1999:134) om veterinära
+           kontroller av levande djur som förs in från tredje land till Europeiska
+           unionen (EU), och Norge (saknr. J 34),
+               m) Statens jordbruksverks föreskrifter (SJVFS 1999:135) om veterinära
+           kontroller av produkter som förs in från tredje land till Europeiska unionen
+           (EU), Andorra, Färöarna och Norge och, vad avser fiskprodukter, Island
+           (saknr. J 35),
+
+                 92 SJVFS 2021:13.
+
+                                                                                                                   43
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                 SJVFS 2026:8
+
+                                              n) Statens jordbruksverks föreskrifter (SJVFS 1998:19) om avgifter för
+                                          handläggning av ärenden enligt förordningen (1994:1830) om införsel av
+                                          levande djur m.m. (saknr. J 50),
+
+                                              o) Statens jordbruksverks föreskrifter (SJVFS 2004:93) om fastställande
+                                          av djurhälsoregler för produktion, bearbetning, distribution och införsel av
+                                          produkter av animaliskt ursprung avsedda att användas som livsmedel
+                                          (saknr. J 65),
+
+                                              p) Statens jordbruksverks föreskrifter (SJVFS 2018:41) om utförsel av
+                                          hästdjur till länder som ingår i Europeiska unionen (EU), Andorra, Färöarna
+                                          samt Norge (saknr. J 131),
+
+                                              q) Statens jordbruksverks föreskrifter (SJVFS 1995:70) om utförsel av
+                                          vissa djur samt sperma, ägg och embryon från vissa djur till länder inom
+                                          Europeiska unionen (EU) samt till länder som har införlivat EU:s veterinära
+                                          lagstiftning (saknr. J 133),
+
+                                              r) Statens jordbruksverks föreskrifter (SJVFS 1999:77) om utförsel av
+                                          nöt-kreatur och gris till länder som ingår i Europeiska unionen (EU) samt
+                                          till Andorra, Färöarna och Norge (saknr. J136),
+
+                                              s) Statens jordbruksverks föreskrifter (SJVFS 1995:8) om utförsel av får
+                                          och getter till länder som ingår i Europeiska unionen (EU) och till Norge
+                                          (saknr. J 137),
+
+                                              t) Statens jordbruksverks föreskrifter (SJVFS 2002:68) om utförsel av
+                                          embryon och sperma från nötkreatur samt sperma från gristill länder som
+                                          ingår i Europeiska unionen (EU) och till Andorra, Färöarna, Norge samt
+                                          Schweiz (saknr. J 138),
+
+                                              u) Statens jordbruksverks föreskrifter (SJVFS 2013:27) om utförsel av
+                                          fjäderfä och kläckägg till länder som ingår i Europeiska unionen (EU),
+                                          Andorra, Färöarna, Norge och Schweiz samt till tredje land (saknr. J 139),
+
+                                              v) Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2007:13)
+                                          om märkning och registrering av svin (saknr. K 28),
+
+                                              w) Statens jordbruksverks föreskrifter och allmänna råd (SJVFS
+                                          2007:14) om märkning och registrering av får och getter, (saknr. K29),
+
+                                              x) Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2007:12)
+                                          om märkning och registrering av nötkreatur (saknr. K30),
+
+                                              y) Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2006:11)
+                                          om registrering av anläggningar med fjäderfän,
+
+                                              z) Statens jordbruksverks föreskrifter (SJVFS 2014:4) om djurhälsokrav
+                                          för djur och produkter från vattenbruk, samtliga paragrafer förutom 3 kap.
+                                          1–5 §§ (saknr. K 41), samt
+
+                                              å) Statens jordbruksverks föreskrifter (SJVFS 1995:71) om utförsel av
+                                          vattenbruksdjur till länder inom Europeiska unionen (EU) samt till Island
+                                          och Norge (saknr. J 135).
+
+                                                 44
+
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                      SJVFS 2026:8
+
+Denna författning93 träder i kraft den 22 november 2021. Bestämmelserna
+ska tillämpas från och med den 17 oktober 2021.
+
+   1. Denna författning94 träder i kraft den 1 september 2024.
+   2. Äldre föreskrifter gäller fortfarande i fråga om förflyttning av
+registrerade hästdjur mellan Sverige, Danmark, Finland och Norge som har
+påbörjats före ikraftträdandet.
+
+   1. Dessa föreskrifter95 träder i kraft den 19 januari 2026. Det allmänna
+rådet ska börja gälla den 19 januari 2026.
+
+   2. Bestämmelserna i 2 kap. 44 d och 44 e §§ i den nya lydelsen tillämpas
+första gången den 31 mars 2026.
+
+   1. Dessa föreskrifter96 träder i kraft den 5 juni 2026.
+   2. Bestämmelsen i 1 kap. 2 § i den nya lydelsen och 5 kap. 1 §, såvitt
+avser att tredje stycket tas bort, tillämpas första gången den 1 juli 2026.
+
+OLOF JOHANSSON
+
+                Ellen Krantz
+                Djurinförselenheten
+
+                 93 SJVFS 2021:33.
+                 94 SJVFS 2024:18.
+                 95 SJVFS 2025:37.
+                 96 SJVFS 2026:8.
+
+                                                                                                                   45
+
+Godkänd 2026-05-21 av Olof Johansson
+SJVFS 2026:8
+Bilaga 1
+Raslista
+
+Bilaga 1
+Raslista
+
+Kod Ras                                      Kod Ras
+
+01 SRB (Svensk röd & vit boskap) 31 Brown Swiss
+
+02 SLB (Svensk låglands boskap) 32 Texas Longhorn
+
+03 SKB (Svensk kullig boskap)                33 Salers
+
+04 SJB (Svensk Jersey boskap)                34 Bazadaise
+
+05 SAB (Svensk Ayrshire boskap) 35 Murray Grey
+
+06 RB (Röd dansk boskap)                     36 Stabiliser
+
+08 Hereford                                  37 Guernsey
+
+09 Charolais                                 38 Lakenvelder
+
+11 Aberdeen Angus                            39 Australian Lowline
+
+12 Limousin                                  40 Rödkulla
+
+14 Simmental                                 41 Fjällko
+
+16 Highland Cattle                           42 Väneko
+
+17 Belted Galloway                           43 Bohuskulla
+
+18 Blonde d’Aquitaine                        44 Ringamålako
+
+19 Dexter                                    50 Telemarkfe
+
+20 Galloway                                  51 Vestlandsk fjordfe
+
+21 Tiroler Grauvieh                          52 Dølafe
+
+22 Piemontese                                53 Pinzgauer
+
+23 Belgisk blå och vit boskap                54 Finsk boskap
+
+24 Gelbvieh                                  55 Pustertaler
+
+25 Chianina                                  90 Bison bison (amerikansk
+                                                      bison)
+
+26 South Devon                               91 Bubalus bubalus (buffel,
+                                                      vattenbuffel)
+
+27 Montbéliard                               92 Zebu
+
+28 Fleckvie                                  93 Jak
+
+29 Wagyu                                     99 Korsning / obestämbar
+                                                      ras
+
+30 Dansk Korthorn
+
+                                         46
+Godkänd 2026-05-21 av Olof Johansson
+                                                                  SJVFS 2026:8
+                                                                          Bilaga 2
+
+           Koder som används vid identifiering och registrering av djur
+
+Bilaga 2
+Koder som används vid identifiering och registrering av djur
+
+Kod        Land            Kod
+SE 000001  Island          SE 000031
+SE 000002  Norge           SE 000032
+SE 000003  Finland         SE 000033
+SE 000004  Danmark         SE 000034
+SE 000006  Nederländerna   SE 000035
+SE 000007  Belgien         SE 000040
+SE 000008  Luxemburg       SE 000041
+SE 000009  Tyskland        SE 000050
+SE 000011  Frankrike       SE 000051
+SE 000013  Spanien         SE 000052
+SE 000014  Portugal        SE 000053
+SE 000015  Italien         SE 000054
+SE 000016  Schweiz         SE 000055
+SE 000017  Österrike       SE 000056
+SE 000018  Grekland        SE 000060
+SE 000019  Irland          SE 000061
+SE 000020  Storbritannien  SE 000080
+SE 000021  Polen           SE 000081
+SE 000022  Estland         SE 000082
+SE 000023  Lettland
+SE 000024  Litauen
+SE 000025  Ungern
+SE 000026  Tjeckien
+SE 000027  Slovakien
+SE 000028  Slovenien
+SE 000029  Cypern
+
+                                                                                                                            47
+Godkänd 2026-05-21 av Olof Johansson
+SJVFS 2026:8
+Bilaga 3
+Provtagning avseende salmonella av daggamla kycklingar, avelsfjäderfän samt fjäderfän
+avsedda för slakt
+
+Bilaga 3
+Provtagning avseende salmonella av daggamla kycklingar,
+avelsfjäderfän samt fjäderfän avsedda för slakt
+
+Provtagningen ska omfatta samtliga serotyper av salmonella.
+   Kycklingar för uppfödning av avelsfjäderfä ska provtas åtminstone vid fyra
+
+veckors ålder och vad gäller kycklingar avsedda för äggproduktion två veckor
+före värpstart.
+
+   Avelsfjäderfä ska provtas minst varannan vecka under värpperioden.
+
+Provtagningsmetod för kycklingar för uppfödning av avelsfjäderfä och
+fjäderfän avsedda för slakt
+
+   Provtagningen ska bestå av ett samlingsprov som utgörs av enskilda träck-
+prover som vart och ett väger minst ett gram. Dessa ska tas slumpmässigt på flera
+platser där djuren hålls eller om djuren har tillgång till flera byggnader inom
+samma anläggning ska prov tas från varje grupp av byggnader där de hålls.
+
+   Antal platser där enskilda träckprover ska tas ut till ett samlingsprov framgår
+av tabell 1.
+
+Tabell 1                                     Antal träckprov per djurutrymme eller
+  Antal djur per djurutrymme                 grupp av byggnader inom anläggningen
+                                             (samma som antalet djur dock högst 20)
+  1-24                                       20
+  25-29                                      25
+  30-39                                      30
+  40-49                                      35
+  50-59                                      40
+  60-89                                      50
+  90-199                                     55
+  200-499                                    60
+  500 eller fler
+
+Provtagningsmetod för avelsfjäderfä
+
+I avelsbesättningar, vars ägg kläcks vid ett kläckeri med en sammanlagd
+kläckningskapacitet som är mindre än 1 000 ägg, ska proven tas inom anlägg-
+ningen. Provtagningen ska bestå av ett samlingsprov som utgörs av enskilda
+träckprover som vart och ett väger minst ett gram. Dessa ska tas slumpmässigt
+på flera platser där djuren hålls eller om djuren har tillgång till flera byggnader
+inom samma anläggning ska prov tas från varje grupp av byggnader där de hålls.
+
+                                         48
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                                            SJVFS 2026:8
+                                                                                                                    Bilaga 3
+
+                  Provtagning avseende salmonella av daggamla kycklingar, avelsfjäderfän samt fjäderfän
+                                                                                                          avsedda för slakt
+
+             Det antal platser där enskilda träckprover ska tas ut till ett samlingsprov framgår
+             av tabell 1.
+
+                 I avelsbesättningar, vars ägg har kläckts vid ett kläckeri med en sammanlagd
+             kläckningskapacitet av mer än 1 000 ägg, ska provtagning ske vid kläckeriet och
+             de ska från varje avelsbesättning bestå av:
+
+                 a. från varje avelsflock ska samlingsprov tas bestående av mekonium från 250
+             kycklingar som har kläckts från ägg som har levererats till kläckeriet, eller
+
+                 b. från varje avelsflock ska prover tas av kroppar från 50 kycklingar som har
+             dött före kläckningen eller som har kläckts från ägg som levererats till kläckeriet.
+
+                 Provtagning enligt punkt a-b ska även ske från avelsbesättningar som består
+             av mindre än 250 fåglar vars ägg har kläckts i kläckerier med en sammanlagd
+             kapacitet av mer än 1 000 ägg.
+
+                 Var åttonde vecka ska provtagningen ersättas med officiell provtagning.
+             Mikrobiologisk undersökning
+             Den mikrobiologiska undersökningen ska omfatta samtliga salmonellaserotyper
+             och ska utföras enligt Internationella standardiseringsorganisationens
+             standardmetod ISO 6579, eller med den metod som beskrivs av Nordisk
+             Metodikkommitté för Livsmedel (NMKL-metod nr 71).
+
+                 Om medlemsstaterna är oeniga om analysresultaten ska Internationella
+             Standardiseringsorganisationens standardmetod ISO 6579 anses vara referens-
+             metod.
+
+                                                                                                                            49
+Godkänd 2026-05-21 av Olof Johansson
+                                         SJVFS 2026:8
+                                         Bilaga 4
+                                         Provtagning avseende värphöns
+
+                                Bilaga 4
+                                Provtagning avseende värphöns
+                                   Provtagningen ska omfatta följande invasiva serotyper:
+
+                                       1. Salmonella gallinarum
+                                       2. Salmonella pullorum
+                                       3. Salmonella enteritidis
+                                       4. Salmonella berta
+                                       5. Salmonella typhimurium
+                                       6. Salmonella thompson
+                                       7. Salmonella infantis
+                                   Provtagningsmetod för värphöns
+                                   Provtagningen ska bestå av ett samlingsprov som utgörs av enskilda träckprover
+                                   som vart och ett väger minst ett gram. Dessa ska tas slumpmässigt på flera platser
+                                   där djuren hålls eller om djuren har tillgång till flera byggnader inom samma
+                                   anläggning ska prov tas från varje grupp av byggnader där de hålls.
+                                       Antalet prov ska med en tillförlitlighet på 95 % möjliggöra att en salmonella-
+                                   förekomst på 5 % upptäcks.
+                                   Mikrobiologisk undersökning
+                                   Den mikrobiologiska undersökningen ska utföras enligt Internationella stan-
+                                   dardiseringsorganisationens standardmetod ISO 6579, eller med den metod som
+                                   beskrivs av Nordisk Metodikkommitté för Livsmedel (NMKL-metod nr 71).
+                                       Om medlemsstaterna är oeniga om analysresultaten ska Internationella
+                                   Standardiseringsorganisationens standardmetod ISO 6579 anses vara referens-
+                                   metod.
+
+                                         50
+Godkänd 2026-05-21 av Olof Johansson
+                                                                                           Östertälje Tryckeri AB, Skarpnäck, 2026
+
+                                                                                                                            51
+Godkänd 2026-05-21 av Olof Johansson
+
