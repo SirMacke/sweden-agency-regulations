@@ -82,9 +82,10 @@ hand will cost more than the scan itself.
 12. **Releases (Max, 10 Dec):** too many versions. No release per batch; findings go to `main` and the page
    without one. Next release at a real milestone (end of Phase 2) or at most once a week, summarising all batches
    since. Existing releases stay. See README, "Releases".
-13. **Page v6 (Max, 10 Dec):** stat grid (2×2 on phone), no "Pilot – inte granskad av jurist" line in the hero (a
-   plain first-person caveat in the method section and footer instead), roomier grouped findings list, consistent
-   spacing. One Fable 5.2 pass on branch `design/v6`; deploy only after Max's OK on the composite.
+13. **Page v6 (Max, 10 Dec):** stat grid (2×2 on phone), no "Pilot – inte granskad av jurist" line in the hero; the
+   caveat is one short clause ("Inte juridiskt granskat.") in the footer, and in the method section only if it fits;
+   roomier grouped findings list, consistent spacing. Colour: red stays for findings; Swedish blue (~#006AA7) as the
+   UI accent, yellow (~#FECC02) only as a thin accent; AA contrast in both themes; no flag, crown or agency logos. One Fable 5.2 pass on branch `design/v6`; deploy only after Max's OK on the composite.
 
 ## Backlog (ideas only, not started)
 
