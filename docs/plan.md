@@ -138,6 +138,8 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
   Nobody else does this, and it reuses our fetched texts.
 - **Later candidates (not decided; municipalities come first, item 19):** (1) the bemyndigande check, (2) references
   to repealed EU law.
+- **3 § 1998:811 and later moves into miljöbalken:** does the 1999 redirect cover provisions moved into MB later
+  (2026:507 moved 1 kap. 5 a § and 5 kap. 18 § of 2020:614)? Three municipal items held (data/kommun/opus_check_M0.md).
 - **Municipalities (item 21):** all 290 in batches of about 30; site section after second review (UI by Fable).
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
