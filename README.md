@@ -46,8 +46,8 @@ contacted.
 |---|---|
 | Checked | 78, including 14 county boards (some only in part; see the "Alla samlingar" tab on the page) |
 | Skipped | AGVFS (robots.txt disallows the printed regulations, and lagar has only metadata) |
-| Waiting for a browser | SKOLFS; the county boards 20, 23 and 25 (no list of regulations in force found from the server) |
-| No list online | the county boards 05, 09, 18 and 19 (not checked) |
+| Waiting for a browser | SKOLFS (in-force status not established) |
+| No list online | the county boards 05, 09, 18, 19, 20, 23 and 25 (not checked) |
 | Not yet checked | FRAFS and UBMFS (no register found), DMYFS and MTTAFS (from 2027) |
 
 ## What is in it
