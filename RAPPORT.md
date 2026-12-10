@@ -12,13 +12,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **165 hänvisningar till lag som inte längre gäller**, i 78 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **102 i bestämmelser som fortfarande tillämpas** (55 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **63 i föreskrifter som hör till en ordning som har upphört** (23 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **12 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **188 hänvisningar till lag som inte längre gäller**, i 93 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **119 i bestämmelser som fortfarande tillämpas** (66 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **69 i föreskrifter som hör till en ordning som har upphört** (27 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **13 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **4 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -169,6 +169,8 @@ samlingarna hittades inga fynd.
 | Havs- och vattenmyndigheten (HVMFS) | 5 | 0 |
 | Energimarknadsinspektionen (EIFS) | 1 | 1 |
 | Kronofogdemyndigheten (KFMFS) | 0 | 0 |
+| Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
+| Naturvårdsverket (NFS) | 8 | 2 |
 | Lantmäteriet (LMFS) | 1 | 0 |
 | Kammarkollegiet (KAMFS) | 0 | 0 |
 | Pensionsmyndigheten (PFS) | 3 | 0 |
@@ -177,6 +179,8 @@ samlingarna hittades inga fynd.
 | Statens energimyndighet (STEMFS) | 3 | 0 |
 | Migrationsverket (MIGRFS) | 1 | 0 |
 | Polismyndigheten (PMFS) | 44 | 31 |
+| Spelinspektionen (SIFS) | 0 | 0 |
+| Trafikverket (TRVFS) | 0 | 0 |
 | Inspektionen för arbetslöshetsförsäkringen (IAFFS) | 0 | 0 |
 | Integritetsskyddsmyndigheten (IMYFS) | 0 | 0 |
 | Kommerskollegium (KFS) | 1 | 0 |
@@ -185,6 +189,9 @@ samlingarna hittades inga fynd.
 | Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
 | Statens institutionsstyrelse (SiSFS) | 1 | 0 |
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
+| Arbetsförmedlingen (AFFS) | 0 | 0 |
+| Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
+| Försvarsmakten (FFS) | 8 | 4 |
 | Mediemyndigheten (MEMYFS) | 0 | 0 |
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
@@ -192,6 +199,9 @@ samlingarna hittades inga fynd.
 | Tillväxtverket (TVFS) | 0 | 3 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
+| Kriminalvården (KVFS) | 0 | 0 |
+| Kustbevakningen (KBVFS) | 0 | 0 |
+| Konsumentverket (KOVFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -299,6 +309,23 @@ samlingarna hittades inga fynd.
 | P2-KFS-1 | KFS 2020:1 | 4 § | förordning (2007:1244) | 2024-05-06 | SFS 2024:183 | 4 § hänvisar till förordningen (2007:1244) om konsekvensutredning vid regelgivning. Den upphävdes den 6 maj 2024 och ersattes av förordningen (2024:183) om konsekvensutredningar. Övergångsbestämmelserna gäller endast tidigare tillsatta kommittéer och särskilda utredare. |
 | P2-SISFS-1 | SiSUVFS 2024:1 | 1 § | socialtjänstförordningen (2001:937) | 2025-07-01 | SFS 2025:468 | 1 § anger socialtjänstförordningen (2001:937) som en av de författningar som föreskrifterna kompletterar. Den förordningen ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468); 1 § ändrades inte genom SiSUVFS 2024:2 eller 2025:1. |
 | P2-TPPVFS-1 | TRMFS 2017:1 | 4 kap. 13 § | säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | 4 kap. 13 § hänvisar till säkerhetsskyddslagen (1996:627). Lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585). |
+| P2-NFS-1 | NFS 2004:10 | 2 § | förordningen (2008:722) | 2013-07-01 | SFS 2013:319 | Bestämmelsen undantar utvinningsavfall som omfattas av förordningen (2008:722). Förordningen upphävdes den 1 juli 2013 och ersattes av (2013:319). |
+| P2-NFS-2 | NFS 2004:10 | 3 § | avfallsförordningen (2001:1063) | 2011-08-09 | SFS 2011:927 | Definitionerna hänvisar till avfallsförordningen (2001:1063), som upphävdes den 9 augusti 2011 och ersattes av (2011:927). Nu gäller (2020:614). |
+| P2-NFS-3 | NFS 2004:10 | 45 § | förordningen (1998:900) | 2011-03-01 | SFS 2011:13 | Bestämmelsen hänvisar till förordningen (1998:900) om tillsyn enligt miljöbalken, upphävd den 1 mars 2011 och ersatt av miljötillsynsförordningen (2011:13). |
+| P2-NFS-4 | NFS 2016:8 | bilaga 3 punkt 4 | avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | Uppgiftsskyldigheten hänvisar till bilaga 4 till avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av avfallsförordningen (2020:614). |
+| P2-NFS-5 | NFS 2018:11 | 1 § | avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | Definitionerna hänvisar till avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av (2020:614). Myndighetens sida upplyser om att den nya förordningen ska tillämpas. |
+| P2-NFS-6 | NFS 2018:11 | 2 § | förordningen (2014:1075) | 2023-01-01 | SFS 2022:1276 | Definitionen av elavfall hänvisar till förordningen (2014:1075), upphävd den 1 januari 2023 och ersatt av (2022:1276). |
+| P2-NFS-7 | NFS 2018:11 | 7 § | 28 § avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | Bestämmelsen hänvisar till 28 § avfallsförordningen (2011:927), som upphävdes den 1 augusti 2020 och ersattes av (2020:614). |
+| P2-NFS-8 | NFS 2018:11 | 12 § punkt 1 | 21 § förordningen (2014:1075) | 2023-01-01 | SFS 2022:1276 | Bestämmelsen hänvisar till 21 § förordningen (2014:1075), upphävd den 1 januari 2023 och ersatt av (2022:1276). |
+| P2-SvKFS-1 | SvKFS 2021:1 | 7 § | 15 b § första stycket förordningen (1994:1806) | 2023-06-01 | SFS 2023:241 | Bestämmelsen hänvisar till 15 b § i förordningen (1994:1806) om systemansvaret för el, som upphävdes den 1 juni 2023 och ersattes av förordningen (2023:241). |
+| P2-FFS-3 | FFS 2002:7 | 3 § | 12 § förordningen (2002:375) | se anm. |  | Bestämmelsen hänvisar till 12 § förordningen (2002:375), som upphävdes genom förordning (2014:1222). |
+| P2-FFS-6 | FFS 2012:4 | 20 § | 30 § djurskyddsförordningen (1988:539) | 2019-04-01 | SFS 2019:66 | Bestämmelsen hänvisar till 30 § djurskyddsförordningen (1988:539), upphävd den 1 april 2019 och ersatt av (2019:66). |
+| P2-FFS-7 | FFS 2013:3 | 2 § | 15 § förordningen (2007:1266) | 2025-01-01 | SFS 2024:1333 | Bestämmelsen hänvisar till 15 § förordningen (2007:1266) med instruktion för Försvarsmakten, upphävd den 1 januari 2025 och ersatt av (2024:1333). |
+| P2-FFS-8 | FFS 2015:5 | 3 § | säkerhetsskyddslagen (1996:627) | 2019-04-01 | SFS 2018:585 | Bestämmelsen hänvisar till säkerhetsskyddslagen (1996:627), upphävd den 1 april 2019 och ersatt av (2018:585). |
+| P2-FFS-9 | FFS 2017:7 | 5 kap. 3 § | 15 kap. 5 a § lagen (1994:1809) | se anm. |  | Hänvisningen till 15 kap. 5 a § lagen (1994:1809) finns i trycket. Lagen har endast elva kapitel; sannolikt avses 3 kap. 15 a §. |
+| P2-FFS-14 | FFS 2019:7 | 1 kap. 3 § | 25 §§ förordningen (2007:1266) | 2025-01-01 | SFS 2024:1333 | Bestämmelsen hänvisar till 24–25 §§ förordningen (2007:1266), upphävd den 1 januari 2025 och ersatt av (2024:1333). |
+| P2-FFS-15 | FFS 2021:1 | 1 kap. 12 § | 2 kap. 1 § säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Bestämmelsen hänvisar till 2 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
+| P2-FFS-16 | FFS 2021:1 | 1 kap. 16 § | 7 kap. 1 § säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Bestämmelsen hänvisar till 7 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -367,6 +394,12 @@ samlingarna hittades inga fynd.
 | P2-TVFS-1 | TVFS 2015:1 | kommunallagen (1991:900) | 2018-01-01 | 7 § i omtrycket TVFS 2019:1 hänvisar till revisor enligt 9 kap. kommunallagen (1991:900). Lagen ersattes den 1 januari 2018 av kommunallagen (2017:725); föreskrifterna avser programperioden 2014–2020. |
 | P2-TVFS-2 | TVFS 2016:1 | 1 kap. 9 § lagen (2007:1091) | 2017-01-01 | Det allmänna rådet hänvisar till upphandlingsprinciperna i 1 kap. 9 § lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020. |
 | P2-TVFS-3 | TVFS 2016:1 | lagen (2007:1091) | 2017-01-01 | Det allmänna rådet om upphandlingsunderlag hänvisar till lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020. |
+| P2-NFS-9 | NFS 2023:11 | 3 kap. 1 b § avfallsförordningen (2020:614) | se anm. | Hänvisningen avser 3 kap. 1 b § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas. |
+| P2-NFS-10 | NFS 2023:11 | 3 kap. 1 a § avfallsförordningen (2020:614) | se anm. | Hänvisningen avser 3 kap. 1 a § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas. |
+| P2-FFS-2 | FFS 1996:6 | 1 § andra stycket kungörelsen (1973:206) | 2000-12-01 | Bestämmelsen hänvisar till 1 § kungörelsen (1973:206) om motorreparationstjänsten, upphävd den 1 december 2000 genom (2000:754). Föreskrifterna avser den tidigare ordningen. |
+| P2-FFS-5 | FFS 2010:3 | 4 § lagen (1998:531) | 2011-01-01 | Bestämmelsen hänvisar till 6 kap. 4 § lagen (1998:531), som upphävdes den 1 januari 2011 och ersattes av patientsäkerhetslagen (2010:659). Föreskrifterna kompletterar den upphävda bestämmelsen och meddelades med stöd av 21 § förordningen (2007:1266), som också har upphävts. |
+| P2-FFS-10 | FFS 2018:8 | avfallsförordningen (2011:927) | 2020-08-01 | Bestämmelsen hänvisar till avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av (2020:614). Föreskrifterna meddelades med stöd av 72 § avfallsförordningen (2011:927) och avser avsteg från den förordningen. |
+| P2-FFS-11 | FFS 2018:8 | 42 §§ avfallsförordningen (2011:927) | 2020-08-01 | Bestämmelsen hänvisar till 36 och 42 §§ avfallsförordningen (2011:927), upphävd den 1 augusti 2020 och ersatt av (2020:614). Föreskrifterna meddelades med stöd av 72 § avfallsförordningen (2011:927) och avser avsteg från den förordningen. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -384,6 +417,7 @@ samlingarna hittades inga fynd.
 | MIGRFS | MIGRFS 2026:11 | ingressen | Ingressen anger bemyndigande i 5 a kap. 5 § utlänningsförordningen (2006:716). Utlänningsförordningen har SFS-nummer 2006:97. |
 | MIGRFS | MIGRFS 2026:6 | ingressen | Ingressen anger bemyndigande i 13 § medborgarskapsförordningen (2001:2018). Medborgarskapsförordningen har SFS-nummer 2001:218. |
 | PMFS | RPSFS 2000:28 | ingressen | Ingressen anger bemyndigande i 53 § jaktförordningen (1987:259). Jaktförordningen har SFS-nummer 1987:905; 1987:259 är jaktlagen. |
+| FFS | FFS 2019:7 | 2 kap. 4 § punkt 1 | I trycket anges föräldraledighetslagen (1955:584). Rätt SFS-nummer är 1995:584. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 

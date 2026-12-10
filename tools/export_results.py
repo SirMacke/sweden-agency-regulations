@@ -17,6 +17,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results"
 V = ROOT / "data" / "verified"
+
+
+def checked_dirs():
+    """Collection directories recorded as checked in data/checked.csv."""
+    import csv
+    with open(ROOT / "data" / "checked.csv", encoding="utf-8", newline="") as fh:
+        return {r["dir"] for r in csv.DictReader(fh) if r["status"] == "checked"}
 SITE_NAME = {"SOS": "HSLF-FS"}  # Socialstyrelsen's SOSFS and HSLF-FS
 PHASE1 = {"BFS", "FFFS", "SOS"}
 COLUMNS = [
@@ -56,6 +63,8 @@ def source_commit(sweden_law):
     # Archived manifests take precedence over transient work manifests.
     for p in sorted((ROOT / "work").glob("*/docs.csv")):
         docs.setdefault(p.parent.name, p)
+    # Only collections recorded as checked in data/checked.csv (work in progress stays out).
+    docs = {c: p for c, p in docs.items() if c in checked_dirs()}
     lines = [f"lean-swedish-law {kernel}", f"lexifina/sweden-law {statute}"]
     for coll, path in sorted(docs.items()):
         dates = sorted({r["retrieved"] for r in read(path) if r["retrieved"]})
@@ -115,7 +124,7 @@ def main():
     cand_rows = []
     totals = Counter()
     excluded = Counter()
-    for c in sorted(scanners.keys() | verified.keys()):
+    for c in sorted((scanners.keys() | verified.keys()) & checked_dirs()):
         ver = verified.get(c, {})
         rows = [(r, ver.get(key(r))) for r in scanners.get(c, [])]
         scanner_keys = {key(r) for r in scanners.get(c, [])}
