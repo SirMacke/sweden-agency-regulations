@@ -62,3 +62,10 @@ visible Download button saves the original document. No direct SharePoint
 requests, sign-ins, private APIs, or challenge workarounds are used. The
 June 18 c register and the current-search catalog are separate evidence;
 an amendment without a printed reprint is retained but not a full base text.
+
+In Max's everyday Chrome (approved per run), `tar_pack.js` packs files fetched
+in-page into one uncompressed tar and triggers a single download, so he sees
+one Save dialog. `prepare_skvfs.py UNPACK_DIR REGISTER_CSV OUT_DIR --pdftotext
+PATH` turns an SKVFS tar (pdf/, html/, meta.json) into `incoming/SKVFS/`:
+printed PDF text where one was linked, otherwise the detail page's issued text.
+Skatteverket's WAF rejected the run after about 25 page requests in a minute.

@@ -10,3 +10,18 @@ Missing/failed parts: 413 (see printed-status.csv where supplied). Incomplete re
 
 All-years listing loaded successfully; 408 of 413 register issues matched to detail URLs. Five were not found. See printed-status.csv and 2026-listing.csv (18 later titles, including amendments and repeals).
 Of 22 oldest detail pages reviewed successfully, 21 lacked an exact printed PDF link; one had a spaced filename. Four recent printed links were observed in a preview. The next detail page (SKVFS 2006:30) returned The requested URL was rejected; stopped all requests to the host, no PDFs downloaded.
+
+## Run 3, 2026-12-10 (Max's everyday Chrome, partial)
+
+The listing and detail pages loaded in Max's Chrome without a challenge. Detail pages from the Codex mapping were
+fetched in-page (same origin, one request at a time, 1.7 s apart), printed PDFs whose link names exactly that issue
+were fetched, and everything was packed into one tar that Max saved once (`tools/browser_fetch/tar_pack.js`,
+`prepare_skvfs.py`). After 25 detail pages and 4 PDFs (about one minute), the 26th page (SKVFS 2007:8) returned
+F5 "Request Rejected"; one retry after an 11-minute pause was rejected again, so all requests stopped. The WAF seems
+to trip on request volume within a short window, in any browser.
+Obtained 25/413 register items: 4 printed PDFs (SKVFS 2005:16, 2006:30, 2007:29, 2009:10; all have a text layer)
+and 21 web texts. Detail pages for issues up to about 2006 link no printed PDF; they carry the issued text in HTML
+(`div.body`), stored in `txt/` with a `[Skatteverket web text, ... Löpnr ...]` header line. Each item's number was
+checked against its PDF text or the page's Löpnr. Car-price annexes (zip/xml links on RSFS 2001:23, 2002:29,
+2002:32, 2003:31, SKVFS 2005:28, 2006:25) were not fetched. `docs.csv` lists the 13 bases whose base and every
+listed amendment were obtained; `fetch-status.csv` records each register item. 388 items not fetched.
