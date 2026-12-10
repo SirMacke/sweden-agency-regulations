@@ -1,0 +1,38 @@
+reg,file_role,source_url,sha256,bytes
+PTSFS 2026:3,base,https://pts.se/contentassets/1b302f2fedb447569e21fa8de62b2943/ptsfs-2026-3.pdf,4ea54331950b38e7321962564fdada96009981ceb6baef9386045f67c04e2759,171292
+PTSFS 2024:2,base,https://pts.se/contentassets/cfac2c323a8547c7ba51434816adbdf0/foreskrifter-om-att-motverka-manipulerade-anropande-telefonnummer-ptsfs2024_2.pdf,b8ec92bd31962775d4419764be83ef7a7dcf4592f1d891508eb25c1f3b9f1e89,441316
+PTSFS 2023:1,base,https://pts.se/contentassets/9c685b41e19d4743bb1e2fd6df0f2b4a/ptsfs-2023_1-om-nummertillstand.pdf,27921e7e62cf88e5e86b8ec6afe6858483690a5e9fafad5b67573742efcef587,89353
+PTSFS 2022:16,base,https://pts.se/contentassets/db9c0588643e4d16beb5b32a9b794eda/ptsfs-2022_16-om-ersattning-for-kostnader-vid-utlamning-av-uppgifter-som-lagras-eller-bevaras-for-brottsbekampande-andamal.pdf,c0271b31e18647c69c136a63d0b0967074c06161beb5665d7eaf5c8bf98ef8f7,80093
+PTSFS 2022:14,base,https://pts.se/contentassets/0daf008b033247c3818f09fc79f59097/ptsfs-2022-14.pdf,1f4f1dfc4bdd02fe76edecd5f3b0903abf1ad2b039cb3bc2a4f81668c97469e2,100925
+PTSFS 2022:9,base,https://pts.se/contentassets/76198094982944f282430f35b833c3a8/ptsfs-2022_9-om-vad-en-specifiderad-faktura-ska-innehalla_-dnr-22-1482.pdf,c8aad9e811c2c97a0af6dc0e364d05027e68fd68371c6e99b2b8b8f46301f09e,25863
+PTSFS 2022:8,base,https://pts.se/contentassets/17ed01ecf9374b438513fbd248ac3fff/ptsfs-2022_8-om-skyldighet-att-informera-infor-en-automatisk-avtalsforlangning-_-dnr-22-1481.pdf,859b7a2a3cdc9535358136c3fe494398058734b263588b02ae67a990e32d6bf8,26269
+PTSFS 2022:7,base,https://pts.se/contentassets/dcff7a69e18f4bb9acaaa8465d7c4641/ptsfs-2022_7-om-offentliggorande-av-information_dnr-22-1480.pdf,5663b900aea31375ad731beecc54689532e3e7726393d79fc5a26945b13a51ec,31891
+PTSFS 2022:6,base,https://pts.se/contentassets/dcfabdc4afcf4108b967dc94ff37e8de/ptsfs-2022_6-om-den-information-som-ska-lamnas-innan-ett-avtal-ingas_dnr-22-1477-.pdf,e5c550809381ec2a3e74d75e9215a8bc74494b3a15c69ccda741462c0e49d259,61487
+PTSFS 2022:5,base,https://pts.se/contentassets/3177e4a197444daebc29a58c5b657869/ptsfs-2022_5-om-byte-av-tillhandahallare-av-internetanslutningstjanst.pdf,333f773ad890df1df6d3894ab1b3b77ae4e772b5a38af15e5a76335fe389d6f5,89538
+PTSFS 2022:4,base,https://pts.se/contentassets/de69bbf91c2b4d52bd205a4907a21d6e/ptsfs-2022_4-om-nummerportabilitet.pdf,22041bb68491bf0d0b68250011f895953a70ff04af1e713067c8f3d7698ccd0b,122502
+PTSFS 2022:3,base,https://pts.se/contentassets/23f87865c0f44566bf0f57dbc071b884/ptsfs-2022_3-om-formedling-av-nodkommunikation-och-tillhandahallande-av-lokaliseringsuppgifter-till-samhallets-alarmeringstjanst.pdf,5f92fd36842e00436ce259f1814f90b85a5b854ce0cd28484d9a0cd39c09ebd9,27448
+PTSFS 2022:3,PTSFS 2024:1,https://pts.se/contentassets/23f87865c0f44566bf0f57dbc071b884/ptsfs-2024_1-nodkommunikation.pdf,99ad9e1819a84e80dacd8f35ede96ed131d2c1510d32f67def51953470b6f6ab,84700
+PTSFS 2022:2,base,https://pts.se/contentassets/e9dbcbfc3e28499cb1d26908bf022224/ptsfs-2022_2-om-skyldighet-att-lamna-ut-abonnentuppgifter.pdf,8dbe0cadcc0dbe984c5fc569fd09b2cefd2b453e98d7cb51b0686f11f2cb4704,26434
+PTSFS 2021:6,base,https://pts.se/contentassets/4354166619f746e48efa946901737e7e/ptsfs-2021-6-ersattning-hemlig-dataavlasning.pdf,f0fc202165d9863b56fea2de2a32a864ced4dcfbc2a731650aaf26f3e4fb9273,74271
+PTSFS 2022:20,base,https://pts.se/contentassets/aeb1fb62e8234b0abfcf8f73d52f45bf/ptsfs-2022_20-foreskrifter-och-allmanna-rad-om-postutdelning-till-styrelsen-12-dec.pdf,706c1aa53a167c48bf758cabd5c726dd343446cf979c727bf4ae7da405218c16,99016
+PTSFS 2020:3,base,https://pts.se/contentassets/d9fccbc4de9943f2ac12fc72a987efd9/ptsfs-2020-3-paketleveranstjanster.pdf,783571059e95ab84e0dad02c67c8992e87e25da9e91f51f626605e15a249fdb6,155082
+PTSFS 2025:1,base,https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf,bd9ece78d49dcd45691cbdef8414e5c8fee089cd0f923ee483fcdc73dc4d571d,938463
+PTSFS 2023:2,base,https://pts.se/contentassets/01256db98b1e4fcca26faabe4a375917/pts-foreskrifter-om-radioutrustning-ptsfs-2023-2.pdf,9c67bc4ae36673ce7dd3a7a97317115521b0e7779c96f250eda228a871c1c9ee,468048
+PTSFS 2023:2,PTSFS 2023:3,https://pts.se/contentassets/01256db98b1e4fcca26faabe4a375917/andring-av-pts-foreskrifter-om-radioutrustning-ptsfs-2023-3-.pdf,8dc69606a63ac47d2cf3f73cd9755829f85cfec933115594cb26fbd7856f1517,80482
+PTSFS 2022:15,base,https://pts.se/contentassets/39f90e26d1054891963292e5332c5d5f/ptsfs-2022-15-om-registrering-och-godkannande-av-maritima-avrakningsorgan.pdf,b732a0bf1b027ec833975b0f481c407417b123ac3cda3b1492217815ed7b94d6,99532
+PTSFS 2022:13,base,https://pts.se/contentassets/a0f993b487d34736abe6b0cd6e46ae8d/ptsfs-2022-13.pdf,4fb5365d827b7214863a38622953e7d2becde2c46f3bbebf03d0f8bcb886c6d0,186949
+PTSFS 2026:5,base,https://pts.se/contentassets/5a5bbb7528d74050a7e17e01e45cef4d/betydande-incident-ptsfs2026-5.pdf,53529807855921ef85163f21d0862f1a1151ffd79e7c74d959bf556c1cf7cf9b,306089
+PTSFS 2026:1,base,https://pts.se/contentassets/70553782e4a1404cb03aa6799096904f/ptsfs-2026-1.pdf,5a6b706698d4c2d7f8c891f42a795865254175b7338b603a8d50ad38751b7301,225867
+PTSFS 2026:2,base,https://pts.se/contentassets/3eab85f49f144ec5bcd1127d4d0c6ef5/ptsfs-2026-2.pdf,c513d6fac800329cb0a883e8b4efe00673d2490598481fdbdd69b35ca7295e11,151804
+PTSFS 2022:18,base,https://pts.se/contentassets/b293276fa5b34d25be676c515f8836c4/ptsfs-2022-18-foreskrifter-om-sakerhetsskydd---korrektur.pdf,148a81bb293adf90faa08a8c71daa067284de665972044a75164f1ba569e5a99,109560
+PTSFS 2024:7,base,https://pts.se/contentassets/24f75f48fd834b95ac63afb7ccdfad46/pts-foreskrifter-ptsfs-20247-om-kriterier-for-bedomning-av-oproportionerligt-stor-borda.pdf,41eeedcfc8fafad667925c7510f91b351ea5939b04b45b6a87bbc3dd9eb5768f,20875
+PTSFS 2024:6,base,https://pts.se/contentassets/bda1046669b64e9ea9a10ddc7f8f5891/pts-foreskrifter-ptsfs-20246-om-vissa-tjansters-tillganglighet.pdf,6bcdd2571300231a9495e7cd8feee81fa4875697f6326cc229a2ca51fea0e987,40758
+PTSFS 2024:5,base,https://pts.se/contentassets/1537cfeb7c0940b2aebe438ef16f81b7/pts-foreskrifter-ptsfs-20245-om-vissa-produkters-tillganglighet.pdf,4825c730614f0dc00358a23fbe7c35ae892faa97310fef571ea1945abe0e3f70,92077
+PTSFS 2024:5,PTSFS 2026:6,https://pts.se/contentassets/1537cfeb7c0940b2aebe438ef16f81b7/ptsfs-2026-6.pdf,650ab899d55df67fab115e603d3759c514a750d2018dc7d03b3d368b893afd69,103500
+PTSFS 2021:1,base,https://pts.se/contentassets/c6f5f758c35f40be9f33729ef90422f2/konsoliderad-version-2021-1.pdf,3ba03f4f06ab96930c42ef089f59a2a6b4023a2443319f4316f05586a82ffd5f,142637
+PTSFS 2021:1,PTSFS 2026:8,https://pts.se/contentassets/c6f5f758c35f40be9f33729ef90422f2/ptsfs2026-8.pdf,92e334f4d1d636858728cd98dd31edeaf312040658b681812bca9d60741c08b2,127793
+PTSFS 2020:4,base,https://pts.se/contentassets/c4a3a26862f44df7a0321b632fa656b7/konsoliderad-version-2020-4.pdf,5a69db9381e528e56131573bfdef23fdf0b71a519ae04d8dd3f3fd54484f3715,180315
+PTSFS 2020:4,PTSFS 2026:7,https://pts.se/contentassets/c4a3a26862f44df7a0321b632fa656b7/ptsfs2026-7.pdf,ea7a2ff32ec21bcdcf8d2699d9577be734220c91e0ef26b3bb909669d639400c,141361
+PTSFS 2015:1,base,https://pts.se/contentassets/fa0132f943a3431e92f9268d117eeafd/grundlaggande-betaltjanster-ptsfs-2015_1.pdf,542c15c710b1e55cea9eba00d3fcae097ede9fa11115e480aedb3ce7e6e314f5,132215
+PTSFS 2025:3,base,https://pts.se/contentassets/75482acb47a74e4a8cdf94a55a69d393/ptsfs-2025_3-foreskrifter-om-avgifter.pdf,267ae2127ce3af7bd4403ab70f0a4f180b07638ab01cfcc2e36eff18a4d3d75d,247234
+PTSFS 2025:3,PTSFS 2026:4,https://pts.se/contentassets/75482acb47a74e4a8cdf94a55a69d393/ptsfs2026-4-andring-avgifter.pdf,a1165945f16cbf694c466d6b5ae351e8651b8d9e99c327ce1b3c93ad3afcffa5,173857

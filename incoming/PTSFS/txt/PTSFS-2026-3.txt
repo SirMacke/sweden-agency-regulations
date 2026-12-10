@@ -1,0 +1,96 @@
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Post- och telestyrelsens föreskrifter och allmänna råd om   PTSFS 2026:3
+utlämnade av uppgift som gäller brottslig verksamhet eller
+misstanke om brott;                                         Utkom från trycket
+                                                            den 26 februari 2026
+beslutade den 18 februari 2026.
+
+   Post- och telestyrelsen föreskriver följande med stöd av 9 kap. 13 § 3
+förordningen (2022:511) om elektronisk kommunikation och beslutar följande
+allmänna råd.
+
+Ord och uttryck
+
+1 § Ord och uttryck i dessa föreskrifter och allmänna råd har samma betydelse som i
+lagen (2022:482) om elektronisk kommunikation och förordningen (2022:511) om
+elektronisk kommunikation.
+
+2 § I dessa föreskrifter och allmänna råd avses med
+   lagringsskyldig: den som enligt 2 kap. 1 § lagen (2022:482) om elektronisk
+
+kommunikation är skyldig att anmäla sin verksamhet,
+   begärande myndighet: myndighet som anges i 9 kap. 29 b § lagen om elektronisk
+
+kommunikation,
+   ETSI: standardiseringsorganet European Telecommunications Standards Institute,
+   historiska uppgifter: uppgifter som ska lagras enligt 9 kap. 19 och31 §§ lagen om
+
+elektronisk kommunikation och9 kap. 7 och 8 §§ förordningen (2022:511) om
+elektronisk kommunikation, uppgifter som ska bevaras efter beslut enligt 27 kap. 16
+§ rättegångsbalken samt övriga uppgifter som behandlas för egna ändamål av den
+lagringsskyldige,
+
+   realtidsuppgifter: uppgifter i realtid som omfattas av beslut om hemlig avlyssning
+av elektronisk kommunikation eller beslut om hemlig övervakning av elektronisk
+kommunikation samt beslut om inhämtning av uppgifter enligt lagen (2012:278) om
+inhämtning av uppgifter om elektronisk kommunikation i de brottsbekämpande
+myndigheternas underrättelseverksamhet.
+
+Utlämnande utan dröjsmål
+
+3 § Vid en begäran om utlämnande av historiska uppgifter ska den lagringsskyldige
+lämna ut uppgifter i sin helhet enligt följande:
+
+        1. Omedelbart vid akut hot mot person eller egendom eller vid fara för liv
+              eller hälsa.
+
+        2. Så snart som möjligt, dock senast inom 8 timmar, när det är av
+              avgörande vikt enligt begärande myndighet.
+
+                                                                                                     1
+        3. Så snart som möjligt, dock senast inom 48 timmar, i andra fall än vad
+              som anges i punkterna 1 och 2, om inte en längre tidsfrist har accepterats
+              av begärande myndighet.
+
+   Tidsfristerna räknas från den tidpunkt när begärande myndighet skickar begäran.
+   Om begärande myndighet särskilt efterfrågar det och uppgifter inte kan lämnas ut
+i sin helhet vid samma tillfälle ska uppgifterna lämnas ut successivt så snart
+uppgifterna blir tillgängliga hos den lagringsskyldige, dock inom ovan angivna
+tidsfrister.
+
+4 § Vid en begäran om utlämnande av realtidsuppgifter ska den lagringsskyldige
+lämna ut uppgifter omedelbart, om inte annat har accepterats av begärande
+myndighet i det enskilda fallet.
+
+Utlämnande i enhetligt format
+
+5 § Vid utlämnande av uppgifter ska den lagringsskyldige använda etablerad
+standard.
+
+   Vid utlämnande av historiska uppgifter ska den lagringsskyldige använda
+filformatet .xml, om inte begärande myndighet i det enskilda fallet har efterfrågat
+eller accepterat ett annat filformat.
+
+Allmänt råd till 5 §
+   Etablerad standard som bör användas är den senaste versionen av
+
+ETSI TS 102.232-1 – 7 (för realtidsuppgifter) och ETSI TS 102.657 (för historiska
+uppgifter) om inget annat är överenskommet med begärande myndighet.
+
+   För vidare vägledning kan den lagringsskyldige utgå från de
+tillämpningsanvisningar som Polismyndigheten lämnar angående enhetligt format.
+
+Dessa föreskrifter och allmänna råd träder i kraft den 1 april 2026.
+
+På Post- och telestyrelsens vägnar
+
+Dan Sjöblom
+
+             Karolina Asp
+
+                           2
+

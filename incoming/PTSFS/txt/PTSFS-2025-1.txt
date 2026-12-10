@@ -1,0 +1,4130 @@
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Post- och telestyrelsens föreskrifter om undantag från  PTSFS 2025:1
+tillståndsplikt för användning av vissa radiosändare;
+                                                        Utkom från trycket
+beslutade den 20 februari 2025.                         den 4 mars 2025
+
+   Post- och telestyrelsen föreskriver1 följande med stöd av 3 kap. 26 § förordningen
+(2022:511) om elektronisk kommunikation.
+
+1 kap. Tillämpningsområde m.m.
+
+1 § Dessa föreskrifter innehåller bestämmelser om undantag från tillståndsplikt
+enligt 3 kap. 4 § lagen (2022:482) om elektronisk kommunikation samt tekniska
+krav och övriga villkor för att radiosändare ska få användas utan individuellt
+tillstånd.
+
+2 § Bestämmelser om undantag från tillståndsplikt för användning av vissa
+radiosändare anges i frekvensordning i 3 kap.
+
+   Frekvenserna anges enligt följande intervall
+        − i kilohertz (kHz), upp till och med 3 000 kHz
+        − i megahertz (MHz), över 3 MHz, upp till och med 3 000 MHz
+        − i gigahertz (GHz), över 3 GHz, upp till och med 3 000 GHz.
+
+   I bilagan finns en förteckning över bestämmelser om undantag från tillståndsplikt,
+angivna efter tillämpningsområde.
+
+2 kap. Ord och uttryck
+
+1 § I dessa föreskrifter avses med
+   amatörradiocertifikat: kunskapsbevis utfärdat eller godkänt av Post- och
+
+telestyrelsen, eller den som PTS har delegerat uppgiften till, som utvisar att godkänt
+kunskapsprov avlagts,
+
+   amatörradiosändare: radiosändare som är avsedd att användas av personer som
+har amatörradiocertifikat eller instegscertifikat för amatörradio, för sändning på
+frekvenser som är avsedda för amatörradiotrafik,
+
+1 Se Europaparlamentets och rådets direktiv (EU) 2015/1535 av den 9 september 2015 om ett
+  informationsförfarande beträffande tekniska föreskrifter och beträffande föreskrifter för
+  informationssamhällets tjänster.
+
+                                                                                                     1
+   amatörradiotrafik: icke yrkesmässig radiotrafik för övning, kommunikation och
+tekniska undersökningar, bedriven i personligt radiotekniskt intresse och utan
+vinstsyfte,
+
+   antennvinst: förstärkning i förhållande till en referensantenn som antingen är
+isotropisk eller en dipol och som mäts i dBi eller dBd,
+
+   datanät: flera kortdistansanordningar, inklusive nät-anslutningspunkten, så som
+nätkomponenter och de trådlösa anslutningarna mellan dessa,
+
+   fast installation: anordning som är monterad, installerad och avsedd för
+permanent användning på en bestämd plats,
+
+   induktiv överföring: överföring av information över mycket korta avstånd genom
+att utnyttja det magnetiska fältet i radiovågor,
+
+   intelligenta vägtransportsystem: system och tjänster som bygger på informations-
+och kommunikationsteknik, bland annat bearbetning, kontroll, positionsbestämning,
+kommunikation och elektronik, och som tillämpas på ett vägtransportsystem,
+
+   instegscertifikat för amatörradio: kunskapsbevis utfärdat eller godkänt av Post-
+och telestyrelsen eller den som PTS har delegerat uppgiften till, som utvisar att
+godkänt kunskapsprov avlagts,
+
+   larmöverföring: användning av radiokommunikation för att indikera ett
+larmtillstånd vid en på avstånd belägen plats,
+
+   markbaserade system för syntetisk aperturradar (SAR) är avsedda för
+deformationsövervakning av terräng och naturliga eller konstgjorda strukturer som
+utförs med interferometriradar,
+
+   NMR: (Nuclear Magnetic Resonance) kärnmagnetisk resonans. NMR-teknik är en
+kärnmagnetisk resonansexicitering och magnetisk fältstyrka för mätning av ett
+material/objekt som provas för att få information om materialet. Bildgenerering
+baserad på nukleär magnetresonans och magnetisk resonanstomografi omfattas inte
+av detta tillämpningsområde,
+
+   nätanslutningspunkt: en nätanslutningspunkt i ett datanät är en fast mark-
+bunden kortdistansutrustning som fungerar som kopplingspunkt för andra kort-
+distansutrustningar i datanätet med serviceplattformar som är lokaliserade utanför
+datanätet,
+
+   PMSE-ljudutrustning är radioutrustning som används för överföring av analoga
+eller digitala ljudsignaler mellan ett begränsat antal sändare och mottagare, t.ex.
+trådlösa mikrofoner, in-ear-medhörningssystem eller trådlös mikrofon och in-ear-
+kommunikation och som huvudsakligen används för produktion av tv- eller
+radioprogram eller används för privata eller offentliga evenemang.
+
+   radiopejling: användning av radiokommunikation för att bestämma riktning till
+en radiosändare,
+
+   radiostyrning: användning av radiokommunikation för sändning av signaler för
+att initiera, modifiera eller avsluta funktioner i utrustning på avstånd,
+
+   satellitterminal: en station som är placerad på jordens yta eller i dess luftrum och
+som är avsedd för kommunikation med en eller flera satelliter, eller med andra
+stationer via satelliter,
+
+   slutna NMR-sensorer: anordningar där det undersökta materialet/föremålet
+placeras inuti NMR-anordningens inneslutning,
+
+   säkerhetsskanner: en radiobaserad tillämpning som används för att upptäcka
+föremål en person bär eller har på kroppen utan fysisk kontakt,
+
+                                                                                                     2
+   sändningscykel: den sammanlagda aktiva sändningstiden under en entimmes-
+period uttryckt i procent av denna period,
+
+   telemetri: användning av radiokommunikation för att automatiskt indikera eller
+avläsa mätvärden på avstånd från mätinstrumentet samt signalering och
+datatransmission, avsedd för överföring av annan information än mätdata,
+
+2 § I dessa föreskrifter avses med
+   AES: Aircraft Earth Station (satellitterminal på luftfartyg),
+   DAA: Detect and Avoid
+   dBd: Decibel dipol (antennförstärkning i förhållande till en referens-dipolantenn.
+
+Denna antenn är definierad enligt: dBd = dBi -2,15),
+   dBi: Decibel isotropisk (antennförstärkning av effekten i förhållande till en
+
+teoretisk antenn som strålar lika mycket i alla riktningar),
+   dBm: Decibel milliwatt (effekt i förhållande till en milliwatt),
+   dBmikroA/m: Decibel mikroampere/meter (fältstyrka relativt 1 mikroampere per
+
+meter),
+   dBW: Decibel Watt (effekt i förhållande till 1 Watt),
+   DECT: Digital Enhanced Cordless Telecommunications system (digital sladdlös
+
+telekommunikation),
+   EAS: Electronic Article Surveillance (stöldskyddssystem för varor inom handeln),
+   EC-GSM IoT: Extended Coverage-GSM-Internet of Things,
+   e.i.r.p.: equivalent isotropically radiated power (ekvivalent isotropiskt utstrålad
+
+effekt),
+   e.r.p.: effective radiated power (effektivt utstrålad effekt relativt en
+
+halvvågsdipol),
+   ESV: Earth Stations on-board Vessels (satellitterminal på fartyg),
+   GSM: Global System for Mobile Telecommunications,
+   FDD: Frequency Division Duplex,
+   LBT: Listen Before Talk,
+   Ldc: Low Duty Cycle,
+   LTE: Long Term Evolution,
+   ms: millisekund,
+   p.e.p.: peak envelope power,
+   RFID (radiofrekvensidentifiering): utrustning för RFID omfattar tagg-/
+
+interrogatorsbaserade radiokommunikationssystem, bestående av radioenheter
+(taggar) fästa på objekt eller levande varelser och av sändar-/mottagarenheter
+(RFID-läsare) som aktiverar taggarna och tar emot data från dessa. Typiska
+användningsområden är att spåra och identifiera föremål, t.ex. för elektronisk
+artikelövervakning (EAS), och samla in och överföra data som avser de artiklar på
+vilka taggarna är fästa, som kan vara antingen batterilösa, batteriassisterade eller
+batteridrivna. Svaren från en tagg valideras av en RFID-läsare,
+
+   r.m.s.: root mean square (kvadratiskt medelvärde),
+   TPC: Transmitter Power Control,
+   t.r.p.: total radiated power (totalt utstrålad effekt),
+   UMTS: Universal Mobile Telecommunications System,
+   UWB: Ultra Wideband (kortdistansradiosändning som utnyttjar radiofrekvent
+energi spridd över ett spektrum bredare än 50 MHz),
+   VHF: Very High Frequency (frekvensområdet 30–300 MHz),
+   WiMAX: Worldwide Interoperability for Microwave Access.
+
+                                                                                                     3
+3 kap. Bestämmelser om undantag från tillståndsplikt
+
+1 § Undantag från tillståndsplikt för användning av vissa radiosändare enligt 3 kap.
+4 § lagen (2022:482) om elektronisk kommunikation gäller för de radiosändare som
+anges i 2–260 §§ och på i förekommande fall angivna villkor.
+
+2 § Terminaler som ansluts till markbundna elektroniska kommunikationsnät, om
+kommunikationsnätet kontrollerar terminalens sändning och terminalen endast har
+en terminerande funktion i det aktuella frekvensområdet. Undantaget gäller endast i
+elektroniska kommunikationsnät där tillståndshavaren själv har rätt att radioplanera
+nätet.
+
+   Terminaler som inte omfattas av första stycket, om de är anslutna till ett radionät
+genom vilket en ansvarig nätoperatör tillhandahåller mobila elektroniska
+kommunikationstjänster och undantaget anges i operatörens tillstånd.
+
+   Radiosändare som omfattas av första eller andra stycket är undantagna från
+tillståndsplikt endast om de uppfyller de ytterligare villkor som följer av
+bestämmelserna i detta kapitel.
+
+3 § Radiosändare på utländskt fartyg inom svenskt inre vatten och svenskt
+territorialhav på frekvenser som omfattas av internationella överenskommelser om
+maritim kommunikation på lång-, mellan-, gräns- och kortvåg, VHF och
+satellitnätverk, samt för kommunikation ombord i frekvensområdet 457,525–
+457,575 och 467,525–467,575 MHz.
+
+   Vid kommunikation över satellitnätverk ska satellitterminalen ingå i det
+notifierade satellitnätverket med vilket kommunikation sker.
+
+   Den stat där fartyget är registrerat ska ha utfärdat tillstånd eller motsvarande att
+använda radiosändaren.
+
+4 § Radiosändare i utländskt luftfartyg som befinner sig inom svenskt luftrum eller
+på svenska flygplatser på frekvenser som omfattas av internationella
+överenskommelser om luftfartskommunikation på lång-, mellan-, gräns- och
+kortvåg, VHF, samt för kommunikation över satellitnätverk.
+
+   Vid kommunikation över satellitnätverk ska satellitterminalen ingå i det
+notifierade satellitnätverket med vilket kommunikation sker.
+
+   Den stat där luftfartyget är registrerat ska ha utfärdat tillstånd eller motsvarande
+att använda radiosändaren.
+
+5 § Radiosändare som ingår i räddningsutrustning för sändning på frekvenser som
+tilldelats räddningstjänsten i aktuellt område och för sådant syfte som avses i
+Sveriges internationella överenskommelse SÖ 1991:51 om samarbete över
+territorialgränserna2.
+
+6 § Radiosändare för generisk UWB-användning.3
+   Undantaget gäller inte radiosändare som används utomhus om radiosändaren är
+
+ansluten till en fast anläggning, fast infrastruktur eller en fast utomhusantenn.
+
+2 Sveriges internationella överenskommelser SÖ 1991:51, Avtal mellan Danmark, Finland, Norge och
+  Sverige om samarbete över territorialgränserna i syfte att vid olyckshändelser hindra eller begränsa
+  skador på människor eller egendom eller i miljön, Stockholm den 20 januari 1989.
+
+3 Kommissionens genomförandebeslut EU 2019/785 av den 14 maj 2019 om harmonisering av
+  radiospektrumet för utrustning som använder ultrabredbandsteknik i unionen och om upphävande av
+  beslut 2007/131/EG.
+
+                                                                                                     4
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+Frekvensintervall    Maximalt medelvärde       Maximal toppeffekt
+                    för spektral effekttäthet  (e.i.r.p.) (definierad
+
+                              (e.i.r.p.)          inom 50 MHz)
+
+                    (dBm/MHz)                  (dBm)
+
+f ≤ 1,6 GHz         -90,0                      -50,0
+
+1,6 < f ≤ 2,7 GHz   -85,0                      -45,0
+
+2,7 < f ≤ 3,1 GHz   -70,0                      -36,0
+
+3,1 < f ≤ 3,4 GHz   -70,0                      -36,0
+
+3,1 < f ≤ 3,4 GHz   -41,3 vid användning av    0
+
+                    LDCa) eller DAAb)
+
+3,4 < f ≤ 3,8 GHz   -80,0                      -40,0
+
+3,4 < f ≤ 3,8 GHz   -41,3 vid användning av    0
+
+                    LDCa) eller DAAb)
+
+3,8 < f ≤ 4,8 GHz   -70,0                      -30,0
+
+3,8 < f ≤ 4,8 GHz   -41,3 vid användning av    0
+
+                    LDCa) eller DAAb)
+
+4,8 < f ≤ 6 GHz     -70,0                      -30,0
+
+6 < f ≤ 8,5 GHz     -41,3                      0
+
+8,5 < f ≤ 9,0 GHz   -65                        -25,0
+
+8,5 < f ≤ 9,0 GHz   -41,3 vid användning av    0
+
+                    DAAb)
+
+9,0 < f ≤ 10,6 GHz  -65                        -25
+
+f > 10,6 GHz        -85,0                      -45,0
+
+a) LDC-begränsningstekniken (Low Duty Cycle) i frekvensbandet 3,1–4,8 GHz och dess
+      gränsvärden definieras i relevant harmoniserad standard.
+
+b) DAA-begränsningstekniken (Detect and Avoid) i frekvensbanden 3,1–4,8 GHz och 8,5–9 GHz
+      och dess gränsvärden definieras i relevant harmoniserad standard.
+
+                                                                                           5
+7 § Radiosändare för UWB som används i utrustning för lokalisering och spårning.4
+   Undantaget gäller inte radiosändare som används utomhus om radiosändaren är
+
+ansluten till en fast anläggning, fast infrastruktur eller en fast antenn placerad
+utomhus.
+
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+Frekvensintervall    Maximalt medelvärde       Maximal toppeffekt
+                    för spektral effekttäthet  (e.i.r.p.) (definierad
+
+                              (e.i.r.p.)          inom 50 MHz)
+
+                    (dBm/MHz)                  (dBm)
+
+f ≤ 1,6 GHz         -90,0                      -50,0
+
+1,6 < f ≤ 2,7 GHz   -85,0                      -45,0
+
+2,7 < f ≤ 3,4 GHz   -70,0                      -36,0
+
+3,4 < f ≤ 3,8 GHz   -80,0                      -40,0
+
+3,8 < f ≤ 6,0 GHz   -70,0                      -30,0
+
+6 < f ≤ 8,5 GHz     -41,3                      0
+
+8,5 < f ≤ 9,0 GHz   -65,0                      -25,0
+
+8,5 < f ≤ 9,0 GHz   -41,3 vid användning av    0
+
+                    DAAa)
+
+9,0 < f ≤ 10,6 GHz  -65,0                      -25,0
+
+f > 10,6 GHz        -85,0                      -45,0
+
+a) DAA-begränsningstekniken (Detect and Avoid) och dess gränsvärden definieras i relevant
+      harmoniserad standard.
+
+8 § Radiosändare för UWB som används i utrustning i motordrivna fordon och
+järnvägsfordon.5
+
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+4 Se not 3.
+5 Se not 3.
+
+                                                                                                     6
+Frekvensintervall     Maximalt      Maximal      Ytterligare villkor för
+                     medelvärde    toppeffekt         användningen
+     f ≤ 1,6 GHz     för spektral    (e.i.r.p.)
+  1,6 < f ≤ 2,7 GHz  effekttäthet  (definierad      Användning av LDC
+  2,7 < f ≤ 3,1 GHz                 inom 50         eller TPC och DAA
+  3,1 < f ≤ 3,4 GHz    (e.i.r.p.)
+  3,4 < f ≤ 3,8 GHz                   MHz)          Användning av LDC
+  3,8 < f ≤ 4,8 GHz  (dBm/MHz)        (dBm)         eller TPC och DAA
+  4,8 < f ≤ 6,0 GHz
+                           -90,0        -50,0       Användning av LDC
+  6,0 < f ≤ 8,5 GHz        -85,0        -45,0       eller TPC och DAA
+                           -70,0        -36,0
+                           -70,0        -36,0       Användning av LDC
+                           -41,3                    eller TPC och DAA
+                          utanför          0
+                       fordonet:                    Fast utomhussändare
+                           -53,3        - 0,40   med nedåtriktad antenn
+                            -80          0
+                           -41,3                     och en maximal
+                          utanför        -30      antennhöjd på 10 m.
+                       fordonet:           0
+                           -53,3                    Sändningscykel: ≤ 5
+                            -70          -30          % per sekund
+                           -41,3        -13,3
+                          utanför                    Sändare monterade
+                       fordonet:           0          på fordon eller
+                           -53,3                 järnvägsfordon och en
+                            -70            0     maximal antennhöjd på
+                           -53,3
+                           -41,3           0                4m.
+                          utanför                   Sändningscykel: ≤ 1
+                      fordonet: -
+                          53,3                        % per sekund
+
+                           -41,3
+
+                           -41,3
+                          utanför
+                      fordonet: -
+                          53,3
+
+                                                                          7
+                                               Sändare monterade
+
+                                               på fordon eller
+
+                                               järnvägsfordon och en
+
+                    -31,3          10          maximal antennhöjd på
+
+                                               4m.
+
+                                               Sändningscykel: ≤ 1
+
+                                               % per sekund
+
+                          -65      -25
+                         -41,3
+8,5 < f ≤ 9,0 GHz       utanför    0,0         Användning av TPC
+                    fordonet: -
+9,0 < f ≤ 10,6 GHz     53,3                    och DAA
+   f > 10,6 GHz           -65
+                          -85      -25
+                                   -45
+
+9 § Radiosändare för UWB som används i utrustning i trådlösa nyckelsystem för
+
+fordon som använder trigga-innan-sändning i motordrivna fordon och
+järnvägsfordon. 6
+
+Frekvensintervall    Maximalt medelvärde       Maximal toppeffekt
+                    för spektral effekttäthet  (e.i.r.p.) (definierad
+
+                              (e.i.r.p.)          inom 50 MHz)
+
+                    (dBm/MHz)                  (dBm)
+
+3,8 < f ≤ 4,2 GHz   -41,3 med trigga-innan-    0
+
+                    sändninga) och LDCb) ≤
+
+                    0,5 % (inom 1 h)
+
+6 < f ≤ 8,5 GHz     -41,3 med trigga-innan-    0
+
+                    sändninga) och LDCb) ≤
+
+                    0,5 % (inom 1 h eller
+
+                           TPCc))
+
+           a) Trigga-innan-sändning (eng. trigger-before-transmit) definieras som en UWB-överföring
+                 vilken inleds först när den är nödvändig, särskilt om systemet anger att UWB-utrustning
+                 finns närbelägen. Kommunikationen utlöses antingen av en användare eller av fordonet.
+
+        b) LDC-begränsningsteknik (Low Duty Cycle)
+        c) TPC-begränsningsteknik (Transmitter Power Control)
+
+10 § Radiosändare för UWB som används i utrustning ombord på luftfartyg. 7
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+6 Se not 3.
+7 Se not 3.
+
+                                                                                                     8
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+Frekvensintervall      Maximalt     Maximal       Krav för
+                    medelvärde för
+                                    toppeffekt begränsningsmetoder
+                        spektral
+                      effekttäthet  (e.i.r.p.)
+
+                        (e.i.r.p.)  (definierad
+
+                                    inom 50 MHz)
+
+                    (dBm/MHz)       (dBm)
+
+f ≤ 1,6 GHz         -90,0           -50,0
+
+1,6 < f ≤ 2,7 GHz   -85,0           -45,0
+
+2,7 < f ≤ 3,4 GHz   -70,0           -36,0
+
+3,4 < f ≤ 3,8 GHz   -80             -40,0
+
+3,8 < f ≤ 6,0 GHz   -70,0           -30,0
+
+6,0 < f ≤ 6,650     -41,3           0,0
+
+GHz
+
+6,650 < f ≤ 6,6752  -62,3           -21,0         Filterdämpning: 21
+      GHz                                                dBa)
+
+6,6752 < f ≤ 8,5    -41,3           0,0           7,25–7,75 GHz
+     GHz
+                                                  (FSS-skydd)a),b), 7,45–
+
+                                                  7,55 GHz (MetSat-
+
+                                                  skydd)a),b), 7,75–7,9
+
+                                                  GHz (MetSat-
+
+                                                  skydd)a),c)
+
+8,5 < f ≤ 10,6      -65,0           -25,0
+   GHz
+
+f > 10,6 GHz        -85,0           -45,0
+
+a) Alternativa begränsningsmetoder som ger ett likvärdigt skydd får användas.
+b) För att skydda fast satellittjänst (FSS) i 7,25–7,75 GHz-bandet och för att skydda
+
+      meteorologisk satellit (MetSat) i 7,45–7,55 GHz-bandet ska det maximala medelvärdet för
+      spektral effekttäthet (e.i.r.p.) begränsas enligt följande: -51,3-20*log10(10 [km]/x[km])
+      dBm/MHz för höjder som överstiger 1 000 meter över marken, där x är luftfartygets höjd över
+      marken i kilometer; -71,3 dBm/MHz för höjder 1 000 meter över marken eller lägre.
+c) För att skydda meteorologisk satellit (MetSat) i 7,75–7,9 GHz-bandet ska det maximala
+      medelvärdet för spektral effekttäthet (e.i.r.p.) begränsas enligt följande: -44,3-
+      20*log10(10[km]/x[km]) dBm/MHz för höjder som överstiger 1 000 meter över marken, där x
+      är luftfartygets höjd över marken i kilometer; -64,3 dBm/MHz för höjder 1 000 meter över
+      marken eller lägre.
+
+                                                                                 9
+11 § Radiosändare för UWB som används i kontaktbaserad utrustning för
+materialavkänning.8
+
+   Undantaget gäller inte radiosändare som används utomhus om radiosändaren är
+ansluten till en fast anläggning, fast infrastruktur eller en fast utomhusantenn.
+
+   Kontaktbaserad UWB-materialavkänningsutrustning innebär att UWB-sändaren
+endast kopplas på när den står i direkt kontakt med det undersökta materialet.
+
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+Tekniska krav för kontaktbaserad UWB-materialavkänningsutrustning
+
+Frekvensintervall      Maximalt medelvärde Maximal toppeffekt,
+
+                       för spektral effekttäthet, e.i.r.p. (definierad inom
+
+                       e.i.r.p.              50 MHz)
+
+f ≤ 1,73 GHz           -85 dBm/MHz a)        -45 dBm
+
+1,73 < f ≤ 2,2 GHz     -65 dBm/MHz           -25 dBm
+
+2,2 < f ≤ 2,5 GHz      -50 dBm/MHz           -10 dBm
+
+2,5 < f ≤ 2,69 GHz     -65 dBm/MHz a) b)     -25 dBm
+
+2,69 < f ≤ 2,7 GHz d)  -55 dBm/MHz c)        -15 dBm
+
+2,7 < f ≤ 2,9 GHz      -70 dBm/MHz a)        -30 dBm
+
+2,9 < f ≤ 3,4 GHz      -70 dBm/MHz a) f) g)  -30 dBm
+
+3,4 < f ≤ 3,8 GHz d)   -50 dBm/MHz b) f) g)  -10 dBm
+
+3,8 < f ≤ 4,8 GHZ      -50 dBm/MHz f) g)     -10 dBm
+
+4,8 < f ≤ 5,0 GHz d)   -55 dBm/MHz b) c)     -15 dBm
+
+5,0 < f ≤ 6,0 GHz      -50 dBm/MHz           -10 dBm
+
+6,0 < f ≤ 8,5 GHz      -41,3 dBm/MHz e)      0 dBm
+
+8,5 < f ≤ 9,0 GHz      -65 dBm/MHzg)         -25 dBm
+
+9,0 < f ≤ 10,6 GHz     -65 dBm/MHz           -25 dBm
+
+f > 10,6 GHz           -85 dBm/MHz           -45 dBm
+
+a) Utrustning som använder mekanismen ”Listen Before Talk” (LBT) får användas i
+      frekvensintervallet 1,215–1,73 GHz med ett maximalt medelvärde för spektral effekttäthet
+      (e.i.r.p.) på -70dBm/MHz och i frekvensintervallet 2,5–2,69 GHz och 2,7–3,4 GHz med ett
+      maximalt medelvärde för spektral effekttäthet (e.i.r.p.) på -50 dBm/MHz och en maximal
+      toppeffekt (e.i.r.p.) på -10 dBm/50 MHz LBT-mekanismen definieras i klausulerna 4.5.2.1,
+
+8 Se not 3.
+
+                                                                                                    10
+4.5.2.2 och 4.5.2.3 i Etsi-standard EN 302 065-4 V1.1.1. Alternativa mitigeringstekniker får
+
+användas, om den säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+
+uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+
+kraven i detta beslut.
+
+b) För att skydda radiotjänster måste mobila installationer uppfylla följande krav på total
+
+utstrålad spektral effekttäthet:
+
+i)   I frekvensintervallen 2,5–2,26 GHz och 4,8–5 GHz måste den totala spektrala
+
+     effekttätheten vara 10 dB under maximal spektral effekttäthet (e.i.r.p.).
+
+ii)  I frekvensintervallet 3,4–3,8 GHz måste den totala spektrala effekttätheten vara
+
+     5 dB under maximal spektral effekttäthet (e.i.r.p.).
+
+c) För att skydda frekvensbanden 2,69–2,7 GHz och 4,8–5 GHz för radioastronomitjänster
+
+måste den totala utstrålade spektrala effekttätheten vara under – 65 dBm/MHz.
+
+d) Begränsning av sändningscykeln till 10 % per sekund.
+
+e) Ingen fast utomhusanläggning är tillåten.
+
+f) Inom frekvensbandet 3,1–4,8 GHz tillåts utrustning för att genomföra LDC-mitigeringsteknik
+
+för att fungera med ett maximalt medelvärde för spektral effekttäthet (e.i.r.p.) på – 41,3
+
+dBm/MHz och en maximal toppeffekt (e.i.r.p.) för effekttäthet på 0 dBm/MHz definierad i 50
+
+MHz. LDC-mitigeringsteknik och dess gränsvärden definieras i klausulerna 4.5.3.1, 4.5.3.2
+
+och 4.5.3.3 i Etsi-standard EN 302 065-1 V2.1.1. Alternativa mitigeringstekniker får
+
+användas, om de säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+
+uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+
+kraven i detta beslut. Not e tillämpas när LDC är genomförd.
+
+g) Inom frekvensbanden 3,1–4,8 GHz och 8,5–9 GHz tillåts utrustning för att genomföra DAA-
+
+mitigeringsteknik för att fungera med ett maximalt medelvärde för spektral effekttäthet
+
+(e.i.r.p.) på – 41,3 dBm/MHz och en maximal toppeffekt (e.i.r.p.) på 0 dBm definierad i 50
+
+MHz. DAA-mitigeringsteknik och dess gränsvärden definieras i klausulerna 4.5.1.1, 4.5.1.2
+
+och 4.5.1.3 i Etsi-standard EN 302 065-1 V2.1.1. Alternativa mitigeringstekniker får
+
+användas, om de säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+
+uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+
+kraven i detta beslut. Not e tillämpas när DAA är genomförd.
+
+12 § Radiosändare för UWB som används i materialavkänning som är ej
+kontaktbaserad.9
+
+   Undantaget gäller inte radiosändare som används utomhus om radiosändaren är
+ansluten till en fast anläggning, fast infrastruktur eller en fast utomhusantenn. Ej
+kontaktbaserad innebär att UWB-sändaren endast kopplas på när den är i närheten
+av det undersökta materialet och UWB-sändaren är riktad mot det undersökta
+materialet (t.ex. manuellt med hjälp av en närhetssensor eller genom mekanisk
+utformning).
+
+   Med maximalt medelvärde för spektral effekttäthet (angivet som e.i.r.p. vid en
+viss frekvens för radioutrustningen) avses nedan medeleffekt per bandbreddsenhet
+(centrerat runt frekvensen) som utstrålas i riktningen för den maximala nivån under
+de specificerade mätförhållandena.
+
+   Med toppeffekt avses nedan effekt inom en bandbredd av 50 MHz vid den
+frekvens där det högsta medelvärdet för utstrålad effekt inträffar, utstrålad i
+riktningen för den maximala nivån under de specificerade mätförhållandena.
+
+9 Se not 3.
+
+                                                                                                    11
+Tekniska krav för UWB-materialavkänningsutrustning som är ej
+                                kontaktbaserad
+
+Frekvensintervall        Maximalt medelvärde               Maximal toppeffekt
+                        för spektral effekttäthet          (e.i.r.p.) (definierad
+
+                                  (e.i.r.p.)                  inom 50 MHz)
+
+    f ≤ 1,73 GHz        -85 dBm/MHz a)                                   -60 dBm
+
+1,73 < f ≤ 2,2 GHz      -65 dBm/MHz                                      -45 dBm
+
+2,2 < f ≤ 2,5 GHz       -50 dBm/MHz                                      -25 dBm
+
+2,5 < f ≤ 2,69 GHz      -65 dBm/MHz a) b)                                -40 dBm
+
+2,69 < f ≤ 2,7 GHz d)   -55 dBm/MHz c)                                   -45 dBm
+
+2,7 < f ≤ 2,9 GHz       -70 dBm/MHz a)                                   -45 dBm
+
+2,9 < f ≤ 3,4 GHz       -70 dBm/MHz a) f) g)                             -45 dBm
+
+3,4 < f ≤ 3,8 GHz       -50 dBm/MHz b) f) g)                             -45 dBm
+
+3,8< f ≤ 4,8 GHz        -50 dBm/MHz g) h)                                -25 dBm
+
+4,8 < f ≤ 5,0 GHz       -55 dBm/MHz b) c)                                -30 dBm
+
+5,0 < f ≤ 5,25 GHz      -50 dBm/MHz                                      -30 dBm
+
+5,25 < f ≤ 5,65 GHz     -50 dBm/MHz                                      -25 dBm
+
+5,65 < f ≤ 5,725 GHz    -50 dBm/MHz                                      -40 dBm
+
+5,725 < f ≤ 6,0 GHz     -50 dBm/MHz                                      -35 dBm
+
+6,0 < f ≤ 8.5 GHz       -41,3 dBm/MHz e)                                 0 dBm
+
+8,5 < f ≤ 9,0 GHz       -65 dBm/MHz g)                                   -25 dBm
+
+9,0 < f ≤ 10,6 GHz      -65 dBm/MHz                                      -25 dBm
+
+    f ≤ 10,6 GHz        -85 dBm/MHz                                      -45 dBm
+
+a) Utrustning som använder mekanismen ”Listen Before Talk” (LBT) får användas i
+
+frekvensintervallet 1,215–1,73 GHz med ett maximalt medelvärde för spektral effekttäthet
+
+(e.i.r.p.) på – 70 dBm/MHz och i frekvensintervallet 2,5–2,69 GHz och 2,7–3,4 GHz med ett
+
+maximalt medelvärde för spektral effekttäthet (e.i.r.p.) på – 50 dBm/MHz och en maximal
+
+toppeffekt (e.i.r.p.) på – 10 dBm/50 MHz. LBT-mekanismen definieras i klausulerna 4.5.2.1,
+
+4.5.2.2 och 4.5.2.3 i Etsi-standard EN 302 065-4 V1.1.1. Alternativa mitigeringstekniker får
+
+användas, om de säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+
+uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+
+kraven i detta beslut.
+
+b) För att skydda radiotjänster ska mobila installationer uppfylla följande krav på total utstrålad
+
+spektral effekttäthet:
+
+i)   I frekvensintervallen 2,5–2,69 GHz och 4,8–5 GHz måste den totala spektrala
+
+     effekttätheten vara 10 dB under maximal spektral effekttäthet (e.i.r.p.).
+
+ii)  I frekvensintervallet 3,4–3,8 GHz måste den totala spektrala effekttätheten vara
+
+     5 dB under maximal spektral effekttäthet (e.i.r.p.).
+
+c) För att skydda frekvensbanden 2,69–2,7 GHz och 4,8–5 GHz för radioastronomitjänster måste
+
+den totala utstrålade spektrala effekttätheten vara under – 65 dBm/MHz.
+
+d) Begränsning av sändningscykeln till 10 % per sekund.
+
+                                                                                          12
+      e) Ingen fast utomhusanläggning är tillåten.
+      f) Inom frekvensbandet 3,1–4,8 GHz tillåts utrustning för att genomföra LDC-mitigeringsteknik
+
+             för att fungera med ett maximalt medelvärde för spektral effekttäthet (e.i.r.p.) på – 41,3
+             dBm/MHz och en maximal toppeffekt (e.i.r.p.) för effekttäthet på 0 dBm/MHz definierad i 50
+             MHz. LDC-mitigeringsteknik och dess gränsvärden definieras i klausulerna 4.5.3.1, 4.5.3.2
+             och 4.5.3.3 i Etsi-standard EN 302 065-1 V2.1.1. Alternativa mitigeringstekniker får
+             användas, om de säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+             uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+             kraven i detta beslut. Not e tillämpas när LDC är genomförd.
+      g) Inom frekvensbanden 3,1–4,8 GHz och 8,5–9 GHz tillåts utrustning för att genomföra DAA-
+             mitigeringsteknik för att fungera med ett maximalt medelvärde för spektral effekttäthet
+             (e.i.r.p.) på – 41,3 dBm/MHz och en maximal toppeffekt (e.i.r.p) på 0 dBm definierad i 50
+             MHz. DAA-mitigeringsteknik och dess gränsvärden definieras i klausulerna 4.5.1.1, 4.5.1.2
+             och 4.5.1.3 i Etsi-standard EN 302 065-1 V2.1.1. Alternativa mitigeringstekniker får
+             användas, om de säkerställer minst en likvärdig prestations- och spektrumskyddsnivå som
+             uppfyller de motsvarande väsentliga kraven i direktiv 2014/53/EU och iakttar de tekniska
+             kraven i detta beslut. Not e tillämpas när DAA är genomförd.
+
+13 § 9–59,750 kHz: Radiosändare för induktiv överföring.10
+   Högsta fältstyrka: 72 dBµA/m på 10 meters avstånd.
+
+14 § 9–148 kHz: Radiosändare för radiobestämning endast för slutna NMR-
+sensorer.11
+
+   Högsta fältstyrka: 46 dBμA/m på 10 meters avstånd vid en referens av 100 Hz
+utanför NMR-anordningen. Den magnetiska fältstyrkan sjunker 10 dB/dekad över
+100 Hz.
+
+15 § 9–315 kHz: Radiosändare för medicinska implantat.12
+   Högsta fältstyrka: 30 dBµA/m på 10 meters avstånd.
+
+Sändningscykel: ≤ 10 %.
+
+16 § 59,750–60,250 kHz: Radiosändare för induktiv överföring.13
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+17 § 60,250–74,750 kHz: Radiosändare för induktiv överföring.14
+   Högsta fältstyrka: 72 dBµA/m på 10 meters avstånd.
+
+18 § 74,750–75,250 kHz: Radiosändare för induktiv överföring.15
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+19 § 75,250–77,250 kHz: Radiosändare för induktiv överföring.16
+   Högsta fältstyrka: 72 dBµA/m på 10 meters avstånd.
+
+20 § 77,250–77,750 kHz: Radiosändare för induktiv överföring.17
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+10 Kommissionens beslut (2006/771/EG) av den 9 november 2006 om harmonisering av radiospektrum
+  för användning av kortdistansutrustning, i lydelsen enligt kommissionens genomförandebeslut (EU)
+  2025/105.
+
+11 Se not 10.
+12 Se not 10.
+13 Se not 10.
+14 Se not 10.
+15 Se not 10.
+16 Se not 10.
+17 Se not 10.
+
+                                                                                                    13
+21 § 77,750–90,0 kHz: Radiosändare för induktiv överföring.18
+   Högsta fältstyrka: 72 dBµA/m på 10 meters avstånd.
+
+22 § 90,0–119,0 kHz: Radiosändare för induktiv överföring.19
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+23 § 119,0–128,6 kHz: Radiosändare för induktiv överföring.20
+   Högsta fältstyrka: 66 dBµA/m på 10 meters avstånd.
+
+24 § 128,6–129,6 kHz: Radiosändare för induktiv överföring.21
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+25 § 129,6–135,0 kHz: Radiosändare för induktiv överföring.22
+   Högsta fältstyrka: 66 dBµA/m på 10 meters avstånd.
+
+26 § 135,0–140,0 kHz: Radiosändare för induktiv överföring.23
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+27 § 135,7–137,8 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt: 1 W e.r.p.
+   De tekniska egenskaperna hos amatörradiosändaren ska anpassas så att de inte
+
+stör användningen av andra radioanläggningar.
+   Den som använder en amatörradiosändare ska ha ett amatörradiocertifikat. För att
+
+få ett amatörradiocertifikat krävs kunskaper i enlighet med Annex 6 i CEPT
+Rekommendation T/R 61-02, Examinering för amatörradiocertifikat, Vilnius 2004,
+version 5 februari 2016.24 Undantag från kravet på amatörradiocertifikat gäller för
+den som under en tidsbegränsad period utbildar sig för att få ett sådant certifikat och
+för den som under en förevisning tillfälligt använder amatörradiosändare, under
+förutsättning att användningen av radiosändaren sker under uppsikt av en innehavare
+av amatörradiocertifikat.
+
+   Den som innehar amatörradiocertifikat ska ha en egen anropssignal. Denna
+framgår av certifikatet, eller tidigare av amatörradiotillståndet. Mottagare- och
+sändarstationens anropssignaler ska sändas i början och i slutet av varje
+radioförbindelse. Anropssignalerna ska också upprepas med korta mellanrum under
+pågående radioförbindelse. Under de utbildnings- och förevisningstillfällen som
+anges i stycket ovan ska anropssignal användas som tillhör den innehavare av
+amatörradiocertifikat som har uppsikt över användningen av radiosändaren. Vid
+dessa tillfällen får även anropssignal som tillhör den amatörradioförening eller
+institution som anordnar utbildnings- eller förevisningstillfället användas om
+företrädare för föreningen eller institutionen har uppsikt över användningen av
+radiosändaren.
+
+   Automatiska amatörradiosändare, till exempel en radiofyr, repeater eller sändare
+för positionering ska alltid kunna identifieras genom att en anropssignal regelbundet
+
+18 Se not 10.
+19 Se not 10.
+20 Se not 10.
+21 Se not 10.
+22 Se not 10.
+23 Se not 10.
+24 CEPT Rekommendation T/R 61-02.
+
+                                                                                                    14
+sänds med morsetelegrafi, röstmeddelande eller på annat sätt. Anropssignalen ska
+ange vem som är ansvarig för den automatiska sändaren. Den som startar eller
+använder automatiska amatörradiosändare ska ha eget amatörradiocertifikat och ska
+använda egen anropssignal. Sådan start och användning får även utföras av den som
+inte har amatörradiocertifikat, om det sker under uppsikt av en innehavare av
+amatörradiocertifikat och dennes anropssignal används.
+
+28 § 140,0–148,5 kHz: Radiosändare för induktiv överföring.25
+   Högsta fältstyrka: 37,7 dBµA/m på 10 meters avstånd.
+
+29 § 148 kHz–5,0 MHz: Radiosändare för radiobestämning endast för slutna NMR-
+sensorer.26
+
+   Högsta fältstyrka: -15 dBμA/m på 10 meters avstånd utanför NMR-anordningen.
+
+30 § 148,5 kHz–5,0 MHz: Radiosändare för induktiv överföring.27
+   Högsta fältstyrka: -15 dBµA/m på 10 meters avstånd i varje 10 kHz-band.
+   Om systemet utnyttjar bandbredder över 10 kHz får den totala fältstyrkan inte
+
+överstiga -5 dBµA/m på 10 meters avstånd.
+
+31 § 315 kHz–600 kHz: Radiosändare för medicinska implantat.
+   Högsta fältstyrka: -5 dBµA/m på 10 meters avstånd.
+   Sändningscykel: ≤ 10 %.
+
+32 § 400–600 kHz: Radiosändare för RFID.28
+   Högsta fältstyrka: -8 dBµA/m på 10 meters avstånd. För kanaldelning större än
+
+30 kHz är den totala fältstyrkan -5 dBµA/m på 10 meters avstånd.
+
+33 § 442,2–450 kHz: Radiosändare för ospecificerad kortdistansutrustning. Gäller
+endast radiosändare för system för persondetektering och kollisionsvarnare.29
+
+   Högsta fältstyrka: 7 dBµA/m på 10 meters avstånd.
+   Kanalseparation: ≥ 150 Hz
+
+34 § 456,9–457,1 kHz: Radiosändare för lokalisering av personer som begravts
+under rasmassor, laviner eller liknande och av värdefulla föremål.30
+
+   Högsta fältstyrka: 7 dBµA/m på 10 meters avstånd.
+
+35 § 472–479 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt: 1 W e.i.r.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+36 § 516–8 516 kHz: Radiosändare i telematikutrustning, fast placerad på järnväg,
+som används för dataöverföring till järnvägsfordon.
+
+   Radiosändaren får endast användas när lok eller motsvarande befinner sig på
+samma plats som sändaren.
+
+   Högsta fältstyrka: 7 dBµA/m på 10 meters avstånd.
+
+25 Se not 10.
+26 Se not 10.
+27 Se not 10.
+28 Se not 10.
+29 Se not 10.
+30 Se not 10.
+
+                                                                                                    15
+37 § 984–7 484 kHz: Radiosändare för transport- och trafiktelematikutrustning
+avsedd för Eurobalise-överföring i närheten av järnvägsfordon.31
+
+   Högsta fältstyrka: 9 dBµA/m på 10 meters avstånd.
+   Sändningscykel ≤ 1 %
+
+38 § 1 810–1 850 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+39 § 1 850–1 900 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 10 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+40 § 1 900–1 950 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 100 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+41 § 1 950–2 000 kHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 10 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+42 § 3,155–3,400 MHz: Radiosändare för induktiv överföring.32
+   Högsta fältstyrka: 13,5 dBµA/m på 10 meters avstånd.
+
+43 § 3,5–3,8 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+44 § 5–30 MHz: Radiosändare för induktiv överföring.33
+   Högsta fältstyrka: -20 dBµA/m på 10 meters avstånd i varje 10 kHz-band.
+   Om systemet utnyttjar bandbredder över 10 kHz får den totala fältstyrkan inte
+
+överstiga -5 dBµA/m på 10 meters avstånd.
+
+45 § 5–30 MHz: Radiosändare för radiobestämning endast för slutna NMR-
+sensorer.34
+
+   Högsta fältstyrka: -5 dBμA/m på 10 meters avstånd utanför NMR-anordningen.
+
+46 § 5,3515–5,3665 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt: 15 W e.i.r.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+47 § 6,765–6,795 MHz: Radiosändare för induktiv överföring.35
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+48 § 7,0–7,2 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+31 Se not 10.
+32 Se not 10.
+33 Se not 10.
+34 Se not 10.
+35 Se not 10.
+
+                                                                                                    16
+49 § 7,0–7,2 MHz: Radiosändare för amatörradiotrafik med svenskt
+instegscertifikat.
+
+   Högsta effekt tillförd antennsystemet: 25 W p.e.p.
+   De tekniska egenskaperna hos instegsamatörradiosändaren ska anpassas så att de
+inte stör användningen av andra radioanläggningar. Ett svenskt instegscertifikat får
+endast användas med CE-märkta radiosändare.
+   Den som använder en amatörradiosändare enligt undantag för instegscertifikat
+ska ha ett instegscertifikat för amatörradiosändare. För att få ett sådant certifikat
+krävs kunskaper i enlighet med ECC Report 89.
+   Den som innehar ett instegscertifikat för amatörradiosändare ska ha en egen
+anropssignal, denna framgår av instegscertifikatet. Mottagare- och sändarstationens
+anropssignaler ska sändas i början och i slutet av varje radioförbindelse.
+Anropssignalerna ska också upprepas med korta mellanrum under pågående
+radioförbindelse.
+   Instegscertifikat för amatörradiosändare ger inte rätt att använda automatiska
+amatörradiosändare eller fjärrstyrning av amatörradiosändare.
+
+50 § 7,3–23 MHz: Radiosändare för transport- och trafiktelematikutrustning avsedd
+för Euroloop-överföring i närheten av järnvägsfordon.36
+
+   Högsta fältstyrka: -7 dBµA/m på 10 meters avstånd.
+   Antennbegränsningar som ger minst motsvarande prestanda som den teknik som
+beskrivs i harmoniserade standarder som antagits enligt direktiv 2014/53/EU ska
+användas.
+
+51 § 7,4–8,8 MHz: Radiosändare för induktiv överföring.37
+   Högsta fältstyrka: 9 dBµA/m på 10 meters avstånd.
+
+52 § 10,10–10,15 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 150 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+53 § 10,2–11,0 MHz: Radiosändare för induktiv överföring.38
+   Högsta fältstyrka: 9 dBµA/m på 10 meters avstånd.
+
+54 § 12,5–20,0 MHz: Radiosändare för medicinska djurimplantat för
+inomhusbruk.39
+
+   Högsta fältstyrka: -7 dBµA/m på 10 meters avstånd i alla bandbredder på 10 kHz.
+   Sändningscykel: ≤ 10 %.
+
+55 § 13,553–13,567 MHz: Radiosändare för (ULP-AID) medicinska implantat.
+   Högsta fältstyrka: -7 dBµA/m på 10 meters avstånd och DC ≤ 10 %, i varje
+
+10 kHz kanaldelning.
+
+56 § 13,553–13,567 MHz: Radiosändare för ospecificerat tillämpningsområde.40
+   Högsta effekt: 10 mW e.r.p.
+
+36 Se not 10.
+37 Se not 10.
+38 Se not 10.
+39 Se not 10.
+40 Se not 10.
+
+                                                                                                    17
+57 § 13,553–13,567 MHz: Radiosändare för induktiv överföring.41
+   Högsta fältstyrka: 42 dBµA/m på 10 meters avstånd.
+
+58 § 13,553–13,567 MHz: Radiosändare för RFID.42
+   Högsta fältstyrka: 60 dBµA/m på 10 meters avstånd.
+   Kraven på spektrummask och antenner för alla kombinerade frekvenssegment
+
+måste ge en prestanda som minst motsvarar den teknik som beskrivs i
+harmoniserade standarder som antagits enligt direktiv 2014/53/EU.
+
+59 § 14,00–14,35 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+60 § 14,00–14,35 MHz: Radiosändare för amatörradiotrafik med svenskt
+instegscertifikat.
+
+   Högsta effekt tillförd antennsystemet: 25 W p.e.p.
+   I övrigt gäller vad som framgår av 49 § tredje till sjätte styckena.
+
+61 § 18,068–18,168 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+62 § 21,00–21,45 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+63 § 21,00–21,45 MHz: Radiosändare för amatörradiotrafik med svenskt
+instegscertifikat.
+
+   Högsta effekt tillförd antennsystemet: 25 W p.e.p.
+   I övrigt gäller vad som framgår av 49 § tredje till sjätte styckena.
+
+64 § 24,89–24,99 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+65 § 26,82–26,83 MHz: Radiosändare för radiostyrning och telemetri.
+   Bärvågsfrekvens: 26,825 MHz
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz
+
+66 § 26,85–26,86 MHz: Radiosändare för larmöverföring.
+   Bärvågsfrekvens: 26,855 MHz
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz.
+
+41 Se not 10.
+42 Se not 10.
+
+                                                                                                    18
+67 § 26,86–26,94 MHz: Radiosändare för radiostyrning och telemetri.
+
+Bärvågsfrekvenser i MHz:
+
+26,865                        26,885                 26,935
+
+Högsta effekt: 100 mW e.r.p.
+Kanaldelning: 10 kHz
+
+68 § 26,957–27,283 MHz: Radiosändare för ospecificerat tillämpningsområde. 43
+   Högsta effekt: 10 mW e.r.p vilket motsvarar 42 dBµA/m på 10 meters avstånd.
+
+69 § 26,96–26,99 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+26,965                        26,975                 26,985
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid amplitud-
+modulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och under-
+tryckt bärvåg 12 W p.e.p. e.r.p.
+
+   Kanaldelning: 10 kHz
+
+70 § 26,99–27,00 MHz: Radiosändare för ospecificerat tillämpningsområde.44
+   Högsta effekt: 100 mW e.r.p.
+   Sändningscykel: ≤ 0,1 %. Sändningscykelbegränsning gäller inte utrustning för
+
+modellradiostyrning.
+
+71 § 26,99–27,00 MHz: Radiosändare för trådlösa barnvaktssystem.
+   Bärvågsfrekvens: 26,995 MHz
+   Högsta effekt: 10 mW
+   Kanaldelning: 10 kHz
+
+72 § 27,00–27,04 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+27,005  27,015                        27,025                         27,035
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid
+amplitudmodulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och
+undertryckt bärvåg 12 W p.e.p. e.r.p.
+
+   Kanaldelning: 10 kHz
+
+73 § 27,04–27,05 MHz: Radiosändare för ospecificerat tillämpningsområde.45
+   Högsta effekt: 100 mW e.r.p.
+   Sändningscykel: ≤ 0,1 %. Sändningscykelbegränsning gäller inte utrustning för
+
+modellradiostyrning.
+
+74 § 27,04–27,05 MHz: Radiosändare för trådlösa barnvaktssystem.
+   Bärvågsfrekvens: 27,045 MHz
+   Högsta effekt: 10 mW
+   Kanaldelning: 10 kHz
+
+43 Se not 10.
+44 Se not 10.
+45 Se not 10.
+
+                                                                                                    19
+75 § 27,05–27,09 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+27,055  27,065            27,075                                  27,085
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid amplitud-
+modulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och under-
+tryckt bärvåg 12 W p.e.p. e.r.p.
+
+   Kanaldelning: 10 kHz
+
+76 § 27,09–27,10 MHz: Radiosändare för ospecificerat tillämpningsområde.46
+   Högsta effekt: 100 mW e.r.p.
+   Sändningscykel: ≤ 0,1 %. Sändningscykelbegränsning gäller inte utrustning för
+
+modellradiostyrning.
+
+77 § 27,09–27,10 MHz: Radiosändare för trådlösa barnvaktssystem.
+   Bärvågsfrekvens: 27,095 MHz
+   Högsta effekt: 10 mW
+   Kanaldelning: 10 kHz
+
+78 § 27,10–27,14 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+27,105  27,115            27,125                                  27,135
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid
+amplitudmodulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och
+undertryckt bärvåg 12 W p.e.p. e.r.p.
+
+   Kanaldelning: 10 kHz
+
+79 § 27,14–27,15 MHz: Radiosändare för ospecificerat tillämpningsområde.47
+   Högsta effekt: 100 mW e.r.p.
+   Sändningscykel: ≤ 0,1 %. Sändningscykelbegränsning gäller inte utrustning för
+
+modellradiostyrning.
+
+80 § 27,14–27,15 MHz: Radiosändare för trådlösa barnvaktssystem.
+   Bärvågsfrekvens: 27,145 MHz
+   Högsta effekt: 10 mW
+   Kanaldelning: 10 kHz
+
+81 § 27,15–27,19 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+27,155  27,165            27,175                                  27,185
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid amplitud-
+modulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och under-
+tryckt bärvåg 12 W p.e.p. e.r.p
+
+   Kanaldelning: 10 kHz
+
+82 § 27,19–27,20 MHz: Radiosändare för ospecificerat tillämpningsområde.48
+   Högsta effekt: 100 mW e.r.p.
+
+46 Se not 10.
+47 Se not 10.
+48 Se not 10.
+
+                                                                                                    20
+   Sändningscykel: ≤ 0,1 %. Sändningscykelbegränsning gäller inte utrustning för
+modellradiostyrning.
+
+83 § 27,19–27,20 MHz: Radiosändare för trådlösa barnvaktssystem.
+   Bärvågsfrekvens: 27,195 MHz
+   Högsta effekt: 10 mW
+   Kanaldelning: 10 kHz
+
+84 § 27,20–27,41 MHz: Radiosändare för privatradio.
+
+Bärvågsfrekvenser i MHz:
+
+27,205  27,245            27,285  27,325                 27,365          27,405
+
+27,215  27,255            27,295  27,335                 27,375
+
+27,225  27,265            27,305  27,345                 27,385
+
+27,235  27,275            27,315  27,355                 27,395
+
+   Högsta effekt: Vid frekvens- eller fasmodulering 4 W e.r.p. Vid amplitud-
+modulering med dubbelt sidband 4 W r.m.s. e.r.p. Vid enkelt sidband och under-
+tryckt bärvåg 12 W p.e.p. e.r.p.
+
+    Kanaldelning: 10 kHz
+
+85 § 28,0–29,7 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+86 § 28,0–29,7 MHz: Radiosändare för amatörradiotrafik med svenskt
+instegscertifikat.
+
+   Högsta effekt tillförd antennsystemet: 25 W p.e.p.
+   I övrigt gäller vad som framgår av 49 § tredje till sjätte styckena.
+
+87 § 30,0–37,5 MHz: Radiosändare för medicinska membranimplantat endast för
+blodtrycksmätning.49
+
+   Högsta effekt: 1 mW e.r.p.
+
+   Sändningscykel: ≤ 10 %
+
+88 § 30,0–130,0 MHz: Radiosändare för radiobestämning endast för slutna NMR-
+sensorer.50
+
+   Högsta effekt: -36 dBm e.r.p. utanför NMR-anordningen.
+
+89 § 30,015–30,025 MHz: Radiosändare för radiostyrning av trafikljus.
+   Bärvågsfrekvens: 30,02 MHz
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning 10 kHz
+
+90 § 30,265–30,355 MHz: Radiosändare för radiostyrning och telemetri.
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz
+
+49 Se not 10.
+50 Se not 10.
+
+                                                                                                    21
+91 § 30,925–31,375 MHz: Radiosändare för landmobil trafik.
+
+Bärvågsfrekvenser i MHz:
+
+30,930  31,050             31,120      31,190         31,260         31,330
+
+30,940  31,060             31,130      31,200         31,270         31,340
+
+30,950  31,070             31,140      31,210         31,280         31,350
+
+30,960  31,080             31,150      31,220         31,290         31,360
+
+30,970  31,090             31,160      31,230         31,300         31,370
+
+31,030  31,100             31,170      31,240         31,310
+
+31,040  31,110             31,180      31,250         31,320
+
+Högsta effekt: 5 W e.r.p.
+Kanaldelning: 10 kHz
+Sändningscykel: ≤ 10 %
+
+92 § 34,995–35,275 MHz: Radiosändare för radiostyrning av modellflygplan.
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz
+
+93 § 39,525–39,550 MHz: Radiosändare för telemetri och fjärrstyrning inom el-,
+gas-, värme-, kyl- och vattendistribution.
+
+   Bärvågsfrekvens: 39,5375 MHz
+   Högsta effekt: 5 W e.r.p.
+   Sändningscykel: ≤ 20 %
+   Kanaldelning: 25 kHz
+   Antennhöjden får inte överstiga 10 meter över marknivån.
+
+94 § 40,450–40,575: Radiosändare för telemetri och fjärrstyrning inom el-, gas-,
+
+värme-, kyl-, och vattendistribution.
+
+Bärvågsfrekvenser i MHz:
+
+40,4625                                40,5375              40,5625
+
+Högsta effekt: 5 W e.r.p.
+Sändningscykel: ≤ 20 %
+Kanaldelning: 25 kHz
+Antennhöjden får inte överstiga 10 meter över marknivån.
+
+95 § 40,66–40,70 MHz: Radiosändare för ospecificerat tillämpningsområde.51
+   Högsta effekt: 10 mW e.r.p.
+
+96 § 40,66–40,80 MHz: Radiosändare för radiostyrning och telemetri.
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz
+
+97 § 41,0–43,6 MHz: Radiosändare för ljudöverföring.
+   Högsta effekt: 10 mW e.r.p.
+   Kanaldelning: Upp till 200 kHz
+
+51 Se not 10.
+
+                                                                                                    22
+98 § 50,0–52,0 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+99 § 50–52 MHz: Radiosändare för amatörradiotrafik med svenskt instegscertifikat.
+   Högsta effekt tillförd antennsystemet: 25 W p.e.p.
+   I övrigt gäller vad som framgår av 49 § tredje till sjätte styckena.
+
+100 § 69,0–69,2 MHz: Radiosändare för landmobil trafik.
+
+Bärvågsfrekvenser i MHz:
+
+69,0125                 69,0375            69,0625       69,0875
+
+69,1125                 69,1375            69,1625       69,1875
+
+   Högsta effekt: 25 W e.r.p.
+   Sändningscykel: <10 %
+   Kanalbredd: 25 kHz
+   På bärvågsfrekvensen 69,0125 MHz får endast mobila sändare användas inom
+Västra Götalands och Hallands län.
+
+101 § 69,600–69,725 MHz: Mobila radiosändare.
+
+Högsta effekt: 5,0 W e.r.p.
+
+Sändningscykel: ≤ 10 %
+
+Kanalbredd: 12,5 kHz
+
+Bärvågsfrekvenser i MHz:
+
+69,60625  69,63125               69,65625      69,68125  69,70625
+
+69,61875  69,64375               69,66875      69,69375  69,71875
+
+102 § 87,5–108,0 MHz: Ospecificerad kortdistansutrustning.52 Gäller endast för
+ljudsändare med analog frekvensmodulering.
+
+   Högsta effekt: 50 nW e.r.p.
+   Kanaldelning: Upp till 200 kHz
+
+103 § 144–146 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+104 § 144–146 MHz: Radiosändare för amatörradiotrafik med svenskt
+instegscertifikat.
+
+   Högsta effekt: 25 W e.r.p.
+   I övrigt gäller vad som framgår av 49 § tredje till sjätte styckena.
+
+105 § 148,00–150,05 MHz: Radiosändare för satellitterminaler.
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker.
+
+106 § 151,52–151,53 MHz: Radiosändare för radiopejling och positionsöverföring
+avseende människor och djur.
+
+   Bärvågsfrekvens: 151,525 MHz
+   Högsta effekt: 100 mW e.r.p.
+
+52 Se not 10.
+
+                                                                                                    23
+   Kanaldelning:10 kHz
+   Användningen av frekvenserna fungerar bäst inom följande län: Stockholm,
+Uppsala, Södermanland, Östergötland, Gotland, Värmland, Örebro, Västmanland,
+Dalarna och Gävleborg.
+
+107 § 151,545–151,555 MHz: Radiosändare för radiopejling och
+positionsöverföring avseende människor och djur.
+
+   Bärvågsfrekvens: 151,55 MHz
+   Högsta effekt: 100 mW e.r.p.
+   Kanaldelning: 10 kHz
+
+108 § 152,0075–152,2675 MHz: Radiosändare för radiopejling och
+
+positionsöverföring avseende djur.
+
+Bärvågsfrekvenser i MHz:
+
+152,0125  152,0625                  152,1125  152,1625           152,2125
+
+152,0375  152,0875                  152,1375  152,1875           152,2625
+
+Högsta effekt: 100 mW e.r.p.
+Kanaldelning: 10 kHz
+
+109 § 155,3875–155,5375 MHz: Mobila radiosändare för jord- och skogsbruk samt
+jakt.
+
+   Bärvågsfrekvenser i MHz:
+  155,400 155,425 155,450 155,475 155,500 155,525
+
+   Högsta effekt: 5 W e.r.p.
+   Kanaldelning: 25 kHz
+   Frekvenserna 155,400 155,425 155,450 och 155,475 MHz får inte användas inom
+svenskt inre vatten och svenskt territorialhav.
+
+110 § 155,9875–156,0125 MHz: Bärbara radiosändare för landmobil trafik.
+   Bärvågsfrekvens: 156,000 MHz
+   Högsta effekt: 5 W e.r.p.
+   Kanaldelning: 25 kHz
+
+111 § 169,375–169,400 MHz: Radiosändare för ospecificerat tillämpningsområde.
+   Bärvågsfrekvens: 169,3875 MHz
+   Högsta effekt: 500 mW e.r.p.
+   Kanaldelning: 25 kHz
+
+112 § 169,400–169,475 MHz: Radiosändare för ospecificerat tillämpningsområde.53
+   Högsta effekt: 500 mW e.r.p.
+   Sändningscykel: ≤ 1 %, för mätutrustning upp till 10 %
+
+113 § 169,400–169,475 MHz: Radiosändare för hörselhjälpmedel.54
+   Högsta effekt: 500 mW e.r.p.
+
+114 § 169,4000–169,4875 MHz: Radiosändare för ospecificerat
+tillämpningsområde.55
+
+53 Se not 10.
+54 Se not 10.
+55 Se not 10.
+
+                                                                                                    24
+   Högsta effekt: 10 mW e.r.p.
+   Sändningscykel: ≤ 0,1 %
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+115 § 169,4875–169,5875 MHz: Radiosändare för hörselhjälpmedel.56
+   Högsta effekt: 500 mW e.r.p.
+
+116 § 169,4875–169,5875 MHz: Radiosändare för ospecificerat
+tillämpningsområde.57
+
+   Högsta effekt: 10 mW e.r.p.
+   Sändningscykel: ≤ 0,001 %. Mellan kl. 00.00 och 06.00 får en sändningscykel om
+≤ 0,1 % användas.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+117 § 169,5875–169,8125 MHz: Radiosändare för ospecificerat
+tillämpningsområde.58
+
+   Högsta effekt: 10 mW e.r.p
+   Sändningscykel: ≤ 0,1 %
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+118 § 173,965–216 MHz: Radiosändare för hörselhjälpmedel.59
+   Högsta effekt: 10 mW e.r.p.
+   Utrustning ska kunna omfatta hela frekvensområdet på basis av
+
+avstämningsområde.
+   Ett tröskelvärde på 35 dBμV/m krävs för att säkerställa skyddet av en DAB-
+
+mottagare placerad 1,5 meter från hörselhjälpmedlet och DAB-signalstyrkan ska
+mätas omkring driftsplatsen för hörselhjälpmedelutrustningen.
+Hörselhjälpmedelutrustningen ska under alla omständigheter användas minst 300
+kHz från en DAB-kanal som används.
+
+    Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+    Med DAB (Digital Audio Broadcasting) avses en teknik för utsändning av
+marksänd digital ljudradio.
+
+56 Se not 10.
+57 Se not 10.
+58 Se not 10.
+59 Se not 10.
+
+                                                                                                    25
+119 § 401–406 MHz: Radiosändare för medicinska implantat.60
+        1. 401–402 och 405–406 MHz
+
+   Högsta effekt: 25 μ W e.r.p.
+   Kanaldelning: ≤ 100 kHz
+   Radiosändare kan kombinera flera intilliggande kanaler för ökad bandbredd upp
+   till 100 kHz.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+   motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+   som antagits enligt direktiv 2014/53/EU ska användas; alternativt får en
+   sändningscykel om ≤ 0,1 % användas. Användning är tillgänglig för system som
+   är utformade för att tillhandahålla kommunikation mellan implanterbara aktiva
+   medicinska enheter och/eller kroppsburna enheter och andra enheter utanför
+   människokroppen som används för att överföra icke-tidskritisk fysiologisk
+   information från patienter förutom digital röstöverföring.
+
+        2. 402–405 MHz
+   Högsta effekt: 25 μ W e.r.p
+   Kanaldelning: ≤ 300 kHz
+   Radiosändare kan kombinera flera intilliggande kanaler för ökad bandbredd om
+   skadlig störning inte uppstår på andra tjänster.
+
+120 § 406,0–406,1 MHz: Radiosändare avsedd för nödalarmering till satellitsystem.
+   Undantaget gäller även radiosändare för positionsbestämning i frekvensbandet
+
+121,45–121,55 MHz, om sändaren ingår i samma anläggning som en sändare som är
+undantagen enligt första stycket.
+
+121 § 429,4375–429,4625 MHz: Radiosändare för larmöverföring.
+   Bärvågsfrekvens: 429,45 MHz
+   Högsta effekt: 500 mW e.r.p.
+   Kanaldelning: 25 kHz
+
+122 § 430–440 MHz: Radiosändare för insamling av medicinska data.61
+   Högsta effekttäthet: - 50 dBm/100 kHz e.r.p. som dock inte får överskrida en total
+
+effekt på - 40 dBm/10MHz (båda gränsvärdena avser mätningar utanför patientens
+kropp). Undantaget gäller endast för ULP-WMCE-tillämpningar (Ultra-Low Power
+Wireless Medical Capsule Endoscopy).
+
+123 § 432–438 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+124 § 433,05–434,79 MHz: Radiosändare för ospecificerat tillämpningsområde.62
+   Högsta effekt: 15 mW e.r.p.
+
+60 Se not 10.
+61 Se not 10.
+62 Se not 10.
+
+                                                                                                    26
+125 § 439,6875–439,9875 MHz: Radiosändare för radiostyrning och telemetri.
+   Bärvågsfrekvenser i MHz:
+  439,700 439,750 439,800 439,850 439,900 439,950
+
+439,725 439,775 439,825 439,875 439,925 439,975
+
+Högsta effekt: 500 mW e.r.p.
+Kanaldelning: 25 kHz
+Frekvensbandet kan också användas som en kanal.
+
+126 § 443,9875–444,4125 MHz: Radiosändare för telemetri och fjärrstyrning inom
+
+el-, gas-, värme-, kyl- och vattendistribution.
+
+Bärvågsfrekvenser i MHz:
+
+444,00                    444,05                 444,40
+
+   Högsta effekt: 100 mW e.r.p. för antennhöjder som överstiger 10 meter över
+marknivån. 500 mW e.r.p. för lägre antennhöjder.
+
+   Sändningscykel: ≤ 20 %
+   Kanaldelning: 25 kHz
+   Maximal tillåten fältstyrka på frekvensen 444,00 MHz vid gränsen mot Norge
+och Finland är 25 dBµV/m samt på frekvenserna 444,05 och 444,40 MHz är 17
+dBµV/m.
+
+127 § 444,5875–444,9875 MHz: Radiosändare för landmobil trafik.
+   Bärvågsfrekvenser i MHz:
+
+Kanalbandbredd            Kanalbandbredd         Kanalbandbredd
+      25kHz                    12,5 kHz               6,25 kHz
+      444,600                 444,59375             444,590625
+                              444,60625             444,596875
+      444,650                 444,64375             444,603125
+                              444,65625             444,609375
+  (ej tillämplig)             444,66875             444,640625
+                              444,68125             444,646875
+                              444,79375             444,653125
+                                                    444,659375
+                                                    444,665625
+                                                    444,671875
+                                                    444,678125
+                                                    444,684375
+                                                    444,790625
+                                                    444,796875
+
+                                                                               27
+444,800                    444,80625  444,803125
+                                      444,809375
+
+                           444,81875  444,815625
+                                      444,821875
+
+444,825                               444,828125
+                                      444,834375
+                           444,83125
+
+                           444,84375  444,840625
+                                      444,846875
+
+444,850                               444,853125
+                                      444,859375
+                           444,85625
+
+                           444,86875  444,865625
+                                      444,871875
+
+444,875                               444,878125
+                                      444,884375
+                           444,88125
+
+                           444,91875  444,915625
+                                      444,921875
+
+444,925                               444,928125
+                                      444,934375
+                           444,93125
+
+                           444,96875  444,965625
+                                      444,971875
+
+444,975                               444,978125
+                                      444,984375
+                           444,98125
+
+Högsta effekt: 2 W e.r.p.
+Sändningscykel: ≤ 10 %
+
+128 § 446,0–446,2 MHz: Radiosändare för PMR446-utrustning.63
+   Högsta effekt: 500 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+   Med PMR446-utrustning avses handhållen utrustning (ingen användning av
+basstation eller repeater) som använder integrerade antenner endast för att maximera
+delningen och minimera störningarna. PMR446-utrustning används i icke-hierarkisk
+kommunikation över korta distanser och ska varken användas som en del av
+infrastrukturnät eller som repeater.
+
+63 Se not 10.
+
+                                                                                                    28
+129 § 713–733 MHz: Terminaler som ansluts till markbundna elektroniska
+kommunikationsnät.64
+
+   Mobila eller nomadiska terminaler: högsta genomsnittseffekt 23 dBm t.r.p.
+   Fasta eller installerade terminaler: högsta genomsnittseffekt 23 dBm e.i.r.p.
+   För fasta eller installerade terminaler med riktantenn får effektgränsen 23 dBm
+e.i.r.p. överskridas, under de förutsättningar som anges i femte och sjätte stycket.
+   Terminaler med riktantenn får inte medföra påverkan på mottagning av marksänd
+tv i frekvensbandet 470–694 MHz hos hushåll där det finns personer folkbokförda
+på den aktuella adressen. Med påverkan avses att fältstyrkan från terminalen, inom
+dess frekvensblock (dBµV/m/5 MHz), överstiger fältstyrkan från tv-sändaren, inom
+berörd tv-kanal (dBµV/m/8 MHz), med mer än 41 dB vid mätning på 10 meters höjd
+över marken vid det påverkade hushållet.
+   Sådan påverkan som avses i femte stycket anses endast kunna föreligga om tv-
+mottagningen uppfyller följande. Den uppmätta fältstyrkan på 10 meters höjd över
+marken från tv-sändaren överstiger 44 + 20 log10(fMHz/500) dBµV/m/8 MHz, där
+fMHz är centerfrekvensen i MHz för berörd tv-kanal.
+   Med riktantenn avses i denna bestämmelse passiv riktantenn med en högsta
+tillförd effekt på 23 dBm.
+
+130 § 821,5–832 MHz: PMSE-ljudutrustning.65
+   1. 821,5–826 MHz
+   Högsta effekt för kroppsburen PMSE-ljudutrustning: 100 mW e.i.r.p.
+   Högsta effekt för annan PMSE-ljudutrustning:20 mW e.i.r.p.
+   2. 826–832 MHz
+   Högsta effekt för PMSE-ljudutrustning: 100 mW e.i.r.p.
+
+131 § 823–832 MHz: Radiosändare för ljudöverföring.
+   1. 823–826 MHz
+   Bandbredd: ≤ 200 kHz
+   Högsta effekt för handhållen enhet: 10 mW e.r.p.
+   Högsta effekt för kroppsburen enhet: 50 mW e.r.p.
+   2. 826–832 MHz
+   Bandbredd: ≤ 200 kHz
+   Högsta effekt: 50 mW e.r.p.
+
+132 § 832–862 MHz: Terminaler som ansluts till markbundna elektroniska
+kommunikationsnät.66
+
+   Mobila eller nomadiska terminaler: högsta genomsnittseffekt 23 dBm t.r.p.
+   Fasta eller installerade terminaler: högsta genomsnittseffekt 23 dBm e.i.r.p.
+   För fasta eller installerade terminaler med riktantenn får effektgränsen 23 dBm
+e.i.r.p överskridas, under de förutsättningar som anges i femte och sjätte stycket.
+   Terminaler med riktantenn får inte medföra påverkan på mottagning av marksänd
+tv i frekvensbandet 470–694 MHz hos hushåll där det finns personer folkbokförda
+
+64 Kommissionens genomförandebeslut (EU) 2016/687 av den 28 april 2016 om harmonisering av
+  frekvensbandet 694-790 MHz för markbundna system som kan tillhandahålla trådlösa
+  bredbandstjänster och för flexibel nationell användning i unionen.
+
+65 Se not 10.
+66 Kommissionens beslut 2010/267/EU av den 6 maj 2010 om harmoniserade tekniska villkor för
+
+  användning av frekvensbandet 790–862 MHz för markbundna system som kan tillhandahålla
+  elektroniska kommunikationstjänster i Europeiska unionen.
+
+                                                                                                    29
+på den aktuella adressen. Med påverkan avses att fältstyrkan från terminalen, inom
+dess frekvensblock (dBµV/m/5 MHz), överstiger fältstyrkan från tv-sändaren, inom
+berörd tv-kanal (dBµV/m/8 MHz), med mer än 47 dB vid mätning på 10 meters höjd
+över marken vid det påverkade hushållet.
+
+   Sådan påverkan som avses i femte stycket anses endast kunna föreligga om tv-
+mottagningen uppfyller följande. Den uppmätta fältstyrkan på 10 meters höjd över
+marken från tv-sändaren överstiger 44 + 20 log10 (fMHz/500) dBµV/m/8 MHz, där
+fMHz är centerfrekvensen i MHz för berörd tv-kanal.
+
+   Med riktantenn avses i denna bestämmelse passiv riktantenn med en högsta
+tillförd effekt på 23 dBm.
+
+133 § 862–863 MHz: Radiosändare för ospecificerat tillämpningsområde.67
+   Högsta effekt: 25 mW e.r.p.
+   Bandbredd: ≤ 350 kHz
+   Sändningscykel: ≤ 0,1 %
+
+134 § 863–865 MHz: PMSE-ljudutrustning68
+   Högsta effekt: 10 mW e.r.p.
+
+135 § 863–865 MHz: Radiosändare för ospecificerat tillämpningsområde.69
+   Högsta effekt: 25 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får en
+sändningscykel om ≤ 0,1 % användas.
+
+136 § 863–868 MHz: Radiosändare för kortdistansutrustning för bredband i
+datanät.70
+
+   Högsta effekt: 25 mW e.r.p.
+   Bandbredd: 600 kHz till ≤ 1 MHz.
+   Sändningscykel: ≤ 10 % för nätanslutningspunkter.
+   Sändningscykel: ≤ 2,8 % i andra fall.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+137 § 865–868 MHz: Radiosändare för ospecificerat tillämpningsområde.71
+   Högsta effekt: 25 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får en
+sändningscykel om ≤ 1 % användas.
+
+67 Se not 10.
+68 Se not 10.
+69 Se not 10.
+70 Se not 10.
+71 Se not 10.
+
+                                                                                                    30
+138 § 865–868 MHz: Radiosändare för RFID som har släppts ut på marknaden före
+den 1 januari 2018.72
+
+   1. 865–865,6 MHz
+   Högsta effekt: 100 mW e.r.p.
+   2. 865,6–867,6 MHz
+   Högsta effekt: 2 W e.r.p.
+   3. 867,6–868 MHz
+   Högsta effekt: 500 mW e.r.p.
+   Kanaldelning: Upp till 200 kHz
+   Radiosändare kan utnyttja samtliga frekvensband.
+
+139 § 865–868 MHz: Radiosändare för RFID.73
+   Högsta effekt: 2 W e.r.p.
+   Sändningen från RFID-läsarna är begränsad till fyra kanaler med center-
+
+frekvenserna 865,7 MHz, 866,3 MHz, 866,9 MHz och 867,5 MHz. Bandbredden per
+kanal är maximalt 200 kHz.
+
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+140 § 865–868 MHz: Radiosändare för datanät.74
+   Högsta effekt: 500 mW e.r.p.
+   Sändningscykel: ≤ 10 % för nätanslutningspunkter.
+   Sändningscykel: ≤ 2,5 % i andra fall.
+   Sändningen är begränsad till fyra kanaler i frekvensområdena 865,6–865,8 MHz,
+
+866,2–866,4 MHz, 866,8–867,0 MHz och 867,4–867,6 MHz.
+   Bandbredden per kanal är maximalt 200 kHz.
+   Automatisk effektreglering krävs, alternativt annan teknik för undvikande av
+
+störning som har minst en likvärdig nivå av spektrumkompatibilitet.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+141 § 868,0–868,6 MHz: Radiosändare för ospecificerat tillämpningsområde.75
+   Högsta effekt: 25 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får en
+sändningscykel om ≤ 1 % användas.
+
+72 Kommissionens beslut 2006/804/EG av den 23 november 2006 om harmonisering av radiospektrum för
+  utrustning för radiofrekvensidentifiering (RFID) i UHF-bandet.
+
+73 Se not 10.
+74 Se not 10.
+75 Se not 10.
+
+                                                                                                    31
+142 § 868,6–868,7 MHz: Radiosändare för larmöverföring.76
+   Högsta effekt: 10 mW e.r.p.
+   Kanaldelning: 25 kHz
+   Sändningscykel: < 1,0 %
+   Frekvensbandet kan också användas som en kanal.
+
+143 § 868,7–869,2 MHz: Radiosändare för ospecificerat tillämpningsområde.77
+   Högsta effekt: 25 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får också en
+sändningscykelbegränsning om ≤ 0,1 % användas.
+
+144 § 869,20–869,25 MHz: Radiosändare för trygghetslarm.78
+   Högsta effekt: 10 mW e.r.p.
+   Kanaldelning: 25 kHz
+   Sändningscykel: ≤ 0,1 %
+
+145 § 869,25–869,40 MHz: Radiosändare för larmöverföring.79
+   Högsta effekt: 10 mW e.r.p.
+   Kanaldelning: 25 kHz
+   Sändningscykel: ≤ 0,1 % gäller för frekvensbandet 869,25–869,3 MHz och
+
+≤ 1,0 % för frekvensbandet 869,3–869,4 MHz.
+
+146 § 869,40–869,65 MHz: Radiosändare för ospecificerat tillämpningsområde.80
+   Högsta effekt: 500 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får också en
+sändningscykelbegränsning om ≤ 10 % användas.
+
+147 § 869,65–869,70 MHz: Radiosändare för larmöverföring.81
+   Högsta effekt: 25 mW e.r.p.
+   Kanaldelning: 25 kHz
+   Sändningscykel: ≤ 10 %
+
+148 § 869,7–870,0 MHz: Radiosändare för ospecificerat tillämpningsområde.82
+   Högsta effekt: 5 mW e.r.p.
+
+149 § 869,7–870,0 MHz: Radiosändare för ospecificerat tillämpningsområde.83
+   Högsta effekt: 25 mW e.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+
+76 Se not 10.
+77 Se not 10.
+78 Se not 10.
+79 Se not 10.
+80 Se not 10.
+81 Se not 10.
+82 Se not 10.
+83 Se not 10.
+
+                                                                                                    32
+som antagits enligt direktiv 2014/53/EU ska användas; alternativt får en
+sändningscykelbegränsning om ≤ 1 % användas.
+
+150 § 870,5375–870,6625 MHz: Radiosändare för telemetri och fjärrstyrning inom
+
+el-, gas-, värme-, kyl- och vattendistribution.
+
+Bärvågsfrekvenser i MHz:
+
+870,55                    870,60                 870,65
+
+   Högsta effekt: 100 mW e.r.p. för antennhöjder som överstiger 10 meter över
+marknivån. 500 mW e.r.p. för lägre antennhöjder.
+
+   Sändningscykel: ≤ 20 %
+   Kanaldelning: 25 kHz
+
+151 § 880–915 MHz: Terminaler som ansluts till markbundna elektroniska
+kommunikationsnät.
+
+   Mobila, nomadiska, fasta och installerade terminaler: högsta genomsnittseffekt 25
+dBm t.r.p.
+
+152 § 880–915 MHz: Radiosändare för användning av GSM-kommunikation där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 925–960 MHz.84
+
+   Undantaget gäller även sådana radiosändare för användning av GSM-kommu-
+nikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat har
+utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+153 § 925–960 MHz: Radiosändare för användning av GSM-kommunikation inom
+svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.85
+
+    Radiosändare får inte användas närmare än två sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+    Mellan två och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+    Fartygsbasstationen ska säkerställa att uteffekten hos GSM-terminaler ombord
+på fartyget uppgår till högst 5 dBm.
+
+    Utomhus på fartyget får den utstrålade effekten från fartygsbasstationen inte
+överstiga -80 dBm/200 kHz med en uppmätt antennvinst på 0 dBi.
+
+    Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+
+    - Mellan två och tre sjömil från baslinjen ska mottagarens känslighet och
+        frånkopplingströskel för den mobila terminal som används ombord på
+        fartyget vara lika med eller högre än -70 dBm/200 kHz.
+
+84 Kommissionens genomförandebeslut (2024/340/EU) av den 22 januari 2024 om harmoniserade villkor
+  för radiospektrumanvändning för mobila kommunikationstjänster på fartyg i unionen och om
+  upphävande av beslut 2010/166/EU.
+
+85 Se not 84.
+
+                                                                                                    33
+    - Mellan tre och tolv sjömil från baslinjen ska mottagarens känslighet och
+        frånkopplingströskel för den mobila terminal som används ombord på
+        fartyget vara lika med eller högre än -75 dBm/200 kHz.
+
+    - Diskontinuerlig överföring ska aktiveras i systemets upplänksriktning.
+    - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+
+        ställas in på lägsta möjliga.
+   Undantaget gäller även sådana radiosändare för användning av GSM-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+154 § 1 240–1 300 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+155 § 1 610–1 626,5 MHz: Radiosändare för satellitterminaler i satellitsystem som
+opererar utan nedlänk i 1 613,8–1 626,5 MHz (t.ex. GlobalStar).
+
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+kommunikation sker.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium ska inte
+förorsakas skadliga störningar i frekvensbandet 1 610,6–1 613,8 MHz.
+
+156 § 1 613,8–1 626,5 MHz: Radiosändare för satellitterminaler.
+   Högsta effekt: 30 dBm e.i.r.p.
+   Sändningscykel: ≤ 1 %
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker och vara konstruerad så att rimlig störningsfrihet säkerställs för
+annan användning i bandet.
+
+157 § 1 621,35–1 626,5 MHz: Radiosändare för satellitterminaler i satellitsystem
+som opererar med nedlänk i 1 613,8–1 626,5 MHz (t.ex. IRIDIUM).
+
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+kommunikation sker.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium ska inte
+förorsakas skadliga störningar i frekvensbandet 1 610,6–1 613,8 MHz.
+
+158 § 1 626,5–1 645,5 MHz: Radiosändare för satellitterminaler.
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker.
+
+159 § 1 646,5–1 660,5 MHz: Radiosändare för satellitterminaler.
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker.
+
+160 § 1 710–1 785 MHz: Radiosändare för användning av GSM- och LTE för FDD-
+kommunikation och 5G/NR icke AAS där sändning sker från terminal till basstation
+ombord på luftfartyg registrerade i Sverige och där terminalen är uppkopplad mot
+och styrd av basstationen på luftfartyget i frekvensbandet 1 805–1 880 MHz.86
+
+86 Kommissionens beslut 2008/294/EG av den 7 april 2008 om harmoniserade villkor för
+  radiospektrumanvändning för mobilkommunikationstjänster i luftfartyg i gemenskapen, i lydelsen
+  enligt kommissionens genomförandebeslut (EU) 2022/2324.
+
+                                                                                                    34
+   Undantaget gäller även sådana radiosändare på utlandsregistrerade luftfartyg om
+den stat där luftfartyget är registrerat har utfärdat tillstånd eller motsvarande att
+använda radiosändare.
+
+161 § 1 710–1 785 MHz: Radiosändare för användning av GSM-kommunikation där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 1 805–1 880 MHz.87
+
+   Undantaget gäller även sådana radiosändare för användning av GSM-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+162 § 1 710–1 785 MHz: Radiosändare för användning av LTE-kommunikation där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 1 805–1 880 MHz.88
+
+    Undantaget gäller även sådana radiosändare för användning av LTE-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+163 § 1 710–1 785 MHz: Radiosändare för användning av 5G/NR icke-AAS där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 1 805–1 880 MHz.89
+
+   Undantaget gäller även sådana radiosändare för användning 5G/NR icke-AAS på
+utlandsregistrerade fartyg, om den stat där fartyget är registrerat har utfärdat tillstånd
+eller motsvarande att använda radiosändare med samma villkor som ovan.
+
+164 § 1780,0–1 785,0 MHz med centerfrekvens 1 782,6 MHz: Radiosändare för
+användning av UMTS-kommunikation inomhus där sändning sker från terminal till
+basstation och där terminalen är uppkopplad mot och styrd av basstationen inomhus
+i frekvensbandet 1 875,0–1 880,0 MHz.90
+
+   Högsta effekt: 23 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för den aktuella tekniken för upplänkförbindelse för UMTS med
+centerfrekvensen 1 782,6 MHz.
+
+165 § 1 780,1–1 785,0 MHz: Radiosändare för användning av LTE-kommunikation
+inomhus där sändning sker från terminal till basstation och där terminalen är
+uppkopplad mot och styrd av basstationen inomhus i frekvensbandet
+1 875,1–1 880,0 MHz.91
+
+   Högsta effekt: 23 dBm e.i.r.p.
+
+87 Se not 84.
+88 Se not 84.
+89 Se not 84.
+90 Kommissionens genomförandebeslut EU 2022/173 av den 7 februari 2022 om harmonisering av
+
+  frekvensbanden 900 MHz och 1800 MHz för markbundna system som kan tillhandahålla elektroniska
+  kommunikationer i unionen och om upphävande av beslut 2009/766/EG.
+91 Se not 90.
+
+                                                                                                    35
+   LTE med kanalbredd på 1,4 MHz: Centerfrekvens i intervallet 1 780,8–1 784,3
+MHz.
+
+   LTE med kanalbredd på 3,0 MHz: Centerfrekvens i intervallet 1 781,6–1 783,5
+MHz.
+
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för upplänkförbindelse för LTE-kommunikation med nedre respektive
+övre kanten av signalens spektra inom bandet 1 780,1–1 785,0 MHz.
+
+   I LTE inkluderas även LTE-MTC och LTE-eMTC.
+
+166 § 1 780,1–1 785,0 MHz: Radiosändare för användning av WiMAX-
+kommunikation inomhus där sändning sker från terminal till basstation och där
+terminalen är uppkopplad mot och styrd av basstationen inomhus i frekvensbandet 1
+875,1–1 880,0 MHz.92
+
+   Högsta effekt: 23 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för upplänkförbindelse för WiMAX- med nedre respektive övre kanten
+av signalens spektra inom bandet 1 780,1–1 785,0 MHz.
+
+167 § 1 780,3–1 784,9 MHz: Radiosändare för användning av GSM-kommunikation
+eller Narrowband IoT inomhus där sändning sker från terminal till basstation och där
+terminalen är uppkopplad mot och styrd av basstationen inomhus i frekvensbandet 1
+875,3–1 879,9 MHz.93
+
+   Högsta effekt: 23 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för upplänkförbindelse för GSM-kommunikation med centerfrekvens i
+intervallet 1 780,4–1 784,8 MHz.
+   I GSM inkluderas även EC-GSM IoT.
+
+168 § 1785–1804,8 MHz: PMSE-ljudutrustning.
+   Högsta uteffekt för kroppsburna anordningar eller anordningar för genomförande
+
+av spektrumavsökning: 50 mW e.i.r.p .
+   Högsta effekt för annan PMSE-ljudutrustning: 20 mW.
+
+169 § 1 805–1 880 MHz: Radiosändare för användning av GSM- och LTE för FDD-
+kommunikation och 5G NR icke AAS ombord på luftfartyg registrerade i Sverige
+där sändning sker från basstation till terminal.94
+
+        1. Allmänna villkor
+        Radiosändare får endast användas när flyghöjden överstiger 3 000 meter över
+        marken.
+        Undantaget gäller även radiosändare på utlandsregistrerade luftfartyg, om
+        den stat där luftfartyget är registrerat har utfärdat tillstånd eller motsvarande
+        att använda radiosändare.
+        2. Åtgärder för att motverka att mobila terminaler kopplar till
+
+              markbaserade nät
+        a) Till och med den 1 januari 2026 måste det förhindras att mobila
+
+              terminaler som tar emot signaler inom de frekvensband och system som
+              förtecknas i tabell 2 kopplar till mobila UMTS-nät på marken
+
+92 Se not 90.
+93 Se not 90.
+94 Se not 86.
+
+                                                                                                    36
+- genom att systemet för mobilkommunikationstjänster omfattar
+     en nätverkskontrollenhet (NCU), som höjer bakgrundsnivån i de
+     mobila mottagningsfrekvenserna inuti kabinen, och/eller
+
+- genom avskärmning av luftfartygets skrov för att ytterligare
+     försvaga signalen till eller från skrovet.
+
+                    Tabell 1
+
+Frekvensband (MHz)            System på marken
+
+   925–960                    UMTS
+2 110 – 2 170                 UMTS
+
+   Efter detta datum får operatörer av mobilkommunikationstjänster besluta att
+fortsätta att använda NCU för de frekvensband och system som anges i tabell 1.
+
+        b) Utöver bestämmelserna i punkt a får operatörer av
+              mobilkommunikationstjänster besluta att använda NCU för markbundna
+              system som tillhandahåller elektroniska kommunikationstjänster i de
+              frekvensband som anges i tabell 2.
+
+        Tabell 2
+Frekvensband (MHz)
+
+        460–470
+        791–821
+        925–960
+      1 508–1 880
+      2 110–2 170
+      2 620–2 690
+      2 570–2 620
+
+                                                37
+3. Tekniska parametrar
+          a) Gränser för ekvivalent isotropt utstrålad effekt (e.i.r.p.)
+                utanför luftfartyget, från nätverkskontrollenheten/
+                luftfartygets basstation (BS)
+
+                                          Tabell 3
+                Maximal e.i.r.p utanför luftfartyget i dBm/(kanalbandbredd)
+
+Höjd över  NCU 1)         Luftfartygets  Luftfartygets 5G NR     Luftfartygets
+ marken                     GSM och      icke-AAS-basstation   UMTS-basstation
+                               LTE-
+    (m)                     basstation      Band: 1 800 MHz             och
+                                          Kanalbandbredd =     nätverkskontroll-
+3000             Band:         Band: 1
+4000         900 MHz        800 MHz             5 MHz 3)              enhet
+           Kanalband      Kanalband-                  10            Band: 1 800
+5000        -bredd =      bredd = 200                 13
+6000        3,84 MHz      kHz 2)                                       MHz
+7000                                                  15      Kanalbandbredd
+8000              - 6,2          -13,0                16      = 3,84 MHz
+                                 -10,5                18
+                      -                               19                  1,0
+                      3,          -8,5                                    3,5
+                      7           -6,9
+                  -1,7            -5,6                                    5,4
+                                  -4,4                                    7,0
+                  -0,1                                                    8,3
+                                                                          9,5
+                   1,2
+
+                   2,3
+
+1) Luftfartygets basstation drivs inte vid 900 MHz, men en nätverkskontrollenhet behövs för
+      att förhindra att terminaler som använder andra kanaler för mobilkommunikationstjänster
+      kopplar till de markbundna 900 MHz UMTS-näten.
+
+2) För annan kanalbandbredd än 200 kHz ska en korrigering, beräknad med formeln 10 ×
+      log10 (kanalbandbredd/200 kHz) dB, läggas till i e.i.r.p.-värdena.
+
+3) För annan kanalbandbredd än 5 MHz ska en korrigering, beräknad med formeln 10 × log10
+      (kanalbandbredd/5 MHz) dB, läggas till i e.i.r.p.-värdena.
+
+                                                                             38
+         b) Gränser för e.i.r.p. utanför luftfartyget, från den
+              mobilterminal som drivs ombord
+
+ Höjd    Maximal e.i.r.p.          Tabell 4      Maximal           Maximal
+  över        utanför           Maximal       e.i.r.p. utanför  e.i.r.p. utanför
+marken                      e.i.r.p. utanför
+(meter)  luftfartyget från    luftfartyget      luftfartyget     luftfartyget
+             en GSM-         från en LTE-      från en LTE          från en
+ 3 000                      mobilterminal i     och 5G NR-          UMTS-
+ 4 000   mobilterminal i     dBm/ 5 MHz       mobilterminal
+ 5 000    dBm/ 200 kHz                        i dBm/5 MHz       mobilterminal
+ 6 000                        LTE 1 800                           i dBm/3,84
+ 7 000     GSM 1 800             MHz               2) 3) 4)           MHz
+ 8 000         MHz                 1,7         LTE och 5G        UMTS 2 100
+                -3,3               3,9        NR 1 800 MHz            MHz
+                -1,1                5                                  3,1
+                0,5                 5                 0                5,6
+                1,8                 5                 2                 7
+                2,9                 5                 4                 7
+                3,8                                   6                 7
+                                                      7                 7
+                                                      8
+
+      1) Dessa villkor ska tillämpas på driften av mobilkommunikationssystem som
+            installeras i luftfartyg till och med den 31 december 2022.
+
+      2) Dessa villkor ska tillämpas på driften av mobilkommunikationssystem som
+            installeras i luftfartyg efter den 31 december 2022.
+
+      3) För annan kanalbandbredd än 5 MHz ska en korrigering, beräknad med formeln 10
+            × log10 (kanalbandbredd/5 MHz) dB, läggas till i e.i.r.p.-värdena.
+
+      4) E.i.r.p. specificeras per kanal oavsett använd kanalbandbredd eftersom det kan vara
+            flera mobilterminaler som drivs.
+
+   c) Gränser för e.i.r.p.utanför luftfartyget, från nätverkskontrollenheten, i
+        andra relevanta frekvensband
+
+   När operatörer av mobilkommunikationstjänster beslutar att använda en
+nätverkskontrollenhet för att förhindra att mobila terminaler kopplar till mobila icke-
+UMTS-nät på marken inom de frekvensband som förtecknas i tabell 2, ska de
+maximala värden som anges i tabell 5 tillämpas på total e.i.r.p. utanför luftfartyget,
+från nätverkskontrollenheten, tillsammans med de värden som anges i tabell 4.
+
+                            Tabell 5
+
+         Maximal effekt e.i.r.p. utanför luftfartyget från
+
+         nätverkskontrollenheten/luftfartygets basstation/luftfartygets
+
+                                      NodeB
+
+Höjden   460–470 MHz 791–821 1 805–1 880 2 570–2 690
+  över
+                            MHz               MHz                MHz
+marken
+(meter)  dBm/1,25           dBm/10            dBm/200           dBm/4,75
+
+ 3 000   MHz                MHz               kHz                MHz
+
+         -17,0              -0,87             -13,0              1,9
+
+                                                                          39
+4 000  -14,5  1,63  -10,5  4,4
+5 000  -12,6
+6 000  -11,0  3,57  -8,5   6,3
+7 000  -9,6
+8 000  -8,5   5,15  -6,9   7,9
+
+              6,49  -5,6   9,3
+
+              7,65  -4,4   10,4
+
+Operativa krav
+      1) För sändning från ett system för mobilkommunikationstjänster i luftfartyg i drift är
+            den lägsta tillåtna höjden över marken 3 000 meter.
+      2) Under tiden som ett luftfartygs basstation är i drift måste den begränsa
+            sändningskapaciteten för alla GSM-mobilterminaler som sänder i 1 800 MHz-
+            bandet till ett nominellt värde av 0 dBm/200 kHz; detta gäller alla stadier av
+            kommunikationen, även etableringen av förbindelsen.
+      3) Under tiden som ett luftfartygs basstation är i drift måste den begränsa
+            sändningskapaciteten för alla LTE-mobilterminaler som sänder i 1 800 MHz-bandet
+            till ett nominellt värde av 5 dBm/5 MHz; detta gäller alla stadier av
+            kommunikationen.
+      4) Under tiden som ett luftfartygs basstation är i drift måste den begränsa
+            sändningskapaciteten för alla UMTS-mobilterminaler som sänder i 2 100 MHz-
+            bandet till ett nominellt värde av -6 dBm/3,84 MHz; detta gäller alla stadier av
+            kommunikationen och det högsta antalet användare bör inte överstiga 20.
+      5) Under tiden som ett luftfartygs basstation är i drift måste den begränsa
+            sändningskapaciteten för alla 5G NR-mobilterminaler som sänder i 1 800 MHz-
+            bandet till ett nominellt värde av 5 dBm/kanal; detta gäller alla stadier av
+            kommunikationen, även etableringen av förbindelsen.
+
+170 § 1 805–1 880 MHz: Radiosändare för användning av GSM-kommunikation
+inom svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.95
+
+   Radiosändare får inte användas närmare än två sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+   Mellan två och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+   Fartygsbasstationen ska säkerställa att maximal utstrålad effekt hos GSM-
+terminaler ombord på fartyget inte överstiger 0 dBm.
+
+   Utomhus på fartyget får den utstrålande effekten från fartygsbasstationen inte
+överstiga -80 dBm/200 kHz med en uppmätt antennvinst på 0 dBi.
+
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+
+    - Mellan två och tre sjömil från baslinjen ska mottagarens känslighet och
+        frånkopplingströskel för den mobila terminal som används ombord på
+        fartyget vara lika med eller högre än -70 dBm/200 kHz.
+
+    - Mellan tre och tolv sjömil från baslinjen ska mottagarens känslighet och
+        frånkopplingströskel för den mobila terminal som används ombord på
+        fartyget vara lika med eller högre än -75 dBm/200 kHz.
+
+    - Diskontinuerlig överföring ska aktiveras i systemets upplänksriktning.
+    - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+
+        ställas in på lägsta möjliga.
+
+95 Se not 86.
+
+                                                                                                    40
+   Undantaget gäller även sådana radiosändare för användning av GSM-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+171 § 1 805–1 880 MHz: Radiosändare för användning av LTE-kommunikation
+inom svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.96
+
+   Radiosändare får inte användas närmare än fyra sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+   Mellan fyra och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+   Endast en bandbredd på upp till 5 MHz (duplex) får användas i frekvens-bandet.
+   Fartygsbasstationen ska säkerställa att maximal utstrålad effekt hos LTE-
+terminaler ombord på fartyget uppgår till högst 0 dBm.
+   Fartygsbasstationens utsändning på däck får inte överstiga -98 dBm/5 MHz.
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+    - Mellan fyra och tolv sjömil från baslinjen ska kvalitetskriteriet (den lägsta
+
+        nödvändiga mottagna signalnivån i cellen) för den mobila terminal som
+        används ombord på fartyget vara lika med eller högre än -83 dBm/5 MHz.
+    - Tidsinställningen för val av allmänt tillgängligt mobiltelekommunikations-
+        system ska vara satt till 10 minuter.
+    - Tidsinställningen för utlösande när användaren av styrmekanismen för
+        radioresurser är inaktiv (RRC user inactivity release timer) ska vara satt till
+        två sekunder.
+    - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+        ställas in i förhållande till en cellstorlek som är lika med 400 meter för det
+        antenndistribuerade systemet för mobila kommunikationstjänster på fartyg.
+    - Den centerfrekvens som används av operatörer av mobila
+        kommunikationstjänster på fartyg ska inte sammanfalla med de landbaserade
+        nätverkens centerfrekvenser.
+   Undantaget gäller även sådana radiosändare för användning av LTE-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+172 § 1 805 – 1 880 MHz: Radiosändare för användning av 5G nr icke-AAS inom
+svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.97
+
+   Radiosändare får inte användas närmare än fyra sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention. Mellan två och
+tolv sjömil från baslinjen får fartygsbasstationer endast sända ut signaler genom
+antenner som är placerade inuti fartyget.
+
+96 Se not 84.
+97 Se not 84.
+
+                                                                                                    41
+   Fartygsbasstationen ska säkerställa att maximal utstrålad effekt hos 5G nr icke-
+AAS terminaler ombord på fartyget inte överstiger 0 dBm.
+
+   Utomhus på fartyget får den utstrålande effekten från fartygsbasstationen vara
+lika med eller lägre än - 120 dBm/5 MHz (motsvarande – 120 dBm/15 kHz).
+
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+
+     - Mellan fyra och tolv sjömil från baslinjen ska kvalitetskriteriet (den lägsta
+          nödvändiga mottagna signalnivån i cellen) för den mobila terminal som
+          används ombord på fartyget vara lika med eller högre än -83 dBm/5 MHz.
+
+     - Tidsinställningen för val av allmänt tillgängligt mobiltelekommunikations-
+          system ska vara satt till 10 minuter.
+
+     - Tidsinställningen för utlösande när användaren av styrmekanismen för
+          radioresurser är inaktiv (RRC user inactivity release timer) ska vara satt till
+          två sekunder.
+
+     - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+          ställas in i förhållande till en cellstorlek som är lika med 400 meter för det
+          antenndistribuerade systemet för mobila kommunikationstjänster på fartyg.
+
+     - Den centerfrekvens som används av operatörer av mobila
+          kommunikationstjänster på fartyg ska inte sammanfalla med de
+          landbaserade nätverkens centerfrekvenser.
+
+Undantaget gäller även sådana radiosändare för användning av 5G nr icke-AAS på
+utlandsregistrerade fartyg, om den stat där fartyget är registrerat har utfärdat tillstånd
+eller motsvarande, med samma villkor som ovan, att använda radiosändare.
+
+173 § 1 875,0–1 880,0 MHz med centerfrekvens 1 877,6 MHz: Radiosändare för
+användning av UMTS-kommunikation inomhus där sändning sker från basstation
+till terminal.98
+
+   Högsta effekt: 20 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för nedlänkförbindelse för UMTS med centerfrekvensen 1 877,6 MHz.
+
+174 § 1 875,1–1 880,0 MHz: Radiosändare för användning av LTE-kommunikation
+inomhus där sändning sker från basstation till terminal.99
+
+   Högsta effekt: 20 dBm e.i.r.p.
+   LTE med kanalbandbredd på 1,4 MHz: Centerfrekvens i intervallet 1 875,8–
+1 879,3 MHz.
+   LTE med kanalbandbredd på 3 MHz: Centerfrekvens i intervallet 1 876,6–
+1 878,5 MHz.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för nedlänkförbindelse för LTE med nedre respektive övre kanten av
+signalens spektra inom bandet 1 875,1–1 880,0 MHz.
+   I LTE inkluderas även LTE-MTC och LTE-eMTC.
+
+175 § 1 875,1–1 880,0 MHz: Radiosändare för användning av WiMAX-
+kommunikation inomhus där sändning sker från basstation till terminal.100
+
+98 Se not 90.
+99 Se not 90.
+100 Se not 90.
+
+                                                                                                    42
+   Högsta effekt: 20 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för nedlänkförbindelse för WiMAX med nedre respektive övre kanten av
+signalens spektra inom bandet 1 875,1–1 880,0 MHz.
+
+176 § 1 875,3–1 879,9 MHz: Radiosändare för användning av GSM-kommunikation
+eller Narrowband IoT inomhus där sändning sker från basstation till terminal.101
+
+   Högsta effekt: 20 dBm e.i.r.p.
+   Radiosändare ska uppfylla kraven som beskrivs i specifika harmoniserade
+standarder för nedlänkförbindelse för GSM med centerfrekvens i intervallet
+1 875,4–1 879,8 MHz.
+   I GSM inkluderas även EC-GSM IoT.
+
+177 § 1 880–1 900 MHz: Radiosändare enligt DECT-systemet.
+
+178 § 1 920–1 980 MHz: Terminaler som ansluts till markbundna elektroniska
+kommunikationsnät.
+
+   Mobila eller nomadiska terminaler: högsta genomsnittseffekt 24 dBm t.r.p.
+   Fasta eller installerade terminaler: högsta genomsnittseffekt 24 dBm e.i.r.p.
+
+179 § 1 920–1 980 MHz: Radiosändare för användning av UMTS FDD-
+kommunikation där sändning sker från terminal till basstation ombord på luftfartyg
+registrerade i Sverige och där radiosändaren är uppkopplad mot och styrd av
+basstationen på luftfartyget i frekvensbandet 2 110–2 170 MHz.102
+
+   Undantaget gäller även sådana radiosändare på utlandsregistrerade luftfartyg, om
+den stat där luftfartyget är registrerat har utfärdat tillstånd eller motsvarande att
+använda radiosändare.
+
+180 § 1 920–1 980 MHz: Radiosändare för användning av UMTS-kommunikation
+inom svenskt territorialhav där sändning sker från terminal till basstation ombord på
+fartyg registrerat i Sverige och där terminalen är uppkopplad mot och styrd av
+basstationen på fartyget i frekvensbandet 2 110–2 170 MHz.103
+
+   Undantaget gäller även sådana radiosändare för användning av UMTS-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+181 § 1 980–2 010 MHz: Radiosändare för icke luftburna satellitterminaler.104
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker. Det notifierade nätverket, där terminalerna ska ingå, ska
+tillhandahålla mobila satellittjänster i enlighet med Europaparlamentets och rådets
+beslut nr 626/2008/EG.
+
+101 Se not 90.
+102 Se not 84.
+103 Se not 84.
+104 Kommissionens beslut 2007/98/EG av den 14 februari 2007 om harmoniserad användning av
+
+  radiospektrum i frekvensbandet 2 GHz för införande av system som tillhandahåller mobila
+  satellittjänster.
+
+                                                                                                    43
+182 § 1 980–2 010 MHz: Radiosändare för luftburna satellitterminaler.105
+   Radiosändare som kommunicerar med satelliten får endast användas då
+
+flyghöjden överstiger 3 000 meter över marken. Radiosändare som kommunicerar
+med den i satellitnätverket ingående kompletterande stationära markbaserade
+stationen får endast användas då flyghöjden överstiger 1 000 meter över marken och
+med en högsta effekt om 40 dBm e.i.r.p.
+
+   Satelitterminalen ska ingå i det notifierade satellitnätverket med vilket
+kommunikation sker. Det notifierade nätverket, där terminalerna ska ingå, ska
+tillhandahålla mobila satellittjänster i enlighet med Europaparlamentets och rådets
+beslut nr 626/2008/EG.
+
+183 § 2 110–2 170 MHz: Radiosändare för användning av UMTS för FDD-
+kommunikation ombord på luftfartyg registrerade i Sverige där sändning sker från
+basstation till terminal.106
+
+    1. Allmänna villkor
+        Radiosändare får endast användas när flyghöjden överstiger 3 000 meter över
+        marken.
+        Undantaget gäller även radiosändare på utlandsregistrerade luftfartyg, om
+        den stat där luftfartyget är registrerat har utfärdat tillstånd eller motsvarande
+        att använda radiosändare.
+
+    2. Användning av NodeB
+        Under den tid ett luftfartygs NodeB är i drift ska sändningskapaciteten för
+        UMTS-terminaler som sänder i 2 100 MHz-bandet begränsas till ett
+        nominellt värde av -6 dBm/3,84 MHz. Detta gäller alla stadier av
+        kommunikationen. Antalet användare får inte överstiga 20.
+        Effekten e.i.r.p. utanför luftfartyget från NodeB får inte överskrida värdena i
+        tabell 1.
+
+                             Tabell 1
+
+Höjd över  Systemets maximala effekt e.i.r.p. utanför luftfartyget i
+ marken                                dBm/kanal
+ (meter)
+           Nätkontrollenhet  Luftfartygets  Luftfartygets NodeB
+   3 000                         NodeB      och nätkontrollenhet
+   4 000
+   5 000   Band: 900 MHz Band: 1 800 MHz Band: 2 100 MHz
+   6 000
+   7 000   Kanalbandbredd = Kanalbandbredd = Kanalbandbredd =
+
+           3,84 MHz          200 kHz        3,84 MHz
+
+           -6,2              -13,0          1,0
+
+           -3,7              -10,5          3,5
+
+           -1,7              -8,5           5,4
+
+           -0,1              -6,9           7,0
+
+           1,2               -5,6           8,3
+
+105 Se not 104.
+106 Se not 84.
+
+                                                                                                    44
+8 000  2,3                 -4,4           9,5
+
+3. Användning av terminaler
+    Under den tid kommunikationstjänster i luftfartyg används ombord på ett
+    luftfartyg får inte terminaler som tar emot signaler inom frekvensbanden
+    925–960 och 2 110–2 170 MHz kopplas upp mot mobila UMTS-nät på
+    marken. Detta kan ske genom att installera en nätkontrollenhet, som höjer
+    brusnivån i de mobila mottagningsfrekvenserna inuti kabinen och/eller en
+    tillräcklig avskärmning för att ytterligare försvaga signalen till eller från
+    skrovet.
+    Värden i tabell 2 nedan får inte överskridas.
+
+                           Tabell 2
+
+Höjd över marken (meter)   Maximal e.i.r.p. utanför luftfartyget
+                           från en UMTS-mobilterminal i dBm/
+
+                                            3,84 MHz
+
+                                     UMTS 2 100 MHz
+
+       3 000                         3,1
+
+       4 000                         5,6
+
+       5 000                         7
+
+       6 000                         7
+
+       7 000                         7
+
+       8 000                         7
+
+   Operatörer av mobilkommunikationstjänster får besluta att använda en
+nätverkskontrollenhet, som höjer brusnivån i de mobila mottagningsfrekvenserna
+inuti kabinen, även i frekvensbanden som anges i tabell 3.
+
+                           Tabell 3
+
+       Frekvensband (MHz)            System på marken
+               460–470                        LTE
+               791–821                        LTE
+
+             1 805–1 880                  GSM, LTE
+             2 570–2 620                      LTE
+             2 620–2 690                      LTE
+
+   När operatörer av mobilkommunikationstjänster använder en
+nätverkskontrollenhet i de frekvensband som anges i tabell 3 ska de maximala
+
+                                                                                                    45
+värden som anges i tabell 4 tillämpas på effekten e.i.r.p. utanför luftfartyget, från
+nätverkskontrollenheten/luftfartygets basstation/luftfartygets NodeB, tillsammans
+med de värden som anges i tabell 1.
+
+                  Tabell 4
+
+                    Maximal effekt e.i.r.p. utanför luftfartyget från
+           nätverkskontrollenheten/luftfartygets basstation/luftfartygets
+
+                                              NodeB
+
+Höjd över  460–470 MHz 791–821 MHz 1 805–1 880 2 570–2 690
+ marken
+ (meter)                    MHz    MHz
+
+   3 000   dBm/1,25 dBm/10 MHz dBm/200 kHz dBm/4,75
+   4 000
+   5 000   MHz                     MHz
+   6 000
+   7 000   -17,0  -0,87     -13,0  1,9
+   8 000
+           -14,5  1,63      -10,5  4,4
+
+           -12,6  3,57      -8,5   6,3
+
+           -11,0  5,15      -6,9   7,9
+
+           -9,6   6,49      -5,6   9,3
+
+           -8,5   7,65      -4,4   10,4
+
+184 § 2 110–2 170 MHz: Radiosändare för användning av UMTS-kommunikation
+inom svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.107
+
+   Radiosändare får inte användas närmare än två sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+   Mellan två och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+   Endast en bandbredd på upp till 5 MHz (duplex) får användas.
+   Fartygsbasstationen ska säkerställa att uteffekten hos UMTS-terminaler ombord
+på fartyget uppgår till högst 0 dBm/5 MHz.
+   Fartygsbasstationens utsändning på däck får inte överstiga -102 dBm/5 MHz
+(Common Pilot Channel).
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+    - Mellan två och tolv sjömil från baslinjen ska kvalitetskriteriet (den lägsta
+
+        nödvändiga mottagna signalnivån i cellen) för den mobila terminal som
+        används ombord på fartyget vara lika med eller högre än -87 dBm/5 MHz.
+    - Tidsinställningen för val av allmänt tillgängligt mobilkommunikationssystem
+        ska sättas till 10 minuter.
+
+107 Se not 84.
+
+                                                                                                    46
+    - Tidsinställningen för utlösande när användaren av styrmekanismen för
+        radioresurser är inaktiv (RRC user inactivity release timer) ska vara satt till
+        två sekunder.
+
+    - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+        ställas in i förhållande till en cellstorlek som är lika med 600 meter för det
+        antenndistribuerade systemet för mobila kommunikationstjänster på fartyg.
+
+    - Den centerfrekvens som används av operatörer av mobila
+        kommunikationstjänster på fartyg ska inte sammanfalla med de landbaserade
+        nätverkens centerfrekvens.
+
+    - Undantaget gäller även sådana radiosändare för användning av UMTS-
+        kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är
+        registrerat har utfärdat tillstånd eller motsvarande, med samma villkor som
+        ovan, att använda radiosändare.
+
+185 § 2 400–2 450 MHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 100 mW p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+186 § 2 400,0–2 483,5 MHz: Radiosändare för ospecificerat tillämpningsområde.108
+   Högsta effekt: 25 mW e.i.r.p.
+
+187 § 2 400,0–2 483,5 MHz: Radiosändare för radiobestämning.109
+   Högsta effekt: 25 mW e.i.r.p.
+
+188 § 2 400,0–2 483,5 MHz: Radiosändare för dataöverföring.110
+   Högsta effekt: 100 mW e.i.r.p .
+   Strålningstäthet för användning av frekvenshoppande modulation ska vara
+
+högst100 mW/100 kHz e.i.r.p. och för andra typer av modulation högst 10 mW/MHz
+e.i.r.p.
+
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+189 § 2 446–2 454 MHz: Radiosändare för RFID.111
+   Högsta effekt: 500 mW e.i.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+190 § 2 483,5–2 500,0 MHz: Radiosändare för MBAN-system.112
+    1. MBAN-system för inomhusbruk inom sjukvårdsinrättningar.
+        Högsta effekt: 1 mW e.i.r.p
+        Bandbredd: ≤ 3 MHz.
+        Sändningscykel: ≤ 10 %
+    2. MBAN-system för inomhusbruk i patientens hem.
+        Högsta effekt: 10 mW e.i.r.p
+
+108 Se not 10.
+109 Se not 10.
+110 Se not 10.
+111 Se not 10.
+112 Se not 10.
+
+                                                                                                    47
+        Bandbredd: ≤ 3 MHz.
+        Sändningscykel: ≤ 2 %
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+   Med MBAN-system (Medical Body Area Network Systems) avses här system
+som används för insamling av medicinska data, som är avsedda att användas på
+vårdinrättningar eller i patienternas hem. De är lågeffektradiosystem som används
+för dataöverföring (exklusive tal) till och från medicintekniska produkter i syfte att
+övervaka, diagnostisera och behandla patienter enligt föreskrifter från auktoriserad
+hälso- och sjukvårdpersonal och som definieras endast i samband med
+medicintekniska tillämpningar.
+
+191 § 2 483,5–2 500,0 MHz: Radiosändare för medicinska implantat.113
+   Högsta effekt: 10 mW e.i.r.p.
+   Kanalseparation: 1 MHz. Hela frekvensbandet kan även användas dynamiskt som
+
+en kanal för höghastighetsöverföring av data.
+   Sändningscykel: ≤ 10 %
+   Perifera huvudenheter får endast användas inomhus.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+192 § 2 500–2 570 MHz: Radiosändare för användning av LTE-kommunikation där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 2 620–2 690 MHz.114
+
+   Undantaget gäller även sådana radiosändare för användning av LTE-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+193 § 2 500–2 570 MHz: Radiosändare för användning av 5G/NR icke-AAS där
+sändning sker från terminal till basstation ombord på fartyg registrerade i Sverige
+och där terminalen är uppkopplad mot och styrd av basstationen på fartyget i
+frekvensbandet 2 620–2 690 MHz.115
+
+194 § 2 500–2 620 MHz: Terminaler som ansluts till markbundna elektroniska
+kommunikationsnät.
+
+   Mobila eller nomadiska terminaler: högsta genomsnittseffekt 31 dBm t.r.p.
+   Fasta eller installerade terminaler: högsta genomsnittseffekt 35 dBm e.i.r.p.
+
+195 § 2 620–2 690 MHz: Radiosändare för användning av LTE-kommunikation
+inom svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.116
+
+113 Se not 10.
+114 Se not 84.
+115 Se not 84.
+116 Se not 84.
+
+                                                                                                    48
+   Radiosändare får inte användas närmare än fyra sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+   Mellan fyra och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+   Endast en bandbredd på upptill 5 MHz (duplex) får användas i frekvensbandet.
+   Fartygsbasstationen ska säkerställa att maximal utstrålad effekt hos LTE-
+terminaler ombord på fartyget uppgår till högst 0 dBm.
+   Fartygsbasstationens utsändning på däck får inte överstiga -98 dBm/5 MHz.
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+    - Mellan fyra och tolv sjömil från baslinjen ska kvalitetskriteriet (den lägsta
+
+        nödvändiga mottagna signalnivån i cellen) för den mobila terminal som
+        används ombord på fartyget vara lika med eller högre än -83 dBm/5 MHz.
+    - Tidsinställningen för val av allmänt tillgängligt mobiltelekommunikations-
+        system ska vara satt till 10 minuter.
+    - Tidsinställningen för utlösande när användaren av styrmekanismen för
+        radioresurser är inaktiv (RRC user inactivity release timer) ska vara satt till
+        två sekunder.
+    - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+        ställas in i förhållande till en cellstorlek som är lika med 400 meter för det
+        antenndistribuerade systemet för mobila kommunikationstjänster på fartyg.
+    - Den centerfrekvens som används av operatörer av mobila
+        kommunikationstjänster på fartyg ska inte sammanfalla med de landbaserade
+        nätverkens centerfrekvenser.
+   Undantaget gäller även sådana radiosändare för användning av LTE-
+kommunikation på utlandsregistrerade fartyg, om den stat där fartyget är registrerat
+har utfärdat tillstånd eller motsvarande, med samma villkor som ovan, att använda
+radiosändare.
+
+196 § 2 620–2 690 MHz: Radiosändare för användning av 5G/NR icke-AAS inom
+svenskt territorialhav där sändning sker från basstation till terminal ombord på
+fartyg registrerade i Sverige.117
+
+   Radiosändare får inte användas närmare än fyra sjömil från baslinjen. Baslinjen
+fastställs i enlighet med Förenta nationernas havsrättskonvention.
+
+   Mellan två och tolv sjömil från baslinjen får fartygsbasstationer endast sända ut
+signaler genom antenner som är placerade inuti fartyget.
+
+   Fartygsbasstationen ska säkerställa att maximal utstrålad effekt hos 5G/NR icke-
+AAS terminaler ombord på fartyget inte överstiger 0 dBm.
+
+   Utomhus på fartyget får den utstrålande effekten från fartygsbasstationen vara
+lika med eller lägre än - 120 dBm/5 MHz (motsvarande – 120 dBm/15 kHz).
+
+   Kommunikationssystemet ska undvika att skadlig störning uppstår genom att
+använda följande begränsningsfaktorer eller andra metoder som ger ett likvärdigt
+skydd.
+
+     - Mellan fyra och tolv sjömil från baslinjen ska kvalitetskriteriet (den lägsta
+          nödvändiga mottagna signalnivån i cellen) för den mobila terminal som
+          används ombord på fartyget vara lika med eller högre än -83 dBm/5 MHz.
+
+117 Se not 84.
+
+                                                                                                    49
+     - Tidsinställningen för val av allmänt tillgängligt mobiltelekommunikations-
+          system ska vara satt till 10 minuter.
+
+     - Tidsinställningen för utlösande när användaren av styrmekanismen för
+          radioresurser är inaktiv (RRC user inactivity release timer) ska vara satt till
+          två sekunder.
+
+     - Fartygsbasstationens påskyndandeparameter (timing advance-värde) ska
+          ställas in i förhållande till en cellstorlek som är lika med 400 meter för det
+          antenndistribuerade systemet för mobila kommunikationstjänster på fartyg.
+
+     - Den centerfrekvens som används av operatörer av mobila
+          kommunikationstjänster på fartyg ska inte sammanfalla med de
+          landbaserade nätverkens centerfrekvenser.
+
+   Undantaget gäller även sådana radiosändare för användning av 5G nr icke-AAS
+på utlandsregistrerade fartyg, om den stat där fartyget är registrerat har utfärdat
+tillstånd eller motsvarande, med samma villkor som ovan, att använda radiosändare.
+
+197 § 2,9 GHz–3,1 GHz: Radiosändare för navigeringsradar på fartyg.
+   Högsta pulseffekt: 5 MW e.i.r.p.
+
+198 § 4,5–7,0 GHz: Radiosändare för nivåmätning i slutna kärl eller utrymmen.118
+   Utstrålningen utanför kärlet eller utrymmet får inte överstiga -41,3 dBm/MHz.
+
+199 § 5,15–5,25 GHz: Radiosändare för dataöverföring inomhus, inne i vägfordon,
+tåg och flygplan.119
+
+   Utomhusanvändning är tillåten om enheten inte är ansluten till en fast antenn
+installerad utomhus eller på ett fordon. Användning i obemannade luftfartygssystem
+(UAS) är begränsat till frekvensområdet 5 170–5 250 MHz.
+
+   Maximal utstrålad medeleffekt: 200 mW e.i.r.p. För installationer i vägfordon,
+eller i tåg där vagnens dämpning av signalen i genomsnitt är lägre än 12 dB gäller
+maximalt 40 mW e.i.r.p.
+
+   Maximal medeleffekttäthet: 10 mW/MHz e.i.r.p. i samtliga 1 MHz-band.
+
+200 § 5,25–5,35 GHz: Radiosändare för dataöverföring inomhus.120
+   Användning av utrustning som är installerad i vägfordon, tåg eller flygplan121 är
+
+inte tillåten.
+   Maximal utstrålad medeleffekt: 200 mW e.i.r.p.
+   Maximal medeleffekttäthet: 10 mW/MHz e.i.r.p. i samtliga 1 MHz-band.
+   TPC-begränsningstekniken (Transmitter Power Control) med en genomsnittlig
+
+begränsningsfaktor på minst 3 dB av systemens maximala tillåtna uteffekt ska
+användas för radiosändare i frekvensbandet 5,25–5,35 GHz. Om TPC-begränsnings-
+tekniken inte används ska den maximala utstrålade medeleffekten och motsvarande
+begränsningar för medeleffekttätheten minskas med 3 dB.
+
+118 Se not 10.
+119 Kommissionens genomförandebeslut (EU) 2022/179 av den 8 februari 2022 om harmoniserad
+
+  användning av radiospektrum i frekvensbandet 5 GHz för införande av Wireless Access Systems med
+  Radio Local Area Networks (WAS/RLANs) och om upphävande av beslut 2005/513/EG, i lydelsen
+  enligt kommissionens genomförandebeslut (EU) 2022/2307.
+120 Se not 119.
+121 Drift av WAS-/RLAN-anläggningar i stora luftfartyg (utom flermotoriga helikoptrar), utom i
+frekvensbandet 5 600–5 650 MHz, är tillåten till och med den 31 december 2028. Maximal genomsnittlig
+e.i.r.p. för denna användning är 100 mW e.i.r.p.
+
+                                                                                                    50
+   Dynamiskt frekvensval, med jämn spridning över alla kanaler, ska användas för
+kompatibilitet med radiobestämning enligt relevant harmoniserad standard eller en
+annan teknik som ger ett likvärdigt skydd.
+
+201 § 5,47–5,65 GHz: Radiosändare för navigeringsradar på fartyg.
+   Högsta pulseffekt: 5 MW e.i.r.p.
+
+202 § 5,470–5,725 GHz: Radiosändare för dataöverföring.122
+   Installationer i tåg eller flygplan123 är inte tillåten. Användning i vägfordon är
+
+tillåten om utrustningen är slavenheter där sändningen kontrolleras av en Master-
+enhet med DFS-funktionalitet.
+
+   Maximal utstrålad medeleffekt: 1 W e.i.r.p. För fordonsinstallationer gäller
+maximalt 200 mW e.i.r.p.
+
+   Maximal medeleffekttäthet: 50 mW/MHz i samtliga 1 MHz.
+   TPC-begränsningstekniken, (Transmitter Power Control) med en genomsnittlig
+begränsningsfaktor på minst 3 dB av systemens maximala tillåtna uteffekt ska
+användas. Om TPC-begränsningstekniken inte används ska den maximala utstrålade
+medeleffekten och motsvarande begränsningar för medeleffekttätheten minskas med
+3 dB.
+   Dynamiskt frekvensval (DFS), med jämn spridning över alla kanaler, ska
+användas för kompatibilitet med radiobestämning enligt relevant harmoniserad
+standard eller en annan teknik som ger ett likvärdigt skydd.
+
+203 § 5,65–5,85 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+204 § 5,725–5,875 GHz: Radiosändare för ospecificerat tillämpningsområde.124
+   Högsta effekt: 25 mW e.i.r.p.
+
+205 § 5,795–5,815 GHz: Radiosändare för väg- och fordonstelemetri.125
+   Högsta effekt: 2 W e.i.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+206 § 5,855–5,875 GHz: Radiosändare för icke säkerhetsrelaterade tillämpningar i
+intelligenta vägtransportsystem.126
+
+   Högsta genomsnittliga effekttäthet: 23 dBm/MHz e.i.r.p.
+   Högsta totala genomsnittliga sändareffekt: 33 dBm e.i.r.p.
+   Effektbegränsning (Transmit Power Control, TPC) ska användas som kan minska
+den totala effekten från 33 dBm till 3 dBm e.i.r.p.
+   Undantaget gäller endast för system för kommunikation fordon till fordon, fordon
+till infrastruktur och infrastruktur till fordon.
+
+122 Se not 119.
+123 Se not 121.
+124 Se not 10.
+125 Se not 10.
+126 Se not 10.
+
+                                                                                                    51
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+207 § 5,875–5,925 GHz: Radiosändare för säkerhetsrelaterade tillämpningar i
+intelligenta vägtransportsystem.127
+
+   Frekvensband: 5,875–5,905 och 5,905–5,925 GHz
+   Högsta genomsnittliga effekttäthet: 23 dBm/MHz e.i.r.p.
+   Högsta totala genomsnittliga sändareffekt: 33 dBm e.i.r.p.
+    Effektbegränsning (Transmit Power Control, TPC) ska användas som kan
+minska den totala effekten från 33 dBm till 3 dBm e.i.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+208 § 5,945–6,425 GHz: Radiosändare för dataöverföring inomhus avsedd för
+utrustning för LPI (låg effekt inomhus).128 Undantaget gäller även i tåg med
+metallbelagda fönster eller liknande konstruktioner av material med jämförbara
+dämpningsegenskaper och luftfartyg.
+
+   Maximal utstrålad medeleffekt inom frekvensbandet: 23 dBm e.i.r.p. Med
+utstrålad medeleffekt avses i det här fallet utstrålad medeleffekt under en
+sändningsskur som motsvarar den högsta effekten, om effektreglering används.
+
+   Maximal medeleffekttäthet inom frekvensbandet: 10 dBm/MHz e.i.r.p.
+   Maximal medeleffekttäthet utanför frekvensbandet med frekvens under
+5,935 GHz: -22 dBm/MHz e.i.r.p.
+   Utrustningen ska ha följande egenskaper.
+    - En accesspunkt eller accessbrygga för LPI ska vara strömförsörjd via
+
+        trådanslutning och ha en inbyggd antenn. Den får inte vara batteridriven.
+    - En klientenhet för LPI som är ansluten till en accesspunkt för LPI eller en
+
+        annan klientenhet för LPI kan vara, men måste inte vara, batteridriven.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+209 § 5,945–6,425 GHz: Radiosändare för dataöverföring avsedd för bärbar
+utrustning för VLP (mycket låg effekt).129 Användning i obemannade
+luftfartygssystem (UAS) är inte tillåten.
+
+   Maximal utstrålad medeleffekt inom frekvensbandet: 14 dBm e.i.r.p. Med
+utstrålad medeleffekt avses i det här fallet utstrålad medeleffekt under en
+sändningsskur som motsvarar den högsta effekten, om effektreglering används.
+
+   Maximal medeleffekttäthet inom frekvensbandet: 1 dBm/MHz e.i.r.p.
+   Maximal medeleffekttäthet utanför frekvensbandet med frekvens under 5,935
+GHz: -45 dBm/MHz e.i.r.p.
+
+127 Kommissionens genomförandebeslut (EU) 2020/1426 av den 7 oktober 2020 om harmoniserad
+  användning av radiospektrum i frekvensbandet 5875-5935 MHz för säkerhetsrelaterade tillämpningar i
+  intelligenta transportsystem (ITS) och om upphävande av beslut 2008/671 EG.
+
+128 Kommissionens genomförandebeslut (EU) 2021/1067 av den 17 juni 2021 om harmoniserad
+  användning av radiospektrum i frekvensbandet 5 945–6 425 MHz för införande av Wireless Access
+  System med Radio Local Area Network (WAS/RLAN).
+
+129 Se not 128.
+
+                                                                                                    52
+   Vid användning av smalband gäller en maximal medeleffekttäthet inom
+frekvensbandet om 10 dBm/MHz e.i.r.p. och krav på att smalbandsenheterna
+använder en mekanism för frekvenshoppning baserad på minst 15 hoppkanaler.
+Smalband avser i det här fallet kanalbandbredder under 20 MHz.
+
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+210 § 6,0–8,5 GHz: Radiosändare för nivåmätning.130
+   Högsta effekt: 7 dBm/50 MHz toppvärde för effekttätheten e.i.r.p. och -33
+
+dBm/MHz medeleffekttäthet e.i.r.p.
+   Teknik för automatisk effektreglering och antennkrav samt likvärdig teknik för
+
+spektrumtillträde och förundvikande av störning som ger minst motsvarande
+prestanda som den teknik som beskrivs i harmoniserade standarder som antagits
+enligt direktiv 2014/53/EU ska användas.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium ska inte
+förorsakas skadliga störningar.
+
+211 § 8,5–10,6 GHz: Radiosändare för nivåmätning i slutna kärl eller utrymmen.131
+   Utstrålningen utanför kärlet eller utrymmet får inte överstiga -41,3 dBm/MHz.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+212 § 9,225–9,500 GHz: Radiosändare för navigeringsradar på fartyg.
+   Högsta pulseffekt: 5 MW e.i.r.p.
+
+213 § 10,0–10,5 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+214 § 10,25–10,28 GHz: Radiosändare för radiobestämning.
+   Högsta effekt: 500 mW e.i.r.p.
+   Om antennvinsten är större än 20 dBi får effekten vara högst 5 W e.i.r.p.
+
+215 § 10,35–10,38 GHz: Radiosändare för radiobestämning.
+   Högsta effekt: 500 mW e.i.r.p.
+   Om antennvinsten är större än 20 dBi får effekten vara högst 5 W e.i.r.p.
+
+216 § 10,51–10,58 GHz: Radiosändare för radiobestämning.
+   Högsta effekt: 500 mW e.i.r.p.
+   Om antennvinsten är större än 20 dBi får effekten vara högst 5 W e.i.r.p.
+
+217 § 13,4–14,0 GHz: Radiosändare för radiobestämning.
+   Högsta effekt: 25 mW e.i.r.p.
+
+218 § 14,0–14,5 GHz: Radiosändare för satellitterminaler på land.
+   Högsta effekt: 60 dBW e.i.r.p.
+   I närheten av flygplatser gäller effektbegränsningar enligt följande tabell.
+
+130 Se not 10.
+131 Se not 10.
+
+                                                                                                    53
+Högsta effekt e.i.r.p. (dBW)  Minsta avstånd från flygplatsområdet
+                                                 (meter)
+               < 34                                  0
+              34–50                                 500
+            50–55,3                                1 800
+            55,3–57                                2 300
+              57–60                                3 500
+
+   Satellitterminaler ska ingå i det notifierade satellitnätverket med vilket
+kommunikation sker.
+
+219 § 14,0–14,5 GHz: Radiosändare för satellitterminaler på fartyg (ESV).
+   Högsta effekt: 50 dBW e.i.r.p.
+   Antenndiametern ska vara större än 0,6 meter.
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker.
+
+220 § 14,0–14,5 GHz: Radiosändare för satellitterminaler på luftfartyg (AES).
+   Högsta effekt: 50 dBW e.i.r.p.
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+
+kommunikation sker.
+
+221 § 17,1–17,3 GHz: Radiosändare för dataöverföring.
+   Högsta effekt: 100 mW e.i.r.p.
+
+222 § 17,1–17,3 GHz: Radiosändare för radiobestämning.132
+   Högsta effekt: 26 dBm e.i.r.p.
+   Undantaget gäller endast markbaserade SAR-system.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+223 § 21,65–24,25 GHz: Radiosändare för fordonsmonterad
+kortdistansradarutrustning.133
+
+   Undantaget gäller för originalmonterad utrustning, eller ersättningsutrustning, i
+ett fordon taget i drift eller som släppts ut på marknaden i gemenskapen före den 30
+juni 2013. Efter det datumet ska frekvensbandet inte längre vara tillgängligt för
+fordonsmonterad kortdistansradarutrustning för bilar, förutom om det rör sig om
+originalmonterad utrustning, eller ersättningsutrustning, i ett fordon som är
+registrerat, taget i drift eller som släppts ut på marknaden i gemenskapen före det
+datumet.
+
+132 Se not 10.
+133 Kommissionens genomförandebeslut av den 29 juli 2011 om ändring av beslut 2005/50/EG om
+
+  harmonisering av radiospektrumet i frekvensbandet 24 GHz för den tidsbegränsade användningen av
+  kortdistansradarutrustning för bilar i gemenskapen.
+
+                                                                                                    54
+   Högsta genomsnittliga effekttäthet är −41,3 dBm/MHz e.i.r.p. med en övre gräns
+på 0 dBm/50 MHz e.i.r.p. utom för frekvenser under 22 GHz, där den högsta
+genomsnittliga effekttätheten inte får överstiga −61,3 dBm/MHz e.i.r.p.
+
+   Frekvensbandet 24,05–24,25 GHz kan användas för smalbandiga sändningar med
+omodulerad bärvåg, som får ha en högsta effekt på 20 dBm e.i.r.p. samt en
+sändningscykel < 10 % för högsta sändningseffekter som är högre än −10 dBm
+e.i.r.p.
+
+   Utsändningar i frekvensbandet 23,6–24 GHz som har en strålningsvinkel på 30°
+eller mer över horisontalplanet ska dämpas med minst 25 dB i fråga om
+radiosändare som finns i fordon som släppts ut på marknaden före 2010. För fordon
+som släpps ut på marknaden därefter gäller att dämpningen ska vara 30 dB.
+
+   Undantaget gäller inte inom en radie av 12 km från Onsala radioastronomiska
+observatorium (57°23’45’’ N 11°55’35’’ Ö). För fordon som tagits i drift inom EU
+efter den 30 juni 2007 gäller att radiosändare automatiskt ska avaktiveras inom en
+radie av 12 km från Onsala radioastronomiska observatorium.
+
+   Radiosändare ska endast vara i drift när fordonet används.
+
+224 § 24,00–24,25 GHz: Radiosändare för ospecificerat tillämpningsområde.134
+   Högsta effekt: 100 mW e.i.r.p.
+
+225 § 24,00–24,25 GHz: Radiosändare för radiobestämning.
+   Högsta effekt: 100 mW e.i.r.p.
+
+226 § 24,00–24,25 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+227 § 24,05–24,075 GHz: Radiosändare för transport- och trafiktelematikutrustning.
+   Högsta effekt: 100 mW e.i.r.p.
+
+228 § 24,05–26,5 GHz: Radiosändare för nivåmätning.135
+   Högsta effekt: 26 dBm/50 MHz toppvärde för effekttätheten e.i.r.p. och
+
+-14 dBm/MHz medeleffekttäthet e.i.r.p.
+   Teknik för automatisk effektreglering och antennkrav samt likvärdig teknik för
+
+spektrumtillträde och för undvikande störning som ger minst motsvarande prestanda
+som den teknik som beskrivs i harmoniserade standarder som antagits enligt direktiv
+2014/53/EU ska användas.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium får inte
+förorsakas skadliga störningar.
+
+229 § 24,05–27,00 GHz: Radiosändare för nivåmätning i slutna kärl eller
+utrymmen. 136
+
+   Utstrålningen utanför kärlet eller utrymmet får inte överstiga -41,3 dBm/MHz.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+134 Se not 10.
+135 Se not 10.
+136 Se not 10.
+
+                                                                                                    55
+230 § 24,075–24,15 GHz: Radiosändare för transport- och trafiktelematikutrustning
+avsedd för markbaserad fordonsradar.137
+
+   Högsta effekt: 100 mW e.i.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning, som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas. Gränser för uppehållstid samt
+frekvensområde för frekvensmodulering gäller enligt specifikationer i de
+harmoniserade standarderna.
+
+231 § 24,075–24,15 GHz: Radiosändare för transport- och
+trafiktelematikutrustning.138
+
+   Högsta effekt: 0,1 mW e.i.r.p.
+
+232 § 24,15–24,25 GHz: Radiosändare för transport- och
+trafiktelematikutrustning.139
+
+   Högsta effekt: 100 mW e.i.r.p.
+
+233 § 24,25–26,65 GHz: Radiosändare för fordonsmonterad
+kortdistansradarutrustning.140
+
+   Undantaget gäller för originalmonterad utrustning, eller ersättningsutrustning, i
+ett fordon taget i drift eller som släppts ut på marknaden i gemenskapen före
+1 januari 2018. Efter det datumet ska frekvensbandet inte längre vara tillgängligt för
+fordonsmonterad kortdistansradarutrustning för bilar, förutom om det rör sig om
+originalmonterad utrustning, eller ersättningsutrustning, i ett fordon som är
+registrerat, taget i drift eller som släppts ut på marknaden i gemenskapen före det
+datumet. Datumet den 1 januari 2018 ska dock förlängas med fyra år för
+kortdistansradarutrustning för motorfordon för vilken en ansökan om
+typgodkännande har lämnats in i enlighet med artikel 6.6 i Europaparlamentets och
+rådets direktiv 2007/46/EG och beviljats före den 1 januari 2018.
+
+   Högsta genomsnittliga effekttäthet är -41,3 dBm/MHz e.i.r.p. med en övre gräns
+på 0 dBm/50 MHz e.i.r.p.
+
+   Undantaget gäller inte inom en radie av 12 km från Onsala radioastronomiska
+observatorium (57°23’45’’ N 11°55’35’’ Ö). För fordon som tagits i drift inom EU
+efter den 30 juni 2007 gäller att radiosändare automatiskt ska avaktiveras inom en
+radie av 12 km från Onsala radioastronomiska observatorium.
+
+   Radiosändare ska endast vara i drift när fordonet används.
+
+234 § 29,5–30,0 GHz: Radiosändare för satellitkommunikation.
+   Högsta effekt: 60 dBW e.i.r.p.
+   I närheten av flygplatser gäller effektbegränsningar enligt följande tabell.
+
+137 Se not 10.
+138 Se not 10.
+139 Se not 10.
+140 Se not 133.
+
+                                                                                                    56
+Högsta effekt e.i.r.p. (dBW)  Minsta avstånd från flygplatsområdet
+               < 34                                  0
+              34–50                                 500
+
+            50–55,3                                1 800
+            55,3–57                                2 300
+              57–60                                3 500
+
+   Satellitterminalen ska ingå i det notifierade satellitnätverket med vilket
+kommunikation sker.
+
+235 § 47,0–47,2 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+236 § 57–64 GHz: Radiosändare för ospecificerat tillämpningsområde.141
+   Högsta utstrålad effekt: 100 mW e.i.r.p,
+   Högsta sändningseffekt:10 dBm
+
+237 § 57–64 GHz: Radiosändare för nivåmätning i slutna kärl eller utrymmen.142
+   Utstrålningen utanför kärlet eller utrymmet får inte överstiga -41,3 dBm/MHz.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+238 § 57–64 GHz: Radiosändare för nivåmätning.143
+   Högsta effekt: 35 dBm/50 MHz toppvärde för effekttätheten e.i.r.p. och
+
+-2 dBm/MHz medeleffekttäthet e.i.r.p.
+   Teknik för automatisk effektreglering och antennkrav samt likvärdig teknik för
+
+spektrumtillträde och för undvikande av störning som ger minst motsvarande
+prestanda som den teknik som beskrivs i harmoniserade standarder som antagits
+enligt direktiv 2014/53/EU ska användas.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium får inte
+förorsakas skadliga störningar.
+
+239 § 57–66 GHz: Fasta radiosändare.
+   Högsta effekt: 25 dBW e.i.r.p.
+   I frekvensintervallet 63–64 GHz ska antennvinsten vara minst 30 dBi.
+
+240 § 57–71 GHz: Radiosändare för dataöverföring.144
+   Högsta effekt: 40 dBm e.i.r.p.
+   Högsta effekttäthet: 23 dBm/MHz e.i.r.p.
+   Undantaget gäller inte för fasta installationer utomhus.
+
+141 Se not 10.
+142 Se not 10.
+143 Se not 10.
+144 Se not 10.
+
+                                                                                                    57
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+241 § 57–71 GHz: Radiosändare för dataöverföring.145
+   Högsta effekt: 40 dBm e.i.r.p.
+   Högsta effekttäthet: 23 dBm/MHz e.i.r.p. och en maximal sändningseffekt av 27
+
+dBm vid antennporten eller antennportarna.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+242 § 57–71 GHz: Radiosändare för dataöverföring.146
+   Högsta effekt: 55 dBm e.i.r.p.
+   Högsta effekttäthet: 38 dBm/MHz e.i.r.p.
+   Sändarantennförstärkning: ≥ 30 dBi
+   Undantaget gäller endast fasta utomhustillämpningar.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+243 § 61,0–61,5 GHz: Radiosändare för ospecificerat tillämpningsområde.147
+   Högsta effekt: 100 mW e.i.r.p.
+
+244 § 63,72–65,88 GHz: Radiosändare för system för kommunikation fordon-till-
+fordon, fordon-till-infrastruktur och infrastruktur-till-fordon.
+
+   Högsta effekt: 40 dBm e.i.r.p.
+
+245 § 69,8–79,9 GHz: Radiosändare för säkerhetsskanner som används inomhus.
+   Högsta uteffekt 7 dBm e.i.r.p.
+
+246 § 75–85 GHz: Radiosändare för nivåmätning i slutna kärl eller utrymmen.148
+   Utstrålningen utanför kärlet eller utrymmet får inte överstiga -41,3 dBm/MHz.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+247 § 75–85 GHz: Radiosändare för nivåmätning.149
+   Högsta effekt: 34 dBm/50 MHz toppvärde för effekttätheten e.i.r.p. och
+
+-3 dBm/MHz medeleffekttäthet e.i.r.p.
+   Teknik för automatisk effektreglering och antennkrav samt likvärdig teknik för
+
+spektrumtillträde och för undvikande av störning som ger minst motsvarande
+prestanda som den teknik som beskrivs i harmoniserade standarder som antagits
+enligt direktiv 2014/53/EU ska användas.
+
+   De radioastronomiska observationerna vid Onsala rymdobservatorium får inte
+förorsakas skadliga störningar.
+
+145 Se not 10.
+146 Se not 10.
+147 Se not 10.
+148 Se not 10.
+149 Se not 10.
+
+                                                                                                    58
+248 § 75,5–81,0 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+249 § 76–77 GHz: Markbaserade system för syntetisk aperturradar (SAR).
+   Högsta effekt: 48 dBm e.i.r.p.
+   Högsta effekttäthet: 18 dBm/MHz e.i.r.p.
+   Teknik för spektrumtillträde och för undvikande av störning som ger minst
+
+motsvarande prestanda som den teknik som beskrivs i harmoniserade standarder
+som antagits enligt direktiv 2014/53/EU ska användas.
+
+   Undantagszoner omkring radioastronomistationer ska tillämpas.
+
+250 § 76–77 GHz: Radiosändare för radarfunktion i fordon eller anläggningar för
+vägtrafik.
+
+   Högsta genomsnittliga effekt: 100 W e.i.r.p.
+   Högsta toppeffekt: 316 W e.i.r.p.
+
+251 § 76–77 GHz: Radiosändare för markbaserade fordons- och infrastruktur-
+system. 150
+
+   Högsta genomsnittliga effekt: 55 dBm toppvärde för effekttätheten e.i.r.p och
+50 dBm medeleffekttäthet e.i.r.p samt 23,5 dBm medeleffekttäthet för pulsradar.
+
+252 § 76–77 GHz: Radiosändare för hinderdetektionssystem för rotorluftfartyg.151
+   Högsta effekt: 30 dBm toppvärde för effekttätheten (peak e.i.r.p). och 3
+
+dBm/MHz genomsnittlig spektral effekttätheten.
+   Sändningscykel: ≤ 56 % /s.
+   Runt Onsalas radioastronomiska observatorium gäller följande begränsningar.
+
+Avstånd från  Helikopterhöjd152  Kommentar
+    Onsala
+   0–10 km              -           Radarn får inte
+                                 användas inom detta
+  10–25 km       < 50 m.ö.m.
+ 25–-35 km       < 100 m.ö.m.           område
+  35–55 km       < 300 m.ö.m.
+              Ingen begränsning
+   > 55 km
+
+253 § 76,5–80,5 GHz: Radiosändare för säkerhetskanner som används inomhus.
+   Högsta toppeffekt 19 dBm e.i.r.p.
+   Effekten utanför bandet ska vara minst 23 dB lägre än högsta tillåten toppeffekt.
+
+150 Se not 10.
+151 Se not 10.
+152 Höjden anges i meter över marken (m.ö.m). Om helikoptern befinner sig ute över öppet hav så innebär
+
+  det emellertid meter över havsytan i stället.
+
+                                                                                                    59
+254 § 77–81 GHz: Radiosändare för fordonsmonterade radiosändare för radar-
+funktion. 153
+
+   Högsta genomsnittliga effekttäthet är -3 dBm/MHz e.i.r.p. med en övre gräns på
+55 dBm e.i.r.p.
+
+   Den högsta genomsnittliga effekttäthet som alstras av en radiosändare får på
+utsidan av ett fordon inte överstiga -9 dBm/MHz e.i.r.p.
+
+255 § 122–122,25 GHz: Radiosändare för ospecificerat tillämpningsområde.154
+   Maximal effekttäthet: 10 dBm e.i.r.p/250 MHz
+   Maximal effekttäthet över 30° höjd: -48 dBm/MHz
+
+256 § 122,25–123,00 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+257 § 122,25–123,00 GHz: Radiosändare för ospecificerat tillämpningsområde.155
+   Högsta effekt: 100 mW e.i.r.p.
+
+258 § 134–141 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+259 § 241–250 GHz: Radiosändare för amatörradiotrafik.
+   Högsta effekt tillförd antennsystemet: 200 W p.e.p.
+   I övrigt gäller 27 § tredje–sjätte styckena.
+
+260 § 244–246 GHz: Radiosändare för ospecificerat tillämpningsområde.
+   Högsta effekt: 100 mW e.i.r.p.
+
+    1. Dessa föreskrifter träder i kraft den 17 mars 2025.
+    2. Genom föreskrifterna upphävs Post- och telestyrelsens föreskrifter
+
+        (PTSFS 2022:19) om undantag från tillståndsplikt för användning av vissa
+        radiosändare.
+
+På Post- och telestyrelsens vägnar
+
+DAN SJÖBLOM
+
+             Karolina Asp
+
+153 Kommissionens beslut 2004/545/EG av den 8 juli 2004 om harmonisering av radiospektrumet i
+  frekvensbandet 79 GHz för användningen av kortdistansradarutrustning för bilar i gemenskapen.
+
+154 Se not 10.
+155 Se not 10.
+
+                                                                                                    60
+                                            PTSFS 2025:1
+                                            Bilaga
+
+Förteckning över bestämmelser om undantag från tillståndsplikt, ordnade efter
+tillämpningsområde.
+
+Tillämpning        Frekvensband                  Bestämmelse
+Amatörradiotrafik
+
+                   135,7         –  137,8   kHz  3 kap. 27 §
+                                     479
+                   472           –  1 850   kHz  3 kap. 35 §
+                                    1 900
+                   1 810         –  1 950   kHz  3. kap 38 §
+                                    2 000
+                   1 850         –          kHz  3 kap. 39 §
+
+                   1 900         –          kHz  3 kap. 40 §
+
+                   1 950         –          kHz  3 kap. 41 §
+
+                   3,5           –    3,8   MHz  3 kap. 43 §
+                                    5,3665  MHz  3 kap. 46 §
+                   5,3515        –          MHz  3 kap. 48 §
+                                      7,2
+                   7,0
+
+                   10,10         –  10,15   MHz  3 kap. 52 §
+                                    14,35   MHz  3 kap. 59 §
+                   14,0          –
+
+                   18,068        –  18,168  MHz  3 kap. 61 §
+                                    21,45   MHz  3 kap. 62 §
+                   21,00         –
+
+                   24,89         –  24,99   MHz 3 kap. 64 §
+
+                   28,0          –  29,7    MHz 3 kap. 85 §
+
+                   50,0          –  52,0    MHz 3 kap. 98 §
+
+                   144           –  146     MHz 3 kap. 103 §
+
+                   432           –  438     MHz 3 kap. 123 §
+
+                   1 240         –  1 300   MHz  3 kap. 154 §
+                                    2 450   MHz  3 kap. 185 §
+                   2 400         –  5,85    GHz  3 kap. 203 §
+                                    10,5    GHz  3 kap. 213 §
+                   5,65          –  24,25   GHz  3 kap. 226 §
+
+                   10,0          –
+
+                   24,00         –
+
+                                                              61
+                   47,0          –   47,2    GHz 3 kap. 235 §
+                                     81,0    GHz 3 kap. 248 §
+                   75,5          –  123,00   GHz 3 kap. 256 §
+                                     141     GHz 3 kap. 258 §
+                   122,25        –   250     GHz 3 kap. 259 §
+
+                   134           –    7,2
+                                    14,35
+                   241           –  21,45
+                                     29,7
+Tillämpning        Frekvensband                   Bestämmelse
+Instegscertifikat                     52
+amatörradiotrafik  7,0           –   146     MHz 3 kap. 49 §
+
+Datanät            14,00         –   868     MHz 3 kap. 60 §
+Dataöverföring                       868
+                   21,00         –           MHz 3 kap. 63 §
+
+                   28,0          –           MHz  3 kap. 86 §
+                                             MHz  3 kap. 99 §
+                   50            –           MHz  3 kap. 104 §
+
+                   144           –
+
+                   863           –           MHz  3 kap. 136 §
+                                             MHz  3 kap. 140 §
+                   865           –
+
+                   2 400,0       –  2 483,5  MHz  3 kap. 188 §
+                                     5,25    GHz  3 kap. 199 §
+                   5,15          –   5,35    GHz  3 kap. 200 §
+                                     5,725   GHz  3 kap. 202 §
+                   5,25              6,425   GHz  3 kap. 208 §
+                                     6,425   GHz  3 kap. 209 §
+                   5,470         –   17,3    GHz  3 kap. 221 §
+                                       71    GHz  3 kap. 240 §
+                   5,945         –     71    GHz  3 kap. 241 §
+                                       71    GHz  3 kap. 242 §
+                   5,945         –
+
+                   17,1          –
+
+                   57            –
+
+                   57            –
+
+                   57            –
+
+                                                               62
+DECT-systemet
+
+                           1 880            –  1 900    MHz 3 kap. 177 §
+
+Fasta radiosändare
+
+                           57               –  66       GHz 3 kap. 239 §
+
+Fordonsmonterade sändare för radarfunktion
+
+                           21,65            –   24,25   GHz 3 kap. 223 §
+                                                26,65   GHz 3 kap. 233 §
+                           24,25            –           GHz 3 kap. 251 §
+                                                  77    GHz 3 kap. 254 §
+                           76               –     81
+
+                           77               –    915
+                                                 960
+GSM-, UMTS-, LTE- och WiMAX-kommunikation       1 785
+                                                1 785
+För fartyg GSM             880              –   1 785   MHz  3 kap. 152 §
+                                                1 785   MHz  3 kap. 153 §
+             För           925              –  1 785,0  MHz  3 kap. 160 §
+        fartyg GSM                             1 785,0  MHz  3 kap. 161 §
+För luftfartyg, GSM, LTE   1 710            –  1 785,0  MHz  3 kap. 162 §
+  och 5G/NR icke AAS                           1 784,9  MHz  3 kap. 163 §
+     För fartyg GSM        1 710            –   1 880   MHz  3 kap. 164 §
+                                                1 880   MHz  3 kap. 165 §
+För fartyg LTE             1 710            –   1 880   MHz  3 kap. 166 §
+                                                1 880   MHz  3 kap. 167 §
+För fartyg 5G/NR icke AAS  1 710            –  1 880,0  MHz  3 kap. 169 §
+                                               1 880,0  MHz  3 kap. 170 §
+Inomhus UMTS               1 780,0          –  1 880,0  MHz  3 kap. 171 §
+                                               1 879,9  MHz  3 kap. 172 §
+Inomhus LTE                1 780,1          –   1 980   MHz  3 kap. 173 §
+                                                        MHz  3 kap. 174 §
+Inomhus WiMAX              1 780,1          –           MHz  3 kap. 175 §
+                                                        MHz  3 kap. 176 §
+Inomhus GSM                1 780,3          –           MHz  3 kap. 179 §
+
+För luftfartyg GSM, LTE    1 805            –
+  och 5G/NR icke AAS
+     För fartyg GSM        1 805            –
+
+För fartyg LTE             1 805            –
+
+För fartyg 5G/NR icke AAS  1 805
+
+Inomhus UMTS               1 875,0          –
+
+Inomhus LTE                1 875,0          –
+
+Inomhus WiMAX              1 875,1          –
+
+Inomhus GSM                1 875,3          –
+
+För luftfartyg UMTS        1 920            –
+
+                                                             63
+För fartyg UMTS            1 920   –  1 980   MHz  3 kap. 180 §
+                                      2 170   MHz  3 kap. 183 §
+För luftfartyg UMTS        2 110   –  2 170   MHz  3 kap. 184 §
+                                      2 570   MHz  3 kap. 192 §
+För fartyg UMTS            2 110   –  2 570   MHz  3 kap. 193 §
+                                      2 690   MHz  3 kap.195 §
+För fartyg LTE             2 500   –  2 690   MHz  3 kap.196 §
+
+För fartyg 5G/NR icke AAS  2 500   –  59,750
+                                      60,250
+För fartyg LTE             2 620   –  74,750
+                                      75,250
+För fartyg 5G/NR icke AAS  2 620   –  75,750
+                                      77,750
+Induktiv överföring                    90,0
+                                      119,0
+                           9,0     –  128,6   kHz  3 kap. 13 §
+                                      129,6   kHz  3 kap. 16 §
+                           59,750  –  135,0   kHz  3 kap. 17 §
+                                      140,0   kHz  3 kap. 18 §
+                           60,250  –  148,5   kHz  3 kap. 19 §
+                                      5 000   kHz  3 kap. 20 §
+                           74,750  –  3,400   kHz  3 kap. 21 §
+                                              kHz  3 kap. 22 §
+                           75,250  –    30    kHz  3 kap. 23 §
+                                      6,795   kHz  3 kap. 24 §
+                           77,250  –          kHz  3 kap. 25 §
+                                        8,8   kHz  3 kap. 26 §
+                           77,750  –   11,0   kHz  3 kap. 28 §
+                                      13,567  kHz  3 kap. 30 §
+                           90,0    –          MHz  3 kap. 42 §
+                                              MHz  3 kap. 44 §
+                           119,0   –          MHz  3 kap. 47 §
+                                              MHz  3 kap. 51 §
+                           128,6   –          MHz  3 kap. 53 §
+                                              MHz  3 kap. 56 §
+                           129,6   –
+
+                           135,0   –
+
+                           140,0   –
+
+                           148,5   –
+
+                           3,155   –
+
+                           5       –
+
+                           6,765   –
+
+                           7,4     –
+
+                           10,2    –
+
+                           13,553  –
+
+                                                                64
+Intelligenta vägtransportsystem
+
+För icke säkerhetsrelaterade     5,855    –        5,875   GHz 3 kap. 206 §
+                                                   5,925   GHz 3 kap. 207 §
+tillämpningar
+                                                 169,475
+För säkerhetsrelaterade          5,875    –      169,5875
+
+tillämpningar                                       216
+                                                    832
+Hörselhjälpmedel                                  1804,8
+
+                                 169,400  –       31,375   MHz  3 kap. 113 §
+                                                    69,2   MHz  3 kap. 115 §
+                                 169,4875 –       69,725   MHz  3 kap. 118 §
+                                                 155,5375  MHz  3 kap. 130 §
+                                 173,965  –      156,0125  MHz  3 kap. 168 §
+                                                 444,9875
+                                 821,5             446,2
+
+                                 1 785             26,86
+                                                 429,4625
+Landmobil radio
+                                                   868,7
+                                 30,925   –       869,40   MHz 3 kap. 91 §
+                                                  869,70
+                                 69,0     –                MHz  3 kap. 100 §
+                                                   457,1   MHz  3 kap. 101 §
+För mobila radiosändare          69,600   –                MHz  3 kap. 109 §
+                                                    43,6   MHz  3 kap. 110 §
+För jord- och skogsbruk samt 155,3875 –            108,0   MHz  3 kap. 127 §
+                                                    832    MHz  3 kap. 128 §
+jakt
+
+För bärbara radiosändare         155,9875 –
+
+                                 444,5875 –
+
+För PMR-ljudutrustning           446,0    –
+
+Larmöverföring
+
+                                 26,85    –                MHz  3 kap. 66 §
+                                                           MHz  3 kap. 121 §
+                                 429,4375 –                MHz  3 kap. 142 §
+                                                           MHz  3 kap. 145 §
+                                 868,6    –                MHz  3 kap. 147 §
+
+                                 869,25   –
+
+                                 869,65   –
+
+Lokalisering av personer och värdefulla föremål
+
+                                 456,9    –                kHz  3 kap. 34 §
+
+Ljudöverföring                   41,0     –                MHz  3 kap. 97 §
+       PMSE-ljudutrustning                                 MHz  3 kap. 102 §
+                                 87,5     –                MHz  3 kap. 130 §
+
+                                 821,5    –
+
+                                                                             65
+                            823      –             832     MHz  3 kap. 131 §
+                                                   865     MHz  3 kap. 134 §
+PMSE-ljudutrustning         863      –            1804,8   MHz  3 kap. 168 §
+PMSE-ljudutrustning
+                            1785     –
+
+Maritim kommunikation och luftfartskommunikation                3 kap. 3 §
+             För fartyg                                         3 kap. 4 §
+
+           För luftfartyg
+
+Medicinska implantat
+
+                            9        –              315    kHz  3 kap. 15 §
+                                                    600    kHz  3 kap. 31 §
+                            315      –               20    MHz  3 kap. 54 §
+                                                   37,5    MHz  3 kap. 87 §
+                            12,5     –              406    MHz  3 kap. 119 §
+                                                    440    MHz  3 kap. 122 §
+                            30       –            2 500,0  MHz  3 kap. 191 §
+
+                            401      –
+
+                            430      –
+
+                            2 483,5  –
+
+MBAN-system
+
+                            2 483,5  –            2 500,0  MHz 3 kap. 190 §
+
+Navigeringsradar på fartyg
+
+                            2,9      –             3,1     GHz 3 kap. 197 §
+                                                  5,65     GHz 3 kap. 201 §
+                            5,47     –            9,500    GHz 3 kap. 212 §
+
+                            9,225    –             7,0     GHz 3 kap. 198 §
+                                                   8,5     GHz 3 kap. 210 §
+Nivåmätning                                       10,6     GHz 3 kap. 211 §
+                                                  26,5     GHz 3 kap. 228 §
+Slutna kärl eller utrymmen  4,5      –            27,00    GHz 3 kap. 229 §
+                                                   64      GHz 3 kap. 237 §
+                            6,0      –             64      GHz 3 kap. 238 §
+                                                   85      GHz 3 kap. 246 §
+Slutna kärl eller utrymmen  8,5      –
+                                                                                66
+                            24,05    –
+
+Slutna kärl eller utrymmen  24,05    –
+
+Slutna kärl eller utrymmen  57       –
+
+                            57       –
+
+Slutna kärl eller utrymmen  75       –
+                                     75    –      85    GHz 3 kap. 247 §
+
+Nödalarmering fartyg och luftfartyg             406,1
+
+                                  406,0    –     450    MHz 3 kap. 120 §
+
+Ospecificerad kortdistansutrustning            13,567
+                                               27,283
+                                  442,2    –    27,00   kHz  3 kap. 33 §
+                                                27,05
+Ospecificerat tillämpningsområde                27,10
+                                                27,15
+                                  13,553   –    27,20   MHz  3 kap. 56 §
+                                                40,70   MHz  3 kap. 68 §
+                                  26,957   –  169,400   MHz   3 kap.70 §
+                                              169,475   MHz  3 kap. 73 §
+                                  26,99    –  169,4875  MHz  3 kap. 76 §
+                                              169,5875  MHz  3 kap. 79 §
+                                  27,04    –  169,8125  MHz  3 kap. 82 §
+                                               434,79   MHz  3 kap. 95 §
+                                  27,09    –            MHz  3 kap. 111 §
+                                                 863    MHz  3 kap. 112 §
+                                  27,14    –     865    MHz  3 kap. 114 §
+                                                 868    MHz  3 kap. 116 §
+                                  27,19    –    868,6   MHz  3 kap. 117 §
+                                                869,2   MHz  3 kap. 124 §
+                                  40,66    –   869,65   MHz  3 kap. 133 §
+                                                870,0   MHz  3 kap. 135 §
+                                  169,375  –    870,0   MHz  3 kap. 137 §
+                                               2 483,5  MHz  3 kap. 141 §
+                                  169,400  –            MHz  3 kap. 143 §
+                                                        MHz  3 kap. 146 §
+169,4000 –                                              MHz  3 kap. 148 §
+                                                        MHz  3 kap. 149 §
+169,4875 –                                              MHz  3 kap. 186 §
+
+169,5875 –
+
+                                  433,05   –
+
+                                     862   –
+
+                                     863   –
+
+                                     865   –
+
+                                  868,0    –
+
+                                  868,7    –
+
+                                  869,40   –
+
+                                  869,7    –
+
+                                  869,7    –
+
+                                  2 400    –
+
+                                                                          67
+                           5,725               –   5,875   GHz 3 kap. 204 §
+                                                   24,25   GHz 3 kap. 224 §
+                           24                  –           GHz 3 kap. 236 §
+                                                     64    GHz 3 kap. 243 §
+                           57                  –   61,5    GHz 3 kap. 255 §
+                                                  122,25   GHz 3 kap. 257 §
+                           61,0                –  123,00   GHz 3 kap. 260 §
+                                                    246
+                           122                 –
+                                                   26,99
+                           122,25              –   27,04
+                                                   27,09
+                           244                 –   27,14
+                                                   27,19
+Privatradio                                        27,41
+
+                           26,96               –   65,88   MHz  3 kap. 69 §
+                                                     77    MHz  3 kap. 72 §
+                           27,00               –     77    MHz  3 kap. 75 §
+                                                           MHz  3 kap. 78 §
+                           27,05               –    148    MHz  3 kap. 81 §
+                                                   5000    MHz  3 kap. 84 §
+                           27,10               –     30
+                                                    130
+                           27,15               –  2 483,5
+                                                   10,28
+                           27,20               –   10,38
+                                                   10,58
+Radar i fordon och anläggningar för vägtrafik      14,0
+                                                   17,3
+                           63,72               –           GHz 3 kap. 244 §
+                                                           GHz 3 kap. 250 §
+                           76                  –           GHz 3 kap. 251 §
+
+                           76                  –
+
+Radiobestämning            9                   –           kHz   3 kap.14 §
+       Endast slutna NMR-                                  kHz   3 kap 29 §
+           tillämpningar   148                 –           MHz   3 kap 45 §
+       Endast slutna NMR-                                  MHz   3 kap 88 §
+           tillämpningar   5,0                 –           MHz  3 kap. 187 §
+       Endast slutna NMR-                                  GHz  3 kap. 214 §
+           tillämpningar   30                  –           GHz  3 kap. 215 §
+       Endast slutna NMR-                                  GHz  3 kap. 216 §
+           tillämpningar                                   GHz  3 kap. 217 §
+                                                           GHz  3 kap. 222 §
+                           2 400               –
+
+                           10,25               –
+
+                           10,35               –
+
+                           10,51               –
+
+                           13,4                –
+
+                           17,1                –
+
+                                                                             68
+                             24,00        –  24,25    GHz 3 kap. 225 §
+                                             79,9     GHz 3 kap. 245 §
+Säkerhetsskanner inomhus     69,8         –   77      GHz 3 kap. 252 §
+                                              77      GHz 3 kap. 249 §
+Hinderdetektionssystem                76  –  80,5     GHz 3 kap. 253 §
+     rotorluftfartyg
+
+                                      76
+
+Säkerhetsskanner inomhus     76,5         –
+
+Radiopejling och positionsöverföring
+
+För människor och djur       151,52       – 151,53    MHz  3 kap. 106 §
+                                          – 151,555   MHz  3 kap. 107 §
+För människor och djur       151,545      – 152,2675  MHz  3 kap. 108 §
+
+För djur                     152,0075
+
+Radiostyrning och telemetri  26,82        – 26,83     MHz  3 kap.65 §
+                             26,86        – 26,94     MHz  3 kap. 67 §
+       För radiostyrning av  30,015       – 30,025    MHz  3 kap. 89 §
+              trafikljus     30,265       – 30,355    MHz  3 kap. 90 §
+                             34,995       – 35,275    MHz  3 kap. 92 §
+       För radiostyrning av  40,66        – 40,80     MHz  3 kap. 96 §
+          modellflygplan     439,6875     – 439,9875  MHz  3 kap. 125 §
+
+RFID
+
+                             400          –   600     kHz  3 kap. 32 §
+                                             13,567
+                             13,553       –           MHz 3 kap. 58 §
+                                              868
+                             865          –   868     MHz 3 kap. 138 §
+                                             2 454
+                             865          –           MHz 3 kap. 139 §
+
+                             2 446        –           MHz 3 kap. 189 §
+
+Räddningsutrustning
+
+                                                           3 kap. 5 §
+
+                                                                         69
+Satellitterminaler            148,00      –   150,05    MHz                      3 kap. 105§
+                                             1 626,5    MHz                      3 kap. 155 §
+           Icke luftburna     1 610,0     –  1 626,5    MHz                      3 kap. 156 §
+             Luftburna                       1 626,50   MHz                      3 kap. 157 §
+               På land        1 613,8     –  1 645,5    MHz                      3 kap. 158 §
+             För fartyg                      1 660,5    MHz                      3 kap. 159 §
+                              1 621,35 –      2 010     MHz                      3 kap. 181 §
+           För luftfartyg                     2 010     MHz                      3 kap. 182 §
+                              1 626,5     –             GHz                      3 kap. 218 §
+                                               14,5     GHz                      3 kap. 219 §
+                              1 646,5     –    14,5     GHz                      3 kap. 220 §
+                                               14,5     GHz                      3 kap. 234 §
+                              1 980       –    30,0
+
+                              1 980       –
+
+                              14,0        –
+
+                              14,0        –
+
+                              14,0        –
+
+                              29,5        –
+
+Telemetri och fjärrstyrning inom el-, gas-, värme-, kyl- och vattendistribution
+
+                              39,525      –  39,550     MHz                      3 kap. 93 §
+                                                                                 3 kap. 94 §
+                              40,450      –  40,575     MHz                      3 kap. 126 §
+                                                                                 3 kap. 150 §
+                              443,9875 –     444,4125   MHz
+
+                              870,5375 –     870,6625   MHz
+
+Terminaler i markbundna elektroniska kommunikationsnät
+
+                              713         –   733       MHz                       3 kap. 2 §
+                                              862       MHz                      3 kap. 129 §
+                              832         –   915       MHz                      3 kap. 132 §
+                                             1 980      MHz                      3 kap. 151 §
+                              880         –  2 620      MHz                      3 kap. 178 §
+                                                                                 3 kap. 194 §
+                              1 920       –
+
+                              2 500       –
+
+Transport- och trafiktelematikutrustning
+
+För utrustning fast placerad  516         –  8 516      kHz                      3 kap. 36 §
+                                             7 484      kHz                      3 kap. 37 §
+på järnväg                                   23,0       MHz                      3 kap. 50 §
+
+För Eurobalise                984         –
+
+För Euroloop                  7,3         –
+
+                                                                                              70
+Väg- och fordonstelemetri        5,795   –  5,815   GHz 3 kap. 205 §
+                                            24,075  GHz 3 kap. 227 §
+                                 24,05   –  24,15   GHz 3 kap. 230 §
+                                            24,15   GHz 3 kap. 231 §
+Markbaserad fordonsradar         24,075  –  24,25   GHz 3 kap. 232 §
+
+                                 24,075  –  869,25
+
+                                 24,15   –    27
+                                            27,05
+Trygghetslarm                               27,10
+                                            27,15
+                                 869,20  –  27,20   MHz 3 kap. 144 §
+
+Trådlösa barnvaktssystem
+
+                                 26,99   –          MHz  3 kap. 71 §
+                                                    MHz  3 kap. 74 §
+                                 27,04   –          MHz  3 kap. 77 §
+                                                    MHz  3 kap. 80 §
+                                 27,09   –          MHz  3 kap. 83 §
+
+                                 27,14   –
+
+                                 27,19   –
+
+UWB                                                      3 kap. 6 §
+       Generisk användning                               3 kap. 7 §
+                                                         3 kap. 8 §
+  För lokalisering och spårning
+                                                         3 kap. 9 §
+       För motorfordon och
+          järnvägsfordon                                 3 kap. 10 §
+                                                         3 kap. 11 §
+       För motorfordon och                               3 kap. 12 §
+          järnvägsfordon
+
+           För luftfartyg
+
+      För materialavkänning
+          kontaktbaserad
+
+    För materialavkänning ej
+          kontaktbaserad
+
+                                                                      71
+

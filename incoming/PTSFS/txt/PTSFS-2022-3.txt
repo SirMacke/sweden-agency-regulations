@@ -1,0 +1,200 @@
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Post- och telestyrelsens föreskrifter om förmedling av     PTSFS 2022:3
+nödkommunikation och tillhandahållande av
+lokaliseringsuppgifter till samhällets alarmeringstjänst;  Utkom från trycket
+                                                           den 1 juni 2022
+beslutade den 27 maj 2022.
+
+   Post- och telestyrelsen föreskriver följande med stöd av 7 kap. 2 § 9 förordningen
+(2022:511) om elektronisk kommunikation.
+
+Tillämpningsområde
+
+1 § Dessa föreskrifter innehåller bestämmelser om förmedling av
+nödkommunikation via nödnummer och tillhandahållande av lokaliseringsuppgifter
+till samhällets alarmeringstjänst enligt 7 kap. 35 § lagen (2022:482) om elektronisk
+kommunikation.
+
+Ord och uttryck
+
+2 § I dessa föreskrifter avses med
+   eCall: nödkommunikation från fordon som aktiveras automatiskt genom sensorer
+
+i fordonet eller manuellt och som innehåller en uppsättning uppgifter om fordonet,
+som behandlas i fordonets terminalutrustning, samt upprättar en ljudkanal mellan de
+personer som befinner sig i fordonet och den alarmeringscentral som tar emot eCall
+via ett allmänt mobilt elektroniskt kommunikationsnät,
+
+   tillhandahållare: den som tillhandahåller ett allmänt elektroniskt
+kommunikationsnät eller en allmänt tillgänglig nummerbaserad interpersonell
+kommunikationstjänst.
+
+   Övriga uttryck i dessa föreskrifter har samma betydelse som i lagen (2022:482)
+om elektronisk kommunikation och förordningen (2022:511) om elektronisk
+kommunikation.
+
+Förmedling av nödkommunikation
+
+3 § Vid förmedling av nödkommunikation ska tillhandahållaren överföra anropande
+abonnents telefonnummer till samhällets alarmeringstjänst.
+
+4 § Vid förmedling av nödkommunikation från en anropande abonnent genom en
+talkommunikationstjänst ska tillhandahållaren säkerställa att samhällets
+alarmeringstjänst har möjlighet att ringa tillbaka till den som larmat.
+
+   Vid förmedling av eCall ska tillhandahållaren säkerställa att samhällets
+alarmeringstjänst har möjlighet att ringa tillbaka till det larmande fordonet.
+
+                                                           1
+5 § Vid förmedling av nödkommunikation ska det framgå om det är fråga om ett
+eCall, samt om det är automatiskt eller manuellt genererat.
+
+6 § Om inget annat avtalats mellan tillhandahållaren och samhällets
+alarmeringstjänst ska tillhandahållaren, vid förmedling av nödkommunikation
+genom en talkommunikationstjänst, använda de koder som fastställts i
+specifikationen ITS ApG21, utgåva 61.
+
+Underrättelse vid störningar m.m.
+
+7 § Om nödkommunikation på grund av störningar, avbrott i kommunikationsnät
+eller liknande inte kan förmedlas ska tillhandahållaren omedelbart underrätta
+samhällets alarmeringstjänst.
+
+   Vid planerade avbrott ska underrättelse lämnas till samhällets alarmeringstjänst
+senast fyra dagar före avbrottet om inte annat överenskommits.
+
+   En underrättelse enligt första och andra styckena ska innehålla uppgift om
+orsaken till att nödkommunikation inte kan förmedlas, avbrottets omfattning,
+berörda kommuner, antal berörda slutanvändare samt beräknad tid för avbrottet i den
+mån sådana uppgifter är tillgängliga.
+
+   Tillhandahållaren och samhällets alarmeringstjänst får komma överens om på
+vilket sätt underrättelsen enligt andra stycket ska ske.
+
+Lokaliseringsuppgifter
+
+8 § Vid förmedling av nödkommunikation till samhällets alarmeringstjänst ska
+tillhandahållaren förmedla
+
+   1. den geografiska adressen för en fast nätanslutningspunkt eller, om sådan adress
+inte kan fastställas, den geografiska adressen för abonnemanget,
+
+   2. uppgifter som behandlas i de allmänna mobila elektroniska
+kommunikationsnäten om geografisk position från en terminalutrustning som är
+ansluten till en mobil nätanslutningspunkt, och
+
+   3. uppgifter om geografisk position som behandlas i terminalutrustningen.
+   Tillhandahållaren ska säkerställa att de förmedlade uppgifterna enligt första
+stycket 1 och 2 är så korrekta och tillförlitliga som möjligt.
+____________________
+
+1. Dessa föreskrifter träder i kraft den 3 juni 2022.
+2. Genom föreskrifterna upphävs Post- och telestyrelsens föreskrifter (PTSFS
+2008:2) om förmedling av nödsamtal och tillhandahållande av lokaliseringsuppgifter
+till samhällets alarmeringstjänst.
+
+På Post- och telestyrelsens vägnar
+
+DAN SJÖBLOM
+
+                                               Karolina Asp
+
+1 Specifikationen publiceras av Svenska Informations- och Telekommunikationsstandardiseringen (ITS)
+  och finns tillgänglig på ITS webbplats, www.its.se.
+
+                                                                                                     2
+
+=== AMENDMENT PTSFS 2024:1 ===
+Post- och telestyrelsens
+författningssamling
+
+ISSN 1400-187X
+
+Föreskrifter om ändring i Post- och telestyrelsens föreskrifter PTSFS 2024:1
+
+(PTSFS 2022:3) om förmedling av nödkommunikation och         Utkom från trycket
+tillhandahållande av lokaliseringsuppgifter till samhällets  den 14 juni 2024
+alarmeringstjänst;
+
+beslutade den 11 juni 2024.
+
+   Post- och telestyrelsen föreskriver med stöd av 7 kap. 2 § 9 förordningen
+(2022:511) om elektronisk kommunikation i fråga om Post- och telestyrelsens
+föreskrifter (PTSFS 2022:3) om förmedling av nödkommunikation och
+tillhandahållande av lokaliseringsuppgifter till samhällets alarmeringstjänst
+
+   dels att 4 § ska upphöra att gälla,
+   dels att 3 och 8 §§ och rubriken närmast före 8 § ska ha följande lydelse,
+   dels att det ska införas tre nya paragrafer, 9–11 §§, och närmast före 9 § en ny
+rubrik av följande lydelse.
+
+3 § Vid förmedling av nödkommunikation ska tillhandahållaren
+   1. överföra telefonnumret som identifierar den terminalutrustning där
+
+nödkommunikationen originerat till samhällets alarmeringstjänst, och
+   2. säkerställa att samhällets alarmeringstjänst har möjlighet att, på samma sätt
+
+som nödkommunikationen inkom, återupprätta förbindelsen med den som larmat.
+   Vid förmedling av eCall ska tillhandahållaren säkerställa att samhällets
+
+alarmeringstjänst har möjlighet att ringa tillbaka till det larmande fordonet.
+   Första och andra styckena gäller endast om telefonnumret till
+
+terminalutrustningen eller fordonet där nödkommunikationen originerat är
+tillgängligt.
+
+Lokaliseringsuppgifter vid nödkommunikation genom en fast
+nätanslutningspunkt
+
+8 § Vid förmedling av nödkommunikation till samhällets alarmeringstjänst ska
+tillhandahållaren förmedla den geograﬁska adressen för nätanslutningspunkten. Om
+en sådan adress inte kan fastställas ska den geograﬁska adressen för abonnemanget i
+stället förmedlas.
+
+   Adressen ska förmedlas och vara korrekt i minst 99 procent av förmedlad
+nödkommunikation via en fast nätanslutningspunkt.
+
+                                                                                     1
+Lokaliseringsuppgifter vid nödkommunikation genom en mobil
+nätanslutningspunkt
+
+9 § Vid förmedling av nödkommunikation till samhällets alarmeringstjänst ska
+tillhandahållaren förmedla
+
+   1. uppgifter om terminalutrustningens geografiska position som härrör från
+tillhandahållarens mobila elektroniska kommunikationsnät tillsammans med en yta
+inom vilken terminalutrustningen befinner sig (nätbaserade lokaliseringsuppgifter),
+och
+
+   2. uppgifter om terminalutrustningens geograﬁska position som genereras i
+terminalutrustningen (terminalbaserade lokaliseringsuppgifter), om sådana finns att
+tillgå.
+
+   De nätbaserade lokaliseringsuppgifterna ska vara så korrekta som möjligt.
+
+10 § För 4G- och 5G-nät samt kommande nättekniker ska de nätbaserade
+lokaliseringsuppgifterna åtminstone beräknas genom avståndsbestämning till den
+basstation som terminalutrustningen är ansluten till och till närliggande basstationer,
+där sådana finns. Om det finns uppgifter om i vilken riktning från basstationen som
+terminalutrustningen befinner sig ska dessa uppgifter också beaktas vid beräkningen.
+
+11 § Den mest korrekta positionsangivelsen som förmedlats enligt 9 § första stycket
+1 och 2 får avvika med högst 100 meter från terminalutrustningens verkliga position
+i minst 80 procent av förmedlad nödkommunikation via en mobil
+nätanslutningspunkt.
+
+Dessa föreskrifter träder i kraft den 1 januari 2026 i fråga om 10 § och i övrigt den
+1 januari 2025.
+
+På Post- och telestyrelsens vägnar
+
+DAN SJÖBLOM
+
+             Karolina Asp
+
+                           2
+

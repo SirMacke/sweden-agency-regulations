@@ -2,7 +2,10 @@
 
 Usage: python tools/browser_fetch/fetch_printed.py manifest.json --pdftotext PATH
 A manifest specifies collection, listing, basis, and documents; each document
-contains reg, title, url, and optionally amendments (reg, url). A part can
+contains reg, title, url, and optionally amendments (reg, url). A document
+can set text_kind to consolidated when printed originals are unavailable;
+its amendments are then stored separately as supporting text, not appended.
+A part can
 have local (a path to its PDF downloaded through Chrome); --local-only prevents
 direct requests. The register
 itself is not a document. No PDFs are retained in the repository.
@@ -122,12 +125,17 @@ def main():
                 continue
             filename = "txt/" + reg.replace(" ", "-").replace(":", "-") + ".txt"
             combined = texts[0][1]
+            kind = doc.get("text_kind", "base+amendments" if len(parts) > 1 else "base-only")
             for role, extracted in texts[1:]:
-                combined += f"\n=== AMENDMENT {role} ===\n" + extracted
+                if kind == "consolidated":
+                    evidence = "txt/" + role.replace(" ", "-").replace(":", "-") + ".txt"
+                    (out / evidence).write_text(extracted, encoding="utf-8", newline="\n")
+                else:
+                    combined += f"\n=== AMENDMENT {role} ===\n" + extracted
             (out / filename).write_text(combined, encoding="utf-8", newline="\n")
             docs.append(dict(reg=reg, title=doc["title"], text_file=filename,
-                             text_kind="base+amendments" if len(parts) > 1 else "base-only",
-                             version_note=f"last amendment {parts[-1][0]}" if len(parts) > 1 else "",
+                             text_kind=kind,
+                             version_note=doc.get("version_note", f"last amendment {parts[-1][0]}" if len(parts) > 1 else ""),
                              source_url=doc["url"], retrieved=datetime.date.today().isoformat()))
     write_csv(out / "docs.csv", "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(","), docs)
     write_csv(out / "pdfs.csv", "reg,file_role,source_url,sha256,bytes".split(","), pdfs)
