@@ -6,7 +6,8 @@
   <meta name="color-scheme" content="light dark">
   <title>Hänvisningar till upphävd lag – pilotgranskning</title>
   <style>
-    /* Layout: a few lines of text, then the map; findings as sentences under it. No rules, boxes or tables. */
+    /* Layout: a few lines of text, the counts as bars, then the map; under it one line per finding,
+       grouped by the act it cites. No rules, boxes or tables. */
     :root {
       --bg: #ffffff;
       --ink: #111111;
@@ -22,6 +23,10 @@
       --red-fill: #b5261b;
       --red-ink: #ffffff;
       --dark-hatch: rgba(0, 0, 0, .24);
+      --cand: #6b7178;
+      --proved: #2b2f33;
+      --strike: #b5261b;
+      --wedge: rgba(0, 0, 0, .07);
       --sans: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
       --mono: Consolas, "Liberation Mono", Menlo, monospace;
     }
@@ -39,6 +44,10 @@
         --green-fill: #23793f;
         --red-fill: #c23427;
         --dark-hatch: rgba(0, 0, 0, .3);
+        --cand: #8b929a;
+        --proved: #e1e4e7;
+        --strike: #f0604f;
+        --wedge: rgba(255, 255, 255, .1);
       }
     }
     *, *::before, *::after { box-sizing: border-box; }
@@ -68,7 +77,34 @@
     .lede { font-size: 1.25rem; line-height: 1.3; margin-top: .6rem; max-width: 44rem; }
     @media (min-width: 48rem) { .lede { font-size: 1.375rem; } }
     .pilot { margin-top: .9rem; }
-    .facts { margin-top: .15rem; }
+
+    /* Counts from citation to finding: number and label on the left, bars on the right.
+       The second bar restarts the scale at the candidates; the wedge shows where they sit in the first. */
+    #tratt { margin-top: 1.5rem; }
+    .pipe { --labw: 6.75rem; --bh: 1.125rem; --bt: .5rem; --gap: .8rem; margin: 0; padding: 0; list-style: none; }
+    @media (min-width: 48rem) { .pipe { --labw: 16rem; --bh: 1.25rem; } }
+    .pipe li { display: grid; grid-template-columns: var(--labw) minmax(0, 1fr); column-gap: .75rem; }
+    @media (min-width: 48rem) { .pipe li { column-gap: 1.5rem; } }
+    .pipe li + li { margin-top: var(--gap); }
+    .pipe .num { display: block; font-size: 1.625rem; line-height: 1.15; }
+    @media (min-width: 48rem) { .pipe .num { font-size: 1.875rem; } }
+    .pipe .lab { display: block; font-size: .875rem; line-height: 1.3; }
+    @media (min-width: 48rem) { .pipe .lab { font-size: .9375rem; } }
+    .pipe .track { position: relative; display: block; }
+    .pipe .bar { display: flex; gap: 2px; height: var(--bh); margin-top: var(--bt); }
+    .pipe .bar i { flex: 0 0 auto; background: var(--c); }
+    .pipe .bar .read { flex: 1 1 0; --c: var(--grey-fill); }
+    .pipe .cand { --c: var(--cand); }
+    .pipe .proved { --c: var(--proved); }
+    .pipe .found { --c: var(--red-fill); }
+    .pipe .gone { box-shadow: inset 0 0 0 2px var(--cand); }
+    .pipe .gl { align-self: center; margin-left: .3rem; font-size: .8125rem; line-height: 1; color: var(--muted); white-space: nowrap; }
+    .pipe .wedge {
+      position: absolute; left: 0; width: 100%; top: calc(var(--bt) + var(--bh) + 2px);
+      height: calc(100% - var(--bh) - 4px + var(--gap)); fill: var(--wedge);
+    }
+    .pipe .zl { position: absolute; right: 0; top: calc(var(--bt) + var(--bh) + .3rem); font-size: .8125rem; line-height: 1.2; color: var(--muted); }
+    @media (forced-colors: active) { .pipe .bar i { forced-color-adjust: none; } }
 
     /* Legend */
     #karta { margin-top: 1.6rem; }
@@ -115,7 +151,7 @@
     .note { margin-top: .6rem; max-width: 50rem; font-size: .9375rem; color: var(--muted); }
     #sel { margin-top: 1.4rem; min-height: 1.5em; }
 
-    /* Findings: sentences grouped by regulation */
+    /* Findings: under each collection, the cited act struck through, then one line per provision that cites it */
     #fynd { margin-top: 2.25rem; scroll-margin-top: 1rem; }
     h2 { font-size: 1.625rem; }
     .intro { margin-top: .4rem; max-width: 44rem; }
@@ -129,20 +165,37 @@
     .scope { margin-top: .2rem; max-width: 44rem; }
     .one .coll { margin-top: 1.25rem; }
     .one h3, .one .scope span { display: none; }
-    .reg { margin-top: 1.15rem; }
-    .reg h4 { font-size: inherit; line-height: inherit; font-variant-numeric: tabular-nums; }
-    .reg > div { max-width: 42rem; }
+    .coll ul { margin: 0; padding: 0; list-style: none; }
+    .cite { margin-top: 1.2rem; }
     @media (min-width: 48rem) {
-      .reg { display: grid; grid-template-columns: 9.75rem minmax(0, 42rem); column-gap: 1.25rem; }
+      .cite { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 36rem); column-gap: 2.5rem; }
     }
-    .f + .f { margin-top: .45rem; }
+    .act s { text-decoration: line-through var(--strike); text-decoration-thickness: max(2px, .11em); }
+    .act .when { display: block; font-size: .9375rem; color: var(--muted); }
+    .act .when b { color: var(--ink); }
+    .cite li { margin-top: .15rem; }
+    @media (min-width: 48rem) { .cite li + li { margin-top: .3rem; } .cite li:first-child { margin-top: 0; } }
     .f > summary { list-style: none; cursor: pointer; }
     .f > summary::-webkit-details-marker { display: none; }
-    .f .more { color: var(--muted); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; white-space: nowrap; }
+    .f .q { color: var(--muted); }
+    .f .more { color: var(--muted); font-size: .9375rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; white-space: nowrap; }
     .f > summary:hover .more { color: var(--ink); text-decoration-thickness: 3px; }
-    .f[open] { margin-bottom: 1rem; }
+    .f .more .less, .f[open] .more .open { display: none; }
+    .f[open] .more .less { display: inline; }
+    .f[open] { margin-bottom: .9rem; }
     .f p { margin-top: .4rem; font-size: .9375rem; }
     .f .src { color: var(--muted); }
+
+    /* One square per finding, in the column of the year the cited act stopped applying */
+    .years { margin: 1.75rem 0 0; max-width: 46rem; }
+    .years figcaption span { display: block; font-size: .9375rem; color: var(--muted); }
+    .years svg { display: block; margin-top: .4rem; overflow: visible; }
+    .years rect { fill: var(--red-fill); stroke: transparent; stroke-width: 2px; pointer-events: all; cursor: pointer; }
+    .years rect:hover { fill: var(--ink); }
+    .years line { stroke: var(--muted); stroke-width: 1px; }
+    .years text { fill: var(--muted); font: 13px/1 var(--sans); text-anchor: middle; }
+    .years text.n { fill: var(--ink); font-weight: 700; }
+    @media (forced-colors: active) { .years rect { forced-color-adjust: none; } }
     code { font: .9em var(--mono); overflow-wrap: anywhere; }
 
     /* Side notes and the full list of collections, folded away */
@@ -163,11 +216,15 @@
     <h1>Föreskrifter som hänvisar till upphävd lag</h1>
     <p class="lede" id="lede">En pilotgranskning av svenska myndigheters författningssamlingar.</p>
     <p class="pilot" role="note"><strong>Pilot – inte granskad av jurist.</strong> Oberoende granskning, inte en myndighets webbplats.</p>
-    <p class="facts" id="facts">Varje fynd är formellt bevisat i Lean och kontrollerat mot den tryckta texten.</p>
     <noscript><p>Sidan behöver JavaScript för att läsa pilotdata.</p></noscript>
   </header>
 
   <main class="wrap">
+    <section id="tratt" aria-labelledby="h-tratt">
+      <h2 class="sr-only" id="h-tratt">Från hänvisning till fynd</h2>
+      <ol class="pipe" id="pipe" role="list"></ol>
+    </section>
+
     <section id="karta" aria-labelledby="h-karta">
       <h2 class="sr-only" id="h-karta">Karta över författningssamlingarna</h2>
       <ul class="legend" id="legend" aria-label="Teckenförklaring">
@@ -189,6 +246,10 @@
       <h2 id="h-fynd">Fynd</h2>
       <p class="intro"><span id="split"></span> Bevisen visar hänvisningar till något som inte gäller, inte att bestämmelsen saknar rättsverkan.</p>
       <button type="button" class="textbtn" id="show-all" hidden></button>
+      <figure class="years">
+        <figcaption><strong>År då den hänvisade författningen upphörde att gälla</strong> <span id="years-note"></span></figcaption>
+        <div id="years-plot"></div>
+      </figure>
       <div id="findings"></div>
     </section>
 
@@ -228,6 +289,24 @@
       }
       return node;
     }
+    function svg(tag, attrs, ...children) {
+      const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+      node.append(...children);
+      return node;
+    }
+    // Show the shared tooltip next to the pointer, kept inside the viewport.
+    function tipAt(e, ...content) {
+      const tip = $("tip");
+      tip.replaceChildren(...content);
+      tip.hidden = false;
+      const box = tip.getBoundingClientRect();
+      const x = Math.min(e.clientX + 14, document.documentElement.clientWidth - box.width - 8);
+      const y = e.clientY + 18 + box.height > window.innerHeight ? e.clientY - box.height - 10 : e.clientY + 18;
+      tip.style.left = Math.max(8, x) + "px";
+      tip.style.top = Math.max(8, y) + "px";
+    }
+    const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
     const count = r => (r.in_force_is_estimate ? "~" : "") + sv(r.in_force);
     const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("sv-SE", {day: "numeric", month: "long", year: "numeric"});
     const words = ["noll", "en", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio", "tio", "elva", "tolv"];
@@ -331,15 +410,9 @@
       if (order.length) nodes.get(order[0]).tabIndex = 0;
 
       function showTip(r, e) {
-        tip.replaceChildren(h("b", r.prefix + " – " + r.agency),
+        tipAt(e, h("b", r.prefix + " – " + r.agency),
           count(r) + " författningar" + (r.in_force_is_estimate ? " (uppskattning)" : " (exakt antal)"),
           h("br"), statusLine(r) + (r.findings ? " fynd" : ""));
-        tip.hidden = false;
-        const box = tip.getBoundingClientRect();
-        const x = Math.min(e.clientX + 14, document.documentElement.clientWidth - box.width - 8);
-        const y = e.clientY + 18 + box.height > window.innerHeight ? e.clientY - box.height - 10 : e.clientY + 18;
-        tip.style.left = Math.max(8, x) + "px";
-        tip.style.top = Math.max(8, y) + "px";
       }
 
       function select(r) {
@@ -357,8 +430,7 @@
         const line = $("sel").getBoundingClientRect(), view = window.innerHeight;
         const want = Math.min(line.bottom + (r.findings ? Math.min(view * .45, 320) : 12) - view, line.top - 12);
         if (want <= 0 || (!r.findings && want > 240)) return;
-        const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-        window.scrollBy({top: want, behavior: calm ? "auto" : "smooth"});
+        window.scrollBy({top: want, behavior: calm() ? "auto" : "smooth"});
       }
 
       map.addEventListener("keydown", e => {
@@ -425,14 +497,33 @@
       const found = s.findings_live + s.findings_legacy;
       $("lede").textContent = "En pilotgranskning av " + word(s.checked) + " svenska författningssamlingar hittade " +
         sv(found) + " hänvisningar till lag som inte gäller.";
-      $("facts").textContent = "Varje fynd är formellt bevisat i Lean och kontrollerat mot den tryckta texten; " +
-        sv(s.withdrawn_after_print_check) + " återkallades efter den kontrollen.";
-      $("method").prepend(sv(s.regulations_checked) + " föreskrifter granskades och " + sv(s.citations_read) +
-        " hänvisningar lästes; " + sv(s.candidates) + " kandidater gav " + sv(found) + " fynd. ");
+      pipeline(s, found);
       $("asof").textContent = "Uppgifterna avser " + day(s.date) + ".";
       $("lean-link").href = s.links["lean-swedish-law"];
       $("data-link").href = s.links["lexifina/sweden-law"];
       $("map-link").href = s.links.harald_schilly_map;
+    }
+
+    // Four counts as bars. The first bar is every citation read, with the candidates as its first sliver;
+    // the bars under it are drawn on the candidates' scale, and the wedge joins the sliver to the full bar.
+    function pipeline(s, found) {
+      const gone = s.withdrawn_after_print_check, proved = found + gone;
+      const seg = (cls, n, of) => h("i." + cls, {style: "flex-basis:" + (n / of * 100).toFixed(2) + "%"});
+      const step = (n, label, ...bar) => h("li",
+        h("span", h("b.num", sv(n)), " ", h("span.lab", ...label)),
+        h("span.track", {"aria-hidden": "true"}, h("span.bar", ...bar)));
+      const read = step(s.citations_read, ["hänvisningar lästa i " + sv(s.regulations_checked) + " föreskrifter"],
+        seg("cand", s.candidates, s.citations_read), h("i.read"));
+      const sliver = (s.candidates / s.citations_read * 100).toFixed(2);
+      read.lastElementChild.append(
+        svg("svg", {class: "wedge", viewBox: "0 0 100 100", preserveAspectRatio: "none"},
+          svg("polygon", {points: "0,0 " + sliver + ",0 100,100 0,100"})),
+        h("span.zl", "förstorat nedan"));
+      $("pipe").append(read,
+        step(s.candidates, ["kandidater, lästa i sitt sammanhang"], seg("cand", 1, 1)),
+        step(proved, ["bevisade i Lean"], seg("proved", proved, s.candidates)),
+        step(found, ["kvar efter kontroll mot tryckt text", h("span.sr-only", " (" + sv(gone) + " återkallade)")],
+          seg("found", found, s.candidates), seg("gone", gone, s.candidates), h("span.gl", sv(gone) + " återkallade")));
     }
 
     // "lagen (2006:545)" plus the act's title from cited_act when the quoted words stop at the number.
@@ -440,33 +531,51 @@
       const m = r.cited_act.match(/\((\d{4}:\d+)\)(.*)$/);
       return m && r.words.endsWith("(" + m[1] + ")") ? r.words + m[2] : r.words;
     }
-    function sentence(r) {
-      let text = cap(r.provision) + " hänvisar till " + act(r);
-      text += r.repealed ? ", " + (r.repealed_by ? "upphävd " : "upphörd ") + day(r.repealed) + "." : ".";
-      return text + (r.class === "legacy" ? " Gäller en upphörd ordning." : "");
-    }
+    const when = r => r.repealed ? (r.repealed_by ? "upphävd " : "upphörd ") + day(r.repealed) : "inget upphävandedatum";
 
-    // One sentence per finding, grouped by collection and regulation. The full note opens under the sentence.
+    // Under each collection: what is cited, struck through, and one line per provision that cites it.
+    // Findings that cite the same act with the same end date share a group; the full note opens under the line.
     function findingsList(rows, collections) {
       const byPrefix = new Map(collections.map(c => [c.prefix, c]));
-      const sections = new Map();
+      const sections = new Map(), items = new Map();
+      const line = (r, lead) => {
+        const item = h("details.f",
+          h("summary", h("b", r.reg), " " + r.provision,
+            r.words !== lead.words ? h("span.q", " – hänvisar till " + r.words) : null,
+            r.class === "legacy" ? h("span.q", " – gäller en upphörd ordning") : null,
+            "\u00a0", h("span.more", h("span.open", "mer"), h("span.less", "dölj"), h("span.sr-only", " om " + r.id))),
+          h("p", r.note_sv),
+          h("p.src", r.id + ". Hänvisad författning: " + r.cited_act + ". " +
+            (r.repealed_by ? "Upphävd genom " + r.repealed_by + ". " : "") +
+            "Kontrollerat mot tryckt text: " + r.printed_doc + ". Lean-modul: ", h("code", r.lean_module), "."));
+        if (!r.repealed) item.open = true;  // no end date to state: the note has to explain
+        items.set(r, item);
+        return h("li", item);
+      };
+      const group = set => {
+        // The heading quotes the wording most of the group uses; a line that words it differently says so.
+        const uses = new Map();
+        for (const r of set) uses.set(r.words, (uses.get(r.words) || 0) + 1);
+        const lead = set.find(r => uses.get(r.words) === Math.max(...uses.values()));
+        return h("li.cite",
+          h("p.act", h("s", act(lead)), lead.replaced_by ? " → " + lead.replaced_by : null,
+            h("span.when", when(lead),
+              set.length > 1 ? h("b", " · " + sv(new Set(set.map(r => r.reg)).size) + " föreskrifter") : null)),
+          h("ul", {role: "list"}, ...set.map(r => line(r, lead))));
+      };
       for (const name of new Set(rows.map(r => r.collection))) {
         const own = rows.filter(r => r.collection === name), c = byPrefix.get(name);
-        const section = h("section.coll", h("h3", name + (c ? " – " + c.agency : "")),
-          h("p.scope", h("span", sv(own.length) + " fynd. "), c && c.checked_scope ? "Granskat: " + c.checked_scope : ""));
-        for (const reg of new Set(own.map(r => r.reg))) {
-          const items = h("div");
-          for (const r of own.filter(x => x.reg === reg)) {
-            const item = h("details.f", h("summary", sentence(r) + " ", h("span.more", "Mer om " + r.id)),
-              h("p", r.note_sv),
-              h("p.src", r.id + ". Hänvisad författning: " + r.cited_act + ". " +
-                (r.repealed_by ? "Upphävd genom " + r.repealed_by + ". " : "") +
-                "Kontrollerat mot tryckt text: " + r.printed_doc + ". Lean-modul: ", h("code", r.lean_module), "."));
-            if (!r.repealed) item.open = true;  // no repeal date to state: the note has to explain
-            items.append(item);
-          }
-          section.append(h("div.reg", h("h4", reg), items));
+        const groups = new Map();
+        for (const r of own) {
+          const key = r.cited_act + "|" + r.repealed;
+          groups.set(key, [...(groups.get(key) || []), r]);
         }
+        // Most cited first, then longest out of force; a finding without a date goes last.
+        const ordered = [...groups.values()].sort((a, b) => b.length - a.length ||
+          (a[0].repealed || "9").localeCompare(b[0].repealed || "9"));
+        const section = h("section.coll", h("h3", name + (c ? " – " + c.agency : "")),
+          h("p.scope", h("span", sv(own.length) + " fynd. "), c && c.checked_scope ? "Granskat: " + c.checked_scope : ""),
+          h("ul", {role: "list"}, ...ordered.map(group)));
         sections.set(name, section);
         $("findings").append(section);
       }
@@ -474,8 +583,8 @@
         const old = set.filter(r => r.class === "legacy").length;
         return sv(set.length - old) + " i tillämpade bestämmelser, " + sv(old) + " i upphörda ordningar.";
       };
-      const all = $("show-all");
-      all.textContent = "Visa alla " + sv(rows.length) + " fynd";
+      $("show-all").textContent = "Visa alla " + sv(rows.length) + " fynd";
+      // Show one collection, or all of them; returns the findings now listed.
       function show(name) {
         const only = sections.has(name) ? name : "";
         const set = only ? rows.filter(r => r.collection === only) : rows;
@@ -483,11 +592,67 @@
         $("findings").classList.toggle("one", !!only);  // the heading above already names the collection
         $("h-fynd").textContent = sv(set.length) + " fynd" + (only ? " i " + only : "");
         $("split").textContent = split(set);
-        all.hidden = !only;
+        $("show-all").hidden = !only;
+        return set;
       }
-      all.addEventListener("click", () => show(""));
-      show("");
-      return show;
+      function open(r) {
+        const item = items.get(r);
+        item.open = true;
+        item.scrollIntoView({block: "center", behavior: calm() ? "auto" : "smooth"});
+        item.firstElementChild.focus({preventScroll: true});
+      }
+      return {show, open};
+    }
+
+    // Unit chart: one square per finding, stacked in the column of the year the cited act stopped applying.
+    // The axis runs from the earliest such year to the year of the audit and stays put when one collection is shown.
+    function timeline(rows, asOf, open) {
+      const plot = $("years-plot");
+      const year = r => +r.repealed.slice(0, 4);
+      const stacked = set => {
+        const stacks = new Map();
+        for (const r of set) if (r.repealed) stacks.set(year(r), [...(stacks.get(year(r)) || []), r]);
+        return stacks;
+      };
+      const whole = stacked(rows);
+      if (!whole.size) return () => {};
+      const first = Math.min(...whole.keys()), last = +asOf.slice(0, 4), columns = last - first + 1;
+      const tallest = Math.max(...[...whole.values()].map(stack => stack.length));
+      let set = rows;
+      function draw() {
+        const width = plot.clientWidth;
+        if (!width) return;
+        const stacks = stacked(set), col = width / columns;
+        const side = Math.max(5, Math.min(14, Math.floor(col) - 2)), pitch = side + 2;
+        const base = 20 + tallest * pitch, height = base + 22;
+        const years = [...stacks.keys()].sort((a, b) => a - b);
+        const root = svg("svg", {width, height, viewBox: "0 0 " + width + " " + height, role: "img",
+          "aria-label": "Antal fynd per år då den hänvisade författningen upphörde att gälla: " +
+            years.map(y => y + ": " + stacks.get(y).length).join(", ") + "."});
+        root.append(svg("line", {x1: 0, x2: width, y1: base + .5, y2: base + .5}));
+        for (let y = first; y <= last; y++) {
+          const mid = (y - first + .5) * col, stack = stacks.get(y) || [];
+          if (y === first || (y % 5 === 0 && y - first > 2)) root.append(svg("text", {x: mid, y: base + 17}, String(y)));
+          stack.forEach((r, i) => {
+            const mark = svg("rect", {x: mid - side / 2, y: base - (i + 1) * pitch, width: side, height: side});
+            mark.addEventListener("pointermove", e => {
+              if (e.pointerType === "mouse") tipAt(e, h("b", r.reg), cap(act(r)) + ", " + when(r));
+            });
+            mark.addEventListener("pointerleave", () => { $("tip").hidden = true; });
+            mark.addEventListener("click", () => open(r));
+            root.append(mark);
+          });
+          if (stack.length > 2) root.append(svg("text", {class: "n", x: mid, y: base - stack.length * pitch - 5}, String(stack.length)));
+        }
+        plot.replaceChildren(root);
+        const oldest = set.filter(r => r.repealed).map(r => r.repealed).sort()[0];
+        const undated = set.filter(r => !r.repealed).length;
+        $("years-note").textContent = "En ruta per fynd." + (oldest ? " Äldst: " + oldest.slice(0, 4) + ", " +
+          Math.floor((new Date(asOf) - new Date(oldest)) / 31557600000) + " år före granskningen." : "") +
+          (undated ? " " + (undated === 1 ? "Ett" : sv(undated)) + " fynd saknar datum." : "");
+      }
+      new ResizeObserver(draw).observe(plot);
+      return next => { set = next; draw(); };
     }
 
     function selection(r, show) {
@@ -538,7 +703,11 @@
     async function main() {
       const [collections, data, s] = await Promise.all(["collections", "findings", "summary"].map(load));
       summary(s);
-      const show = findingsList(data.findings, collections);
+      const list = findingsList(data.findings, collections);
+      const chart = timeline(data.findings, s.date, list.open);
+      const show = name => chart(list.show(name));
+      $("show-all").addEventListener("click", () => show(""));
+      show("");
       $("sel").textContent = "Tryck på en ruta i kartan för att se samlingens fynd.";
       treemap(collections, r => selection(r, show));
       for (const item of document.querySelectorAll("#legend [data-status]")) {
