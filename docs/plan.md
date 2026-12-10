@@ -93,6 +93,10 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
 
 - **Bemyndigande check:** check each föreskrift's stated bemyndigande (legal basis) against the delegation in the
   SFS act it names. Gustav did this for förordningar only; nobody has done it for myndighetsföreskrifter.
+- **References to repealed EU law:** check each föreskrift's references to EU directives and regulations against
+  EUR-Lex repeal/replacement metadata via the Cellar SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql).
+  Nobody else does this, and it reuses our fetched texts.
+- **Phase 3 candidates (Max decides later):** (1) the bemyndigande check, (2) references to repealed EU law.
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
 - **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
