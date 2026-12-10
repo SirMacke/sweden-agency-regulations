@@ -90,6 +90,9 @@ hand will cost more than the scan itself.
    (`docs/review-evidence-brief.md`) and Opus reads it and decides keep / drop / reclassify. Saves Claude time while
    keeping a second model on the judgement calls (redirects, live vs legacy). Page v6 + v6.1 approved and merged
    (PR #1) the same day.
+15. **Claude pause (Max, 10 Dec, D10b):** Claude meter at 76% after batch 6. Until the Claude weekly reset (Sat 12 Dec,
+   23:00 CET) only Codex works: fetch, scan, verify, print check and the evidence files for the remaining collections.
+   Opus verdicts and publishing wait for the reset; nothing is published without the second review.
 
 ## Backlog (ideas only, not started)
 

@@ -79,3 +79,9 @@ Codex weekly meter (from local Codex session logs): 95% at 00:41, 97% at 02:01, 
 | 2026-12-10 | scanner fix + TSFS | Codex gpt-6.2-sol (high) | started 13:45 UTC |
 
 VM meter 13:00 UTC 69%, 13:30 UTC 71% (past the ~70% checkpoint; Claude work paused pending Max). Codex weekly meter 4% at 13:30 UTC (reset 07:47 UTC).
+| 2026-12-10 | batch 5 + TSFS second reviews | Claude Opus (high) | full reviews |
+| 2026-12-10 | batch 6: 13 central collections; evidence file | Codex gpt-6.2-sol (high) | |
+| 2026-12-10 | batch 6 verdicts from evidence | Claude Opus (high) | ~190k tokens; split saved less than expected |
+| 2026-12-10 | SKOLFS scan, county batch 7, report text | Codex gpt-6.2-sol (high) | |
+
+VM meter 72% at ~14:30 UTC, 76% after the batch 6 verdicts (10 Dec). Claude work paused until the weekly reset (Sat 12 Dec 22:00 UTC), plan item 15.
