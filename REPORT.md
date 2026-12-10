@@ -11,13 +11,13 @@ gaps. Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **299 references to SFS law that is no longer in force**, in 179 regulations. Each was checked against the current
+- **303 references to SFS law that is no longer in force**, in 182 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **211 are in provisions that still apply** (139 regulations). These are editorial errors that the agency can fix
+  - **215 are in provisions that still apply** (142 regulations). These are editorial errors that the agency can fix
     at its next amendment.
   - **88 are in regulations that serve a scheme or act that has ended** (40 regulations). Here the question is
     rather whether the regulation is still needed.
-- **36 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **37 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
 - **5 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
@@ -281,7 +281,9 @@ with potential findings await browser checks. SKVFS, KKVFS, PTSFS and BOLFS awai
    batch 6 this review dropped 10 of 36 items and reclassified eight from live to legacy. From batch 7, Codex also
    gives the verdict, and Claude Opus checks the uncertain items, every drop and every redirect question (see
    [docs/review-verdict-brief.md](docs/review-verdict-brief.md)). In batches 7–11, 68 findings and 17 misprints were
-   kept; 11 references were dropped as redirected and 5 because they could not be verified.
+   kept; 11 references were dropped as redirected and 5 because they could not be verified. Four findings and one
+   misprint from batches 5 and 6 (FFS, RA-FS, KVFS) were published later, once the printed texts were fetched in a
+   browser; one KVFS finding was dropped because KVFS 2026:7 had reworded the provision.
 4. **Printed text.** Each finding was compared with the printed regulation: the base regulation, or the amending
    regulation that gave the provision its current wording. Only findings found in the printed text are published.
 5. **Proof.** Each published finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain
@@ -301,7 +303,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 299 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
+All 303 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
 withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -336,7 +338,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (299 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (303 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

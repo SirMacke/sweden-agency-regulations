@@ -6,6 +6,7 @@ import SweLaw.S.y1996
 import SweLaw.S.y1998
 import SweLaw.S.y2002
 import SweLaw.S.y2007
+import SweLaw.S.y2010
 import SweLaw.S.y2011
 import SweLaw.S.y2018
 
@@ -62,12 +63,20 @@ noncomputable def findings : List Finding := [
   ⟨"P2-FFS-16", .refToInactive,
    ⟨"FFS", "FFS 2021:1", "1 kap. 16 §", "lagar 17d82d3, collected 2026-10-30; base-only", "https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2021-01.pdf"⟩,
    "7 kap. 1 § säkerhetsskyddsförordningen (2018:658)", "2018:658",
-   .actInactive SweLaw.S.y2018.cat 61 "sfs-2018-658", "Bestämmelsen hänvisar till 7 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955)."⟩
+   .actInactive SweLaw.S.y2018.cat 61 "sfs-2018-658", "Bestämmelsen hänvisar till 7 kap. 1 § säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955)."⟩,
+  ⟨"P2-FFS-12", .refToInactive,
+   ⟨"FFS", "FFS 2019:3", "3 kap. 2 §", "lagar 17d82d3, collected 2026-10-30; consolidated; entry-into-force date unknown", "https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2019-03-konsoliderad.pdf"⟩,
+   "1 § förordningen (2010:1472)", "2010:1472",
+   .actInactive SweLaw.S.y2010.cat 141 "sfs-2010-1472", "Hänvisningen avser 1 § förordningen (2010:1472), upphävd den 1 juli 2026 och ersatt av förordningen (2026:611)."⟩,
+  ⟨"P2-FFS-13", .refToInactive,
+   ⟨"FFS", "FFS 2019:3", "3 kap. 11 §", "lagar 17d82d3, collected 2026-10-30; consolidated; entry-into-force date unknown", "https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/lagrum/gallande-ffs-2014-/ffs-2019-03-konsoliderad.pdf"⟩,
+   "säkerhetsskyddsförordningen (2018:658)", "2018:658",
+   .actInactive SweLaw.S.y2018.cat 61 "sfs-2018-658", "Hänvisningen avser säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955)."⟩
 ]
 
 /-- Every finding in FFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 12 := by decide +kernel
+theorem count : findings.length = 14 := by decide +kernel
 
 end AgencyLaw.F.FFS

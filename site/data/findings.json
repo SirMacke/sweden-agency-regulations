@@ -4484,6 +4484,66 @@
       "printed_doc": "RFS 2022:2",
       "lean_module": "AgencyLaw.F.RFS",
       "note_en": "4 kap. 9 §, as amended by RFS 2022:2, cites förordningen (2007:1266) med instruktion för Försvarsmakten, repealed on 1 January 2025 and replaced by förordningen (2024:1333)."
+    },
+    {
+      "id": "P2-KVFS-2",
+      "collection": "KVFS",
+      "reg": "KVFS 2020:2",
+      "provision": "18 §",
+      "words": "40 a § lagen (1972:260)",
+      "cited_act": "Lag (1972:260) om internationellt samarbete rörande verkställighet av brottmålsdom",
+      "repealed": "2025-07-01",
+      "repealed_by": "SFS 2025:520",
+      "class": "live",
+      "note_sv": "18 § i lydelse enligt KVFS 2026:7 hänvisar alltjämt till 40 a § lagen (1972:260). Lagen upphävdes den 1 juli 2025; äldre bestämmelser kan fortfarande gälla enligt övergångsregler.",
+      "printed_doc": "KVFS 2026:7",
+      "lean_module": "AgencyLaw.F.KVFS",
+      "note_en": "18 §, as amended by KVFS 2026:7, still cites 40 a § lagen (1972:260) om internationellt samarbete rörande verkställighet av brottmålsdom. The act was repealed on 1 July 2025; older provisions may still apply under transitional rules."
+    },
+    {
+      "id": "P2-FFS-12",
+      "collection": "FFS",
+      "reg": "FFS 2019:3",
+      "provision": "3 kap. 2 §",
+      "words": "1 § förordningen (2010:1472)",
+      "cited_act": "Förordning (2010:1472) med instruktion för Totalförsvarets plikt- och prövningsverk",
+      "repealed": "2026-07-01",
+      "repealed_by": "SFS 2026:611",
+      "class": "live",
+      "note_sv": "Hänvisningen avser 1 § förordningen (2010:1472), upphävd den 1 juli 2026 och ersatt av förordningen (2026:611).",
+      "printed_doc": "FFS 2019:3",
+      "lean_module": "AgencyLaw.F.FFS",
+      "note_en": "3 kap. 2 § cites 1 § förordningen (2010:1472), repealed on 1 July 2026 and replaced by förordningen (2026:611). The printed base wording was not changed by the subsequent amendments."
+    },
+    {
+      "id": "P2-FFS-13",
+      "collection": "FFS",
+      "reg": "FFS 2019:3",
+      "provision": "3 kap. 11 §",
+      "words": "säkerhetsskyddsförordningen (2018:658)",
+      "cited_act": "Säkerhetsskyddsförordning (2018:658)",
+      "repealed": "2021-12-01",
+      "repealed_by": "SFS 2021:955",
+      "class": "live",
+      "note_sv": "Hänvisningen avser säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955).",
+      "printed_doc": "FFS 2019:3",
+      "lean_module": "AgencyLaw.F.FFS",
+      "note_en": "3 kap. 11 § cites säkerhetsskyddsförordningen (2018:658), repealed on 1 December 2021 and replaced by förordningen (2021:955). Neither subsequent amendment changes this provision."
+    },
+    {
+      "id": "P2-RAFS-1",
+      "collection": "RA-FS",
+      "reg": "RA-FS 2009:1",
+      "provision": "1 kap. 12 §",
+      "words": "lagen (1994:1383)",
+      "cited_act": "Lag (1994:1383) om överlämnande av allmänna handlingar till andra organ än myndigheter för förvaring",
+      "repealed": "2016-01-01",
+      "repealed_by": "SFS 2015:602",
+      "class": "live",
+      "note_sv": "Den konsoliderade lydelsen t.o.m. RA-FS 2026:3 hänvisar alltjämt till lagen (1994:1383), upphävd den 1 januari 2016 och ersatt av lagen (2015:602).",
+      "printed_doc": "RA-FS 2009:1",
+      "lean_module": "AgencyLaw.F.RAFS",
+      "note_en": "1 kap. 12 § cites lagen (1994:1383) om överlämnande av allmänna handlingar till andra organ än myndigheter för förvaring, repealed on 1 January 2016 and replaced by lagen (2015:602). The printed base matches the consolidated wording."
     }
   ],
   "typos": [
@@ -4577,6 +4637,13 @@
       "provision": "2 kap. 4 § punkt 1",
       "note_sv": "I trycket anges föräldraledighetslagen (1955:584). Rätt SFS-nummer är 1995:584.",
       "note_en": "The printed text gives föräldraledighetslagen (1955:584). The correct SFS number is 1995:584."
+    },
+    {
+      "collection": "KVFS",
+      "reg": "KVFS 2020:2",
+      "provision": "allmänna råd till 17 §",
+      "note_sv": "I de allmänna råden till 17 § i det tryckta omtrycket KVFS 2024:7 anges 1988:603 för lagen om verkställighet av sluten ungdomsvård. Rätt nummer är 1998:603.",
+      "note_en": "The printed reissue KVFS 2024:7 gives (1988:603) for lagen om verkställighet av sluten ungdomsvård in the general advice to 17 §. The correct SFS number is 1998:603."
     },
     {
       "collection": "TSFS",

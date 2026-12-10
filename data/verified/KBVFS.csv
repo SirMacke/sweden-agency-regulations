@@ -1,6 +1,6 @@
 reg,cited_sfs,kap,par,status,class,prov,replaced_by,note
-KBVFS 2021:4,2008:322,,,confirmed,live,1 kap. 1 §,2024:745,"Bestämmelsen hänvisar till lagen (2008:322), som upphävdes den 7 november 2024."
-KBVFS 2021:4,2008:322,,3 ,confirmed,live,2 kap. 1 §,2024:745,"Bestämmelsen hänvisar till 3 § lagen (2008:322), som upphävdes den 7 november 2024."
-KBVFS 2021:4,2000:1225,,27 ,confirmed,live,4 kap. 4 §,2024:739,Hänvisningen omfattar 25 a–27 §§ lagen (2000:1225); 27 § har upphävts genom SFS 2024:739.
+KBVFS 2021:4,2008:322,,,unverified,,1 kap. 1 §,2024:745,"Bestämmelsen hänvisar till lagen (2008:322), som upphävdes den 7 november 2024. Tryckt författning kunde inte hämtas (myndighetens länkar gav HTTP 404); gällande lydelse kan inte styrkas."
+KBVFS 2021:4,2008:322,,3 ,unverified,,2 kap. 1 §,2024:745,"Bestämmelsen hänvisar till 3 § lagen (2008:322), som upphävdes den 7 november 2024. Tryckt författning kunde inte hämtas (myndighetens länkar gav HTTP 404); gällande lydelse kan inte styrkas."
+KBVFS 2021:4,2000:1225,,27 ,unverified,,4 kap. 4 §,2024:739,Hänvisningen omfattar 25 a–27 §§ lagen (2000:1225); 27 § har upphävts genom SFS 2024:739. Tryckt författning kunde inte hämtas (myndighetens länkar gav HTTP 404); gällande lydelse kan inte styrkas.
 KBVFS 2024:2,2003:354,3 ,12 ,historical,,ingressen,,Hänvisningen står i bemyndigandet vid beslutet.
-KBVFS 2025:1,1981:1057,,,confirmed,live,23 §,1981:739,"Bestämmelsen hänvisar till förordningen (1981:1057), som upphävdes den 16 mars 2013. Bestämmelser om inkassokostnader finns i lagen (1981:739)."
+KBVFS 2025:1,1981:1057,,,unverified,,23 §,1981:739,"Bestämmelsen hänvisar till förordningen (1981:1057), som upphävdes den 16 mars 2013. Bestämmelser om inkassokostnader finns i lagen (1981:739). Tryckt författning kunde inte hämtas (myndighetens länkar gav HTTP 404); gällande lydelse kan inte styrkas. KBVFS 2026:1 upphäver föreskriften den 1 januari 2027 och upprepar hänvisningen i 23 §."

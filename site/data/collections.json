@@ -178,7 +178,7 @@
     "estimate_method": "",
     "status": "findings",
     "checked_scope": "47 av 48 gällande föreskrifter från Försvarsmakten (FFS 1978:51 finns bara som bild); text från textsamlingen lagar (insamlad 29–30 oktober 2026).",
-    "findings": 12,
+    "findings": 14,
     "url": "https://www.forsvarsmakten.se/om-forsvarsmakten/myndighetsinformation/dokument/"
   },
   {
@@ -306,9 +306,9 @@
     "in_force": 15,
     "in_force_is_estimate": false,
     "estimate_method": "",
-    "status": "checked_clean",
+    "status": "findings",
     "checked_scope": "Alla 15 gällande grundföreskrifter; text från textsamlingen lagar (insamlad 29–30 oktober 2026).",
-    "findings": 0,
+    "findings": 1,
     "url": "https://www.kriminalvarden.se/om-oss/styrning-och-uppfoljning/kriminalvardens-foreskrifter/"
   },
   {
@@ -540,9 +540,9 @@
     "in_force": 18,
     "in_force_is_estimate": false,
     "estimate_method": "",
-    "status": "checked_clean",
+    "status": "findings",
     "checked_scope": "18 gällande grundföreskrifter; text från textsamlingen lagar (insamlad 29–30 oktober 2026).",
-    "findings": 0,
+    "findings": 1,
     "url": "https://riksarkivet.se/arkivera-och-forvalta/foreskrifter-och-vagledningar"
   },
   {

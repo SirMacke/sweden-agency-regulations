@@ -6,10 +6,10 @@ longer in force, with every confirmed finding proved in Lean 4. Built on Gustav 
 itself.
 
 So far 73 of the 91 regulation collections have been checked (2,545 regulations, 15,775 citations). They contain
-**299 references to law that is no longer in force**, in 179 regulations. **211** of them are in provisions that
+**303 references to law that is no longer in force**, in 182 regulations. **215** of them are in provisions that
 still apply; the other 88 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
-repealed in 2018. The check also found 36 misprinted SFS numbers and 5 places where an agency's consolidated
+repealed in 2018. The check also found 37 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
 
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:

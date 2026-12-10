@@ -131,6 +131,7 @@ published finding against the printed text. Keep both prominent on the page.
   89 new candidates (`data/pending/scanfix_candidates.csv`, `data/pending/scanfix_report.md`); they need the normal
   verification, print check and second review before publishing. Four TSFS PDFs still have partly garbled text.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
+- **KBVFS 2026:1:** 23 § repeats the reference to 1981:1057 and enters into force 1 Jan 2027; check and publish as a new finding then.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
 

@@ -15,10 +15,10 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **299 hänvisningar till lag som inte längre gäller**, i 179 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **211 i bestämmelser som fortfarande tillämpas** (139 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **303 hänvisningar till lag som inte längre gäller**, i 182 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **215 i bestämmelser som fortfarande tillämpas** (142 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **88 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **36 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **37 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
 - Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 9, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 92, 24FS 3, RFS 6, STAFS 6. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
@@ -210,20 +210,19 @@ offentlig upphandling. I TRMFS 2017:1 hänvisar 4 kap. 13 §, som fortfarande ti
 säkerhetsskyddslagen (1996:627), som ersattes den 1 april 2019 av säkerhetsskyddslagen (2018:585). I de övriga fem
 samlingarna hittades inga fynd.
 
-I omgång 5 publicerades 23 fynd och ett felskrivet SFS-nummer: tio fynd i NFS, ett i SvKFS och tolv i FFS.
-Tio möjliga fynd, varav ett felskrivet SFS-nummer, i KVFS, KBVFS, AFFS och FFS 2019:3 publiceras inte än.
-Servern kunde inte hämta de tryckta PDF-filerna. De finns i kön för hämtning med webbläsare
-([docs/browser-queue.md](docs/browser-queue.md)).
+I omgång 5 publicerades först 23 fynd och ett felskrivet SFS-nummer. Efter kontroll av tryckt text via webbläsare
+publiceras 26 fynd: tio i NFS, ett i SvKFS, fjorton i FFS och ett i KVFS, samt två felskrivna SFS-nummer.
+En hänvisning i KVFS hade redan ändrats och fem kandidater i KBVFS och AFFS publiceras inte, eftersom tryckt text
+respektive ändringshistorik inte kunnat kontrolleras fullständigt ([docs/browser-queue.md](docs/browser-queue.md)).
 
 Därefter granskades Transportstyrelsens författningssamling (TSFS). Granskningen gav 18 fynd, varav 15 i
 bestämmelser som fortfarande tillämpas och tre i föreskrifter för en ordning som har upphört, samt fem
 felskrivna SFS-nummer. Alla kontrollerades mot den tryckta författningen.
 
-I omgång 6 publicerades 25 fynd, varav 13 i bestämmelser som fortfarande tillämpas och tolv i föreskrifter för en
-ordning som har upphört, samt ett felskrivet SFS-nummer i SJÖFS 2004:25. Dessutom upptäcktes en avvikelse i den
-konsoliderade versionen av ÅFS 2013:3 (P2-AAFS-3): i den tryckta ändringen ÅFS 2019:1 hade hänvisningen redan
-ersatts. Ett möjligt fynd i RA-FS 2009:1, 1 kap. 12 §, väntar på kontroll mot den tryckta PDF-filen och publiceras
-inte än.
+I omgång 6 publicerades först 25 fynd, senare 26 efter kontroll av tryckt text i RA-FS 2009:1, 1 kap. 12 §.
+Av dessa är 14 i bestämmelser som fortfarande tillämpas och tolv i föreskrifter för en ordning som har upphört.
+Dessutom publicerades ett felskrivet SFS-nummer i SJÖFS 2004:25. En avvikelse upptäcktes i den konsoliderade
+versionen av ÅFS 2013:3 (P2-AAFS-3): i den tryckta ändringen ÅFS 2019:1 hade hänvisningen redan ersatts.
 
 I omgång 7–10 granskades fjorton länssamlingar, ofta delvis. Omgång 7 gav fem fynd och en felskrivning;
 omgång 8 elva fynd och nio felskrivningar. Omgång 9 gav inga fynd i de granskade texterna. Omgång 10 gav
@@ -271,7 +270,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
 | Arbetsförmedlingen (AFFS) | 0 | 0 |
 | Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
-| Försvarsmakten (FFS) | 8 | 4 |
+| Försvarsmakten (FFS) | 10 | 4 |
 | Mediemyndigheten (MEMYFS) | 0 | 0 |
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
@@ -279,13 +278,13 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Tillväxtverket (TVFS) | 0 | 3 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
-| Kriminalvården (KVFS) | 0 | 0 |
+| Kriminalvården (KVFS) | 1 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
 | Konsumentverket (KOVFS) | 0 | 0 |
 | Transportstyrelsen (TSFS) | 15 | 3 |
 | Valmyndigheten (VALFS) | 0 | 0 |
 | Vetenskapsrådet (VRFS) | 0 | 0 |
-| Riksarkivet (RA-FS) | 0 | 0 |
+| Riksarkivet (RA-FS) | 1 | 0 |
 | Sjöfartsverket (SJÖFS) | 1 | 0 |
 | Sametinget (STFS) | 0 | 0 |
 | Myndigheten för yrkeshögskolan (MYHFS) | 1 | 0 |
@@ -527,6 +526,10 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-RFS-2 | RFS 2016:4 | 10 kap. 1 § | 1 § Förordningen (2006:1097) | 2017-03-31 | SFS 2017:170 | Bestämmelsen anger att förordningen (2006:1097) om statliga myndigheters betalningar och medelsförvaltning ska gälla i tillämpliga delar. Den förordningen upphävdes den 31 mars 2017 genom förordningen (2017:170). Paragrafnumret i scannerträffen avser föreskriftens egen paragraf; hänvisningen gäller hela den upphävda förordningen. |
 | P2-RFS-3 | RFS 2016:6 | 2 kap. 21 § | lagen (2006:128) | 2019-04-01 | SFS 2019:109 | Bestämmelsen hänvisar till lagen (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter, som upphävdes den 1 april 2019 genom lagen (2019:109) med samma titel. |
 | P2-RFS-4 | RFS 2019:1 | 4 kap. 9 § | förordningen (2007:1266) | 2025-01-01 | SFS 2024:1333 | I lydelsen enligt RFS 2022:2 hänvisar bestämmelsen till förordningen (2007:1266) med instruktion för Försvarsmakten, som upphävdes den 1 januari 2025 och ersattes av förordningen (2024:1333). |
+| P2-KVFS-2 | KVFS 2020:2 | 18 § | 40 a § lagen (1972:260) | 2025-07-01 | SFS 2025:520 | 18 § i lydelse enligt KVFS 2026:7 hänvisar alltjämt till 40 a § lagen (1972:260). Lagen upphävdes den 1 juli 2025; äldre bestämmelser kan fortfarande gälla enligt övergångsregler. |
+| P2-FFS-12 | FFS 2019:3 | 3 kap. 2 § | 1 § förordningen (2010:1472) | 2026-07-01 | SFS 2026:611 | Hänvisningen avser 1 § förordningen (2010:1472), upphävd den 1 juli 2026 och ersatt av förordningen (2026:611). |
+| P2-FFS-13 | FFS 2019:3 | 3 kap. 11 § | säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Hänvisningen avser säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
+| P2-RAFS-1 | RA-FS 2009:1 | 1 kap. 12 § | lagen (1994:1383) | 2016-01-01 | SFS 2015:602 | Den konsoliderade lydelsen t.o.m. RA-FS 2026:3 hänvisar alltjämt till lagen (1994:1383), upphävd den 1 januari 2016 och ersatt av lagen (2015:602). |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -638,6 +641,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | MIGRFS | MIGRFS 2026:6 | ingressen | Ingressen anger bemyndigande i 13 § medborgarskapsförordningen (2001:2018). Medborgarskapsförordningen har SFS-nummer 2001:218. |
 | PMFS | RPSFS 2000:28 | ingressen | Ingressen anger bemyndigande i 53 § jaktförordningen (1987:259). Jaktförordningen har SFS-nummer 1987:905; 1987:259 är jaktlagen. |
 | FFS | FFS 2019:7 | 2 kap. 4 § punkt 1 | I trycket anges föräldraledighetslagen (1955:584). Rätt SFS-nummer är 1995:584. |
+| KVFS | KVFS 2020:2 | allmänna råd till 17 § | I de allmänna råden till 17 § i det tryckta omtrycket KVFS 2024:7 anges 1988:603 för lagen om verkställighet av sluten ungdomsvård. Rätt nummer är 1998:603. |
 | TSFS | TSFS 2022:19 | 19 § 6 | Bestämmelsen anger barlastvattenförordningen (2012:79); rätt beteckning är (2017:74), som också används i 1 § och bilagan. |
 | TSFS | TSFS 2016:81 | Bilaga 2 punkt 5.1; bilaga 4 punkt 6.1; bilaga 5 punkt 5.1 | Lagen (2016:00) om marin utrustning anges vid rattmärkningen. Rätt SFS-nummer är (2016:768). |
 | TSFS | TSFS 2013:63 | 1 kap. 4 § | Förordningen om vägtrafikdefinitioner anges med nummer (2001:265). Rätt beteckning är (2001:651). |
