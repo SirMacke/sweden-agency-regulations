@@ -64,6 +64,10 @@ hand will cost more than the scan itself.
 6. **Licence:** MIT for code and results ("Copyright (c) 2026 Maximilian Helmersson"). The regulation texts are
    public documents not covered by copyright (1 kap. 9 § upphovsrättslagen); the dependency lean-swedish-law is CC0
    (Gustav Fredrikson). Going public is unblocked once Max approves the design.
+7. **Published (10 Dec, ~01:55 CET):** Max approved design v4 ("a yes for now, can be refined later"). History was
+   rewritten once to the GitHub noreply address before going public (Max's one-time exception to the no-force-push
+   rule); the repo is public and the page is at https://sirmacke.github.io/sweden-agency-regulations/. Later
+   refinement noted by Max: more separation between the pipeline graphic and the map.
 
 ## Backlog (ideas only, not started)
 

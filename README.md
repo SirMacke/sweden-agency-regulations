@@ -13,7 +13,7 @@ kernel and its structure of the SFS statute book are used unchanged (Lake depend
 - [REPORT.md](REPORT.md): short version in English
 - [REPRODUCE.md](REPRODUCE.md): how to get the same results from a fresh clone
 - [results/](results/): published findings and unpublished candidates, machine-readable
-- Site: https://sirmacke.github.io/sweden-agency-regulations/ (not yet published)
+- Site: https://sirmacke.github.io/sweden-agency-regulations/ (built from `site/` by `.github/workflows/pages.yml`)
 
 Status: Phase 1 pilot done, 9 December 2026. There are 33 references to SFS law no longer in force in Boverket,
 Finansinspektionen and Socialstyrelsen regulations, each checked against the current and the printed text and
