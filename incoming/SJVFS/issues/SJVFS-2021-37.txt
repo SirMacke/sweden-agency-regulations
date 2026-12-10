@@ -1,0 +1,3016 @@
+Statens jordbruksverks                          ISSN 1102-0970
+
+författningssamling
+
+Statens jordbruksverk
+551 82 Jönköping
+Tfn 036-15 50 00
+www.jordbruksverket.se
+
+Föreskrifter om ändring i Statens jordbruksverks                SJVFS 2021:37
+föreskrifter och allmänna råd (SJVFS 2004:62) om
+miljöhänsyn i jordbruket vad avser växtnäring;                  Utkom från trycket
+                                                                den 9 december 2021
+beslutade den 8 december 2021.                                  Omtryck
+
+Statens jordbruksverk föreskriver, med stöd av 10 § förordningen (1998:915) om
+miljöhänsyn i jordbruket och efter att ha gett Naturvårdsverket och Havs- och
+vattenmyndigheten tillfälle att yttra sig i fråga om verkets föreskrifter och allmänna
+råd (SJVFS 2004:62) om miljöhänsyn i jordbruket vad avser växtnäring1
+
+   dels att 17, 26 b, 28 och 28 c §§ ska upphöra att gälla,
+   dels att rubriken närmast före 17 § ska utgå,
+   dels att 1, 8, 16, 19 b och 20 §§ och bilagorna 2, 4 och 6-12 ska ha följande lydelse,
+   dels att det i föreskrifterna ska införas en ny paragraf, 38 §, av följande lydelse.
+   Dessutom beslutar Jordbruksverket att de allmänna råden ska ha följande lydelse.
+   Författningen och de allmänna råden kommer därför att ha följande lydelse från och
+med den dag då denna författning träder ikraft och de allmänna råden börjar gälla.
+
+INNEHÅLLSFÖRTECKNING
+
+   Definitioner .............................................................................................................. 2
+
+   Områden som tillhör känsliga områden ................................................................... 5
+
+   Lagring av stallgödsel .............................................................................................. 5
+
+   Begränsningar av den mängd gödsel som får tillföras ............................................. 9
+
+      Begränsning av den mängd stallgödsel eller andra organiska gödselmedel som får
+      tillföras............................................................................................................................. 9
+
+      Ytterligare bestämmelser för jordbruksföretag med djur .............................................. 11
+
+      Dokumentationsskyldighet när man tar emot eller för bort stallgödsel eller andra
+      organiska gödselmedel .................................................................................................. 11
+
+      Ytterligare bestämmelser om var stallgödsel får spridas .............................................. 12
+
+      Vilken areal/mark får räknas in i spridningsarealen?................................................... 12
+
+      Ytterligare bestämmelser för känsliga områden............................................................ 12
+
+      Ytterligare bestämmelser om avloppsslam .................................................................... 15
+
+   Försiktighetsmått vid spridning av gödsel ............................................................. 15
+
+      Bestämmelser som gäller i hela landet .......................................................................... 15
+
+      Bestämmelser som gäller i hela Blekinge, Skåne och Hallands län . ............................ 15
+
+      Bestämmelser som gäller för känsliga områden............................................................ 15
+
+1 Författningen senast omtryckt SJVFS 2015:21.
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                          Krav för att åkermark ska anses som höst- eller vinterbevuxen ............................ 19
+                                Inledande bestämmelser ................................................................................................ 19
+                                Godkända grödor och obearbetad åkermark ................................................................ 19
+                                Tidpunkt för sådd, avbruten tillväxt och bearbetning ................................................... 19
+
+                          Andra bestämmelser om stallgödsel och andra organiska gödselmedel ................ 20
+                          Undantag ................................................................................................................ 20
+                       BILAGA 1.................................................................................................................. 22
+                          Känsliga områden................................................................................................... 22
+                       BILAGA 2.................................................................................................................. 31
+                          Känsliga kustområden ............................................................................................ 31
+                       BILAGA 3.................................................................................................................. 37
+                          Känsliga områden enligt 5 § 2 förordningen om miljöhänsyn i jordbruket ........... 37
+                       BILAGA 4.................................................................................................................. 44
+                          Slättbygder ............................................................................................................. 44
+                       BILAGA 5.................................................................................................................. 46
+                       BILAGA 6.................................................................................................................. 47
+                          Beräkning av KVÄVEgödslingsbehovet ............................................................... 47
+                       BILAGA 7.................................................................................................................. 48
+                          Schablonvärden för producerad mängd gödsel (inkl nederbörd) för olika djurslag
+                          och olika lagringstider............................................................................................ 48
+                       BILAGA 8.................................................................................................................. 50
+                          Schablonvärden för fosforutsöndring från olika djurslag ...................................... 50
+                       BILAGA 9.................................................................................................................. 51
+                          Schablonvärden för kväveinnehåll ......................................................................... 51
+                       BILAGA 10................................................................................................................ 54
+                          Schablonvärden för innehåll av lättillgängligt kväve i stallgödsel ........................ 54
+                       BILAGA 11................................................................................................................ 55
+                          Olika grödors förfruktseffekt ................................................................................. 55
+                       BILAGA 12................................................................................................................ 56
+                          Långsiktig kväveverkan av stallgödsel .................................................................. 56
+
+                       Definitioner
+
+                       1 § I dessa föreskrifter avses med följande begrepp:
+
+                         Andra organiska gödselmedel Organiska ämnen av biologiskt ursprung, dock ej
+                                                                   stallgödsel, som kan användas som gödselmedel
+
+                       2
+
+Godkänd 2021-12-08 av Christina Nordin
+Betesmark                                                  SJVFS 2021:37
+Bruka ned
+Djurenhet                Mark som inte är lämplig att plöja men som kan
+Efterföljande vårsäsong  användas till bete.
+Fasta gödselslag
+Flytgödsel               Bearbetning, efter gödselspridning, av jorden till
+Fånggrödor               ett djup av minst 10 cm
+
+Förfruktseffekt          Begreppet djurenhet har samma betydelse som i
+Lerjord                  miljöprövningsförordningen (2013:251)
+Lättillgängligt kväve
+Mulljord                 Efterföljande vårsäsong börjar när förberedelser
+Myllning                 kan starta inför vårbruket, dock tidigast den 1
+                         januari
+Nedbrukning
+Obevuxen mark            Stallgödsel och andra organiska gödselmedel
+                         som kan lagras till en höjd av minst 1 meter utan
+                         stödvägg
+
+                         Pumpbar stallgödsel med undantag av ren urin
+                         eller urin med inblandning av annan vätska
+
+                         Växtlighet som har sin huvudsakliga tillväxt
+                         mellan två huvudgrödor och som odlas med syfte
+                         att minska växtnäringsförluster efter
+                         huvudgrödans skörd
+
+                         Den kvävemängd som föregående gröda ställer
+                         till efterföljande grödas förfogande
+
+                         Jord med ett lerinnehåll som är större än 15
+                         viktprocent av finjorden (< 2 millimeter) i
+                         matjordslagret
+
+                         Kväve i formen nitrat, ammonium eller urea
+
+                         Jord med ett innehåll av organiskt material som
+                         är större än 40 viktprocent i matjordslagret
+
+                         Inblandning av gödsel i marken så att gödsel och
+                         jord får god kontakt. Inblandningen kan ske med
+                         myllningsaggregat eller jordbearbetnings-
+                         redskap. Vid jordbearbetning ska redskapet nå
+                         ett djup av minst 5 cm
+
+                         Se bruka ned
+
+                         Skördad mark utan etablerad (sådd och
+                         uppkommen) insådd, stubbearbetad mark,
+                         harvad mark, plöjd mark samt mark som är sådd
+                         men där grödan inte har kommit upp
+
+                                                                                                                   3
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+  Operativ tillsynsmyndighet            Myndighet som utövar tillsyn direkt gentemot
+  Stallgödsel                           den som bedriver en verksamhet eller vidtar en
+                                        åtgärd
+  Stallbalans
+  Stallgödselns långtidseffekt          Husdjurens träck eller urin med eventuell
+  Stallgödselavtal                      inblandning av foderrester, strömedel eller annan
+  Stabilt svämtäcke                     vätska såsom spillvatten, disk- och tvättvatten,
+                                        pressaft från ensilage eller eventuell nederbörd
+  Träda                                 uppsamlad på gödselplatta, rastgård och i
+  Vattendrag                            behållare. Begreppet omfattar även de ingående
+  Växande gröda                         delarna i behandlad form
+
+  Åkermark                              Växtnäringsbalans för djurhållningen.
+(SJVFS 2021:37).
+                                        Den långsiktiga kväveleverans från marken till
+                                        grödan som en regelbunden stallgödselanvänd-
+                                        ning ger upphov till
+
+                                        Ett avtal som ger en producent av stallgödsel rätt
+                                        att leverera stallgödsel till en mottagare där
+                                        gödseln sedan sprids
+
+                                        Ett täcke på gödselytan som har en
+                                        skorpliknande yta och står emot normala vind-
+                                        och regnförhållanden. Täcket ska vara
+                                        sammanhängande utan fler öppna gödselytor än
+                                        den eventuella öppna gödselyta som finns invid
+                                        platsen för påfyllning
+
+                                        Åkermark där ingen gröda som är avsedd för
+                                        skörd, bete eller gröngödsling har etablerats
+
+                                        Bäck, å, flod, älv, kanal eller damm
+
+                                        En väl etablerad gröda sådd i normal tid och med
+                                        normal utsädesmängd. Vid höstspridning i
+                                        växande gröda ska grödan vara avsedd för
+                                        övervintring och möjlig för skörd. Grödan anses
+                                        som växande även om tillväxten tillfälligt har
+                                        upphört på grund av låg temperatur
+
+                                        Mark som är lämplig att plöja och som kan
+                                        användas till växtodling eller bete
+
+                       4
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            Områden som tillhör känsliga områden
+
+            2 § I 5 § förordningen (1998:915) om miljöhänsyn i jordbruket anges känsliga
+            områden enligt rådets direktiv 91/676/EEG om skydd mot att vatten förorenas av
+            nitrater från jordbruket2.
+
+                I bilaga 1 till dessa föreskrifter har sammanställts närmare vilka delar av Sverige
+            som är känsliga områden.
+
+                I bilaga 2 till dessa föreskrifter anges närmare vilka kustområden och delar av
+            Skåne, Blekinge och Hallands län som är känsliga områden enligt 5 § 1 förordningen
+            om miljöhänsyn i jordbruket.
+
+                I bilaga 3 till dessa föreskrifter anges närmare vilka delar av Stockholms,
+            Södermanlands, Uppsala, Östergötlands, Jönköpings, Kalmar, Västra Götalands,
+            Värmlands, Örebro, Västmanlands och Dalarnas län som är känsliga områden enligt 5
+            § 2 förordningen om miljöhänsyn i jordbruket. (SJVFS 2015:21).
+
+            3 § har upphävts genom (SJVFS 2010:1).
+
+            Lagring av stallgödsel
+
+            4 § I 6 § förordningen (1998:915) om miljöhänsyn i jordbruket finns krav på minsta
+            lagringskapacitet för stallgödsel. Från dessa krav undantas jordbruksföretag med högst
+            två djurenheter i genomsnitt på årsbasis.
+
+                    Allmänna råd till 2 kap. 3 § miljöbalken samt 6 § förordning
+                    (1998:915) om miljöhänsyn i jordbruket
+
+                    Lagringsutrymmen för stallgödsel i jordbruk eller andra verksamheter bör
+                    åtminstone vara så stora att gödseln kan lagras under perioder och
+                    väderleksförhållanden då spridning är förbjuden eller är olämplig eller
+                    till dess gödseln kan tas om hand på annat sätt. (SJVFS 2009:82).
+
+                       I områden utanför de känsliga områdena bör när det är relevant
+                    följande punkter ingå vid bestämning av lagringsvolym:
+                     Utsöndrad mängd träck och urin. Faktorer som djurslag utifrån
+
+                        produktionsinriktning, djurantal, foderstat och uppfödningsintensitet
+                        ska beaktas vid beräkning av utsöndrad mängd träck och urin.
+                     Tillsats av strömedel.
+                     Vattentillskott genom spill-, disk- och rengöringsvatten samt i form av
+                        nederbörd som faller på lagringsytorna eller andra ytor som avvattnas
+                        till lagringsbehållaren.
+                     Omsättningsförluster som innebär minskande gödselvolym under
+                        lagringsperioden i system med mycket strömedel. (SJVFS 2009:82).
+
+            4 a § Inom känsliga områden ska när det är relevant följande punkter ingå vid
+            bestämning av lagringsvolym:
+
+                           Utsöndrad mängd träck och urin. Faktorer som djurslag utifrån
+                               produktionsinriktning, djurantal, foderstat och uppfödningsintensitet
+                               ska beaktas vid beräkning av utsöndrad mängd träck och urin.
+
+                           Tillsats av strömedel.
+
+                   2 EGT L375, 31.12.1991, s 1 (Celex 31991L0676).
+
+                                                                                                                   5
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                                      Vattentillskott genom spill-, disk- och rengöringsvatten samt i form av
+                                         nederbörd som faller på lagringsytorna eller andra ytor som avvattnas
+                                         till lagringsbehållaren.
+
+                                      Omsättningsförluster som innebär minskande gödselvolym under
+                                         lagringsperioden i system med mycket strömedel. (SJVFS 2009:82).
+
+                              Allmänna råd till 6 § förordning (1998:915) om miljöhänsyn i jordbruket
+                              samt 4 a § föreskrifterna
+
+                              Vid bestämning av lagringsvolym kan schablonvärdena för olika
+                              produktionsinriktningar i bilaga 7 användas som utgångspunkt. (SJVFS
+                              2009:82).
+
+                       4 b § Inom känsliga områden ska dokumentation finnas över hur lagringsvolymen i
+                       enlighet med 4 a § har beräknats. Dokumentationen ska sparas och finnas tillgänglig
+                       så länge beräkningen gäller för företaget. (SJVFS 2009:82).
+
+                       5 § I 7 § förordningen (1998:915) om miljöhänsyn i jordbruket finns krav på
+                       utformning av lagringsutrymmen för stallgödsel. (SJVFS 2010:1).
+
+                       5 a § Vid lagring av stallgödsel ska flytgödselbehållare och urinbehållare ha ett stabilt
+                       svämtäcke eller annan täckning som effektivt minskar ammoniakförlusterna. Om ett
+                       svämtäcke eller annan täckning på en behållare bryts eller skadas ska de återskapas
+                       snarast möjligt. (SJVFS 2010:1).
+
+                              Allmänna råd till 5 a § föreskrifterna
+
+                              Om svämtäcket på en flytgödselbehållare skadas eller bryts i samband
+                              med omrörning eller spridning av gödseln bör ett stabilt svämtäcke ha
+                              återskapats inom 14 dagar. Efter en fullständig tömning kan en något
+                              längre tid accepteras om gödselnivån i behållaren är så låg att det av
+                              praktiska skäl inte går att t.ex. blanda ner fastgödsel eller halm. Tiden för
+                              återskapande bör vid tömning räknas från det att gödsel åter börjar
+                              tillföras behållaren. På en urinbehållare bör ett stabilt svämtäcke
+                              återskapas inom 7 dagar efter spridning.
+
+                                  Om annan täckning, exempelvis tak, skadats bör detta åtgärdas inom
+                              14 dagar. Om inte detta är praktiskt möjligt bör alternativ täckning
+                              användas för att minimera ammoniakförluster under den tid det tar att
+                              åtgärda skadan på den ursprungliga täckningen. (SJVFS 2010:1).
+
+                       5 b § Påfyllning av urin och flytgödsel till urin- och flytgödselbehållare ska ske under
+                       täckning. Undantag gäller dock vid påfyllning som sker innan ett svämtäcke
+                       återskapats. (SJVFS 2010:1).
+
+                       5 c § Påfyllning av icke pumpbar gödsel till urin- och flytgödselbehållare får ske
+                       ovanifrån förutsatt att öppningen i täckningen hålls så liten som möjligt för att
+                       minimera ammoniakförlusterna. (SJVFS 2010:1).
+
+                       6
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            5 d § Bestämmelserna i 5 a – 5 c §§ gäller enbart för jordbruksföretag med fler än tio
+            djurenheter i
+
+                 1. Stockholms, Uppsala, Södermanlands, Östergötlands, Jönköpings,
+                     Kronobergs, Kalmar, Gotlands, Blekinge, Skåne, Hallands och Västra
+                     Götalands län, samt
+
+                 2. Slättbygder inom Värmlands, Örebro och Västmanlands län.
+                I bilaga 4 till dessa föreskrifter anges vilka områden som ska anses som slättbygder
+            inom Värmlands, Örebro och Västmanlands län. (SJVFS 2010:1).
+
+            6 § Gödsellagring inne i stallbyggnad, exempelvis i ströbädd, får inräknas i utrymme
+            för lagring av stallgödseln.
+
+            7 § I utrymme för lagring av stallgödsel får mellanlagring direkt på mark utomhus inte
+            inräknas.
+
+                    Allmänna råd till 2 kap. 3 § miljöbalken
+
+                    För verksamheter som inte omfattas av 7 § förordning om miljöhänsyn i
+                    jordbruket bör lagringsutrymmena för stallgödsel vara utformade på ett
+                    godtagbart sätt med hänsyn till läckage och avrinning från
+                    lagringsplatsen. Finns det risk att lakvatten från lagrad gödsel medför
+                    olägenhet för människors hälsa eller miljön bör utrymmet vara utformat
+                    så att läckage och avrinning till omgivningen inte sker. Risk för olägenhet
+                    för människors hälsa eller miljön anses särskilt föreligga om ytvatten eller
+                    grundvatten förorenas genom avrinning eller läckage från
+                    lagringsplatsen. (SJVFS 2009:82)
+
+                    Allmänna råd till 2 kap. 3-4 §§ miljöbalken
+
+                    Placeringen av lagringsplats för stallgödsel och andra organiska
+                    gödselmedel bör väljas så att
+
+                             eventuellt läckage från lagringsplatsen får så liten negativ effekt
+                                på omgivningen som möjligt, t.ex. att gödsel inte spolas ned i
+                                närliggande ytvatten eller förorenar grundvatten,
+
+                             olägenheter för människors hälsa i form av t.ex. lukt och flugor
+                                inte uppkommer för närboende. (SJVFS 2009:82)
+
+                    Allmänna råd till 26 kap. 19 § miljöbalken, 5 § förordning (1998:901)
+                    om verksamhetsutövares egenkontroll samt 7 § förordning (1998:915)
+                    om miljöhänsyn i jordbruket
+
+                    För att säkerställa att läckage och avrinning från ett lagringsutrymme för
+                    stallgödsel inte sker bör lagringsutrymmet regelbundet inspekteras så att
+                    defekter kan upptäckas och åtgärdas. (SJVFS 2009:82)
+
+                                                                                                                   7
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                              Allmänna råd till 2 kap. 3 § miljöbalken
+
+                              Tillfällig lagring i fält
+
+                              Tillfällig lagring av stallgödsel eller andra organiska gödselmedel i stuka
+                              i fält bör endast ske av gödsel som kan lagras till minst 1 meters höjd.
+                              Lagringstiden bör alltid hållas så kort som möjligt. Om
+                              växtnäringsinnehållet, i synnerhet kväveinnehållet, i gödseln är högt (t.ex.
+                              fjäderfägödsel eller nötgödsel med liten halminblandning) bör tillfällig
+                              lagring i fält i första hand ske i direkt anslutning till vårbruket eller under
+                              sommar och tidig höst inför höstsådd. Under tidig vår och under senare
+                              delen av hösten bör lagringstiden begränsas till någon eller högst några
+                              veckor. Gödsel med större inblandning av strömedel och som kan lagras
+                              uppåt 2 meters höjd, gödsel med lågt näringsinnehåll eller komposterad
+                              gödsel bör kunna lagras under något längre tid.
+
+                                        Vid tillfällig lagring av stallgödsel eller andra organiska
+                              gödselmedel i fält bör följande beaktas:
+
+                                    Att stukan placeras på det fält där gödseln senare ska spridas. Vid
+                                       återkommande lagring på samma fält bör lagringsplatsen flyttas
+                                       inom fältet och inte återkomma till samma plats inom en period av
+                                       5 år.
+
+                                    Att mängden gödsel som läggs ut inte är större än vad som kan
+                                       anses motiverat med hänsyn till växtnäringsbehovet på det aktuella
+                                       fältet.
+
+                                    Att lagringsplatsen väljs eller anordnas så att läckage till följd av
+                                       utlakning eller ytavrinning från gödseln vid tö eller häftigt regn
+                                       kan undvikas och att ytvatten eller dricksvattentäkt inte riskerar att
+                                       förorenas.
+
+                                    Att lagringen inte sker på plats där det finns risk för översvämning,
+                                       ansamling av vatten eller hög grundvattennivå under
+                                       lagringstiden.
+
+                                    Att jordarten på lagringsplatsen är av sådan karaktär att den
+                                       förhindrar snabb genomrinning genom markprofilen.
+
+                                    Att lagringen inte sker direkt ovanför kända dräneringsledningar.
+                                    Att utläggningen kan ske utan att markskador uppkommer.
+                                    Att lagringsplatsen väljs eller anordnas så att olägenheter i form
+
+                                       av t.ex. lukt och flugor inte uppkommer för närboende. (SJVFS
+                                       2009:82).
+
+                                  Kompostering i fält
+
+                              Kompostering av stallgödsel i jordbruk som har krav på utrymme för
+                              lagring enligt förordning (1998:915) om miljöhänsyn i jordbruket bör i
+                              första hand utföras i utrymmen som uppfyller kraven för lagring.
+
+                                  Kompostering av gödsel som kan lagras till minst 2 meters höjd och
+                              som behöver komposteras innan spridning kan dock ske i stuka i fält. Vid
+                              sådan kompostering bör följande beaktas:
+                               Att komposteringen i första hand sker under sommarhalvåret (april
+
+                                   till oktober). Detta är dock inte lika angeläget när det gäller gödsel
+                                   med riklig inblandning av strömedel t.ex. hästgödsel.
+
+                       8
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+                     Att gödseln sprids vid närmast lämpliga tillfälle efter det att
+                        komposteringen av materialet är avslutad.
+
+                     Att kompost som ligger kvar längre än till oktober månad täcks med
+                        tätt material. Hästgödsel eller dylikt med stor inblandning av halm
+                        behöver dock inte täckas.
+
+                     Att utläggning i en och samma kompost sker under en begränsad
+                        tidsperiod.
+
+                     Att komposten placeras på åkermark som är i bruk och på det fält där
+                        gödseln senare ska spridas. Vid återkommande lagring på samma fält
+                        bör komposteringsplatsen flyttas inom fältet och inte återkomma till
+                        samma plats inom en period av 5 år.
+
+                     Att en gröda anläggs på platsen så snart som möjligt efter det att
+                        gödseln avlägsnats.
+
+                     Att lagringsplatsen väljs eller anordnas så att läckage till följd av
+                        utlakning eller ytavrinning från gödseln vid tö eller häftigt regn kan
+                        undvikas och att ytvatten eller dricksvattentäkt inte riskerar att
+                        förorenas.
+
+                     Att lagringen inte sker på plats där det finns risk för översvämning
+                        eller ansamling av vatten under komposteringstiden.
+
+                     Att jordarten på platsen inte är av sådan karaktär att det sker en
+                        snabb genomrinning genom markprofilen. Sandjordar bör därför
+                        undvikas. Tyngre jordar kan bearbetas ytligt innan kompostering för
+                        att undvika att snabb genomrinning sker genom sprickor och
+                        maskgångar.
+
+                     Att grundvattenytan på platsen inte ligger nära markytan och att det
+                        inte förekommer risk att grundvattenytan stiger till markytans nivå
+                        under komposteringstiden.
+
+                     Att komposten inte placeras på en plats som utgör
+                        infiltrationsområde för dricksvattentäkt.
+
+                     Att komposteringen inte sker direkt ovanför kända
+                        dräneringsledningar.
+
+                     Att utläggningen kan ske utan att markskador uppkommer.
+                     Att komposteringsplatsen väljs så att olägenheter för närboende i
+
+                        form av t.ex. lukt och flugor inte uppkommer.
+                     Att komposten ordnas på sådant sätt att kompostering främjas bl.a.
+
+                        genom att storlek och utformning på stukan anpassas så syrebrist kan
+                        undvikas. (SJVFS 2009:82).
+
+            Begränsningar av den mängd gödsel som får tillföras
+
+            Begränsning av den mängd stallgödsel eller andra organiska gödselmedel som får
+            tillföras
+
+             8 § Stallgödsel och andra organiska gödselmedel får inte tillföras i större mängd än
+            vad som motsvarar 22 kg totalfosfor per hektar spridningsareal och år, räknat som ett
+            genomsnitt för företagets hela spridningsareal under en femårsperiod. Femårsperioden
+            utgörs av en löpande sammanhängande period om fem kalenderår. (SJVFS 2021:37).
+
+                                                                                                                   9
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                              Allmänna råd till 8 § föreskrifterna, 26 kap. 19 § miljöbalken samt 6 §
+                              förordning (1998:901) om verksamhetsutövares egenkontroll
+                              Mängden fosfor som utsöndras med gödseln från olika djurslag under ett
+                              år kan bestämmas med hjälp av schablonvärden eller
+                              stallbalansberäkningar. Analyser av stallgödseln kan normalt sett inte
+                              anses vara ett godtagbart alternativ för att bestämma fosforutsöndringen
+                              från olika djurslag. Schablonvärden som kan användas vid bestämning av
+                              utsöndrad mängd fosfor med stallgödseln från olika djurslag finns i bilaga
+                              8.
+
+                                  Då en stallbalansberäkning används för att bestämma fosforinnehållet
+                              i stallgödseln bör åtminstone fosformängderna i följande poster beaktas:
+
+                              Ingående värden i stallbalansen
+
+                                    Foder (även till avkomma om dessa räknas till moderdjuret)
+
+                                    Eventuella livdjur som köpts in och som växer till i verksamheten
+
+                              Utgående värden i stallbalansen
+
+                                    Levererade produkter (mjölk, kött, ägg, skinn m.m.)
+
+                                    Sålda liv- och slaktdjur
+
+                                  Differensen mellan in- och utgående värden i stallbalansen kan anses
+                              utgöra den mängd fosfor som utsöndras med stallgödseln.
+
+                                  Som underlag till stallbalansberäkningarna kan antingen analyser av
+                              fosforinnehåll eller schablonvärden för innehållet av fosfor i olika foder
+                              och produkter (mjölk, kött, ägg, skinn m.m.) användas.
+
+                                  Stallbalansberäkningar för fosforutsöndring med gödsel från djuren på
+                              företaget bör utgå ifrån förutsättningarna i den enskilda verksamheten.
+                              Ändras fodersammansättning eller andra produktionsförhållanden på
+                              företaget bör man göra en ny stallbalansräkning. Består produktionen av
+                              flera uppfödnings- eller produktionsomgångar per år bör den
+                              sammanlagda fosformängden beräknas genom att fosforutsöndringen från
+                              varje enskild omgång adderas.
+
+                                  Om fosforinnehållet i stallgödseln har bestämts genom
+                              stallbalansberäkningar bör dessa beräkningar dokumenteras.
+                              Beräkningarna bör sparas under minst sex år. (SJVFS 2021:37).
+
+                       10
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+                    Allmänna råd till 2 kap. 3 § miljöbalken
+
+                    Åkermark som ingår i växtföljden bör markkarteras regelbundet så att
+                    markens fosforhalt kan bedömas. Provtagningsintervallet bör anpassas till
+                    bl.a. jordartsförhållanden, odlingens inriktning under växtföljden, utförd
+                    gödsling och annan information som kan visa på fosfortillståndet i marken,
+                    t.ex. växtnäringsbalanser och tidigare markkarteringar. Gödseln bör
+                    fördelas över spridningsarealen och förrådsgödsling med fosfor bör om
+                    möjligt undvikas. På jordar med P-AL-klass III och högre bör normalt inte
+                    mer fosfor tillföras än vad som motsvarar den mängd som förs bort med
+                    grödan.
+
+                       Vid odling av fosforkrävande grödor, t.ex. potatis, sockerbetor och
+                    majs, kan det dock vara motiverat att sträva efter ett något högre
+                    fosforinnehåll i marken (P-AL klass IV A). Även i odlingssystem där
+                    fastgödsel eller avloppsslam används kan det finnas skäl att tillföra mer
+                    fosfor än vad som förs bort med grödan. Om extra fosfor har tillförts ett
+                    visst år genom spridning av fastgödsel eller avloppsslam eller genom
+                    gödsling till t.ex. en potatisgröda bör fosforgödslingen till efterföljande
+                    grödor reduceras i motsvarande grad. (SJVFS 2021:37).
+
+            9 § har upphävts genom (SJVFS 2009:82).
+
+            Ytterligare bestämmelser för jordbruksföretag med djur
+
+            10 § Jordbruksföretag med högst tio djurenheter i genomsnitt på årsbasis omfattas inte
+            av 8 § vad gäller gödsel från de egna djuren.
+
+                Tillförsel av annan stallgödsel eller av andra organiska gödselmedel utöver den
+            gödsel som kommer från egna djur får dock inte ske i större mängd än vad som anges
+            i 8 §. Den spridningsareal som motsvarar de egna djuren ska först räknas bort.
+            Beräkning av spridningsarealen för de egna djuren ska utgå från en tillförsel som högst
+            får motsvara 22 kg totalfosfor per hektar och år. (SJVFS 2012:41).
+
+            11 § har upphävts genom (SJVFS 2012:41).
+
+            12 § har upphävts genom (SJVFS 2012:41).
+
+            Dokumentationsskyldighet när man tar emot eller för bort stallgödsel eller andra
+            organiska gödselmedel
+
+            13 § På jordbruksföretag som tar emot stallgödsel eller andra organiska gödselmedel
+            ska dokumentation finnas över mottaget gödselslag, vilken mängd som tas emot,
+            vilken mängd totalfosfor den mottagna gödseln motsvarar, datum för mottagandet
+            samt från vem gödseln kommer. För stallgödsel kan uppgifter om vilka djurslag och
+            vilket antal djur gödseln kommer ifrån ersätta uppgiften om mängden totalfosfor.
+            Dokumentationen ska sparas och finnas tillgänglig under minst sex år. (SJVFS
+            2009:82).
+
+                                                                                                                 11
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                       14 § På jordbruksföretag som för bort stallgödsel ska dokumentation finnas över
+                       stallgödselmängden som levereras, vilka djurslag och vilket antal djur gödseln
+                       kommer ifrån alternativt hur stor mängd totalfosfor gödseln innehåller, datum för
+                       leverans samt till vem gödseln levereras. Dokumentationen ska sparas och finnas
+                       tillgänglig under minst sex år.
+
+                           Jordbruksföretag med högst tio djurenheter i genomsnitt på årsbasis omfattas inte
+                       av bestämmelserna i första stycket. (SJVFS 2009:82).
+
+                       15 § har upphävts genom (SJVFS 2009:82).
+
+                       Ytterligare bestämmelser om var stallgödsel får spridas
+
+                       16 § Ytterligare bestämmelser om spridning av stallgödsel finns i Statens jordbruks-
+                       verks föreskrifter (SJVFS 2020:2) om hänsyn till natur- och kulturvärden i jordbruket.
+                       (SJVFS 2021:37).
+
+                       17 § har upphävts genom (SJVFS 2021:37).
+
+                       Vilken areal/mark får räknas in i spridningsarealen?
+
+                       18 § I spridningsarealen får följande mark räknas in:
+                            1. åkermark inom jordbruksföretaget som är tillgänglig för spridning av
+                                stallgödsel eller andra organiska gödselmedel.
+                            2. betesmark om betesdjur finns på företaget. Den inräknade betesmarken får
+                                högst utgöra den andel av spridningsarealen som motsvarar betets andel av
+                                djurens foderstat under året. (SJVFS 2012:41).
+
+                       19 § Areal som ligger i träda får inte räknas in i spridningsarealen.
+                           I spridningsarealen får inte heller räknas in åkermark där förbud mot spridning råder
+
+                       eller mark där spridning är olämplig, t.ex. på grund av närhet till ytvatten eller
+                       vattentäkt. (SJVFS 2005:74).
+
+                       Ytterligare bestämmelser för känsliga områden
+
+                       19 a § Inom känsliga områden får stallgödsel inte tillföras i större mängd än vad som
+                       motsvarar 170 kg totalkväve per hektar spridningsareal och år. Kväve som förloras i
+                       samband med spridning får inte räknas bort från gödselns ursprungliga kväveinnehåll.
+                       Tillförseln av stallgödsel får räknas som ett genomsnitt för företagets hela
+                       spridningsareal. (SJVFS 2010:55).
+
+                              Allmänna råd till 19 a § föreskrifterna
+
+                              Vid beräkning av stallgödselns innehåll av totalkväve får den mängd kväve
+                              som förloras i stall och vid lagring räknas bort från gödselns ursprungliga
+                              kväveinnehåll.
+
+                                  Stall- och lagringsförluster samt andelen totalkväve kan för olika
+                              gödselslag schablonmässigt uppskattas enligt bilaga 9. (SJVFS 2010:55).
+
+                       12
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            19 b § Inom känsliga områden ska den mängd lättillgängligt kväve som tillförs inför
+            höstsådd anpassas till grödornas behov på hösten. Inför höstsådd av oljeväxter får
+            högst 60 kg lättillgängligt kväve per hektar tillföras och inför höstsådd av övriga
+            grödor får högst 30 kg lättillgängligt kväve per hektar tillföras. (SJVFS 2021:37).
+
+                    Allmänna råd till 19 b § föreskrifterna
+
+                    Innehåll av mängden lättillgängligt kväve i stallgödseln kan uppskattas
+                    utifrån aktuella schablonvärden i bilaga 10 eller genom analys av
+                    ammoniumkväveinnehållet i gödseln. I flytgödsel och urin kan
+                    ammoniumkväveinnehållet med fördel bestämmas genom analys medan
+                    det ofta är svårt att ta ut ett representativt prov från fasta gödselslag. Från
+                    torr fjäderfägödsel, pelleterade organiska gödselmedel och vinass frigörs
+                    ofta betydligt mer kväve under spridningsåret än vad en analys av
+                    ammoniumkväveinnehållet visar. (SJVFS 2021:37).
+
+            20 § Inom känsliga områden ska tillförseln av kväve via gödselmedel begränsas så att
+            den inte överstiger grödans behov med hänsyn till förväntad skördenivå och
+            kväveleverans från marken på växtplatsen.
+
+                På jordbruksföretag ska verksamhetsutövaren kunna visa hur behovet av
+            gödselkväve för den förväntade skördenivån har beräknats. Beräkningen ska
+            dokumenteras i en växtodlingsplan eller motsvarande och användas som utgångspunkt
+            för gödslingen. Vid beräkningen ska hänsyn tas till stallgödselns långtidseffekt,
+            förfruktseffekt, mulljord (om mulljord odlas) samt tillförsel av stallgödsel och andra
+            organiska gödselmedel till årets gröda. I bilaga 6 återges de poster som ska ingå vid
+            beräkningen. (SJVFS 2021:37).
+
+                    Allmänna råd till 20 § föreskrifterna
+
+                    Mängden lättillgängligt kväve i stallgödsel kan uppskattas utifrån aktuella
+                    schablonvärden i bilaga 10. I vissa typer av stallgödsel och andra
+                    organiska gödselmedel kan den även bestämmas genom analys av
+                    ammoniumkväveinnehållet. I flytgödsel och urin kan ammoniumkväve-
+                    innehållet med fördel bestämmas genom analys medan det ofta är svårt att
+                    ta ut ett representativt prov från fasta gödselslag. Från torr
+                    fjäderfägödsel, pelleterade organiska gödselmedel och vinass frigörs ofta
+                    betydligt mer kväve under spridningsåret än vad en analys av
+                    ammoniumkväveinnehållet visar.
+
+                       För att ta hänsyn till förfruktseffekten från föregående gröda kan
+                    värdena i bilaga 11 användas som utgångspunkt.
+
+                       För att ta hänsyn till den långsiktiga kväveverkan som regelbunden
+                    stallgödselanvändning ger upphov till kan värdena i bilaga 12 användas
+                    som utgångspunkt för tillämpning i öppen växtodling.
+
+                       Vid odling av grödor där det är möjligt och lämpligt att dela
+                    kvävegivan, exempelvis höstvete, bör kvävegivan delas upp så att inte allt
+                    sprids vid ett och samma tillfälle. Inför kompletteringsgödsling bör
+                    markens kväveleverans följas upp genom studier av grödans utveckling i
+                    ogödslade nollrutor och i fältet. (SJVFS 2021:37).
+
+                                                                                                                 13
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                              Allmänna råd till 2 kap. 3 § miljöbalken
+
+                              I områden utanför de känsliga områdena bör nedanstående beaktas vid
+                              spridning av gödselmedel.
+
+                                  Tillförsel av kväve via gödselmedel bör begränsas så att den inte
+                              överstiger grödans behov med hänsyn till förväntad skördenivå och
+                              kväveleverans från marken på växtplatsen. Vid beräkning av
+                              gödslingsbehovet till en enskild gröda bör utgångspunkten vara den
+                              förväntade skördenivån på det aktuella fältet. Vid beräkningen bör hänsyn
+                              tas till stallgödselns långtidseffekt, förfruktseffekt, mulljord (om mulljord
+                              odlas) samt tillförsel av stallgödsel och andra organiska gödselmedel till
+                              årets gröda.
+
+                                  Mängden lättillgängligt kväve i stallgödsel kan uppskattas utifrån
+                              aktuella schablonvärden i bilaga 10. I vissa typer av stallgödsel och andra
+                              organiska gödselmedel kan den även bestämmas genom analys av
+                              ammoniumkväveinnehållet. I flytgödsel och urin kan
+                              ammoniumkväveinnehållet med fördel bestämmas genom analys medan
+                              det ofta är svårt att ta ett representativt prov från fasta gödselslag. Från
+                              torr fjäderfägödsel, pelleterade organiska gödselmedel och vinass frigörs
+                              ofta betydligt mer kväve under spridningsåret än vad en analys av
+                              ammoniumkväveinnehållet visar.
+
+                                  Markens kvävelevererande förmåga kan skattas utifrån aktuella
+                              schablonvärden för förfrukt i bilaga 11 och långtidsverkan av stallgödsel
+                              i bilaga 12 samt jordart, men observationer och mätningar i de egna fälten
+                              under odlingssäsongen utgör ett viktigt komplement och ger ett säkrare
+                              underlag för att bedöma både kväveleverans och skördepotential. Vid
+                              odling av grödor där det är möjligt och lämpligt att dela kvävegivan,
+                              exempelvis höstvete, bör kvävegivan delas upp så att inte allt sprids vid ett
+                              och samma tillfälle. Inför kompletteringsgödsling bör markens
+                              kvävelevererans följas upp genom studier av grödans utveckling i
+                              ogödslade nollrutor och i fältet. (SJVFS 2021:37).
+
+                              Allmänna råd till 26 kap. 19 § miljöbalken samt 6 § förordning
+                              (1998:901) om verksamhetsutövares egenkontroll
+
+                              På jordbruksföretag bör verksamhetsutövaren kunna redogöra för hur han
+                              eller hon kommit fram till grödans kvävebehov samt vilken gödsling som
+                              genomförts.
+
+                                  Grödans kvävebehov bör i verksamheter med mer omfattande
+                              växtodling lämpligen dokumenteras i en växtodlings- eller gödslingsplan
+                              eller annan skriftlig form. Utförd gödsling bör dokumenteras i en journal
+                              där det bör framgå vilket fält som avses, vilken areal det har, vilken gröda
+                              som såtts samt sådatum, datum för gödselspridning samt typ och mängd
+                              av gödselmedel som spridits. Vilka grödor som odlats och utförd gödsling
+                              bör dokumenteras för hela växtföljden och dokumentationen bör sparas i
+                              minst sex år. (SJVFS 2021:37).
+
+                       14
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            Ytterligare bestämmelser om avloppsslam
+
+            21 § Ytterligare bestämmelser om spridning av avloppsslam finns i Naturvårdsverkets
+            kungörelse med föreskrifter (SNFS 1994:2) om skydd för miljön, särskilt marken, när
+            avloppsslam används i jordbruket.
+
+            Försiktighetsmått vid spridning av gödsel
+
+            Bestämmelser som gäller i hela landet
+
+            22 § har upphävts genom (SJVFS 2009:82).
+
+            23 § Mineralgödsel som innehåller urea ska vid spridning på obevuxen mark myllas
+            eller brukas ned inom fyra timmar från spridningen. (SJVFS 2009:82).
+
+            Bestämmelser som gäller utanför känsliga områden
+
+            23 a § Stallgödsel och andra organiska gödselmedel som sprids under perioden den 1
+            december – den 28 februari ska brukas ned inom 12 timmar. (SJVFS 2009:82).
+
+            Bestämmelser som gäller i hela Blekinge, Skåne och Hallands län (SJVFS 2013:40).
+
+            23 b § Vid spridning av stallgödsel på obevuxen mark i Blekinge, Skåne och Hallands
+            län ska nedmyllning ske inom fyra timmar. (SJVFS 2012:41).
+
+            23 c § I Blekinge, Skåne och Hallands län ska spridning av flytgödsel i växande gröda
+            ske med någon av följande metoder:
+
+                 1. bandspridningsteknik eller annan liknande teknik som innebär att gödseln
+                     direkt placeras på marken under växttäcket,
+
+                 2. myllningsaggregat eller annan liknande teknik som innebär att gödseln
+                     placeras direkt i marken,
+
+                 3. teknik som innebär att 1 del gödsel späds ut med minst ½ del vatten före
+                     spridningen, eller
+
+                 4. teknik som innebär att spridningen följs av bevattning med minst 10 millimeter
+                     vatten. Bevattning ska påbörjas senast inom fyra timmar och vara avslutad
+                     inom tolv timmar efter det att spridningen inleddes. Om det regnar får
+                     regnmängden räknas från kravet på minst 10 millimeter vatten. (SJVFS
+                     2012:41).
+
+            Bestämmelser som gäller för känsliga områden
+
+            24 § Inom känsliga områden får inte
+                 1. gödselmedel spridas på vattenmättad eller översvämmad mark,
+                 2. gödselmedel spridas på snötäckt mark, eller
+                 3. gödselmedel spridas på frusen mark. (SJVFS 2009:82).
+
+                                                                                                                 15
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                              Allmänna råd till 2 kap. 3 § miljöbalken
+
+                              I områden utanför de känsliga områdena bör inte gödselmedel spridas på
+                              snötäckt mark. Gödselmedel bör inte heller spridas på frusen mark om
+                              man kan befara att gödsel kommer förloras genom ytavrinning vid
+                              nederbörd, tjällossning eller snösmältning. Även risken för
+                              avrinningsförluster genom sprickor i den frusna marken bör beaktas.
+                              (SJVFS 2009:82).
+
+                              Spridning av gödselmedel bör inte ske om det på grund av
+                              markförhållandena, t.ex. lutning, kan befaras att gödseln spolas ned i
+                              närliggande ytvatten eller förorenar grundvatten. (SJVFS 2009:82).
+
+                              I sådana områden där det förekommer varierande vattennivå bör
+                              spridning av gödselmedel undvikas om det finns risk för förluster genom
+                              att marken översvämmas eller blir vattenmättad. (SJVFS 2009:82.)
+
+                       24 a § Inom känsliga områden får gödselmedel inte spridas på jordbruksmark närmare
+                       än två meter från kant som gränsar till vattendrag eller sjö.
+
+                           Den gödsel som djuren själva tillför marken vid betesgång ska inte räknas in i
+                       begreppet spridning. (SJVFS 2009:82).
+
+                       24 b § Inom känsliga områden får gödselmedel inte spridas på jordbruksmark som
+                       gränsar till vattendrag eller sjö och där markens lutning mot vattnet överskrider
+                       10 procent (10/100).
+
+                           Den gödsel som djuren själva tillför marken vid betesgång ska inte räknas in i
+                       begreppet spridning. (SJVFS 2010:55).
+
+                              Allmänna råd till 24 b § föreskrifterna
+
+                              För att bestämma lutningen på jordbruksmark kan höjdkurvor på
+                              Lantmäteriets Fastighetskarta användas. Vid bestämning av lutningen bör
+                              en sträcka av minst 50 meter från vattendraget eller sjö ingå. (SJVFS
+                              2009:82).
+
+                       25 § Inom känsliga områden får inga gödselmedel spridas under tiden den
+                       1 november – den 28 februari. (SJVFS 2010:55).
+
+                       Känsliga områden i Blekinge, Skåne och Hallands län
+
+                       26 § I känsliga områden i Blekinge, Skåne och Hallands län är spridning av stallgödsel
+                       och andra organiska gödselmedel under tiden den 1 augusti – den 31 oktober bara
+                       tillåten i växande gröda eller inför höstsådd av höstoljeväxter. På lerjordar är dock
+                       spridning även tillåten inför höstsådd av annan gröda än oljeväxter. Spridning i
+                       fånggröda är inte tillåten.
+
+                           Vilka delar av Blekinge, Skåne och Hallands län som tillhör de känsliga områdena
+                       framgår av 2 §. (SJVFS 2012:41.)
+
+                       16
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            26 a § Med undantag från vad som sägs i 26 § första meningen får fasta gödselslag
+            spridas i både växande gröda som inte är fånggröda och på obevuxen mark under tiden
+            den 1 oktober – 31 oktober. Fastgödsel från fjäderfän får dock under tiden den
+            1 oktober – 31 oktober inte spridas på obevuxen mark. (SJVFS 2010:55).
+
+            26 b § har upphävts genom (SJVFS 2021:37).
+
+            26 c § Fasta gödselslag som sprids på obevuxen mark under tiden den 1 oktober –
+            31 oktober ska brukas ned inom fyra timmar.
+
+                Vilka delar av Blekinge, Skåne och Hallands län som tillhör de känsliga områdena
+            framgår av 2 §. (SJVFS 2012:41).
+
+                    Allmänna råd till 26 § föreskrifterna
+
+                    Proverna för lerhaltsbestämning bör vara jämnt fördelade över hela
+                    företagets åkermark eller vara anpassade efter jordartsskillnader i
+                    åkermarken. Minst ett jordprov för vart tredje hektar bör tas. På skiften
+                    som är mindre än tre hektar bör dock minst ett jordprov tas. Provplatserna
+                    bör märkas ut på en karta över jordbruksföretaget.
+
+                       För bestämning av lerhalt (<0,002 mm) kan sedimentationsanalys
+                    användas. Analysen bör göras av ett ackrediterat laboratorium.
+                    Analysresultaten bör dokumenteras. (SJVFS 2009:82).
+
+            27 § har upphävts genom (SJVFS 2012:41).
+
+            28 § har upphävts genom (SJVFS 2021:37).
+
+            De känsliga kustområdena, känsliga områden i Uppsala, Östergötlands, Jönköpings,
+            Kalmar, Västra Götalands, Värmlands, Örebro, Västmanlands och Dalarnas län samt
+            Stockholms, Södermanlands och Gotlands län
+
+            28 a § I de känsliga kustområdena, i känsliga områden i Uppsala, Östergötlands,
+            Jönköpings, Kalmar, Västra Götalands, Värmlands, Örebro, Västmanlands och
+            Dalarnas län samt i Stockholms, Södermanlands och Gotlands län är spridning av
+            stallgödsel och andra organiska gödselmedel under tiden den 1 augusti – den 31
+            oktober bara tillåten i växande gröda eller inför höstsådd. Spridning i fånggröda är inte
+            tillåten.
+
+                Vilka delar av Sverige som tillhör de känsliga områdena framgår av 2 §. (SJVFS
+            2015:21).
+
+            28 b § Med undantag från vad som sägs i 28 a § första meningen får fasta gödselslag
+            spridas i både växande gröda som inte är fånggröda och på obevuxen mark under tiden
+            den 1 oktober – 31 oktober. Fastgödsel från fjäderfän får dock under tiden den
+            1 oktober – 31 oktober inte spridas på obevuxen mark. (SJVFS 2010:55).
+
+            28 c § har upphävts genom (SJVFS 2021:37).
+
+                                                                                                                 17
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                       28 d § Fasta gödselslag som sprids på obevuxen mark i de känsliga kustområdena, i
+                       känsliga områden i Uppsala, Östergötlands, Jönköpings, Kalmar, Västra Götalands,
+                       Värmlands, Örebro, Västmanlands och Dalarnas län samt i Stockholms,
+                       Södermanlands och Gotlands län under tiden den 1 oktober – 31 oktober ska brukas
+                       ned inom 12 timmar.
+
+                           Vilka delar av Sverige som tillhör de känsliga områdena framgår av 2 §. (SJVFS
+                       2015:21).
+
+                              Allmänna råd till 2 kap. 3 § miljöbalken samt till 23 a, 23 b, 26 c och 28
+                              d §§ föreskrifterna
+
+                              På mark där det är möjligt att bruka ned stallgödsel bör gödseln antingen
+                              brukas ned så snart som möjligt efter spridning eller spridas genom
+                              myllningsteknik.
+
+                                  Spridning av stallgödsel och andra organiska gödselmedel bör
+                              dessutom undvikas före eller under helger om olägenheter för närboende
+                              kan befaras. (SJVFS 2009:82).
+
+                              Allmänna råd till 2 kap. 3 § miljöbalken
+
+                              Spridning av gödselmedel bör ske vid en tidpunkt som medför att en så stor
+                              del av tillförd växtnäring som möjligt tas upp av grödan.
+
+                                  Gödselmedel som innehåller stor andel lättillgängligt kväve (t.ex.
+                              flytgödsel och urin) bör inte spridas under hösten i eller inför sådd av
+                              höststråsäd. Sådana gödselmedel bör inte heller spridas under hösten
+                              inför vårsådd i Syd- och Mellansverige.
+
+                                  Flytgödsel och urin bör om möjligt spridas i växande gröda eller före
+                              sådd på våren. Spridning inför sådd av höstoljeväxter kan också utgöra ett
+                              godtagbart alternativ. (SJVFS 2009:82).
+
+                                  Brytning av vall och gröngödslingsgrödor bör göras vid en tidpunkt
+                              som innebär att efterföljande grödor kan utnyttja de växtnäringsämnen
+                              som frigörs på bästa sätt, och att risken för utlakning av växtnäringsämnen
+                              minimeras.
+
+                                  Gröngödslingsgrödor bör inte tillföras eller brukas ner inför sådd av
+                              höststråsäd. Gröngödslingsgrödor bör istället tillföras eller brukas ner
+                              under sen höst, alternativt vår, inför vårsådd. Tillförsel eller nedbrukning
+                              inför sådd av höstoljeväxter kan också utgöra ett godtagbart alternativ.
+                              (SJVFS 2009:82).
+
+                              Allmänna råd till 2 kap. 3 § och 26 kap. 19 § miljöbalken samt 5 §
+                              förordning (1998:901) om verksamhetsutövares egenkontroll
+
+                              Gödselspridare bör regelbundet kontrolleras och justeras så att de kan
+                              sprida gödselmedlen i avsedda mängder och med så god precision som
+                              möjligt med hänsyn till använd teknik. Likaså bör föraren vara förtrogen
+                              med spridarens inställningsmöjligheter och prestanda (arbetsbredd,
+                              gödselfördelning längs kördraget m.m.) vid spridning av den aktuella
+                              gödseln. (SJVFS 2009:82).
+
+                       18
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                                       SJVFS 2021:37
+
+            Krav för att åkermark ska anses som höst- eller vinterbevuxen
+
+            Inledande bestämmelser
+
+            29 § I 11 § förordningen (1998:915) om miljöhänsyn i jordbruket finns bestämmelser
+            om att en viss andel av åkermarken i vissa områden ska vara höst– eller vinterbevuxen.
+
+            Godkända grödor och obearbetad åkermark
+
+            30 § Godkända grödor för att åkermark ska anses som höst– eller vinterbevuxen är
+                 1. vall,
+                 2. höstoljeväxter,
+                 3. höstsäd,
+                 4. sockerbetor, fodersocker– och foderbetor, morötter, rödbetor och andra
+                     liknande rotväxter,
+                 5. fleråriga frukt– och bärodlingar,
+                 6. energiskog, och
+                 7. fånggrödor.
+                Grödorna ska vara sådda med en för arten och syftet med odlingen normal
+
+            utsädesmängd.
+
+            31 § Även åkermark som är obearbetad efter spannmåls– och oljeväxtodling får
+            räknas som höst– eller vinterbevuxen. (SJVFS 2012:41).
+
+            Tidpunkt för sådd, avbruten tillväxt och bearbetning
+
+            32 § För att åkermark ska anses som höst– eller vinterbevuxen ska huvudgrödor och
+            sådana fånggrödor för vilka tillväxten kommer att avbrytas under efterföljande
+            vårsäsong sås
+
+                 1. senast den 5 oktober i Östergötlands, Jönköpings, Kronobergs, Kalmar,
+                     Gotlands och Västra Götalands län, och
+
+                 2. senast den 15 oktober i Blekinge, Skåne och Hallands län.
+
+            33 § För att åkermark ska anses som höstbevuxen får tillväxten av vall, fleråriga frukt-
+            och bärodlingar, energiskog samt fånggrödor sådda före den 1 augusti avbrytas
+
+                 1. tidigast den 10 oktober i Östergötlands, Jönköpings, Kronobergs, Kalmar,
+                     Gotlands och Västra Götalands län, och
+
+                 2. tidigast den 20 oktober i Blekinge, Skåne och Hallands län.
+                Som höstbevuxen åkermark får i Blekinge, Skåne och Hallands län även räknas
+            fånggrödor i form av vitsenap och oljerättika sådda före den 20 augusti. Tillväxten av
+            vitsenap och oljerättika får avbrytas tidigast i enlighet med första stycket punkten 2.
+                Obearbetad åkermark efter spannmåls– och oljeväxtodling får bearbetas eller
+            bekämpas kemiskt tidigast vid de tidpunkter som anges i första stycket. (SJVFS
+            2009:82).
+
+                                                                                                                 19
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                       34 § För att åkermark ska anses som höst– eller vinterbevuxen får
+                            1. tillväxten av fånggrödor sådda den 1 augusti eller senare avbrytas tidigast
+                                under efterföljande vårsäsong, och
+                            2. tillväxten av vallar och fånggrödor som innehåller mer än en fjärdedel
+                                baljväxter med avseende på ytandelen av växttäcket avbrytas först under
+                                efterföljande vårsäsong.
+
+                       Andra bestämmelser om stallgödsel och andra organiska gödselmedel
+
+                       35 § Bestämmelser som berör stallgödsel och andra organiska gödselmedel i syfte att
+                       förhindra smittspridning finns i
+
+                            1. Europaparlamentets och rådets förordning (EG) nr 1069/2009 av den 21
+                                oktober 2009 om hälsobestämmelser för animaliska biprodukter och därav
+                                framställda produkter som inte är avsedda att användas som livsmedel och om
+                                upphävande av förordning (EG) nr 1774/2002 (förordning om animaliska
+                                biprodukter)3,
+
+                            2. Kommissionens förordning (EU) nr 142/2011 av den 25 februari 2011 om
+                                genomförande av Europaparlamentets och rådet förordning (EG) nr 1069/2009
+                                om hälsobestämmelser för animaliska biprodukter och därav framställda
+                                produkter som inte är avsedda att användas som livsmedel och om
+                                genomförande av rådets direktiv 97/78/EG vad gäller vissa prover och
+                                produkter som enligt det direktivet är undantagna från veterinärkontroller vid
+                                gränsen4,
+
+                            3. Statens jordbruksverks föreskrifter (SJVFS 2006:84) om befattning med
+                                animaliska biprodukter, och införsel av andra produkter, utom livsmedel, som
+                                kan sprida smittsamma sjukdomar till djur och människor. (SJVFS 2011:25).
+
+                       Undantag
+
+                       36 § Den operativa tillsynsmyndigheten får i enskilda fall medge undantag från
+                       bestämmelserna i 23 §, 23 a §, 23 b §, 24 § 2 och 3, 25 §, 26-26 a §§, 26 c §, 28 a-28
+                       b §§ och 28 d § om omständighet har uppstått som verksamhetsutövaren varken kunnat
+                       eller borde ha förutsett och inte heller kunnat påverka. Undantag får dock inte lämnas
+                       om verksamhetsutövaren på egen hand kan fullgöra det som åligger honom eller henne
+                       eller om verksamhetsutövaren kan uppdra åt någon annan att göra det.
+
+                           Utöver vad som sägs i första stycket får den operativa tillsynsmyndigheten även
+                       medge undantag från nedmyllningskravet i 23 b § om det behövs på grund av särskilt
+                       hög risk för jordflykt på våren. (SJVFS 2012:41).
+
+                       37 § har upphävts genom (SJVFS 2010:55).
+
+                       38 § Jordbruksverket får i enskilda fall medge undantag från 20 § i samband med
+                       odling av grödor i sanerande syfte på fält där Jordbruksverket beslutar om
+                       bekämpningsåtgärder mot växtskadegörare. (SJVFS 2021:37).
+
+                                   3 EUT L 300, 14.11.2009, s. 1, Celex 32009R1069.
+                                   4 EUT L 54, 26.2.2011, s. 1, Celex 32011R0142.
+
+                       20
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                           SJVFS 2021:37
+
+   Denna författning5 träder i kraft den 1 mars 2022. De allmänna råden ska börja gälla
+samma dag.
+
+CHRISTINA NORDIN
+
+                  Johannes Eskilsson
+                  (Miljöregelenheten)
+
+                   5 SJVFS 2021:37.
+
+                                                                                                                 21
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 1
+
+KÄNSLIGA OMRÅDEN
+
+Av 5 § förordningen (1998:915) om miljöhänsyn i jordbruket framgår att
+Gotlands, Stockholms och Södermanlands län är känsliga områden. Därutöver
+är följande områden känsliga områden.
+
+  Län                                   Kommun   Församling utifrån 2004
+Uppsala                                          års församlingsindelning
+                                        Håbo
+                                        Knivsta  Alla
+                                        Heby     Alla
+                                                 Västerlövsta
+                                        Tierp    Huddunge
+                                        Uppsala  Vittinge
+                                                 Nora
+                                                 Östervåla
+                                                 Harbo
+                                                 Tolfta
+                                                 Vendel
+                                                 Tegelsmora
+                                                 Tierp
+                                                 Västland
+                                                 Uppsala domkyrkoförs.
+                                                 Helga Trefaldighet
+                                                 Gamla Uppsala
+                                                 Vaksala
+                                                 Danmark
+                                                 Funbo
+                                                 Hagby
+                                                 Ramsta
+                                                 Balingsta
+                                                 Västeråker
+                                                 Dalby
+                                                 Uppsala-Näs
+                                                 Läby
+                                                 Vänge
+                                                 Åland
+                                                 Skogs-Tibble
+                                                 Järlåsa
+                                                 Jumkil
+                                                 Börje
+                                                 Åkerby
+                                                 Bälinge
+                                                 Skuttunge
+
+                       22
+
+Godkänd 2021-12-08 av Christina Nordin
+Östergötland  Enköping                  Tensta           SJVFS 2021:37
+Jönköping     Östhammar                 Lena                                23
+              Ödeshög                   Ärentuna
+                                        Björklinge
+              Åtvidaberg                Viksta
+                                        Knutby
+              Finspång                  Faringe
+              Valdemarsvik              Almunge
+              Linköping                 Gottsunda
+              Norrköping                Stavby
+              Söderköping               Tuna
+              Motala                    Rasbo
+                                        Rasbokil
+              Vadstena                  Alla
+              Mjölby                    Alunda
+              Jönköping                 Morkarla
+                                        Stora Åby
+                                        Svanshals
+                                        Västra Tollstad
+                                        Heda
+                                        Rök
+                                        Grebo
+                                        Värna
+                                        Björsäter
+                                        Hannäs
+                                        Risinge
+                                        Alla
+                                        Alla
+                                        Alla
+                                        Alla
+                                        Motala
+                                        Brunneby
+                                        Klockrike
+                                        Älvestad
+                                        Fornåsa
+                                        Lönsås
+                                        Ekebyborna
+                                        Ask
+                                        Varv och Styra
+                                        Västra Stenby
+                                        Fivelstad
+                                        Alla
+                                        Alla
+                                        Hakarp
+                                        Huskvarna
+                                        Svarttorp
+                                        Lekeryd
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Kalmar                                  Nässjö        Rogberga
+Blekinge                                Torsås        Öggestorp
+                                        Mörbylånga    Forserum
+Skåne                                   Mönsterås     Torsås
+                                        Kalmar        Söderåkra
+                                        Nybro         Alla
+                                        Oskarshamn    Alla
+                                                      Alla
+                                        Västervik     Kristvalla
+                                        Borgholm      S:t Sigfrid
+                                        Olofström     Oskarshamn
+                                        Karlskrona    Misterhult
+                                                      Döderhult
+                                        Ronneby       Alla
+                                                      Alla
+                                        Karlshamn     Jämshög
+                                                      Karlskrona stadsförs.
+                                        Sölvesborg    Aspö
+                                        Svalöv        Lyckå
+                                        Staffanstorp  Kristianopel
+                                        Burlöv        Jämjö
+                                        Vellinge      Torhamn
+                                        Östra Göinge  Sturkö
+                                                      Ramdala
+                                                      Rödeby
+                                                      Fridlevstad
+                                                      Sillhövda
+                                                      Nättraby
+                                                      Hasslö
+                                                      Ronneby
+                                                      Listerby
+                                                      Bräkne-Hoby
+                                                      Karlshamn
+                                                      Hällaryd
+                                                      Åryd
+                                                      Asarum
+                                                      Mörrum
+                                                      Elleholm
+                                                      Alla
+                                                      Alla
+                                                      Alla
+                                                      Alla
+                                                      Alla
+                                                      Knislinge
+                                                      Gryt
+                                                      Kviinge
+                                                      Emmislöv
+
+                       24
+
+Godkänd 2021-12-08 av Christina Nordin
+                                    SJVFS 2021:37
+
+Bjuv          Alla
+Kävlinge      Alla
+Lomma         Alla
+Svedala       Alla
+Skurup        Alla
+Sjöbo         Alla
+Hörby         Alla
+Höör          Alla
+Tomelilla     Alla
+Bromölla      Gualöv
+              Ivetofta
+Perstorp      Alla
+Klippan       Alla
+Åstorp        Alla
+Båstad        Alla
+Malmö         Alla
+Lund          Alla
+Landskrona    Alla
+Helsingborg   Alla
+Höganäs       Alla
+Eslöv         Alla
+Ystad         Alla
+Trelleborg    Alla
+Kristianstad  Kristianstads Heliga
+              Trefaldighet
+              Norra Åsum
+              Äsphult
+              Träne-Djurröd
+              Vä-Skepparslöv
+              Köpinge
+              Nosaby
+              Fjälkestad
+              Österslöv
+              Araslöv
+              Åhus
+              Nymö
+              Bäckaskog
+              Fjälkinge
+              Gustav Adolf-Rinkaby
+              Maglehem
+              Hörröd
+              Huaröd
+              Degeberga
+              Vittskövle
+              Östra Vram
+              Västra Vram
+              Linderöd
+              Everödsbygden
+
+                                                                                                                 25
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Simrishamn  Alla
+                                        Ängelholm   Alla
+                                        Hässleholm  Hässleholm
+                                                    Ignaberga
+Halland                                 Hylte       Stoby-Norra Sandby
+                                        Halmstad    Vinslöv
+                                        Laholm      Gumlösa
+                                        Falkenberg  Sörby
+                                                    Nävlinge
+Västra Götaland                         Varberg     Hästveda
+                                        Kungsbacka  Farstorp
+                                        Härryda     Norra Åkarp
+                                                    Vankiva
+                                        Partille    Norra Mellby
+                                        Öckerö      Häglinge
+                                                    Brönnestad
+                                                    Matteröd
+                                                    Finja
+                                                    Västra Torup
+                                                    Drängsered
+                                                    Alla
+                                                    Alla
+                                                    Falkenberg
+                                                    Skrea
+                                                    Abild
+                                                    Asige
+                                                    Årstad
+                                                    Slöinge
+                                                    Eftra
+                                                    Stafsinge
+                                                    Morup
+                                                    Ljungby
+                                                    Vinberg
+                                                    Alfshög
+                                                    Vessige
+                                                    Askome
+                                                    Köinge
+                                                    Svartrå
+                                                    Okome
+                                                    Gällared
+                                                    Krogsered
+                                                    Alla
+                                                    Alla
+                                                    Landvetter
+                                                    Råda
+                                                    Alla
+                                                    Alla
+
+                       26
+
+Godkänd 2021-12-08 av Christina Nordin
+Stenungsund                             Alla              SJVFS 2021:37
+Tjörn                                   Alla                                 27
+Orust                                   Alla
+Sotenäs                                 Alla
+Munkedal                                Alla
+Tanum                                   Alla
+Dals-Ed                                 Gesäter
+Färgelanda                              Rölanda
+Ale                                     Alla
+Lerum                                   Alla
+Vårgårda                                Stora Lundby
+                                        Lena
+Grästorp                                Hol
+Essunga                                 Algutstorp
+Gullspång                               Alla
+Bengtsfors                              Alla
+Mellerud                                Amnehärad
+Lilla Edet                              Södra Råda
+Mark                                    Ödskölt
+                                        Bäcke
+Herrljunga                              Alla
+                                        Alla
+Vara                                    Kinna
+Götene                                  Sätila
+Tibro                                   Hyssna
+Töreboda                                Hajom
+                                        Berghem
+Göteborg                                Fotskäl
+                                        Tostared
+                                        Surteby-Kattunga
+                                        Öxnevalla
+                                        Horred
+                                        Istorp
+                                        Bråttensby
+                                        Eggvena
+                                        Fölene
+                                        Remmene
+                                        Källunga
+                                        Mjäldrunga
+                                        Alla
+                                        Alla
+                                        Tibro
+                                        Töreboda
+                                        Fredsberg
+                                        Bäck
+                                        Fägre
+                                        Alla
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Mölndal      Alla
+                                        Kungälv      Alla
+                                        Lysekil      Alla
+                                        Uddevalla    Alla
+                                        Strömstad    Alla
+                                        Vänersborg   Alla
+                                        Trollhättan  Alla
+                                        Alingsås     Alingsås
+                                                     Stora Mellby
+                                        Ulricehamn   Magra
+                                        Åmål         Långared
+                                                     Erska
+                                        Mariestad    Kärråkra
+                                        Lidköping    Möne
+                                        Skara        Åmål
+                                        Skövde       Mo
+                                        Hjo          Tösse med Tydje
+                                                     Ånimskog
+                                        Tidaholm     Fröskog
+                                                     Alla
+                                        Falköping    Alla
+                                                     Alla
+                                                     Alla
+                                                     Mofalla
+                                                     Fridene
+                                                     Korsberga
+                                                     Tidaholm
+                                                     Daretorp
+                                                     Velinga
+                                                     Baltak
+                                                     Fröjered
+                                                     Valstad
+                                                     Dimbo-Ottravad
+                                                     Varv
+                                                     Acklinga
+                                                     Hömb
+                                                     Kungslena
+                                                     Falköping
+                                                     Friggeråker
+                                                     Hällestad-Trävattna
+                                                     Floby
+                                                     Sörby
+                                                     Gökhem
+                                                     Ullene
+                                                     Vilske-Kleva
+                                                     Marka
+                                                     Göteve
+
+                       28
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                 SJVFS 2021:37
+
+Värmland  Kil           Grolanda-Jäla
+          Hammarö       Börstig
+          Forshaga      Kinneved
+          Grums         Luttra
+          Sunne         Karleby
+          Karlstad      Åsle
+                        Tiarp
+          Kristinehamn  Mularp
+                        Slöta
+                        Skörstorp
+                        Högstena
+                        Dala
+                        Borgunda
+                        Stenstorp
+                        Brunnhem
+                        Segerstad
+                        Södra Kyrketorp
+                        Valtorp
+                        Håkantorp
+                        Torbjörntorp
+                        Gudhem
+                        Östra Tunhem
+                        Ugglum
+                        Bjurum
+                        Broddetorp
+                        Alla
+                        Alla
+                        Forshaga
+                        Grums
+                        Borgvik
+                        Ed
+                        Västra Ämtervik
+                        Östra Ämtervik
+                        Karlstads domkyrkoförs.
+                        Grava
+                        Norrstrand
+                        Östra Fågelvik
+                        Väse
+                        Nyed
+                        Alster
+                        Nor
+                        Segerstad
+                        Västerstrand
+                        Kristinehamn
+                        Visnums-Kil
+                        Visnum
+                        Ölme
+
+                                                                                                                 29
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Säffle     Säffle
+
+                                                   Tveta
+
+                                                   Bro
+
+                                                   Botilsäter
+
+                                                   Ölserud
+
+                                                   Millesvik
+
+                                                   Eskilsäter
+
+                                                   Ny-Huggenäs
+
+                                                   Kila
+
+Örebro                                  Lekeberg   Kräcklinge
+Västmanland
+Dalarna                                            Hackvad
+
+                                                   Edsberg
+
+                                        Hallsberg  Hallsberg
+
+                                                   Viby
+
+                                                   Sköllersta
+
+                                        Örebro     Alla
+
+                                        Kumla      Alla
+
+                                        Lindesberg Lindesberg
+
+                                                   Näsby
+
+                                                   Fellingsbro
+
+                                        Surahammar Alla
+
+                                        Kungsör    Alla
+
+                                        Hallstahammar Alla
+
+                                        Norberg    Karbenning
+
+                                        Västerås   Alla
+
+                                        Sala       Sala
+
+                                                   Västerfärnebo
+
+                                                   Fläckebo
+
+                                                   Norrby
+
+                                                   Tärna
+
+                                                   Kumla
+
+                                                   Kila
+
+                                        Köping     Alla
+
+                                        Arboga     Alla
+
+                                        Säter      Säter
+
+                                                   Stora Skedvi
+
+                                                   Gustafs
+
+                                        Hedemora   Alla
+
+                                        Avesta     Folkärna
+
+                       30
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                 SJVFS 2021:37
+
+                                                 Bilaga 2
+
+KÄNSLIGA KUSTOMRÅDEN
+
+Kustområden och delar av Blekinge, Skåne och Hallands län som är känsliga
+områden enligt 5 § 1 förordningen om miljöhänsyn i jordbruket
+
+  Län      Kommun      Församling utifrån 2004
+Stockholm              års församlingsindelning
+           Vallentuna
+                       Vada
+           Österåker   Össeby–Garn
+           Värmdö      Angarn
+           Huddinge    Alla
+           Botkyrka    Alla
+                       Alla
+           Haninge     Grödinge
+           Tyresö      Tumba
+           Täby        Alla
+           Danderyd    Alla
+           Stockholms  Alla
+           stad        Alla
+           Södertälje  Alla
+
+           Nacka       Södertälje–Tveta
+           Sundbyberg  Östertälje
+           Solna       Överjärna
+           Lidingö     Ytterjärna
+           Vaxholm     Hölö
+           Norrtälje   Mörkö
+                       Västertälje
+                       Alla
+                       Alla
+                       Alla
+                       Alla
+                       Alla
+                       Norrtälje–Malsta
+                       Björkö–Arholma
+                       Väddö
+                       Singö
+                       Häverö
+                       Edebo
+                       Ununge
+                       Skederid
+                       Husby–Sjuhundra
+                       Lohärad
+                       Estuna
+                       Söderby–Karl
+
+                                                                                                                 31
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Södermanland                            Nynäshamn     Roslags–Bro
+Östergötland                            Nyköping      Vätö
+                                                      Rådmansö
+Kalmar                                  Trosa         Frötuna
+                                        Oxelösund     Blidö
+                                        Norrköping    Länna
+                                                      Riala
+                                        Söderköping   Alla
+                                        Valdemarsvik  Lunda
+                                        Torsås        Tuna
+                                        Mörbylånga    Tunaberg
+                                        Kalmar        Bergshammar
+                                        Nybro         Nyköpings S:t Nicolai
+                                        Mönsterås     Nyköpings Alla Helgona
+                                        Oskarshamn    församling med Svärta
+                                        Västervik     Tystbergabygden
+                                                      Alla
+                                                      Alla
+                                                      Kvarsebo
+                                                      Krokek
+                                                      Kvillinge
+                                                      Norrköpings Östra Eneby
+                                                      Norrköpings Hedvig
+                                                      Styrstad
+                                                      Dagsberg
+                                                      Östra Stenby
+                                                      Konungsund
+                                                      Furingstad
+                                                      Tåby
+                                                      Kuddby
+                                                      Östra Husby
+                                                      Häradshammar
+                                                      Jonsberg
+                                                      Rönö
+                                                      Östra Ny
+                                                      Å
+                                                      Svärtinge
+                                                      Skönberga
+                                                      S:t Anna
+                                                      Alla
+                                                      Torsås
+                                                      Söderåkra
+                                                      Alla
+                                                      Alla
+                                                      S:t Sigfrid
+                                                      Alla
+                                                      Oskarshamn
+                                                      Döderhult
+                                                      Misterhult
+                                                      Hjorted
+
+                       32
+
+Godkänd 2021-12-08 av Christina Nordin
+                                               SJVFS 2021:37
+
+Blekinge  Borgholm      Västrum
+Skåne     Olofström     Gladhammar
+          Karlskrona    Hallingeberg
+                        Törnsfall
+          Ronneby       Gamleby
+          Karlshamn     Odensvi
+                        Lofta
+          Sölvesborg    Loftahammar
+          Svalöv        Överum
+          Staffanstorp  Ukna
+          Burlöv        Västra Ed
+          Vellinge      Västervik
+          Östra Göinge  Alla
+                        Jämshög
+          Bjuv          Karlskrona stadsförs.
+          Kävlinge      Aspö
+                        Lyckå
+                        Kristianopel
+                        Jämjö
+                        Torhamn
+                        Sturkö
+                        Ramdala
+                        Rödeby
+                        Fridlevstad
+                        Sillhövda
+                        Nättraby
+                        Hasslö
+                        Ronneby
+                        Listerby
+                        Bräkne-Hoby
+                        Karlshamn
+                        Hällaryd
+                        Åryd
+                        Asarum
+                        Mörrum
+                        Elleholm
+                        Alla
+                        Alla
+                        Alla
+                        Alla
+                        Alla
+                        Knislinge
+                        Gryt
+                        Kviinge
+                        Emmislöv
+                        Alla
+                        Alla
+
+                                                                                                                 33
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Lomma         Alla
+                                        Svedala       Alla
+                                        Skurup        Alla
+                                        Sjöbo         Alla
+                                        Hörby         Alla
+                                        Höör          Alla
+                                        Tomelilla     Alla
+                                        Bromölla      Gualöv
+                                                      Ivetofta
+                                        Perstorp      Alla
+                                        Klippan       Alla
+                                        Åstorp        Alla
+                                        Båstad        Alla
+                                        Malmö         Alla
+                                        Lund          Alla
+                                        Landskrona    Alla
+                                        Helsingborg   Alla
+                                        Höganäs       Alla
+                                        Eslöv         Alla
+                                        Ystad         Alla
+                                        Trelleborg    Alla
+                                        Kristianstad  Kristianstads Heliga
+                                                      Trefaldighet
+                                                      Norra Åsum
+                                                      Äsphult
+                                                      Träne-Djurröd
+                                                      Vä-Skepparslöv
+                                                      Köpinge
+                                                      Nosaby
+                                                      Fjälkestad
+                                                      Österslöv
+                                                      Araslöv
+                                                      Åhus
+                                                      Nymö
+                                                      Bäckaskog
+                                                      Fjälkinge
+                                                      Gustav Adolf-Rinkaby
+                                                      Maglehem
+                                                      Hörröd
+                                                      Huaröd
+                                                      Degeberga
+                                                      Vittskövle
+                                                      Östra Vram
+                                                      Västra Vram
+                                                      Linderöd
+                                                      Everödsbygden
+
+                       34
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                 SJVFS 2021:37
+
+Halland          Simrishamn  Alla
+Västra Götaland  Ängelholm   Alla
+                 Hässleholm  Hässleholm
+                             Ignaberga
+                 Hylte       Stoby-Norra Sandby
+                 Halmstad    Vinslöv
+                 Laholm      Gumlösa
+                 Falkenberg  Sörby
+                             Nävlinge
+                 Varberg     Hästveda
+                 Kungsbacka  Farstorp
+                 Härryda     Norra Åkarp
+                 Partille    Vankiva
+                             Norra Mellby
+                             Häglinge
+                             Brönnestad
+                             Matteröd
+                             Finja
+                             Västra Torup
+                             Drängsered
+                             Alla
+                             Alla
+                             Falkenberg
+                             Skrea
+                             Abild
+                             Asige
+                             Årstad
+                             Slöinge
+                             Eftra
+                             Stafsinge
+                             Morup
+                             Ljungby
+                             Vinberg
+                             Alfshög
+                             Vessige
+                             Askome
+                             Köinge
+                             Svartrå
+                             Okome
+                             Gällared
+                             Krogsered
+                             Alla
+                             Alla
+                             Landvetter
+                             Råda
+                             Alla
+
+                                                                                                                 35
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Öckerö       Alla
+                                        Stenungsund  Alla
+                                        Tjörn        Alla
+                                        Orust        Alla
+                                        Sotenäs      Alla
+                                        Munkedal     Alla
+                                        Tanum        Tanum
+                                                     Lur
+                                        Göteborg     Kville
+                                        Mölndal      Fjällbacka
+                                        Kungälv      Bottna
+                                        Lysekil      Svenneby
+                                        Uddevalla    Alla
+                                        Strömstad    Alla
+                                                     Alla
+                                                     Alla
+                                                     Alla
+                                                     Alla
+
+(SJVFS 2021:37).
+
+                       36
+
+Godkänd 2021-12-08 av Christina Nordin
+                                            SJVFS 2021:37
+
+                                            Bilaga 3
+
+KÄNSLIGA OMRÅDEN ENLIGT 5 § 2 FÖRORDNINGEN OM
+MILJÖHÄNSYN I JORDBRUKET
+
+De delar av Stockholms och Södermanlands län som inte angetts i bilaga 2 är
+känsligt område enligt 5 § 2 förordningen om miljöhänsyn i jordbruket.
+
+Nedan anges de delar av Uppsala, Östergötlands, Jönköpings, Kalmar, Västra
+Götalands, Värmlands, Örebro, Västmanlands och Dalarnas län som är känsliga
+områden enligt 5 § 2 förordningen om miljöhänsyn i jordbruket.
+
+   Län   Kommun   Församling utifrån 2004
+Uppsala  Håbo     års församlingsindelning
+         Knivsta
+         Heby     Alla
+                  Alla
+         Tierp    Västerlövsta
+                  Huddunge
+         Uppsala  Vittinge
+                  Nora
+                  Östervåla
+                  Harbo
+                  Tolfta
+                  Vendel
+                  Tegelsmora
+                  Tierp
+                  Västland
+                  Uppsala domkyrkoförs.
+                  Helga Trefaldighet
+                  Gamla Uppsala
+                  Vaksala
+                  Danmark
+                  Funbo
+                  Hagby
+                  Ramsta
+                  Balingsta
+                  Västeråker
+                  Dalby
+                  Uppsala-Näs
+                  Läby
+                  Vänge
+                  Åland
+                  Skogs-Tibble
+                  Järlåsa
+                  Jumkil
+
+                                                                                                                 37
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Östergötland                            Enköping     Börje
+                                        Östhammar    Åkerby
+                                        Ödeshög      Bälinge
+                                                     Skuttunge
+                                        Åtvidaberg   Tensta
+                                        Finspång     Lena
+                                        Linköping    Ärentuna
+                                        Norrköping   Björklinge
+                                                     Viksta
+                                        Söderköping  Knutby
+                                                     Faringe
+                                                     Almunge
+                                                     Gottsunda
+                                                     Stavby
+                                                     Tuna
+                                                     Rasbo
+                                                     Rasbokil
+                                                     Alla
+                                                     Alunda
+                                                     Morkarla
+                                                     Stora Åby
+                                                     Svanshals
+                                                     Västra Tollstad
+                                                     Heda
+                                                     Rök
+                                                     Grebo
+                                                     Värna
+                                                     Björsäter
+                                                     Hannäs
+                                                     Risinge
+                                                     Alla
+                                                     Norrköpings S:t Olai
+                                                     Norrköpings Matteus
+                                                     Norrköpings Borg
+                                                     Norrköpings S:t Johannes
+                                                     Tingstad
+                                                     Kullerstad
+                                                     Vånga
+                                                     Skärkind
+                                                     Kimstad
+                                                     Simonstorp
+                                                     Vrinnevi
+                                                     S:t Laurentii
+                                                     Drothem
+                                                     Västra Husby
+                                                     Gårdeby
+
+                       38
+
+Godkänd 2021-12-08 av Christina Nordin
+           Motala                       Östra Ryd       SJVFS 2021:37
+                                        Motala                             39
+Jönköping  Vadstena                     Brunneby
+           Mjölby                       Klockrike
+           Jönköping                    Älvestad
+                                        Fornåsa
+Kalmar     Nässjö                       Lönsås
+           Nybro                        Ekebyborna
+           Västervik                    Ask
+                                        Varv och Styra
+Västra Götaland Tanum                   Västra Stenby
+                         Dals-Ed        Fivelstad
+                                        Alla
+           Färgelanda                   Alla
+           Ale                          Hakarp
+           Lerum                        Huskvarna
+           Vårgårda                     Svarttorp
+                                        Lekeryd
+           Grästorp                     Rogberga
+           Essunga                      Öggestorp
+           Gullspång                    Forserum
+                                        Kristvalla
+           Bengtsfors                   Dalhem
+                                        Blackstad
+           Mellerud                     Naverstad-Mo
+           Lilla Edet                   Gesäter
+           Mark                         Rölanda
+                                        Alla
+                                        Alla
+                                        Stora Lundby
+                                        Lena
+                                        Hol
+                                        Algutstorp
+                                        Alla
+                                        Alla
+                                        Amnehärad
+                                        Södra Råda
+                                        Ödskölt
+                                        Bäcke
+                                        Alla
+                                        Alla
+                                        Kinna
+                                        Sätila
+                                        Hyssna
+                                        Hajom
+                                        Berghem
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Herrljunga   Fotskäl
+                                                     Tostared
+                                        Vara         Surteby-Kattunga
+                                        Götene       Öxnevalla
+                                        Tibro        Horred
+                                        Töreboda     Istorp
+                                                     Bråttensby
+                                        Vänersborg   Eggvena
+                                        Trollhättan  Fölene
+                                        Alingsås     Remmene
+                                                     Källunga
+                                        Ulricehamn   Mjäldrunga
+                                        Åmål         Alla
+                                                     Alla
+                                        Mariestad    Tibro
+                                        Lidköping    Töreboda
+                                        Skara        Fredsberg
+                                        Skövde       Bäck
+                                        Hjo          Fägre
+                                                     Alla
+                                        Tidaholm     Alla
+                                                     Alingsås
+                                                     Stora Mellby
+                                                     Magra
+                                                     Långared
+                                                     Erska
+                                                     Kärråkra
+                                                     Möne
+                                                     Åmål
+                                                     Mo
+                                                     Tösse med Tydje
+                                                     Ånimskog
+                                                     Fröskog
+                                                     Alla
+                                                     Alla
+                                                     Alla
+                                                     Alla
+                                                     Mofalla
+                                                     Fridene
+                                                     Korsberga
+                                                     Tidaholm
+                                                     Daretorp
+                                                     Velinga
+                                                     Baltak
+                                                     Fröjered
+                                                     Valstad
+
+                       40
+
+Godkänd 2021-12-08 av Christina Nordin
+                                          SJVFS 2021:37
+
+Värmland  Falköping  Dimbo-Ottravad
+                     Varv
+          Kil        Acklinga
+          Hammarö    Hömb
+          Forshaga   Kungslena
+          Grums      Falköping
+                     Friggeråker
+                     Hällestad-Trävattna
+                     Floby
+                     Sörby
+                     Gökhem
+                     Ullene
+                     Vilske-Kleva
+                     Marka
+                     Göteve
+                     Grolanda-Jäla
+                     Börstig
+                     Kinneved
+                     Luttra
+                     Karleby
+                     Åsle
+                     Tiarp
+                     Mularp
+                     Slöta
+                     Skörstorp
+                     Högstena
+                     Dala
+                     Borgunda
+                     Stenstorp
+                     Brunnhem
+                     Segerstad
+                     Södra Kyrketorp
+                     Valtorp
+                     Håkantorp
+                     Torbjörntorp
+                     Gudhem
+                     Östra Tunhem
+                     Ugglum
+                     Bjurum
+                     Broddetorp
+                     Alla
+                     Alla
+                     Forshaga
+                     Grums
+                     Borgvik
+                     Ed
+
+                                                                                                                 41
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+                                        Sunne      Västra Ämtervik
+
+                                                   Östra Ämtervik
+
+                                        Karlstad   Karlstads domkyrkoförs.
+
+                                                   Grava
+
+                                                   Norrstrand
+
+                                                   Östra Fågelvik
+
+                                                   Väse
+
+                                                   Nyed
+
+                                                   Alster
+
+                                                   Nor
+
+                                                   Segerstad
+
+                                                   Västerstrand
+
+                                        Kristinehamn Kristinehamn
+
+                                                   Visnums-Kil
+
+                                                   Visnum
+
+                                                   Ölme
+
+                                        Säffle     Säffle
+
+                                                   Tveta
+
+                                                   Bro
+
+                                                   Botilsäter
+
+                                                   Ölserud
+
+                                                   Millesvik
+
+                                                   Eskilsäter
+
+                                                   Ny-Huggenäs
+
+                                                   Kila
+
+Örebro                                  Lekeberg   Kräcklinge
+Västmanland
+                                                   Hackvad
+
+                                                   Edsberg
+
+                                        Hallsberg  Hallsberg
+
+                                                   Viby
+
+                                                   Sköllersta
+
+                                        Örebro     Alla
+
+                                        Kumla      Alla
+
+                                        Lindesberg Lindesberg
+
+                                                   Näsby
+
+                                                   Fellingsbro
+
+                                        Surahammar Alla
+
+                                        Kungsör    Alla
+
+                                        Hallstahammar Alla
+
+                                        Norberg    Karbenning
+
+                                        Västerås   Alla
+
+                                        Sala       Sala
+
+                                                   Västerfärnebo
+
+                                                   Fläckebo
+
+                                                   Norrby
+
+                                                   Tärna
+
+                       42
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                   SJVFS 2021:37
+
+Dalarna  Köping                      Kumla
+         Arboga                      Kila
+         Säter                       Alla
+                                     Alla
+                           Hedemora  Säter
+                           Avesta    Stora Skedvi
+                                     Gustafs
+(SJVFS 2015:21).                     Alla
+                                     Folkärna
+
+                                                                                                                 43
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 4
+
+SLÄTTBYGDER
+
+Områden som är att anse som slättbygder i Värmlands, Örebro och
+Västmanlands län enligt 5 d § föreskrifterna
+
+  Län                                   Kommun        Församling, enligt 2004
+Värmland                                              års församlingsindelning
+
+Örebro                                  Kil           Stora Kil
+                                        Hammarö       Frykerud
+                                        Forshaga      Hammarö
+                                        Grums         Forshaga
+                                        Karlstad      Nedre Ullerud
+                                                      Grums
+                                        Kristinehamn  Borgvik
+                                        Säffle        Ed
+                                                      Karlstads domkyrko-
+                                        Lekeberg      församling
+                                        Hallsberg     Norrstrand
+                                                      Östra Fågelvik
+                                                      Väse
+                                                      Nyed
+                                                      Alster
+                                                      Grava
+                                                      Nor
+                                                      Segerstad
+                                                      Västerstrand
+                                                      Alla
+                                                      Säffle
+                                                      Tveta
+                                                      Bro
+                                                      Botilsäter
+                                                      Ölserud
+                                                      Millesvik
+                                                      Eskilsäter
+                                                      Ny–Huggenäs
+                                                      Gillberga
+                                                      Kila
+                                                      Hidinge
+                                                      Knista
+                                                      Kräcklinge
+                                                      Hackvad
+                                                      Edsberg
+                                                      Hallsberg
+                                                      Viby
+                                                      Sköllersta
+
+                       44
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                SJVFS 2021:37
+
+                  Örebro    Örebro Nikolai
+
+                            Örebro Olaus Petri
+
+                            Längbro
+
+                            Almby
+
+                            Mosjö
+
+                            Täby
+
+                            Tysslinge
+
+                            Axberg
+
+                            Asker
+
+                            Stora Mellösa
+
+                            Norrbyås
+
+                            Gällersta
+
+                            Glanshammar
+
+                            Mikael
+
+                            Adolfsberg
+
+                  Kumla     Alla
+
+                  Lindesberg Näsby
+
+                            Fellingsbro
+
+Västmanland       Kungsör   Alla
+
+                  Hallstahammar Alla
+
+                  Västerås  Alla
+
+                  Sala      Alla
+
+                  Köping    Köping
+
+                            Himmeta–Bro
+
+                            Kolsva
+
+                            Odensvi
+
+                            Munktorp
+
+                  Arboga    Alla
+
+(SJVFS 2021:37).
+
+                                                                                                                 45
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37
+
+                    Bilaga 5
+
+                           har upphävs genom (SJVFS 2012:41).
+
+                       46
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                            SJVFS 2021:37
+
+                                                            Bilaga 6
+
+BERÄKNING AV KVÄVEGÖDSLINGSBEHOVET
+
+Poster                                                      KG KVÄVE PER
+                                                            HEKTAR
+
+Rekommenderad kvävegiva för aktuell gröda vid               ……………
+den förväntade skördenivån
+
+  För att kunna skatta möjlig skördenivå ska historiska
+skördeuppgifter användas eller göras med utgångspunkt
+från markbeskaffenhet (jordart, markförhållanden), klimat,
+möjlighet till bevattning, markanvändning, jordbruks-
+metoder och normal tidpunkt för sådd.
+
+Gör justering genom avdrag för följande:
+
+Nettomineralisering av markens förråd av                    - ……………
+organiskt kväve genom                                       - ……………
+
+    - Stallgödselns långtidseffekt*
+
+    - Förfruktseffekt från föregående gröda
+  Hänsyn tas även till kväveverkan från
+gröngödslings- och fånggrödor
+
+                                                            - ……………
+
+- Mulljord
+
+Planerad tillförsel av stallgödsel och andra                - ……………
+organiska gödselmedel till årets gröda
+
+  Kväveverkan från dessa gödselmedel ska värderas
+med hänsyn till gödselslag, mängd, spridningsteknik
+och spridningstidpunkt.
+
+Årets beräknade behov av mineralgödselkväve                 = ……………
+eller annan kompletteringsgödsling med kväve
+
+*Vid beräkning av gödslingsbehovet till vall behöver inte hänsyn tas till stallgödselns långtidseffekt.
+
+(SJVFS 2021:37).
+
+                                                                                                                 47
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 7
+
+SCHABLONVÄRDEN FÖR PRODUCERAD MÄNGD GÖDSEL (INKL
+NEDERBÖRD) FÖR OLIKA DJURSLAG OCH OLIKA
+LAGRINGSTIDER
+
+Allmänna råd till 6 § förordning (1998:915) om miljöhänsyn i jordbruket samt 4 a §
+Statens jordbruksverks föreskrifter (SJVFS 2004:62) om miljöhänsyn i jordbruket
+vad avser växtnäring.
+
+Schablonvärden för producerad mängd gödsel (inkl. nederbörd) för olika
+djurslag och olika lagringstider, m3
+
+                                        Producerad mängd gödsel per djurplats vid olika lagringstid (m3)
+
+Djurslag                                Fastgödsela)           Urin + gödselvatten    Flytgödselb)
+
+Beräkningsenhet                         Lagringstid (månader)  Lagringstid (månader)  Lagringstid (månader)
+
+Mjölkko, 8 000 kg ECMc)/år               6 8 10 12              6 8 10 12              6 8 10 12
+Mjölkko, 10 000 kg ECMc)/år
+Mjölkko, 12 000 kg ECMc)/år             7,1 9,5 11,9 14,3      4,4 5,9 7,3 8,8        14,5 19,4 24,2 29,1
+Mjölkko EKO, 8 000 kg ECMc)/år          7,2 9,6 12,0 14,4      4,5 6,0 7,5 9,0        14,8 19,7 24,6 29,5
+Mjölkko EKO, 10 000 kg ECMc)/år         8,0 10,7 13,4 16,1     5,1 6,8 8,5 10,2       16,6 22,1 27,6 33,1
+Kviga/stut < 1 år                       6,6 8,8 11,0 13,2      4,0 5,4 6,7 8,0        13,4 17,8 22,3 26,7
+Kviga/stut > 1 år                       7,4 9,9 12,3 14,8      4,6 6,1 7,7 9,2        15,2 20,2 25,3 30,3
+Gödtjur, 1–12 mån                       1,8 2,4 3,0 3,6        1,3 1,7 2,2 2,6        3,0 4,0 5,0 6,0
+Vallfodertjur, 1–16 mån                 2,9 3,9 4,9 5,9        2,4 3,2 4,0 4,8        5,2 6,9 8,6 10,3
+Betestjur, 1–18 mån                     1,9 2,6 3,2 3,9        1,5 1,9 2,4 2,9        3,3 4,4 5,5 6,6
+Diko, totalt 12 mån                     2,5 3,4 4,2 5,1        2,1 2,8 3,5 4,2        4,5 6,0 7,6 9,1
+                                        3,0 4,0 5,0 6,0        2,5 3,4 4,2 5,1        5,3 7,1 8,9 10,7
+                                        3,8 5,1 6,3 7,6        2,7 3,6 4,5 5,4        7,1 9,5 11,8 14,2
+
+Get 800 kg mjölk                        0,8 1,1 1,4 1,7 0,6 0,8 1,0 1,2               1,2 1,6 2,0 2,4
+
+Slaktgris 3,0 omg/år (30-120 kg)        0,4 0,5 0,6 0,7        0,9 1,2 1,4 1,7        1,4 1,9 2,4 2,8
+Slaktgris EKO (25-110 kg)               0,5 0,6 0,8 1,0        0,6 0,8 1,0 1,2        1,5 2,0 2,5 3,0
+Digivande sugga (inkl. 10,7
+smågrisar till 10 kg per omgång)        1,9 2,5 3,1 3,7        2,3 3,1 3,9 4,7        5,0 6,7 8,3 10,0
+Sinsugga
+Avvanda smågrisar (10-30 kg)            0,6 0,8 1,0 1,2        0,9 1,2 1,4 1,7        1,5 2,1 2,6 3,1
+Galt                                    0,16 0,21 0,27 0,32    0,28 0,37 0,47 0,56    0,49 0,65 0,82 0,98
+                                        0,6 0,8 0,9 1,1        0,5 0,7 0,9 1,0        1,8 2,4 3,0 3,6
+
+Värphöns 100 st, inredd bur             1,6 2,1 2,6 3,1               (Kletgödsel)    4,8 6,4 8,0 9,6
+Värphöns 100 st, frigående              1,5 2,0 2,5 3,0        1,9 2,6 3,2 3,9        5,1 6,8 8,5 10,2
+Värphöns EKO 100 st                     1,5 2,0 2,5 3,0        2,1 2,8 3,4 4,1         ----
+Unghöns 100 st,0 – 16 v 2,2 omg/år      0,4 0,6 0,7 0,9        2,1 2,8 3,4 4,1        1,5 2,0 2,5 3,0
+Unghöns 100 st,0 – 16 v EKO             0,5 0,6 0,8 0,9        0,6 0,8 1,0 1,2         ----
+                                                               0,7 0,9 1,1 1,3
+
+Kanin (chinchilla) avelshona + 32       0,4 0,5 0,7 0,8        -- -  -                ----
+ungar/år                                                                              ----
+
+Mink, avelshona (inkl. hane) samt       0,04 0,05 0,06 0,07    -- -  -
+4,5-5 valpar/år
+
+a) Volymvikt för fastgödsel: Nöt, sugga och slaktsvin 750 kg/m3; värphöns och unghöns 900 kg/m3. Ts-halt: Nöt 18 %, svin 24
+%, värphöns och unghöns 30 %.
+b) Volymvikt för flytgödsel: 1 000 kg/m3. Ts-halt före tillskott av nederbörd: Mjölkkor 9 %, övriga nöt 10 %, slaktsvin 6 %, sugga
+8 %, sinsugga 10 %, värphöns och unghöns 12 %.
+c) ECM = energikorrigerad mjölk.
+
+Antalet omgångar, smågrisar, ungar, valpar och lamm anges som ett årsgenomsnitt
+
+                       48
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                              SJVFS 2021:37
+
+Djurslag                                                          Djupströgödsela)
+Beräkningsenhet
+                                                               Lagringstid (månader)
+Slaktkyckling 100 st, 7,0 omg/år
+Kalkon 100 st, 2,3 omg/årb)                                    6 8 10 12
+Kalkonhöna 100 st 0-10 v, 2,3 omg/år                          0,7 1,0 1,2 1,5
+Kalkontupp 100 st 0-19 v, 2,3 omg/år                          2,4 3,1 3,9 4,7
+Struts för köttproduktion                                     1,0 1,4 1,7 2,1
+                                                              3,7 4,9 6,1 7,3
+                                                              0,2 0,3 0,4 0,5
+
+Häst, fritid (500 kg)                                         5,0 6,6 8,3 9,9
+Häst, ponny (300 kg)                                          3,5 4,7 5,9 7,1
+Får, 6 mån stallperiod                                        1,0 1,4 1,7 2,0
+Get, 800 kg mjölk                                             1,1 1,4 1,8 2,1
+
+Diko, totalt 12 mån                                           4,4 5,9 7,4 8,9
+Mjölkko, 8 000 kg ECMc)/år                                    14,4 19,2 23,9 28,7
+Mjölkko, 10 000 kg ECMc)/år                                   14,6 19,5 24,4 29,3
+Mjölkko, 12 000 kg ECMc)/år                                   15,3 20,3 25,4 30,5
+Mjölkko EKO, 8 000 kg ECMc)/år                                14,0 18,6 23,3 27,9
+Mjölkko EKO, 10 000 kg ECMc)/år                               14,8 19,7 24,6 29,5
+Kviga/stut < 1 år                                             3,4 4,5 5,6 6,7
+Kviga/stut > 1 år                                             6,0 8,0 10,0 12,0
+
+Slaktgris 3,0 omg/år (30-120 kg)                              0,7 0,9 1,1 1,3
+Slaktgris EKO (25-110 kg)                                     0,9 1,1 1,4 1,7
+Digivande sugga (inkl. 10,7 smågrisar till 10 kg per omgång)  2,8 3,7 4,6 5,5
+Sinsugga                                                      1,4 1,9 2,4 2,9
+Avvanda smågrisar (10-30kg)                                   0,22 0,29 0,36 0,40
+Galt                                                          1,4 1,9 2,3 2,8
+
+    a) Volymvikt för djupströgödsel: Slaktkyckling och kalkon: 600 kg/m3, övriga djurslag: 500 kg/m3.Ts-halt: Nöt 28
+    %, svin 30 %, slaktkyckling och kalkon 50 %.
+    b) Genomsnitt för kalkonhöna 0-10 v och kalkontupp 0-19 v.
+
+    c) ECM = energikorrigerad mjölk.
+   Antalet omgångar, smågrisar, ungar, valpar och lamm anges som ett årsgenomsnitt
+
+I ovanstående schablonvärden har träck- och urinproduktion, strötillsats,
+omsättningsförluster, rengöringsvatten samt vattenspill summerats.
+Tillskottet som kommer från nederbörd har beräknats utifrån hälften av en
+årsmedelnederbörd på 600 mm, dvs. 300 mm, 3 m lagringsdjup i flytgödsel-
+och urinbehållare och efter en gödselplatta med 1 m lagringshöjd för
+fastgödsel.
+Utöver angiven vattentillsats tillkommer diskvatten för mjölkkor. Denna
+mängd kan skattas till
+
+     300 liter/mån och mjölkko för en besättning upp till 200 kor
+     200 liter/mån och mjölkko för en besättning större än 200 kor
+     450 liter/mån och mjölkko för en besättning med mjölkrobot
+Om gödselvårdsanläggningen har tak, från vilket nederbörden avleds,
+minskar uppsamlingsbehovet för nederbörd. Tak över flytgödsel- och
+urinbehållare kan schablonmässigt sägas minska lagringsbehovet med 10 %
+respektive 5 %. Tak över gödselplattan minskar schablonmässigt
+lagringsbehovet av urin vid nötkreaturshållning med ca 40 % och vid
+svinhållning med ca 20 %. (SJVFS 2021:37).
+
+                                                                                                                 49
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 8
+
+SCHABLONVÄRDEN FÖR FOSFORUTSÖNDRING FRÅN OLIKA
+DJURSLAG
+
+Allmänna råd till 8 § Statens jordbruksverks föreskrifter (SJVFS 2004:62) om
+miljöhänsyn i jordbruket vad avser växtnäring.
+
+Schablonvärden för fosforutsöndring från olika djurslag
+
+Djurslag och produktionsform                                 Utsöndrad mängd
+
+                                                             fosfor per djurplats
+
+                                                                                  och år (kg)
+
+Fjäderfän
+
+Slaktkyckling 100 st, 7,0 omg/år                                                  7,5
+
+Värphöns EKO 100 st                                                               18,3
+
+Värphöns 100 st inredd bur                                                        14,1
+
+Värphöns 100 st frigående                                                         15,5
+
+Unghöns 100 st 0-16v EKO,                                                         6,0
+
+Unghöns 100 st 0-16v, 2,2 omg/år                                                  6,0
+
+Kalkon 100 st, 2,3 omg/år                                                         34,9
+
+Kalkonhöna 100 st 0-10 v, 2,3 omg/år                                              16,0
+
+Kalkontupp 100 st 0-19 v, 2,3 omg/år                                              53,8
+
+Gris
+
+Slaktgris 3,0 omg/år (30-120 kg)                                                  1,6
+
+Slaktgris EKO (25-110 kg)                                                         3,5
+
+Digivande sugga (inkl 10,7 smågrisar till 10 kg per omgång)                       8,4
+
+Sinsugga                                                                          2,6
+
+Avvanda smågrisar (10-30 kg)                                                      0,7
+
+Galt                                                                              2,5
+
+Nöt
+
+Mjölkko 8 000 kg ECMa/år                                                          15,2
+
+Mjölkko 10 000 kg ECMa/år                                                         16,5
+
+Mjölkko 12 000 kg ECMa/år                                                         21,0
+
+Mjölkko EKO 8 000 kg ECMa/år                                                      14,0
+
+Mjölkko EKO 10 000 kg ECMa/år                                                     17,7
+
+Kviga, stut 1-12 mån                                                              3,1
+
+Tjur < 1 år                                                                       5,0
+
+Kviga, tjur och stut >1 år                                                        8,0
+
+Diko, totalt 12 mån                                                               12,0
+
+Häst
+
+Häst, fritid (500 kg)                                                             8,9
+
+Häst, ponny (300kg)                                                               6,4
+
+Får och getter
+
+Får, 6 mån stallperiod (+1,8 lamm)                                                1,5
+
+Get 800 kg mjölk                                                                  1,7
+
+Övrigt
+
+Kaniner (även chinchilla), avelshona inkl 32 ungar/år                             1,6
+
+Mink, avelshona inkl del av hane samt 4,5-5 valpar/år                             1,1
+
+Struts för köttproduktion                                                         3,9
+
+a) ECM=Energikorrigerad mjölk
+Antalet omgångar, smågrisar, ungar, valpar och lamm anges som ett årsgenomsnitt.
+
+(SJVFS 2021:37).
+
+                       50
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                    SJVFS 2021:37
+
+                                                                    Bilaga 9
+
+SCHABLONVÄRDEN FÖR KVÄVEINNEHÅLL
+
+Allmänna råd till 19 a § Statens jordbruksverks föreskrifter (SJVFS 2004:62) om
+miljöhänsyn i jordbruket vad avser växtnäring
+
+Schablonvärden för kväveinnehåll                                    Kg kväve per djurplats
+                                                                              och år
+ Djurslag/gödselhantering
+                                                                       (kvar i gödsel efter
+ Fjäderfän                                                                    lagring)
+ Slaktkyckling 100 st, 7,0 omg/år djupströgödsel
+ Värphöns EKO 100 st, kletgödsel                                                 33
+ Värphöns EKO 100 st, fastgödsel                                                 62
+ Värphöns 100 st inredd bur, flytgödsel                                          50
+ Värphöns 100 st inredd bur, kletgödsel                                          56
+ Värphöns 100 st inredd bur, fastgödsel                                          51
+ Värphöns 100 st frigående, flytgödsel                                           47
+ Värphöns 100 st frigående, kletgödsel                                           61
+ Värphöns 100 st frigående, fastgödsel                                           56
+ Unghöns 100 st 0-16v EKO, kletgödsel                                            46
+ Unghöns 100 st 0-16v EKO, fastgödsel                                            21
+ Unghöns 100 st 0-16v, 2,2 omg/år flytgödsel                                     19
+ Unghöns 100 st 0-16v, 2,2 omg/år kletgödsel                                     20
+ Unghöns 100 st 0-16v, 2,2 omg/år fastgödsel                                     18
+ Kalkon 100 st, 2,3 omg/år djupströgödsel                                        14
+ Kalkonhöna 100 st 0-10 v, 2,3 omg/år djupströgödsel                             99
+ Kalkontupp 100 st 0-19 v, 2,3 omg/år djupströgödsel                             46
+ Gris                                                                           151
+ Slaktgris 3,0 omg/år (30-120 kg) flytgödsel
+ Slaktgris 3,0 omg/år (30-120 kg) fastgödsel                                     8,3
+ Slaktgris 3,0 omg/år (30-120 kg) urin                                           4,2
+ Slaktgris 3,0 omg/år (30-120 kg) djupströgödsel                                 3,0
+ Slaktgris EKO (25-110 kg) flytgödsel                                            5,9
+ Slaktgris EKO (25-110 kg) fastgödsel                                           11,6
+ Slaktgris EKO (25-110 kg) urin                                                  5,9
+ Slaktgris EKO (25-110 kg) djupströgödsel                                        4,2
+ Digivande sugga (inkl 10,7 smågrisar till 10 kg per omgång),                    7,8
+ flytgödsel
+ Digivande sugga (inkl 10,7 smågrisar till 10 kg per omgång),                   32,3
+ fastgödsel
+ Digivande sugga (inkl 10,7 smågrisar till 10 kg per omgång), urin              16,3
+ Digivande sugga (inkl 10,7 smågrisar till 10 kg per omgång),
+ djupströgödsel                                                                 11,8
+ Sinsugga, flytgödsel
+ Sinsugga, fastgödsel                                                           23,2
+ Sinsugga, urin
+ Sinsugga, djupströgödsel                                                       11,6
+ Avvanda smågrisar (10-30 kg), flytgödsel                                        5,9
+ Avvanda smågrisar (10-30 kg), fastgödsel                                        4,2
+ Avvanda smågrisar (10-30 kg), urin                                              8,7
+ Avvanda smågrisar (10-30 kg), djupströgödsel                                    3,1
+ Galt, flytgödsel                                                                1,6
+                                                                                 1,1
+                                                                                 2,1
+                                                                                11,2
+
+                                                                                                                 51
+
+Godkänd 2021-12-08 av Christina Nordin
+                     SJVFS 2021:37                                               Kg kväve per djurplats
+                                                                                           och år
+                              Djurslag/gödselhantering
+                                                                                    (kvar i gödsel efter
+                              Gris                                                         lagring)
+                              Galt, fastgödsel
+                              Galt, urin                                                      5,6
+                              Galt, djupströgödsel                                            4,1
+                              Nöt                                                             8,5
+                              Mjölkko 8 000 kg ECMa/år, flytgödsel
+                              Mjölkko 8 000 kg ECMa/år, fastgödsel                           119
+                              Mjölkko 8 000 kg ECMa/år, urin                                  63
+                              Mjölkko 8 000 kg ECMa/år, djupströgödsel                        39
+                              Mjölkko 10 000 kg ECMa/år, flytgödsel                           88
+                              Mjölkko 10 000 kg ECMa/år, fastgödsel                          128
+                              Mjölkko 10 000 kg ECMa/år, urin                                 68
+                              Mjölkko 10 000 kg ECMa/år, djupströgödsel                       42
+                              Mjölkko 12 000 kg ECMa/år, flytgödsel                           94
+                              Mjölkko 12 000 kg ECMa/år, fastgödsel                          161
+                              Mjölkko 12 000 kg ECMa/år, urin                                 85
+                              Mjölkko 12 000 kg ECMa/år, djupströgödsel                       53
+                              Mjölkko EKO 8 000 kg ECMa/år, flytgödsel                       114
+                              Mjölkko EKO 8 000 kg ECMa/år, fastgödsel                       107
+                              Mjölkko EKO 8 000 kg ECMa/år, urin                              57
+                              Mjölkko EKO 8 000 kg ECMa/år, djupströgödsel                    35
+                              Mjölkko EKO 10 000 kg ECMa/år, flytgödsel                       81
+                              Mjölkko EKO 10 000 kg ECMa/år, fastgödsel                      132
+                              Mjölkko EKO 10 000 kg ECMa/år, urin                             70
+                              Mjölkko EKO 10 000 kg ECMa/år, djupströgödsel                   43
+                              Kviga, stut 1-12 mån, flytgödsel                                97
+                              Tjur < 1 år, flytgödsel                                         21
+                              Kviga, tjur och stut >1 år, flytgödsel                          32
+                              Gödtjur 1-12 mån, flytgödsel                                    44
+                              Gödtjur 1-12 mån, fastgödsel                                   31,5
+                              Gödtjur 1-12 mån, urin                                          16
+                              Gödtjur 1-12 mån, djupströgödsel                                10
+                              Vallfodertjur 1-16 mån, flytgödsel                              23
+                              Vallfodertjur 1-16 mån, fastgödsel                              35
+                              Vallfodertjur 1-16 mån, urin                                    18
+                              Vallfodertjur 1-16 mån, djupströgödsel                          11
+                              Betestjur 1-18 mån, flytgödsel                                  26
+                              Betestjur 1-18 mån, fastgödsel                                  39
+                              Betestjur 1-18 mån, urin                                        20
+                              Betestjur 1-18 mån, djupströgödsel                              13
+                              Diko, totalt 12 mån flytgödsel                                  30
+                              Diko, totalt 12 mån fastgödsel                                  58
+                              Diko, totalt 12 mån urin                                        29
+                              Diko, totalt 12 mån djupströgödsel                              19
+                              Häst                                                            39
+                              Häst, fritid (500 kg) djupströgödsel
+                              Häst, ponny (300kg) djupströgödsel                              27
+                              Får och getter                                                  19
+                              Får, 6 mån stallperiod (+1,8 lamm) djupströgödsel
+                              Get 800 kg mjölk, flytgödsel                                    8,0
+                              Get 800 kg mjölk, fastgödsel                                   11,4
+                              Get 800 kg mjölk, urin                                          5,8
+                              Get 800 kg mjölk, djupströgödsel                                3,7
+                                 a) ECM = energikorrigerad mjölk                              7,4
+
+                       52
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                                    SJVFS 2021:37
+
+ Djurslag/gödselhantering                                           Kg kväve per djurplats
+                                                                              och år
+ Övrigt
+ Kaniner (även chinchilla), avelshona inkl 32 ungar/år, fastgödsel     (kvar i gödsel efter
+ Mink, avelshona inkl del av hane samt 4,5-5 valpar/år, fastgödsel            lagring)
+ Struts för köttproduktion, djupströgödsel
+ Antalet omgångar, smågrisar, ungar, valpar och lamm anges som ett               5,8
+ årsgenomsnitt                                                                   2,4
+                                                                                 8,0
+(SJVFS 2021:37).
+
+                                                                                                                 53
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 10
+
+SCHABLONVÄRDEN FÖR INNEHÅLL AV LÄTTILLGÄNGLIGT
+KVÄVE I STALLGÖDSEL
+
+Allmänna råd till 2 kap. 3 § miljöbalken, samt 19 b och 20 §§ Statens jordbruksverks
+föreskrifter (SJVFS 2004:62) om miljöhänsyn i jordbruket vad avser växtnäring.
+
+Schablonvärden för innehåll av lättillgängligt kväve i stallgödsel,
+kg per 10 ton gödsel
+
+Gödseltyp                               Lättillgängligt kväve,
+                                        kg per 10 ton gödsel
+Fastgödsel, nöt
+Fastgödsel, gris                                   10
+Fastgödsel, höns                                   10
+Fastgödsel, slaktkycklingar                        90
+Fastgödsel, häst                                  110*
+Djupströgödsel, nöt                                 5
+Djupströgödsel, gris                                5
+                                                    5
+Urin, nöt, täckt behållare
+Urin, gris, täckt behållare                        25
+                                                   15
+Flytgödsel, nöt, 9 % torrsubstanshalt
+Flytgödsel, gris, 8 % torrsubstanshalt             15
+Flytgödsel, gris, 6 % torrsubstanshalt             20
+                                                   15
+
+*I tabellvärdet för slaktkycklinggödsel har även hänsyn tagits till att en del av urinsyran i gödseln
+omvandlas till lättillgängligt kväve. Det betyder att innehållet av lättillgängligt kväve som kommer
+grödorna tillgodo blir större i denna gödsel än vad en analys visar.
+I tabellvärdet för nötgödsel har även hänsyn tagits till att en del av det lättillgängliga kvävet i samband
+med omsättningen byggs in i den organiska substansen i marken. Det betyder att innehållet av
+lättillgängligt kväve som kommer grödorna tillgodo blir mindre i denna gödsel än vad en analys visar.
+
+(SJVFS 2021:37).
+
+                       54
+
+Godkänd 2021-12-08 av Christina Nordin
+                                                       SJVFS 2021:37
+
+                                                       Bilaga 11
+
+OLIKA GRÖDORS FÖRFRUKTSEFFEKT
+
+Allmänna råd till 2 kap. 3 § miljöbalken samt 20 § Statens jordbruksverks
+föreskrifter (SJVFS 2004:62) om miljöhänsyn i jordbruket vad avser växtnäring.
+
+Olika grödors förfruktseffekt uttryckta som kväveefterverkan, kg kväve/ha.
+
+Förfrukt       Eftergröda Kväveefterverkan,
+                                       kg N/ha
+
+Korn, höstsäd  Höstvete            0
+
+               Vårsäd              0
+
+Havre          Höstvete            0
+
+               Vårvete             0
+
+Gräsvall       Höstvete            15
+
+               Vårsäd              15
+
+Blandvall      Höstvete            40
+
+               Vårsäd              40
+
+Foderärter     Höstvete            35
+
+               Vårsäd              25
+
+Åkerbönor      Höstvete            25
+
+               Vårsäd              25
+
+Höstraps       Höstvete            40
+
+Våroljeväxter  Höstvete            20
+
+               Vårsäd              20
+
+Sockerbetor    Höstvete            25
+
+               Vårsäd              20
+
+Potatis        Vårsäd              0
+
+               Höstsäd             0
+
+Utgångspunkten för värdena är att förfruktsvärdet av höstsäd och korn är satt till noll.
+
+Övriga förfrukters inverkan på eftergrödan är angiven som skillnad i förhållande till höstsäd och korn.
+
+Förfruktseffekt uttryckta som kväveefterverkan i kg kväve/ha efter fånggrödor
+och mellangrödor samt gröngödslingsvallar
+
+Grödtyp                            Kväveefterverkan, kg kväve/ha
+
+Fånggrödor eller mellangrödor         Höstplöjning            Vårplöjning
+insådda i vår- eller höstsäd                 0                      0
+Rajgräs                                     35                      45
+Rödklöver                                   40                      45
+Vitklöver                                   20                      15
+Rödklöver och rajgräs i blandning
+Gröngödslingsvall                  Tidig höstplöjning   Sen höstplöjning eller
+                                      och höstsådd     vårplöjning och vårsådd
+Rödklöver, alsikeklöver                     80
+Rödklöver+gräs                              50                      90
+Vitklöver                                   90                      60
+Vitklöver+gräs                              60                     100
+Rajgräs                                      0                      80
+(SJVFS 2021:37).                                                    0
+
+                                                                                                                 55
+
+Godkänd 2021-12-08 av Christina Nordin
+SJVFS 2021:37
+
+Bilaga 12
+
+LÅNGSIKTIG KVÄVEVERKAN AV STALLGÖDSEL
+
+Allmänna råd till 2 kap. 3 § miljöbalken samt 20 § Statens jordbruksverks
+föreskrifter (SJVFS 2004:62) om miljöhänsyn i jordbruket vad avser växtnäring.
+
+Långsiktig kväveverkan av stallgödsel efter minst 30 års djurhållning med
+
+angivet djurantal
+
+Antal djur per hektar                   Långsiktig kväveverkan*
+
+(motsvarar 1 djurenhet)                 (kg/hektar och år)
+
+1 mjölkko                               20
+
+6 kalvar, 1-6 månader                   21
+
+3 övriga nöt, 6 månader eller äldre     22
+
+10 slaktgrisplatser                     15
+
+3 suggor i produktion                   18
+
+100 värphöns                            10
+
+200 slaktkycklingar                     10
+
+* Värdena gäller för all växtodling förutom vall. I kväverekommendationerna till vall
+(Jordbruksverkets Rekommendationer för gödsling och kalkning) ingår redan en
+långsiktig kväveeffekt motsvarande 20 kg per hektar och år. (SJVFS 2021:37).
+
+                                        AJ E-Print AB, Stockholm, 2021
+
+                       56
+
+Godkänd 2021-12-08 av Christina Nordin
+
