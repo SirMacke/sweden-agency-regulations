@@ -12,3 +12,7 @@ Result: 64 confirmed live and 7 typos kept; 40 held; 8 historical; 1 redirected;
 
 **Update (chain check, data/kommun/chains.csv):** Eksjö, Vaggeryd, Sävsjö, Vetlanda and Uppvidinge verified. Their
 items were held in the first pass before substantive review, so they go to a short re-verdict with batch M4.
+
+**Final chain check (Codex-only pause):** the 15 keys were independently re-reviewed and then hard-case checked.
+Nine live findings and three typos released; three historical lamp references remain excluded.
+See `final_chain_verdicts_M3.csv` and `codex_check_M4.md`; publication awaits the site gate.

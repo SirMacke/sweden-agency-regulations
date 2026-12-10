@@ -154,6 +154,10 @@ Note for the public page: the field has about 70 near-identical repos and many w
 main differentiators are the strict split between proved findings and unproved candidates, and the check of every
 published finding against the printed text. Keep both prominent on the page.
 
+- **Municipal reused SFS section numbers (M4):** Tomelilla 79–85 held, not within the existing absent-section
+  scope; 2020:614 4 kap. 8 § replacement enters into force 1 Jan 2028 but the structural index marks it in force.
+  See `data/kommun/codex_check_M4.md`; revisit the index and scope separately.
+
 - **Phase 2 gaps (from batch 1):** ELSÄK-FS and NFS were skipped because their listings need JavaScript and have no
   documented open API; retry only via an official API or ask the agency (Phase 3). The SFS index has wrong chapter
   structure for 2022:795, which gave a false `noArt` candidate; fix in tools/sfs_index.py or report upstream.
