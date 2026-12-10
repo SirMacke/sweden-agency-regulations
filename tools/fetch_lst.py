@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """County 18 c § lists; official PDF text, or lagar as a text fallback only.
-Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|03|04|06|07|08|12|14.
-Downloads cached in work/_batch7 or work/_batch8 and work/LSTxx/raw. For lagar official URL discovery,
+Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|03|04|06|07|08|10|12|13|14|17.
+Downloads cached in work/_batch7, work/_batch8 or work/_batch9 and work/LSTxx/raw. For lagar official URL discovery,
 prepare work/_lagar at 17d82d3 as in docs/phase2-lagar-brief.md.
 Static HTML, including pre-rendered file-share state, supplies URLs; no private API.
 """
@@ -29,11 +29,13 @@ HOST = "https://www.lansstyrelsen.se"
 UA = "Mozilla/5.0 (compatible; research-crawler/0.1)"
 COLS = "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(",")
 INDEX = re.compile(r"(?m)^(\d{2}FS \d{4}:\d+)[ \t]*(\(ändringsförfattning\))?[^\n]*")
-DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31", "03":"undated (posted 2025-02-06)", "04":"2025-12-31", "06":"2019-12-31", "07":"2025-12-31", "08":"2025-12-31"}
+DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31", "03":"undated (posted 2025-02-06)", "04":"2025-12-31", "06":"2019-12-31", "07":"2025-12-31", "08":"2025-12-31", "10":"2025-12-31", "13":"2020-12-31", "17":"2026-01-01"}
 LAST = 0
 ROBOTS = RobotFileParser()
 
 LIST_PDF = {
+    '13': HOST+'/download/18.2b1344c417a75f02ce03270e/1630501563639/13_FS_2021_2.pdf',
+    '17': HOST+'/download/18.71f0a24319bedd8ba5a42807/1769675681292/Samlad%20f%C3%B6rteckning%20f%C3%B6rfattningssamling%2020260101.pdf',
     '03': HOST+'/download/18.5069148016f1ab4b8a31f654/1738846198422/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter.pdf',
     '04': HOST+'/download/18.8a2d3da19bf0cc568b213b2/1769504968129/04FS%202026-2%20F%C3%B6rteckning%20%C3%B6ver%20f%C3%B6reskrifter%20och%20allm%C3%A4nna%20r%C3%A5d%20utf%C3%A4rdade%20av%20L%C3%A4nsstyrelsen%20i%20S%C3%B6dermanlands%20l%C3%A4n%20och%20som%20g%C3%A4ller%20den%2031%20december%202025.pdf',
     '06': HOST+'/download/18.4a4eb7416faedec125b02b/1579871762878/L%C3%A4nsstyrelsen%20i%20J%C3%B6nk%C3%B6pings%20l%C3%A4ns%20f%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6rfattningar%20beslutade%20av%20L%C3%A4nsstyrelsen%20till%20och%20med%20den%2031%20december%202019%2006%20FS%202020.2%20.pdf',
@@ -43,6 +45,7 @@ LIST_PDF = {
     "12": HOST+"/download/18.3310b5dd19bfec8bd5d21963/1769768763748/Regelf%C3%B6rteckning%202026.pdf",
     "14": HOST+"/download/18.20bdd3211946e2c352323da3/1768920497162/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter%20beslutade%20av%20L%C3%A4nsstyrelsen%20i%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4n.pdf",
 }
+LIST10 = HOST+"/blekinge/om-oss/om-lansstyrelsen-blekinge/lanets-forfattningssamling/regelforteckning.html"
 LIST07 = HOST+"/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling/regelforteckning.html"
 XLSX = HOST+"/download/18.3cbd77a19f96d2923420bd0/1794901814107/Register%20%C3%B6ver%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4ns%20f%C3%B6rfattningssamling.xlsx"
 ARCHIVE14=HOST+"/vastra-gotaland/om-oss/om-lansstyrelsen-vastra-gotaland/forfattningar/lanets-forfattningssamling-1922-2019.html"
@@ -133,13 +136,48 @@ def base_rows(code):
             bases[r]=plain(block)[:200]
             am[r].update(num(re.sub(r"\s+"," ",a)) for a in re.findall(r"06FS\s+\d{4}(?:\s+Ö)?:\s*\d+",block) if num(re.sub(r"\s+"," ",a))!=r and not a.endswith("2020:2"))
         for r in set().union(*am.values()): bases.pop(r,None)
-    elif code=="07":
-        matches=list(re.finditer(r"(?m)^(Ändring )?(07FS \d{4}:\d+)\s*$",text))
+    elif code in {"07","10"}:
+        matches=list(re.finditer(rf"(?m)^(Ändring )?({code}FS \d{{4}}:\d+)\s*$",text))
         last=None
         for i,m in enumerate(matches):
             r=num(m[2]); block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
             if m[1]: am[last].add(r)
             else: last=r; bases[r]=plain(block).split("Bemyndigande:")[0][:200]
+        if code=="10":
+            # Boating ban under MB 7:30 specifically within Mörrumsån strandskyddsområde.
+            bases.pop("10FS 2014:1",None)
+    elif code=="13":
+        # The latest located list is stale (2020); retain only in-scope historical inventory.
+        text=text[text.index("Löpnummer Namn"):]
+        matches=list(re.finditer(r"(?m)^13 *FS *([0-9]{4}): *([0-9]+)\s*",text))
+        for i,m in enumerate(matches):
+            r=f"13FS {m[1]}:{int(m[2])}"
+            title=plain(text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)])
+            if re.search(r"naturreservat|naturvårdsområde|naturminne|fågelskydd|strandskydd|biotopskydd|djur- och växtskydd|kulturreservat|fridlysning",title,re.I): continue
+            if re.search(r"^(upphävande|om upphävande|återkallande)|vattenskyddsområde upphävande",title,re.I): continue
+            bases[r]=title[:200]
+        # Explicit amendments are separate published entries where base designation is not stated;
+        # no current wording claims are made against this old list.
+    elif code=="17":
+        text=text[text.index("När ändring skett"):text.rindex("Sökordsregister")]
+        matches=list(re.finditer(r"(?m)^\d{4}-\d{2}-\d{2} *\n17 FS *\n(\d{4}):(\d+) *",text))
+        amendments={
+            "1989:16":["1993:12","1993:25","1995:22","1996:14","2013:32","2019:11"],
+            "1997:27":["1997:49"], "2012:19":["2012:25"],
+            "2012:20":["2012:26"], "2012:21":["2012:27"],
+            "2013:5":["2015:5"], "2018:7":["2019:8"], "2018:16":["2020:12"],
+            "2018:17":["2020:13"], "2018:18":["2020:14"],
+        }
+        modified={a for v in amendments.values() for a in v}
+        for i,m in enumerate(matches):
+            n=f"{m[1]}:{int(m[2])}"; r=f"17FS {n}"
+            title=plain(text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)])
+            if n in modified: continue
+            if re.search(r"naturreservat|fågelskydd|strandskydd|djurskyddsområde|fridlysning",title,re.I): continue
+            bases[r]=title[:200]
+            am[r].update("17FS "+a for a in amendments.get(n,[]))
+        # Printed 2026:8/11 explicitly end these bases on 16/24 November 2026.
+        for r in ("17FS 1992:1","17FS 2024:26"): bases.pop(r,None)
     elif code=="08":
         matches=list(re.finditer(r"(?m)^(08FS \d{4}:\s*\d+|KLAK \d{4}(?: [AB])? nr \d+)[ \t]*(?:\((ändrings\w+)\))?[^\n]*",text))
         last=None
@@ -177,7 +215,7 @@ def urls(code,bases,am):
         n=entry["number"]
         if n.startswith(code+"FS") and entry["files"]:
             paths[n]=(entry["files"][0]["url"],"")
-    if code in {"03","04","06","07","08"}:
+    if code in {"03","04","06","07","08","10","13","17"}:
         # Exact designations in official filenames; only unique matches.
         links=defaultdict(set)
         for link in re.findall(r'"((?:https://www\.lansstyrelsen\.se)?/download/[^"<>]+?\.pdf)"',(WORK/f"{code}FS.html").read_text(),re.I):
@@ -217,9 +255,23 @@ def urls(code,bases,am):
             # Current XLSX links by exact file name, never infer prefix from the year alone.
             if len(files[norm_name(nm)])==1:
                 paths[reg]=(next(iter(files[norm_name(nm)])),title)
+    if code=="17":
+        # The two multi-file publications use multiple explicit links for the same designation.
+        for r, parts in county17_parts().items(): paths[r]=(parts[0],"")
+        for r,(u,_) in list(paths.items()):
+            if "register" in unquote(u).lower() or "innehållsförteckning" in unquote(u).lower(): paths.pop(r)
     extra=WORK/f"{code}-extra.json"
     if extra.exists(): paths.update(json.loads(extra.read_text()))
     return paths
+
+def county17_parts():
+    links=set(re.findall(r'"(/download/[^"<>]+?\.pdf)"',(WORK/"17FS.html").read_text(),re.I))
+    result={}
+    for reg,stem in [("17FS 1989:16","1989-16 del "),("17FS 2019:11","2019-11 (Ändringar till ")]:
+        parts=sorted((urljoin(HOST,html.unescape(u)) for u in links if unquote(u.rsplit("/",1)[-1]).startswith(stem)),
+                     key=lambda u: (len(unquote(u.rsplit("/",1)[-1]).split(" del ")[-1].split()[0].rstrip(").pdf")),u))
+        if parts: result[reg]=parts
+    return result
 
 def lagar(reg):
     ident=reg.lower().replace(" ","-").replace(":","-")
@@ -227,6 +279,8 @@ def lagar(reg):
     cp=subprocess.run(["git","-C",str(ROOT/"work/_lagar"),"show",f"17d82d3:{path}"],capture_output=True,text=True)
     if cp.returncode: raise ValueError("lagar text unavailable")
     meta,body=cp.stdout.split("\n---\n",1)
+    if reg.startswith("17FS") and re.search(r"^# (?:Samlad innehållsförteckning|Löpande register)",body,re.M|re.I):
+        raise ValueError("lagar metadata is a register, not the regulation")
     if len(body)<300 or "texten kan inte läsas" in body.lower() or "Författningen publiceras bara som pdf." in body:
         raise ValueError("lagar has no usable text")
     return body
@@ -235,9 +289,9 @@ def prepare(code):
     """Retrieve fixed, verified sources for this batch; cache the original documents."""
     WORK.mkdir(parents=True,exist_ok=True)
     ROBOTS.parse(get(HOST+"/robots.txt",WORK/"robots.txt",pdf=False,robots=False).decode().splitlines())
-    if code=="07":
-        lst=WORK/"07FS-forteckning.html"
-        content=get(LIST07,lst,pdf=False).decode()
+    if code in {"07","10"}:
+        lst=WORK/f"{code}FS-forteckning.html"
+        content=get(LIST07 if code=="07" else LIST10,lst,pdf=False).decode()
         content=re.sub(r"<script\b.*?</script>","",content,flags=re.S)
         content=html.unescape(re.sub(r"<[^>]+>","\n",content))
         lst.with_suffix(".txt").write_text("\n".join(x.strip() for x in content.splitlines() if x.strip()))
@@ -262,16 +316,26 @@ def prepare(code):
 def main(code):
     global WORK
     if code in {"03","04","06","07","08"}: WORK=ROOT/"work"/"_batch8"
+    if code in {"10","13","17"}: WORK=ROOT/"work"/"_batch9"
     prepare(code)
     out=ROOT/"work"/f"LST{code}"
     for sub in ["raw","txt"]: (out/sub).mkdir(parents=True,exist_ok=True)
     bases,am=base_rows(code)
     paths=urls(code,bases,am)
     docs=[]; gaps=[]; allrows=[]; fetched=[]
+    parts17=county17_parts() if code=="17" else {}
     def read(r):
         if r not in paths: raise ValueError("official URL not located")
         u,title=paths[r]; fn=r.replace(" ","-").replace(":","-")
         pdf=out/"raw"/(fn+".pdf")
+        if r in parts17:
+            texts=[]
+            for i,part in enumerate(parts17[r],1):
+                b=get(part,out/"raw"/(fn+f"-part{i}.pdf"))
+                t=extract(b)
+                texts.append(t)
+            if any(len(t.strip())<160 for t in texts): raise ValueError("one or more parts have no usable PDF text layer")
+            return "\n".join(texts),False
         try:
             text=extract(get(u,pdf))
             if len(text.strip())<160: raise ValueError("no usable PDF text layer")
