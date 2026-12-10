@@ -1,18 +1,19 @@
-# References to repealed law in Swedish agency regulations: a pilot of 27 collections
+# References to repealed law in Swedish agency regulations: a pilot of 34 collections
 
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the results, and no agency has been contacted.
 
-It covers Phase 1 (three collections, texts fetched on 9 December 2026) and the first three batches of Phase 2 (eight
-collections each, fetched on 10 December 2026). Phase 2 continues with the same method on more collections.
+It covers Phase 1 (three collections, texts fetched on 9 December 2026) and the first four batches of Phase 2 (eight
+collections each in batches 1–3 and seven in batch 4, fetched on 10 December 2026). Phase 2 continues with the same
+method on more collections.
 
 ## Summary
 
-- **161 references to SFS law that is no longer in force**, in 75 regulations. Each was checked against the current
+- **165 references to SFS law that is no longer in force**, in 78 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **101 are in provisions that still apply** (54 regulations). These are editorial errors that the agency can fix
+  - **102 are in provisions that still apply** (55 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **60 are in regulations that serve a scheme or act that has ended** (21 regulations). Here the question is
+  - **63 are in regulations that serve a scheme or act that has ended** (23 regulations). Here the question is
     rather whether the regulation is still needed.
 - **12 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
@@ -20,9 +21,10 @@ collections each, fetched on 10 December 2026). Phase 2 continues with the same 
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   Phase 2 finding was withdrawn by that check.
-- Candidates reviewed: 454 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
+- Candidates reviewed: 477 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
   HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0,
-  IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0). The rest were set aside as transitional provisions,
+  IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16,
+  TPPVFS 1, UFS 0). The rest were set aside as transitional provisions,
   provisions already amended,
   references redirected by a rule in SFS, or law that enters into force after 28 October 2026.
 
@@ -55,6 +57,13 @@ collections each, fetched on 10 December 2026). Phase 2 continues with the same 
 | Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
 | Statens institutionsstyrelse (SiSFS) | 1 | 0 |
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
+| Mediemyndigheten (MEMYFS) | 0 | 0 |
+| Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
+| Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
+| Statens kulturråd (KRFS) | 0 | 0 |
+| Tillväxtverket (TVFS) | 0 | 3 |
+| Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
+| Upphandlingsmyndigheten (UFS) | 0 | 0 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
@@ -84,6 +93,11 @@ konsekvensutredningar, whose transitional provisions keep only 6–7 §§ of the
 special investigators appointed earlier. SiSUVFS 2024:1 1 § lists socialtjänstförordningen (2001:937) among the
 acts the regulation supplements. It was replaced on 1 July 2025 by socialtjänstförordningen (2025:468). Neither new
 ordinance redirects references to the old one. The other six collections in the batch had no findings.
+
+Batch 4 found four references. Three are in regulations for schemes that have ended (the 2014–2020 programme period): TVFS 2015:1 refers
+to kommunallagen (1991:900), and TVFS 2016:1 (Svenska ESF-rådet) refers twice to lagen (2007:1091) om offentlig
+upphandling. TRMFS 2017:1, 4 kap. 13 §, is a provision that still applies and refers to säkerhetsskyddslagen
+(1996:627), replaced on 1 April 2019 by säkerhetsskyddslagen (2018:585). The other five collections had no findings.
 
 Some examples:
 
@@ -135,19 +149,30 @@ amendment.
 | SGU-FS | Sveriges geologiska undersökning | 6 | sgu.se |
 | SiSFS | Statens institutionsstyrelse | 31, including SiSUVFS 2024:1 (exists only as an image; read in the consolidated version) | stat-inst.se |
 | UHRFS | Universitets- och högskolerådet | 15 | uhr.se, consolidated versions where they exist |
+| MEMYFS | Mediemyndigheten | 7, of which 2 in MPRTFS | [mediemyndigheten.se](https://mediemyndigheten.se/om-oss/lagar-forordningar-och-foreskrifter/) |
+| MDFFS | Myndigheten för digital förvaltning | 6 (MDFFS 2026:3 enters into force in 2027 and is left out) | [digg.se](https://www.digg.se/om-oss/forfattningssamling), PDFs and HTML |
+| MTFS | Myndigheten för tillväxtpolitiska utvärderingar och analyser | 3 | [tillvaxtanalys.se](https://www.tillvaxtanalys.se/statistik/tillvaxtanalysforeskrifter.125740.html) |
+| KRFS | Statens kulturråd | 11 from five agencies in the shared register | [kulturradet.se](https://www.kulturradet.se/om-oss/forfattningssamling/) |
+| TVFS | Tillväxtverket | 8, including one from Svenska ESF-rådet | [tillvaxtverket.se](https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varverksamhet/foreskrifter.595.html) and linked ESF-rådet documents |
+| TPPVFS | Totalförsvarets plikt- och prövningsverk | 3, of which 2 in TRMFS | [pliktverket.se](https://www.pliktverket.se/om-myndigheten/vart-uppdrag/lag-och-ratt/foreskrifter) |
+| UFS | Upphandlingsmyndigheten | 2 | [upphandlingsmyndigheten.se](https://www.upphandlingsmyndigheten.se/rapporter-och-statistik/upphandlingsmyndighetens-forfattningssamling/), printed reprints |
 
-804 regulations in all, with 8,159 citations read by the scanner (3,538 in Phase 1, and 1,767, 2,502 and 352 in
-Phase 2 batches 1, 2 and 3). The text read is the current wording: the agency's consolidated version if it covers
+844 regulations in all, with 8,520 citations read by the scanner (3,538 in Phase 1, and 1,767, 2,502, 352 and 361 in
+Phase 2 batches 1, 2, 3 and 4). The text read is the current wording: the agency's consolidated version if it covers
 the latest amendment, otherwise
 the base regulation followed by every amending regulation. Texts were fetched on 9 December 2026 (Phase 1) and
 10 December 2026 (Phase 2).
 
-Six collections in Phase 2 were skipped. The lists of regulations of Elsäkerhetsverket (ELSÄK-FS) and
+Nine collections in Phase 2 were skipped. The lists of regulations of Elsäkerhetsverket (ELSÄK-FS) and
 Naturvårdsverket (NFS) show only the first hits without JavaScript, and neither has a documented open API.
 Spelinspektionen's regulations (SIFS) are shown only with JavaScript. For Trafikverket (TRVFS) the robots.txt of the
 search could not be read, and for Arbetsförmedlingen (AFFS) the site's robots.txt could not be read because it
 redirects. Arbetsgivarverket's robots.txt disallows the printed regulations (AGVFS). Nothing was fetched
 automatically from these three.
+
+The lists of Svenska kraftnät (SvKFS) and Försvarsmakten (FFS) are also shown only with JavaScript; these will be
+retried with text from the MIT-licensed lagar corpus. Jordbruksverket (SJVFS) has about 330 base regulations, and
+the PDF host's robots.txt disallows fetching them.
 
 ## Method
 
@@ -186,7 +211,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 161 published findings were therefore checked against the printed PDF. The check withdrew none of the Phase 2
+All 165 published findings were therefore checked against the printed PDF. The check withdrew none of the Phase 2
 findings. In Phase 1 it withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -200,8 +225,8 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** 27 collections out of 91. ELSÄK-FS, NFS, SIFS, TRVFS, AFFS and AGVFS were skipped (see above), and
-  in the shared HSLF-FS only Socialstyrelsen's own regulations were checked. No lawyer has reviewed the findings,
+- **A pilot.** 34 collections out of 91. ELSÄK-FS, NFS, SIFS, TRVFS, AFFS, AGVFS, SvKFS, FFS and SJVFS were
+  skipped (see above), and in the shared HSLF-FS only Socialstyrelsen's own regulations were checked. No lawyer has reviewed the findings,
   and each one needs to be read by someone at the agency before it is corrected.
 - **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
   2001:10 have no linked PDF, and the amendment history of STEMFS 2018:5 and 2019:1 could not be fetched. In
@@ -219,11 +244,11 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (161 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (165 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
-- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first three
+- Phase 2, which runs the same pipeline on more collections, is under way. This report includes its first four
   batches.
   Time and usage per phase: `docs/usage-log.md`.
 
@@ -236,7 +261,9 @@ Strålsäkerhetsmyndigheten, Kemikalieinspektionen, Skogsstyrelsen, Havs- och va
 Energimarknadsinspektionen, Kronofogdemyndigheten, Lantmäteriet, Kammarkollegiet, Pensionsmyndigheten, Statistiska
 centralbyrån, Centrala studiestödsnämnden, Statens energimyndighet, Migrationsverket, Polismyndigheten, Inspektionen
 för arbetslöshetsförsäkringen, Integritetsskyddsmyndigheten, Kommerskollegium, Revisorsinspektionen,
-Riksgäldskontoret, Sveriges geologiska undersökning, Statens institutionsstyrelse and Universitets- och
-högskolerådet; they are not covered by copyright
+Riksgäldskontoret, Sveriges geologiska undersökning, Statens institutionsstyrelse, Universitets- och
+högskolerådet, Mediemyndigheten, Myndigheten för digital förvaltning, Myndigheten för tillväxtpolitiska utvärderingar
+och analyser, Statens kulturråd, Tillväxtverket, Svenska ESF-rådet, Totalförsvarets plikt- och prövningsverk and
+Upphandlingsmyndigheten; they are not covered by copyright
 (1 kap. 9 § upphovsrättslagen).
 The code and results of this repository are under the MIT licence ([LICENSE](LICENSE)).

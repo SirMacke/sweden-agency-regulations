@@ -1,10 +1,11 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 27 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 34 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat resultaten och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de tre första
-omgångarna i fas 2 (åtta samlingar i varje, hämtade den 10 december 2026). Fas 2 fortsätter med samma metod på fler
-samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och de fyra första
+omgångarna i fas 2 (åtta samlingar vardera i omgång 1–3 och sju i omgång 4, hämtade den 10 december 2026).
+Fas 2 fortsätter med samma metod på fler samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så
+återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
 
@@ -60,14 +61,26 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | SGU-FS | Sveriges geologiska undersökning | 6 | sgu.se |
 | SiSFS | Statens institutionsstyrelse | 31, varav SiSUVFS 2024:1 (finns bara som bild och lästes i den konsoliderade versionen) | stat-inst.se |
 | UHRFS | Universitets- och högskolerådet | 15 | uhr.se, konsoliderade versioner där sådana finns |
+| MEMYFS | Mediemyndigheten | 7, varav 2 i MPRTFS | [mediemyndigheten.se](https://mediemyndigheten.se/om-oss/lagar-forordningar-och-foreskrifter/) |
+| MDFFS | Myndigheten för digital förvaltning | 6 (MDFFS 2026:3 börjar gälla först 2027 och ingår inte) | [digg.se](https://www.digg.se/om-oss/forfattningssamling), PDF:er och HTML |
+| MTFS | Myndigheten för tillväxtpolitiska utvärderingar och analyser | 3 | [tillvaxtanalys.se](https://www.tillvaxtanalys.se/statistik/tillvaxtanalysforeskrifter.125740.html) |
+| KRFS | Statens kulturråd | 11 från fem myndigheter i den gemensamma förteckningen | [kulturradet.se](https://www.kulturradet.se/om-oss/forfattningssamling/) |
+| TVFS | Tillväxtverket | 8, varav en från Svenska ESF-rådet | [tillvaxtverket.se](https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varverksamhet/foreskrifter.595.html) och länkade föreskrifter från ESF-rådet |
+| TPPVFS | Totalförsvarets plikt- och prövningsverk | 3, varav 2 i TRMFS | [pliktverket.se](https://www.pliktverket.se/om-myndigheten/vart-uppdrag/lag-och-ratt/foreskrifter) |
+| UFS | Upphandlingsmyndigheten | 2 | [upphandlingsmyndigheten.se](https://www.upphandlingsmyndigheten.se/rapporter-och-statistik/upphandlingsmyndighetens-forfattningssamling/), tryckta omtryck |
 
-Sammanlagt 804 föreskrifter med 8 159 lagrumshänvisningar (3 538 i fas 1 och 1 767, 2 502 respektive 352 i
-omgång 1, 2 och 3 av fas 2). Sex samlingar i fas 2 kunde inte granskas och hoppades över. Elsäkerhetsverkets
+Sammanlagt 844 föreskrifter med 8 520 lagrumshänvisningar (3 538 i fas 1 och 1 767, 2 502, 352 respektive 361 i
+omgång 1, 2, 3 och 4 av fas 2) och 477 granskade kandidater. Nio samlingar i fas 2 kunde inte granskas och
+hoppades över. Elsäkerhetsverkets
 (ELSÄK-FS) och Naturvårdsverkets (NFS) förteckningar visar bara de första träffarna utan JavaScript, och det finns
 inget dokumenterat öppet API. Spelinspektionens föreskrifter (SIFS) visas bara med JavaScript. För Trafikverkets
 föreskrifter (TRVFS) kunde sökningens robots.txt inte läsas, och för Arbetsförmedlingens (AFFS) kunde webbplatsens
 robots.txt inte läsas eftersom den omdirigeras. Arbetsgivarverkets robots.txt tillåter inte hämtning av de tryckta
 föreskrifterna (AGVFS). Från dessa tre samlingar hämtades därför ingenting automatiskt.
+
+Svenska kraftnäts (SvKFS) och Försvarsmaktens (FFS) förteckningar visas också bara med JavaScript. Ett nytt
+försök med dessa görs med författningstexter från textsamlingen lagar, som har MIT-licens. Jordbruksverket (SJVFS) har
+omkring 330 grundföreskrifter, och robots.txt på den server där PDF-filerna ligger tillåter inte hämtning.
 
 Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
 annars grundförfattningen följd av alla ändringsförfattningar.
@@ -135,6 +148,12 @@ särskilda utredare som tillsatts tidigare. SiSUVFS 2024:1 1 § anger socialtjä
 författningar som föreskrifterna kompletterar. Den ersattes den 1 juli 2025 av socialtjänstförordningen (2025:468).
 Ingen av de nya förordningarna styr om hänvisningar till den gamla. I de övriga sex samlingarna i omgången hittades
 inga fynd.
+
+Omgång 4 gav fyra fynd. Tre gäller föreskrifter för den avslutade programperioden 2014–2020: TVFS 2015:1 hänvisar till
+kommunallagen (1991:900) och TVFS 2016:1 (Svenska ESF-rådet) hänvisar på två ställen till lagen (2007:1091) om
+offentlig upphandling. I TRMFS 2017:1 hänvisar 4 kap. 13 §, som fortfarande tillämpas, till
+säkerhetsskyddslagen (1996:627), som ersattes den 1 april 2019 av säkerhetsskyddslagen (2018:585). I de övriga fem
+samlingarna hittades inga fynd.
 
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
@@ -379,8 +398,8 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 27 av 91 samlingar är granskade. ELSÄK-FS, NFS, SIFS, TRVFS, AFFS och AGVFS hoppades över (se ovan). I den
-  gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
+- 34 av 91 samlingar är granskade. ELSÄK-FS, NFS, SIFS, TRVFS, AFFS, AGVFS, SvKFS, FFS och SJVFS hoppades
+  över (se ovan). I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
   1996:3 är delar av texten oläsliga på grund av teckenkodningen.
@@ -413,7 +432,8 @@ Fas 2, omgång 2 (åtta samlingar, 304 föreskrifter, 2 502 lagrumshänvisningar
 den andra granskningen.
 
 Fas 2, omgång 3 (åtta samlingar, 71 föreskrifter, 352 lagrumshänvisningar, 7 kandidater) kördes den 10 december 2026
-på samma sätt. Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
+på samma sätt. Fas 2, omgång 4 (sju samlingar, 40 föreskrifter, 361 lagrumshänvisningar, 23 kandidater) kördes den
+10 december 2026. Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
 aktuella. Någon jämförelse görs därför inte här. Varje fynd behöver ändå läsas av en människa på myndigheten innan
@@ -428,5 +448,7 @@ Skogsstyrelsen, Havs- och vattenmyndigheten, Energimarknadsinspektionen, Kronofo
 Kammarkollegiet, Pensionsmyndigheten, Statistiska centralbyrån, Centrala studiestödsnämnden, Statens energimyndighet,
 Migrationsverket, Polismyndigheten, Inspektionen för arbetslöshetsförsäkringen, Integritetsskyddsmyndigheten,
 Kommerskollegium, Revisorsinspektionen, Riksgäldskontoret, Sveriges geologiska undersökning, Statens
-institutionsstyrelse och Universitets- och högskolerådet. Författningar omfattas inte av upphovsrätt (1 kap. 9 §
+institutionsstyrelse, Universitets- och högskolerådet, Mediemyndigheten, Myndigheten för digital förvaltning,
+Myndigheten för tillväxtpolitiska utvärderingar och analyser, Statens kulturråd, Tillväxtverket, Svenska ESF-rådet,
+Totalförsvarets plikt- och prövningsverk och Upphandlingsmyndigheten. Författningar omfattas inte av upphovsrätt (1 kap. 9 §
 upphovsrättslagen).
