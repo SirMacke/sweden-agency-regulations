@@ -1,10 +1,10 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 73 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 75 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–11
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–12
 i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5, tolv i omgång 6,
-tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10 och två i omgång 11). TSFS granskades mellan
+tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10 och två vardera i omgång 11–12). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
 ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstexter har inte alltid kunnat hämtas.
 Fas 2 fortsätter med samma metod på fler samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så
@@ -18,10 +18,10 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 - **310 hänvisningar till lag som inte längre gäller**, i 185 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
   - **221 i bestämmelser som fortfarande tillämpas** (145 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **89 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **40 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **41 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 94, 24FS 3, RFS 70, STAFS 7. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -110,18 +110,19 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | 24FS | Länsstyrelsen i Västerbottens län | 14 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; publiceringar till och med oktober 2026 har granskats, senare arkiv inte fullständigt tillgängligt. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | RFS | Riksdagsförvaltningen | 36 av 37 grundförfattningar i registret per den 1 oktober 2026; RFS 1988:1 finns bara som bild och kunde inte läsas. | riksdagen.se, tryckta och konsoliderade texter; en text från lagar |
 | STAFS | Swedac | Alla 37 gällande grundföreskrifter; två ändringar som träder i kraft först 2027 utelämnade. | regelverk.swedac.se, ändringsförfattningar och textversioner |
+| KKVFS | Konkurrensverket | Alla tre gällande grundföreskrifter | konkurrensverket.se, tryckta texter hämtade i webbläsare |
+| PTSFS | Post- och telestyrelsen | Alla 31 gällande grundföreskrifter; PTSFS 2020:4 och 2021:1 lästes i konsoliderad lydelse | pts.se, texter hämtade i webbläsare |
 
-Sammanlagt 2 545 föreskrifter med 15 839 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402 och 401 i omgång 1–11 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar) och 1 053 kandidater från skannern.
+Sammanlagt 2 579 föreskrifter med 16 090 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401 och 251 i omgång 1–12 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar) och 1 054 kandidater från skannern.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat i 04FS (1 054 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat i 04FS (1 055 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverket (SJVFS) har omkring 330 grundföreskrifter, och robots.txt på
 den server där PDF-filerna ligger tillåter inte hämtning. SKOLFS hoppades över eftersom det inte gick att fastställa
-vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS, KKVFS,
-PTSFS och BOLFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
+vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS och BOLFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
 inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
 
@@ -311,6 +312,8 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
 | Riksdagsförvaltningen (RFS) | 4 | 0 |
 | Swedac (STAFS) | 1 | 0 |
+| Konkurrensverket (KKVFS) | 0 | 0 |
+| Post- och telestyrelsen (PTSFS) | 0 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -676,6 +679,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | LST22 | 22FS 2009:8 | ingressen | Miljöbalken anges som 1998:809; det är en ändringslag till brottsbalken. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
 | LST22 | 22FS 2024:1 | Undantag från föreskrifterna | Väglagen anges som 1971:1948. Rätt nummer är 1971:948; det tryckta numret saknas i SFS-indexet. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
 | LST24 | 24FS 2011:10 | Beslut och Gällande bestämmelser | Miljöbalken anges som 1998:888 både under Beslut och Gällande bestämmelser; 1998:888 är en ändringsförordning till instruktionen för Sjöfartsverket. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2025; publiceringar till och med oktober 2026 har granskats. |
+| PTSFS | PTSFS 2026:1 | 9 kap., allmänt råd till 1 § | Det allmänna rådet hänvisar till 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation. Lagens korrekta SFS-nummer är 2022:482, vilket anges i 9 kap. 2 § och på andra ställen; 2002:482 är en ändringsförordning till den äldre postförordningen. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -691,11 +695,11 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 73 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
+- 75 av 91 samlingar är granskade, vissa bara delvis. AGVFS, SJVFS och SKOLFS har ännu inte granskats (se ovan).
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
-  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–11 framgår av tabellen ovan. Länsstyrelsernas
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–12 framgår av tabellen ovan. Länsstyrelsernas
   regelförteckningar visar vilka föreskrifter som listades vid respektive tidpunkt, inte nödvändigtvis vilka som gäller i dag.
 - Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
   kontrollerades visuellt i den tryckta PDF:en.
@@ -732,7 +736,8 @@ på samma sätt. Fas 2, omgång 4 (sju samlingar, 40 föreskrifter, 361 lagrumsh
 granskades tolv samlingar (395 föreskrifter, 1 758 lagrumshänvisningar, 151 kandidater). Omgång 7–10
 var länsstyrelsernas samlingar: 286, 218, 60 respektive 149 föreskrifter (430, 485, 223 respektive 402
 lagrumshänvisningar; 7, 105, 0 respektive 101 skannerkandidater). I omgång 11 granskades RFS och STAFS
-(73 föreskrifter, 401 lagrumshänvisningar, 12 kandidater).
+(73 föreskrifter, 401 lagrumshänvisningar, 12 kandidater). I omgång 12 granskades KKVFS och PTSFS
+(34 föreskrifter, 251 lagrumshänvisningar, en kandidat).
 Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar
