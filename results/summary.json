@@ -1,5 +1,5 @@
 {
-  "candidates_not_published": 862,
+  "candidates_not_published": 914,
   "candidates_not_published_by_collection": {
     "AAFS": 2,
     "AFFS": 2,
@@ -48,6 +48,7 @@
     "SJOFS": 41,
     "SJVFS": 76,
     "SKSFS": 1,
+    "SKVFS": 52,
     "SSMFS": 3,
     "STAFS": 6,
     "STEMFS": 6,
@@ -62,18 +63,18 @@
   "candidates_not_published_by_status": {
     "confirmed_not_in_findings": 4,
     "consolidation": 1,
-    "historical": 476,
+    "historical": 498,
     "misread": 32,
     "no_per_candidate_record": 6,
     "not_yet": 8,
     "redirected": 39,
-    "superseded": 75,
-    "typo": 45,
+    "superseded": 91,
+    "typo": 48,
     "typo_consolidated_only": 1,
-    "unverified": 165,
+    "unverified": 176,
     "withdrawn_after_print_check": 10
   },
-  "candidates_total": 1249,
+  "candidates_total": 1319,
   "phase1": {
     "candidates_total": 83,
     "published_by_class": {
@@ -83,8 +84,8 @@
     "published_findings": 33
   },
   "published_by_class": {
-    "legacy": 134,
-    "live": 253
+    "legacy": 150,
+    "live": 255
   },
   "published_by_collection": {
     "AAFS": 10,
@@ -123,6 +124,7 @@
     "SJOFS": 1,
     "SJVFS": 61,
     "SKSFS": 1,
+    "SKVFS": 18,
     "SSMFS": 2,
     "STAFS": 1,
     "STEMFS": 3,
@@ -132,5 +134,5 @@
     "TSFS": 19,
     "TVFS": 4
   },
-  "published_findings": 387
+  "published_findings": 405
 }

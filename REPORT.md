@@ -3,28 +3,28 @@
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the page or the data, and no agency has been contacted.
 
-It covers Phase 1 (three collections, texts fetched on 9 December 2026) and Phase 2 batches 1–17 (eight
+It covers Phase 1 (three collections, texts fetched on 9 December 2026) and Phase 2 batches 1–19 (eight
 collections each in batches 1–3, seven in batch 4, ten in batch 5, twelve in batch 6, three in batch 7, five in
-batch 8, three each in batches 9 and 10 two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, and SJVFS in
-batch 17; batch 14, SKOLFS, gave no findings), with TSFS checked between batches 5 and 6. Batches
+batch 8, three each in batches 9 and 10 two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, SJVFS in
+batch 17 and SKVFS in batches 18–19; batch 14, SKOLFS, gave no findings), with TSFS checked between batches 5 and 6. Batches
 7–10 are the county boards' collections, checked against dated lists of regulations in force, often with large
 gaps. Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **387 references to SFS law that is no longer in force**, in 235 regulations. Each was checked against the current
+- **405 references to SFS law that is no longer in force**, in 253 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **253 are in provisions that still apply** (167 regulations). These are editorial errors that the agency can fix
+  - **255 are in provisions that still apply** (169 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **134 are in regulations that serve a scheme or act that has ended** (68 regulations). Here the question is
+  - **150 are in regulations that serve a scheme or act that has ended** (84 regulations). Here the question is
     rather whether the regulation is still needed.
-- **45 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **48 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
 - **5 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   published Phase 2 finding was withdrawn.
-- Candidates reviewed: 1,247 from the scanner and two found by hand (counts per collection in
+- Candidates reviewed: 1,317 from the scanner and two found by hand (counts per collection in
   [RAPPORT.md](RAPPORT.md)). Unpublished candidates include transitional provisions, provisions already amended, references
   redirected by a rule in SFS, law that enters into force after 28 October 2026 and items still awaiting
   verification.
@@ -89,12 +89,18 @@ gaps. Phase 2 continues with the same method on more collections.
 | Försäkringskassan (FKFS) | 0 | 0 |
 | Åklagarmyndigheten (ÅFS) | 7 | 0 |
 | Statens jordbruksverk (SJVFS) | 16 | 45 |
+| Skatteverket (SKVFS) | 2 | 16 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
 issued under the 1988 act and ordinance on flammable and explosive goods (1988:868 and 1988:1145). Both were replaced
 on 1 September 2010 (SFS 2010:1011 and 2010:1075), but the regulations were never reissued and are still listed as
 in force. For these the question is whether to repeal or replace them rather than to fix a reference.
+
+Skatteverket (SKVFS, batches 18–19) has 18 findings: 16 in regulations tied to past tax years or to the old tax
+procedure (ten cite skattebetalningslagen (1997:483)) and two in provisions that still apply. SKVFS 2009:14 cites lagen
+(2001:182), repealed on 2 April 2026, and SKVFS 2014:9 cites mervärdesskattelagen (1994:200). Three findings wait
+for 2026 issues that could not be fetched.
 
 Jordbruksverket (SJVFS, batch 17) has 61 findings in 201 regulations. 45 are in regulations for ended schemes: older
 farm support, EU structural-fund programmes and EC market regulations that have since been replaced. The 16 in
@@ -242,10 +248,11 @@ amendment.
 | PTSFS | Post- och telestyrelsen | 31 (PTSFS 2020:4 and 2021:1 read in consolidated versions) | pts.se, texts fetched in a browser |
 | BOLFS | Bolagsverket | 12, with 7 amendments (list updated 3 September 2025) | bolagsverket.se, printed texts fetched in a browser |
 | SJVFS | Statens jordbruksverk | 201 base regulations in the register as of 30 June 2026 (ten read in part by OCR); amendments through September 2026 screened | jordbruksverket.se, printed issues fetched in a browser |
+| SKVFS | Skatteverket (with the older RSFS series) | 301 of 318 base regulations in the register as of 1 January 2026, with every listed amendment; the 18 issues from 2026 not read | 17 printed PDFs fetched in a browser; 284 from web.archive.org snapshots of Skatteverket's own PDFs |
 
-2,982 regulations in all, with 18,177 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
+3,283 regulations in all, with 19,764 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
 1,398, 1,758, 430, 485, 223, 402, 401, 251 and 81 in Phase 2 batches 1–13; 2,158 in TSFS; 64 more after the scanner
-fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; and 1,516 in batch 17, SJVFS). Those fixes (context of a citation, a number that belongs to a different act than the one
+fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; 1,516 in batch 17, SJVFS; and 1,587 in batches 18–19, SKVFS). Those fixes (context of a citation, a number that belongs to a different act than the one
 named, and bare "SFS" numbers) gave 89 more candidates, of which 7 findings and 3 misprints are published. The text read is the current wording: the agency's
 consolidated version if it covers the latest amendment, otherwise the base regulation followed by every amending
 regulation.
@@ -261,7 +268,9 @@ the lagar text collection where agency sites could not be read from the server (
 AGVFS is still skipped: lagar has only metadata and robots.txt disallows fetching the printed regulations.
 Jordbruksverket's printed regulations (SJVFS, batch 17) were fetched in a browser, because the PDF host's robots.txt
 disallows fetching them from the server. SKOLFS was also skipped because in-force status could not be established; 11 regulations
-with potential findings await browser checks. SKVFS awaits browser fetching; KKVFS and PTSFS (batch 12) and BOLFS (batch 13) were read from texts fetched in a
+with potential findings await browser checks. Skatteverket's firewall blocks automated requests, and also blocked the browser after a few dozen pages, so SKVFS
+(batches 18–19) was read from 17 printed PDFs fetched in a browser and from web.archive.org copies of Skatteverket's
+own PDFs (snapshot address and date recorded for each); copies on other sites were not used as evidence. KKVFS and PTSFS (batch 12) and BOLFS (batch 13) were read from texts fetched in a
 browser, because the sites block automated requests (see
 [docs/browser-queue.md](docs/browser-queue.md)).
 
@@ -313,7 +322,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 387 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
+All 405 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
 withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -327,7 +336,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** 77 collections out of 91, some only partially. AGVFS and SKOLFS were skipped (see above), and in
+- **A pilot.** 78 collections out of 91, some only partially. AGVFS and SKOLFS were skipped (see above), and in
   the shared HSLF-FS only Socialstyrelsen's own regulations were checked. Each finding needs to be read by someone
   at the agency before it is corrected.
 - **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
@@ -348,7 +357,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (387 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (405 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

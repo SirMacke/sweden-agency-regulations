@@ -1,8 +1,8 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 77 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 78 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13 samt 15–17
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13 samt 15–19
 i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5, tolv i omgång 6,
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
@@ -15,13 +15,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **387 hänvisningar till lag som inte längre gäller**, i 235 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **253 i bestämmelser som fortfarande tillämpas** (167 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **134 i föreskrifter som hör till en ordning som har upphört** (68 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **45 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **405 hänvisningar till lag som inte längre gäller**, i 253 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **255 i bestämmelser som fortfarande tillämpas** (169 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **150 i föreskrifter som hör till en ordning som har upphört** (84 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **48 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8, SKVFS 70. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -114,17 +114,18 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | PTSFS | Post- och telestyrelsen | Alla 31 gällande grundföreskrifter; PTSFS 2020:4 och 2021:1 lästes i konsoliderad lydelse | pts.se, texter hämtade i webbläsare |
 | BOLFS | Bolagsverket | Alla 12 gällande grundföreskrifter enligt förteckningen uppdaterad den 3 september 2025 samt sju ändringsförfattningar | bolagsverket.se, tryckta texter hämtade i webbläsare |
 | SJVFS | Statens jordbruksverk | 201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår. | jordbruksverket.se och jvdoc.sharepoint.com, tryckta texter hämtade i webbläsare |
+| SKVFS | Skatteverket (inklusive RSFS) | 301 av 318 grundförfattningar i regelförteckningen per den 1 januari 2026; 18 författningar från 2026 har inte lästs. | skatteverket.se, tryckta PDF:er hämtade i webbläsare och via web.archive.org (arkiverade kopior av Skatteverkets egna PDF:er); vissa äldre texter lästes som myndighetens webbtext |
 
-Sammanlagt 2 982 föreskrifter med 18 177 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 respektive 1 516 i omgång 15–17) och 1 247 kandidater från skannern.
+Sammanlagt 3 283 föreskrifter med 19 764 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 och 1 516 i omgång 15–17 samt 1 587 i omgång 18–19) och 1 317 kandidater från skannern.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 249 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 319 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS har ännu inte granskats. Där innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverkets tryckta föreskrifter kunde i omgång 17 hämtas via webbläsare.
 SKOLFS hoppades över eftersom det inte gick att fastställa
-vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS väntar på hämtning med webbläsare (se [docs/browser-queue.md](docs/browser-queue.md)).
+vilka föreskrifter som gäller. Elva föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
 inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
 
@@ -166,7 +167,9 @@ inga fynd som gällande. Särskilda naturvårdsregister och lokala trafikföresk
    Ett ytterligare möjligt tryckfel i 03FS 2002:57 kunde inte kontrolleras i den tryckta texten. I omgång 17
    behölls 61 fynd och en felskrivning; 19 kandidater kunde inte verifieras på grund av ofullständigt
    underlag om hänvisningsregler och fyra var avsiktliga hänvisningar till äldre stödåtaganden. Ytterligare
-   fyra OCR-baserade kandidater saknade positiv kontroll av tryckt text.
+   fyra OCR-baserade kandidater saknade positiv kontroll av tryckt text. I omgång 18–19 behölls 18 fynd
+   och tre felskrivningar i SKVFS. Nio hänvisningar kunde inte verifieras mot tryck; tre kandidater hålls
+   tillbaka i väntan på upphävandebestämmelserna i SKVFS 2026:11 respektive 2026:16 (en av dem saknar också tryckt PDF).
 4. **Bevis.** Varje bekräftat fynd skrivs som Lean 4-kod. Lean-kärnan kontrollerar att de citerade orden innehåller
    lagens nummer och att lagen (eller paragrafen) inte gäller enligt strukturen. Kärnan och strukturen är Gustav
    Fredriksons, återanvända oförändrade (fäst vid commit `7f2ef8a`).
@@ -244,6 +247,11 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 Omgång 17 gav 61 fynd i SJVFS: 16 i bestämmelser som fortfarande tillämpas och 45 i föreskrifter för
 äldre ordningar, främst jordbruksstöd och EG:s äldre marknadsordningar. Ett felskrivet SFS-nummer
 redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverage.md](docs/collections/batch17-coverage.md).
+
+Omgång 18–19 gav 18 fynd i SKVFS: två i bestämmelser som fortfarande tillämpas (identitetskort och
+kassakvitton) och 16 i föreskrifter för äldre ordningar, främst tidigare taxeringsår och skattetabeller.
+Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskrivs i
+[docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md).
 
 <!-- FINDINGS-TABLE -->
 | Samling | Gällande lydelse, fel | Föreskrift för upphörd ordning |
@@ -325,6 +333,7 @@ redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverag
 | Konkurrensverket (KKVFS) | 0 | 0 |
 | Post- och telestyrelsen (PTSFS) | 0 | 0 |
 | Bolagsverket (BOLFS) | 4 | 0 |
+| Skatteverket (SKVFS, RSFS) | 2 | 16 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -583,6 +592,8 @@ redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverag
 | P2-SJVFS-129 | SJVFS 2019:75 | 9 kap. 1 § | förordningen (2018:1939) | 2026-05-15 | SFS 2026:311 | I 9 kap. 1 § hänvisas till Förordning (2018:1939) om invasiva främmande arter, som upphörde att gälla 2026-05-15 genom 2026:311. Offentliga kontrollavgifter är en fortsatt reglerad verksamhet; nuvarande lydelse omtryckt 2025. |
 | P2-SJVFS-131 | SJVFS 2021:47 | 3 kap. 3 § | 8 kap. 28 § förordningen (2015:406) | 2023-01-01 | SFS 2022:1826 | I 3 kap. 3 § hänvisas till Förordning (2015:406) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2023-01-01 genom 2022:1826. Bestämmelsen hänvisar i presens till 8 kap. 28 § i upphävd förordning som grund för en aktuell definition; senare bestämmelser för stöd som beviljats före 2023 är inte generell omdirigering. |
 | P2-SJVFS-137 | SJVFS 2023:30 | 1 kap. 3 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | I 1 kap. 3 § hänvisas till Mervärdesskattelag (1994:200), som upphörde att gälla 2023-07-01 genom 2023:200. Avgifter på utsädesområdet; senaste omtryck 2026. |
+| P2-SKVFS-32 | SKVFS 2009:14 | 1 § | lagen (2001:182) | 2026-04-02 | SFS 2026:126 | Definitionen av make, barn, föräldrar och vårdnadshavare hänvisar till 2 kap. 3 § 10 lagen (2001:182), som upphävdes den 2 april 2026 genom 2026:126. Hänvisningen kvarstår i SKVFS 2021:9 och avser alltjämt identitetskort. |
+| P2-SKVFS-63 | SKVFS 2014:9 | 7 kap. 1 § | mervärdesskattelagen (1994:200) | 2023-07-01 | SFS 2023:200 | Undantaget från vissa uppgifter på kassakvittot hänvisar till mervärdesskattelagen (1994:200), upphävd den 1 juli 2023 genom 2023:200. Hänvisningen kvarstår i omtrycket SKVFS 2021:17 och gäller ett fortsatt kassaregisterkrav. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -722,6 +733,22 @@ redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverag
 | P2-SJVFS-120 | SJVFS 2012:17 | lagen (2007:1092) | 2017-01-01 | I Bilagor, ansökningsblanketter hänvisas till Lag (2007:1092) om upphandling inom områdena vatten, energi, transporter och posttjänster, som upphörde att gälla 2017-01-01 genom 2016:1146. Äldre stödprogram för vattenbruk och fiske; upphandlingshänvisning i blankettens vägledning. |
 | P2-SJVFS-124 | SJVFS 2015:40 | förordningen (2015:610) | se anm. | I 1 § hänvisas till Förordning (2015:610) om en särskild åtgärd för att stödja jordbrukare inom sektorn för animalieproduktion, som upphörde att gälla 2017-01-01. SJVFS 2016:10 återger hela lydelsen; tidsbegränsad stödordning för utbetalningar 2015 och 2016. Lean-katalogens time_limits.csv anger upphörande 2017-01-01, men avslutsklausulen saknas i lokala lagtexten. |
 | P2-SJVFS-126 | SJVFS 2017:4 | förordningen (2016:1368) | se anm. | I 1 § hänvisas till Förordning (2016:1368) om extraordinärt anpassningsstöd till mjölkproducenter, som upphörde att gälla 2018-01-01. 2016:1368 upphörde vid utgången av 2017; äldre stöd sparas. |
+| P2-SKVFS-17 | SKVFS 2006:19 | 18-21 §§ lagen (2001:1227) | 2012-01-01 | Definitionen av SRU-uppgifter hänvisar till 3 kap. 5, 7–9 c, 14 och 18–21 §§ lagen (2001:1227) om självdeklarationer och kontrolluppgifter, upphävd den 1 januari 2012 genom 2011:1244. Samma hänvisning finns i den nya lydelsen enligt SKVFS 2009:10; det äldre deklarationsregelverket avser 2013 och tidigare års taxeringar. |
+| P2-SKVFS-21 | SKVFS 2007:10 | 2 kap. 1 § lagen (2001:181) | 2026-04-02 | Definitionen av beskattningsdatabasen hänvisar till 2 kap. 1 § lagen (2001:181), som upphävdes den 2 april 2026 genom 2026:125. Föreskrifterna avser fastighetstaxeringen 2008. |
+| P2-SKVFS-34 | SKVFS 2009:28 | 8 kap. 4 § skattebetalningslagen (1997:483) | 2012-01-01 | De särskilda skattetabellerna för sjukpenning m.m. för beskattningsåret 2010 fastställs med hänvisning till 8 kap. 4 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-36 | SKVFS 2009:29 | 8 kap. 5 § skattebetalningslagen (1997:483) | 2012-01-01 | De särskilda skattetabellerna för sjömän för beskattningsåret 2010 fastställs med hänvisning till 8 kap. 5 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-38 | SKVFS 2009:32 | 8 kap. 1 § skattebetalningslagen (1997:483) | 2012-01-01 | De allmänna skattetabellerna för beskattningsåret 2010 fastställs med hänvisning till 8 kap. 1 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-40 | SKVFS 2010:3 | 10 kap. 33 § skattebetalningslagen (1997:483) | 2012-01-01 | Tillämpningsområdet för elektronisk inlämning av periodisk sammanställning hänvisar till 10 kap. 33 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Föreskriften kompletterar det äldre skattebetalningsregelverket. |
+| P2-SKVFS-42 | SKVFS 2010:13 | 8 kap. 15 § skattebetalningslagen (1997:483) | 2012-01-01 | Värdetabellen för bostadsförmån för beskattningsåret 2011 fastställs enligt 8 kap. 15 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Tabellen avser ett äldre beskattningsår. |
+| P2-SKVFS-44 | SKVFS 2010:14 | 8 kap. 4 § skattebetalningslagen (1997:483) | 2012-01-01 | De särskilda skattetabellerna för sjukpenning m.m. för beskattningsåret 2011 fastställs med hänvisning till 8 kap. 4 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-46 | SKVFS 2010:15 | 8 kap. 5 § skattebetalningslagen (1997:483) | 2012-01-01 | De särskilda skattetabellerna för sjömän för beskattningsåret 2011 fastställs med hänvisning till 8 kap. 5 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-47 | SKVFS 2010:16 | 8 kap. 8 § första stycket 3 skattebetalningslagen (1997:483) | 2012-01-01 | Skatteavdrag från sjöinkomst som utgör engångsbelopp för beskattningsåret 2011 regleras genom hänvisning till 8 kap. 8 § första stycket 3 skattebetalningslagen (1997:483), upphävd den 1 januari 2012 genom 2011:1244. Regeln avser ett äldre beskattningsår. |
+| P2-SKVFS-48 | SKVFS 2010:17 | 8 kap. 8 § första stycket 3 skattebetalningslagen (1997:483) | 2012-01-01 | Skatteavdrag från engångsbelopp för beskattningsåret 2011 regleras genom hänvisning till 8 kap. 8 § första stycket 3 skattebetalningslagen (1997:483), upphävd den 1 januari 2012 genom 2011:1244. Regeln avser ett äldre beskattningsår. |
+| P2-SKVFS-50 | SKVFS 2010:18 | 8 kap. 1 § skattebetalningslagen (1997:483) | 2012-01-01 | De allmänna skattetabellerna för beskattningsåret 2011 fastställs med hänvisning till 8 kap. 1 § skattebetalningslagen (1997:483), som upphävdes den 1 januari 2012 genom 2011:1244. Bestämmelsen avser ett äldre beskattningsår. |
+| P2-SKVFS-59 | SKVFS 2013:10 | 19 kap. 2 § fastighetstaxeringslagen (1979:1152) | se anm. | Referensgrupper inför den allmänna fastighetstaxeringen av småhusenheter 2015 anges med hänvisning till 19 kap. 2 § fastighetstaxeringslagen (1979:1152), som upphävdes den 1 mars 2016 genom 2016:2. Regeln rör förberedelsearbetet för ett tidigare taxeringsår. |
+| P2-SKVFS-62 | SKVFS 2013:19 | 20 § lotterilagen (1994:1000) | 2019-01-01 | Undantaget från kassaregisterskyldighet under åren 2014 och 2015 hänvisar till 20 § lotterilagen (1994:1000), upphävd den 1 januari 2019 genom spellagen (2018:1138). Föreskriften avser ett avslutat tidsbegränsat undantag. |
+| P2-SKVFS-64 | SKVFS 2014:12 | 19 kap. 2 § fastighetstaxeringslagen (1979:1152) | se anm. | Referensgrupper inför den förenklade fastighetstaxeringen av hyreshus- och ägarlägenhetsenheter 2016 anges med hänvisning till 19 kap. 2 § fastighetstaxeringslagen (1979:1152), som upphävdes den 1 mars 2016 genom 2016:2. Regeln rör förberedelsearbetet för ett tidigare taxeringsår. |
+| P2-SKVFS-66 | SKVFS 2015:12 | 20 § lotterilagen (1994:1000) | 2019-01-01 | Undantaget från kassaregisterskyldighet under åren 2016 och 2017 hänvisar till 20 § lotterilagen (1994:1000), upphävd den 1 januari 2019 genom spellagen (2018:1138). Föreskriften avser ett avslutat tidsbegränsat undantag. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -772,6 +799,9 @@ redovisas separat. Urval och luckor beskrivs i [docs/collections/batch17-coverag
 | LST24 | 24FS 2011:10 | Beslut och Gällande bestämmelser | Miljöbalken anges som 1998:888 både under Beslut och Gällande bestämmelser; 1998:888 är en ändringsförordning till instruktionen för Sjöfartsverket. Rätt nummer är 1998:808. Enligt länsstyrelsens regelförteckning per den 31 december 2025; publiceringar till och med oktober 2026 har granskats. |
 | PTSFS | PTSFS 2026:1 | 9 kap., allmänt råd till 1 § | Det allmänna rådet hänvisar till 9 kap. 19 § lagen (2002:482) om elektronisk kommunikation. Lagens korrekta SFS-nummer är 2022:482, vilket anges i 9 kap. 2 § och på andra ställen. |
 | BOLFS | BOLFS 2019:1 | rubrik | Den tryckta rubriken anger "3 § lagen (2010:1053) om auktorisation av patentombud". SFS 2010:1053 är förordningen med det namnet, inte lagen (2010:1052). Rubriken kallar alltså förordningen för lagen; ingressen anger korrekt förordningen (2010:1053). |
+| SKVFS | SKVFS 2016:14 | 5 § | I trycket står 1994:1229; rätt nummer är 1999:1229. |
+| SKVFS | SKVFS 2021:12 | 21 § | I trycket står 1993:119; rätt nummer är 1993:1199. |
+| SKVFS | SKVFS 2024:11 | 21 § | I trycket står 1993:119; rätt nummer är 1993:1199. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -787,11 +817,11 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 77 av 91 samlingar är granskade, vissa bara delvis. AGVFS och SKOLFS har ännu inte granskats (se ovan).
+- 78 av 91 samlingar är granskade, vissa bara delvis. AGVFS och SKOLFS har ännu inte granskats (se ovan).
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och
-  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–17 framgår av tabellen ovan. Länsstyrelsernas
+  1996:3 är delar av texten oläsliga på grund av teckenkodningen. Luckorna i omgångarna 5–19 framgår av tabellen ovan. Länsstyrelsernas
   regelförteckningar visar vilka föreskrifter som listades vid respektive tidpunkt, inte nödvändigtvis vilka som gäller i dag.
 - Den tryckta SiSUVFS 2024:1 finns bara som bild. Texten lästes i den konsoliderade versionen, och fyndet i 1 §
   kontrollerades visuellt i den tryckta PDF:en.
@@ -831,7 +861,8 @@ lagrumshänvisningar; 7, 105, 0 respektive 101 skannerkandidater). I omgång 11 
 (73 föreskrifter, 401 lagrumshänvisningar, 12 kandidater). I omgång 12 granskades KKVFS och PTSFS
 (34 föreskrifter, 251 lagrumshänvisningar, en kandidat). I omgång 13 granskades BOLFS
 (12 föreskrifter, 81 lagrumshänvisningar, åtta skannerkandidater). I omgång 17 granskades SJVFS
-(201 föreskrifter, 1 516 lagrumshänvisningar, 137 skannerkandidater).
+(201 föreskrifter, 1 516 lagrumshänvisningar, 137 skannerkandidater). I omgång 18–19 granskades SKVFS
+(301 föreskrifter, 1 587 lagrumshänvisningar, 70 skannerkandidater).
 Tid och kvot för alla omgångar redovisas i `docs/usage-log.md`.
 
 Det har inte gått att hitta någon offentlig uppgift om hur mycket tid myndigheterna lägger på att hålla hänvisningar

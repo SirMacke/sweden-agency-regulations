@@ -589,12 +589,12 @@
     "name": "Författningssamling – Skatteverket",
     "agency": "Skatteverket",
     "kind": "central",
-    "in_force": 14,
+    "in_force": 318,
     "in_force_is_estimate": true,
-    "estimate_method": "Medianen (14) av positiva antal beteckningar på centrala listsidor.",
-    "status": "not_checked",
-    "checked_scope": "",
-    "findings": 0,
+    "estimate_method": " 318 grundförfattningar enligt regelförteckningen per den 1 januari 2026; inte verifierat antal gällande i december.",
+    "status": "findings",
+    "checked_scope": "301 av 318 grundförfattningar (inklusive RSFS) i regelförteckningen per den 1 januari 2026; 18 författningar från 2026 har inte lästs. Tryckta PDF:er har hämtats i webbläsare och från arkiverade kopior av Skatteverkets egna PDF:er; vissa äldre texter lästes som myndighetens webbtext.",
+    "findings": 18,
     "url": "https://www4.skatteverket.se/rattsligvagledning/115.html?year=Alla"
   },
   {
