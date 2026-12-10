@@ -87,6 +87,7 @@ try {
   for (const job of jobs) {
     const host = new URL(job.url).host;
     const record = { url: job.url, downloads: [] };
+    if (job.reg) record.reg = job.reg;
     results.push(record);
     documentResponses = [];
     try {
@@ -166,7 +167,22 @@ try {
           if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Next page returned possible challenge; stopping host'); }
         }
       }
-      for (const link of job.downloadLinks || []) {
+      const linksToDownload = [...(job.downloadLinks || [])];
+      if (job.downloadPrinted) {
+        if (new URL(page.url).hostname !== 'www4.skatteverket.se' || !/^(RSFS|SKVFS) \d{4}:\d+$/.test(job.reg))
+          throw new Error('Unrecognised printed regulation job');
+        const normalise = s => {
+          const m = s.trim().match(/^(RSFS|SKVFS)\s+(\d{4})[:_]\s*(\d+)(?:\.pdf)?$/i);
+          return m ? `${m[1].toUpperCase()} ${m[2]}:${Number(m[3])}` : '';
+        };
+        const candidates = page.links.filter(a => new URL(a.href).pathname.toLowerCase().endsWith('.pdf'));
+        const exact = candidates.filter(a => normalise(a.text) === job.reg || normalise(decodeURIComponent(new URL(a.href).pathname.split('/').pop())) === job.reg);
+        const hrefs = [...new Set(exact.map(a => a.href))];
+        record.printedCandidates = candidates.map(a => ({text:a.text,href:a.href}));
+        if (hrefs.length === 1) linksToDownload.push({href:hrefs[0],name:job.downloadPrinted});
+        else record.printedMissing = hrefs.length ? 'ambiguous exact printed PDF links' : 'no exact printed PDF link';
+      }
+      for (const link of linksToDownload) {
         if (new URL(link.href).origin !== new URL(page.url).origin)
           throw new Error('Download link is not same-origin; inspect its host separately');
         // SKOLFS exposes its printed files through a public, script-backed PDF

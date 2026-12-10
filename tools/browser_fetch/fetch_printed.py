@@ -88,6 +88,8 @@ def main():
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--pdftotext", default="pdftotext")
     parser.add_argument("--local-only", action="store_true")
+    parser.add_argument("--save-incomplete-parts", action="store_true",
+                        help="Retain readable parts separately when the full base/amendments set is incomplete")
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8-sig"))
     out = Path(__file__).resolve().parents[2] / "incoming" / manifest["collection"]
@@ -122,6 +124,12 @@ def main():
                 except Exception as error:
                     failures.append(f"{part['reg']}: {error}")
             if len(texts) != len(parts):
+                if args.save_incomplete_parts and texts:
+                    (out / "partial").mkdir(exist_ok=True)
+                    for role, extracted in texts:
+                        part_reg = reg if role == "base" else role
+                        filename = part_reg.replace(" ", "-").replace(":", "-") + ".txt"
+                        (out / "partial" / filename).write_text(extracted, encoding="utf-8", newline="\n")
                 continue
             filename = "txt/" + reg.replace(" ", "-").replace(":", "-") + ".txt"
             combined = texts[0][1]
@@ -143,6 +151,8 @@ def main():
              manifest["basis"], "", f"Base regulations listed: {len(manifest['documents'])}; complete texts: {len(docs)}; PDFs fetched: {len(pdfs)}; image-only: {len(scans)}.",
              "Text extracted with `pdftotext -enc UTF-8 -layout`; no PDFs committed.",
              "Image-only: " + (", ".join(scans) or "none"), "Failures: " + ("; ".join(failures) or "none")]
+    if args.save_incomplete_parts:
+        notes[-1] = f"Missing/failed parts: {len(failures)} (see printed-status.csv where supplied). Incomplete readable parts retained separately in partial/."
     (out / "NOTES.md").write_text("\n".join(notes) + "\n", encoding="utf-8")
     print("\n".join(notes))
     return int(bool(failures or scans))

@@ -33,6 +33,13 @@ def save_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def write_csv(path, fields, rows):
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
 def skvfs_map(capture):
     pages = json.loads(capture.read_text(encoding="utf-8-sig"))
     page = next(p for p in pages if p["url"] == LISTING_SKVFS)
@@ -74,7 +81,11 @@ def main():
     else:
         rows = read_csv(ROOT / "docs/collections/skvfs-register-2026.csv")
         listing = LISTING_SKVFS
-        basis = "Official 1 Jan 2026 register; 58 physical pages in the regulations PDF, independently re-extracted. Not a claim of current validity at year-end."
+        basis = ("Official 1 Jan 2026 register, not a claim of current validity at year-end. "
+                 "Register source: https://www4.skatteverket.se/download/18.6f00682e19bc649f228eec0/1769777398215/F%C3%B6rteckning%20enligt%2018%20c%20%C2%A7%202026%20f%C3%B6reskrifter.pdf "
+                 "(415210 bytes; SHA256 a853f4c26e45fe6606ce7d9fb33b88c67074b1eee79e06582d27da15f51d9d30). "
+                 "Verified 58 physical pages despite last printed page label 58(113); re-extraction exactly matches register-2026.txt. "
+                 "Direct robots.txt returned Request Rejected in run 1; the dedicated browser was used to follow ordinary PDF links.")
         mapping = skvfs_map(args.listing_capture)
         if args.make_jobs:
             jobs = [{"url": mapping[row["reg"]][0], "reg": row["reg"], "downloadPrinted": pdfname(row["reg"])}
@@ -83,10 +94,29 @@ def main():
             print(f"Matched {len(jobs)} of {len(rows)} issue numbers to all-years listing")
             return
         urls = {}
+        details = {}
         for result_file in args.detail_results:
             for result in json.loads(result_file.read_text(encoding="utf-8-sig")):
+                details[result["reg"]] = result
                 if result.get("downloads"):
                     urls[result["reg"]] = result["downloads"][0]["href"]
+        out = ROOT / "incoming/SKVFS"
+        status = []
+        for row in rows:
+            reg = row["reg"]
+            result = details.get(reg, {})
+            state = ("downloaded" if reg in urls else result.get("error") or result.get("printedMissing")
+                     or ("not yet visited" if reg in mapping else "not found in all-years listing"))
+            status.append({"reg": reg, "detail_url": mapping.get(reg, [""])[0], "pdf_url": urls.get(reg, ""), "status": state})
+        write_csv(out / "printed-status.csv", ["reg", "detail_url", "pdf_url", "status"], status)
+        pages = json.loads(args.listing_capture.read_text(encoding="utf-8-sig"))
+        page = next(p for p in pages if p["url"] == LISTING_SKVFS)
+        changes = []
+        for link in page["links"]:
+            match = re.match(r"\s*SKVFS\s+2026[:_]\s*(\d+)", link["context"], re.I)
+            if match:
+                changes.append({"reg": f"SKVFS 2026:{int(match[1])}", "title": link["text"], "url": link["href"]})
+        write_csv(out / "2026-listing.csv", ["reg", "title", "url"], changes)
 
     def part(row):
         reg = row["reg"]
