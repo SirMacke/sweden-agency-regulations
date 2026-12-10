@@ -29,3 +29,11 @@ Overrides, keep (53 + 2):
   archive through October 2026 was screened, the same standard as every other collection.
 
 Batch 10 result: 48 confirmed (live) and 7 typos to publish.
+
+## Update, batch 15 (browser fetch)
+
+P2-LST22-44 (22FS 1991:5 6 §, 1989:364): the printed text is now readable (browser fetch, `incoming/LST22`), and the
+print check is positive. Same legal question and list date as the other 1989:364 items kept above, so it is
+published as confirmed/live. Batch 15 found no other publishable item: the 23 Halland candidates are withheld by list
+age, and the new Värmland (OCR) and Västernorrland texts gave no candidates (the older texts name statutes without
+SFS numbers).

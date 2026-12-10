@@ -2,7 +2,7 @@
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
-Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13
+Resultaten nedan omfattar pilotens första fas (tre samlingar, texter hämtade den 9 december 2026) och omgång 1–13 samt 15
 i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång 5, tolv i omgång 6,
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
@@ -15,13 +15,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **314 hänvisningar till lag som inte längre gäller**, i 188 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **225 i bestämmelser som fortfarande tillämpas** (148 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **315 hänvisningar till lag som inte längre gäller**, i 189 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **226 i bestämmelser som fortfarande tillämpas** (149 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **89 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
 - **42 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 6, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -103,10 +103,10 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | 07FS | Länsstyrelsen i Kronobergs län | 12 av 15 grundförfattningar i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
 | 08FS | Länsstyrelsen i Kalmars län | 59 av 147 grundförfattningar i regelförteckningen per den 31 december 2025, inklusive äldre beteckningar. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
 | 10FS | Länsstyrelsen i Blekinge län | 13 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; ett naturvårdsbeslut utelämnades. Vissa årsvisa regler avser 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning |
-| 13FS | Länsstyrelsen i Hallands län | 12 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
-| 17FS | Länsstyrelsen i Värmlands län | 35 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 13FS | Länsstyrelsen i Hallands län | 68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 17FS | Länsstyrelsen i Värmlands län | 47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | 21FS | Länsstyrelsen i Gävleborgs län | 23 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; en ändringstext saknas. | lansstyrelsen.se, tryckta författningar och regelförteckning |
-| 22FS | Länsstyrelsen i Västernorrlands län | 112 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024; ändringar 2025–2026 har sökts. Fem granskade grundförfattningar saknar fullständig ändringstext. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 22FS | Länsstyrelsen i Västernorrlands län | 147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
 | 24FS | Länsstyrelsen i Västerbottens län | 14 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; publiceringar till och med oktober 2026 har granskats, senare arkiv inte fullständigt tillgängligt. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | RFS | Riksdagsförvaltningen | 36 av 37 grundförfattningar i registret per den 1 oktober 2026; RFS 1988:1 finns bara som bild och kunde inte läsas. | riksdagen.se, tryckta och konsoliderade texter; en text från lagar |
 | STAFS | Swedac | Alla 37 gällande grundföreskrifter; två ändringar som träder i kraft först 2027 utelämnade. | regelverk.swedac.se, ändringsförfattningar och textversioner |
@@ -114,10 +114,10 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | PTSFS | Post- och telestyrelsen | Alla 31 gällande grundföreskrifter; PTSFS 2020:4 och 2021:1 lästes i konsoliderad lydelse | pts.se, texter hämtade i webbläsare |
 | BOLFS | Bolagsverket | Alla 12 gällande grundföreskrifter enligt förteckningen uppdaterad den 3 september 2025 samt sju ändringsförfattningar | bolagsverket.se, tryckta texter hämtade i webbläsare |
 
-Sammanlagt 2 591 föreskrifter med 16 171 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar) och 1 062 kandidater från skannern.
+Sammanlagt 2 694 föreskrifter med 16 498 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327 i omgång 15) och 1 085 kandidater från skannern.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 064 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 087 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
@@ -309,7 +309,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Länsstyrelsen i Hallands län (13FS) | 0 | 0 |
 | Länsstyrelsen i Värmlands län (17FS) | 0 | 0 |
 | Länsstyrelsen i Gävleborgs län (21FS) | 0 | 0 |
-| Länsstyrelsen i Västernorrlands län (22FS) | 48 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 49 | 0 |
 | Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
 | Riksdagsförvaltningen (RFS) | 4 | 0 |
 | Swedac (STAFS) | 1 | 0 |
@@ -546,6 +546,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-BOLFS-2 | BOLFS 2009:2 | 8 § | 10 § tredje stycket förvaltningslagen (1986:223) | 2018-07-01 | SFS 2017:900 | I 8 § hänvisas till 10 § tredje stycket förvaltningslagen (1986:223), som upphävdes den 1 juli 2018. Motsvarande regler om bekräftelse av handlingar finns i 21 § förvaltningslagen (2017:900). Punkt 3 i övergångsbestämmelserna till 2017:900 omfattar bara hänvisningar i annan lag eller förordning. |
 | P2-BOLFS-5 | BOLFS 2022:1 | 1 § | lagen (1995:1570) | 2021-01-01 | SFS 2020:665 | 1 § räknar upp lagen (1995:1570) om medlemsbanker bland de författningar som föreskrifterna om elektronisk ingivning gäller enligt. Lagen upphävdes den 1 januari 2021 genom SFS 2020:665. |
 | P2-BOLFS-6 | BOLFS 2022:1 | 1 § | lagen (2009:62) | 2017-08-01 | SFS 2017:630 | 1 § räknar även upp lagen (2009:62) om åtgärder mot penningtvätt och finansiering av terrorism, upphävd den 1 augusti 2017 genom lagen (2017:630) med samma namn. Övergångsbestämmelserna behåller den äldre lagen för överträdelser före ikraftträdandet. |
+| P2-LST22-44 | 22FS 1991:5 | 6 § | miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | 6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 

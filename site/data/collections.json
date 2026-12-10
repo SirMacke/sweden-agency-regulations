@@ -957,7 +957,7 @@
     "in_force_is_estimate": false,
     "estimate_method": "",
     "status": "checked_clean",
-    "checked_scope": "12 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; gällande status i dag är inte verifierad.",
+    "checked_scope": "68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad.",
     "findings": 0,
     "url": "https://www.lansstyrelsen.se/halland/om-oss/om-lansstyrelsen-i-hallands-lan/lanets-forfattningssamling.html"
   },
@@ -1087,7 +1087,7 @@
     "in_force_is_estimate": false,
     "estimate_method": "",
     "status": "checked_clean",
-    "checked_scope": "35 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden.",
+    "checked_scope": "47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst.",
     "findings": 0,
     "url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html"
   },
@@ -1113,8 +1113,8 @@
     "in_force_is_estimate": false,
     "estimate_method": "",
     "status": "findings",
-    "checked_scope": "112 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024; ändringar 2025–2026 har sökts. Fem granskade grundförfattningar saknar fullständig ändringstext.",
-    "findings": 48,
+    "checked_scope": "147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext.",
+    "findings": 49,
     "url": "https://www.lansstyrelsen.se/vasternorrland/om-oss/om-lansstyrelsen-i-vasternorrlands-lan/lanets-forfattningssamling.html"
   },
   {

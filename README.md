@@ -5,8 +5,8 @@ longer in force, with every confirmed finding proved in Lean 4. Built on Gustav 
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-So far 76 of the 91 regulation collections have been checked (2,591 regulations, 16,171 citations). They contain
-**314 references to law that is no longer in force**, in 188 regulations. **225** of them are in provisions that
+So far 76 of the 91 regulation collections have been checked (2,694 regulations, 16,498 citations). They contain
+**315 references to law that is no longer in force**, in 189 regulations. **226** of them are in provisions that
 still apply; the other 89 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
 repealed in 2018. The check also found 42 misprinted SFS numbers and 5 places where an agency's consolidated

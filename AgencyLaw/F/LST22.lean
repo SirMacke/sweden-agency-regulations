@@ -201,12 +201,16 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-S1", .refToInactive,
    ⟨"LST22", "22FS 1981:18", "3 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14b40/1755851672326/22fs1981-018-Skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20enligt%202%20kap%2064%20%C2%A7%20vattenlagen%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20N%C3%A4ssj%C3%B6%201:10,%20Ramsele%20socken,%20Sollefte%C3%A5%20kommun.pdf"⟩,
    "SFS1961:568", "1961:568",
-   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩,
+  ⟨"P2-LST22-44", .refToInactive,
+   ⟨"LST22", "22FS 1991:5", "6 §", "lagar 17d82d3, collected 2026-10-29/30; text fallback: 22FS 1991:5; listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1475e/1755850067234/22fs1991-005-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Forsmo%201:37%20i%20Sollefte%C3%A5%20kommun.pdf"⟩,
+   "miljöskyddsförordningen (1989:364)", "1989:364",
+   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
 ]
 
 /-- Every finding in LST22 holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 48 := by decide +kernel
+theorem count : findings.length = 49 := by decide +kernel
 
 end AgencyLaw.F.LST22
