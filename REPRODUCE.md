@@ -152,8 +152,7 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
    ```
 
    `import_verified.py` reads `work/C/verified.csv`; `add_findings.py` reads `work/C/citations.csv`, skips ids already
-   in `data/findings.csv` and appends the rest with `status=confirmed`. The Phase 1 spec files (including the
-   hand-written BFS spec and the later SOS-25) were not committed; `data/findings.csv` is the record. In Phase 1 the
+   in `data/findings.csv` and appends the rest with `status=confirmed`. The Phase 1 spec files (including the hand-written BFS spec and the later SOS-25) are kept in `data/specs/`; `data/findings.csv` is the record. In Phase 1 the
    print check came after this step, so the 10 findings it ruled out were kept in `data/findings.csv` with
    `status=withdrawn`, set by hand.
 

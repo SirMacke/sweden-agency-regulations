@@ -1,0 +1,11 @@
+BFS-1|BFS|BFS 2011:14|9 § (lydelse enligt BFS 2025:4)|live|Kunskapskrav för certifierade kontrollansvariga nämner den upphävda lagen om skyddsrum; ersatt av lagen (2026:440) om skyddsrum och skyddade utrymmen den 1 juni 2026.|2006:545
+BFS-2|BFS|BFS 2011:14|9 § (lydelse enligt BFS 2025:4)|live|Samma punktlista nämner den upphävda förordningen om skyddsrum; ersatt av förordningen (2026:443) om skyddsrum och skyddade utrymmen den 1 juni 2026.|2006:638
+BFS-3|BFS|BFS 2016:10|ingressen och 1 §|legacy|Föreskrifterna kompletterar förordningen (2016:880), som upphörde vid utgången av februari 2017 men fortsätter att gälla för ansökningar inlämnade senast 28 februari 2017. Fråga: behövs BFS 2016:10 fortfarande, eller kan den upphävas?|2016:880
+BFS-4|BFS|BOFS 1984:8|flera bestämmelser|legacy|Bostadsstyrelsens föreskrifter från 1984 (anges som gällande i Boverkets API). Hänvisar till bostadsfinansieringsförordningen (1974:946), upphävd 1992.|1974:946
+BFS-5|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till lagen (1960:690) om byggnadsminnen, upphävd 1989.|1960:690
+BFS-6|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till förordningen (1983:974), upphävd 2001.|1983:974
+BFS-7|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till lagen (1947:523), upphävd 1993.|1947:523
+BFS-8|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till förordningen (1978:384), upphävd 1992.|1978:384
+BFS-9|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till lagen (1982:1052), upphävd 1989.|1982:1052
+BFS-10|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till förordningen (1985:1119), upphävd 1993.|1985:1119
+BFS-11|BFS|BOFS 1984:8|flera bestämmelser|legacy|Hänvisar till lagen (1942:350).|1942:350

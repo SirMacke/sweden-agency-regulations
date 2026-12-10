@@ -8,5 +8,5 @@ rev = "7f2ef8aff53571d3ad2522aa53cec388c7ca513a"
 
 [[lean_lib]]
 name = "AgencyLaw"
-# one thread per Lean process, so builds fit under the 8 GB address-space cap (see README)
+# one thread per Lean process, so builds fit under the 16 GB address-space cap (see README)
 moreLeanArgs = ["-j1"]

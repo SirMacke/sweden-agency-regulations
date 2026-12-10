@@ -17,7 +17,7 @@ import logging
 from pypdf import PdfReader
 logging.getLogger('pypdf').setLevel(logging.ERROR)
 
-ROOT = Path("/home/t3/foreskrifter")
+ROOT = Path(__file__).resolve().parents[1]
 W = ROOT / "work" / "SOS"
 RAW = W / "raw"; TXT = W / "txt"
 RAW.mkdir(parents=True, exist_ok=True); TXT.mkdir(parents=True, exist_ok=True)

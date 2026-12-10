@@ -17,4 +17,4 @@ Started 2026-12-09 20:25 UTC. Baseline 63% of the weekly limit (T3). Budget: 15 
 
 Note: the first negative Lean test (a false finding against SweLaw.S.y2017) grew to 43 GB and stalled the server. Max killed it at 23:39 UTC. Replacement: `AgencyLaw/Test.lean`, negative tests on a tiny stub catalogue (not imported by AgencyLaw.lean). Built and passing under the 16 GB cap Max chose (10 Dec); now imported by AgencyLaw.lean.
 
-| 9. Printed-text check (Codex) | done: data/verified/print_check.csv, 36 yes / 11 no -> 10 findings withdrawn (BFS-4..11, FFFS-2, SOS-13); 32 confirmed, all proved |
+| 9. Printed-text check (Codex) | done: data/verified/print_check.csv, 36 yes / 11 no -> 10 findings withdrawn (BFS-4..11, FFFS-2, SOS-13); 32 confirmed, all proved (later: SOS-25 added, so 33 confirmed and 37 yes) |
