@@ -83,6 +83,11 @@ Note for the public page: the field has about 70 near-identical repos and many w
 main differentiators are the strict split between proved findings and unproved candidates, and the check of every
 published finding against the printed text. Keep both prominent on the page.
 
+- **Phase 2 gaps (from batch 1):** ELSÄK-FS and NFS were skipped because their listings need JavaScript and have no
+  documented open API; retry only via an official API or ask the agency (Phase 3). The SFS index has wrong chapter
+  structure for 2022:795, which gave a false `noArt` candidate; fix in tools/sfs_index.py or report upstream.
+- **Page refinement (Max):** more separation between the pipeline graphic and the map.
+
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
 
 - SirMacke starred GustavFredrikson/lean-swedish-law on 10 Dec.

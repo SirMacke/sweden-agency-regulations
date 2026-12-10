@@ -47,3 +47,18 @@ reasoning effort high.
 ## Public page design
 
 One Claude Fable 5.2 session (high effort), look and layout of `site/index.html` only, on 2026-12-10 (Max's rule: UI work only by Fable, one session). Data unchanged from Codex. Run: about 6.5 min, 125k tokens, 16 tool calls. Review images: `docs/review/site-2026-12-10-{light,dark}.png` (top 1,900 px of desktop and phone).
+
+## Phase 2 (started 10 Dec, ~01:30 CET; Max approved overnight work)
+
+| Date | Task | Agent | Notes |
+|---|---|---|---|
+| 2026-12-10 | batch 1: 10 collections fetched, scanned, verified, print-checked | Codex gpt-6.2-sol (high) | 8 done, 2 skipped (ELSÄK-FS, NFS: JavaScript listings); 209 regulations, 137 candidates, 43 confirmed + 1 typo, all print yes |
+| 2026-12-10 | repo structure: results/, SOURCE_COMMIT, CI | Codex | |
+| 2026-12-10 | README top, REPORT.md, REPRODUCE.md, RAPPORT updates | Claude Opus (high) | Max: Opus for anything important |
+| 2026-12-10 | Swedish wording review of the page | Codex | |
+| 2026-12-10 | page design v2–v4 | Claude Fable 5.2 (high), 3 sessions | v4 approved by Max |
+| 2026-12-10 | second review of batch 1 findings | Claude Opus (high) | |
+| 2026-12-10 | generalise publishing scripts for any collection | Codex | |
+
+VM meter: 66% at 00:55 UTC 10 Dec (Phase 1 baseline 63%).
+
