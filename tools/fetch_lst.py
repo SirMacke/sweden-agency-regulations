@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """County 18 c § lists; official PDF text, or lagar as a text fallback only.
-Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|12|14.
-Downloads cached in work/_batch7 and work/LSTxx/raw. For lagar official URL discovery,
+Run from any directory: .venv/bin/python -I tools/fetch_lst.py 01|03|04|06|07|08|12|14.
+Downloads cached in work/_batch7 or work/_batch8 and work/LSTxx/raw. For lagar official URL discovery,
 prepare work/_lagar at 17d82d3 as in docs/phase2-lagar-brief.md.
 Static HTML, including pre-rendered file-share state, supplies URLs; no private API.
 """
@@ -29,15 +29,21 @@ HOST = "https://www.lansstyrelsen.se"
 UA = "Mozilla/5.0 (compatible; research-crawler/0.1)"
 COLS = "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(",")
 INDEX = re.compile(r"(?m)^(\d{2}FS \d{4}:\d+)[ \t]*(\(ändringsförfattning\))?[^\n]*")
-DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31"}
+DATE = {"01":"2024-12-31", "12":"2025-12-31", "14":"2025-12-31", "03":"undated (posted 2025-02-06)", "04":"2025-12-31", "06":"2019-12-31", "07":"2025-12-31", "08":"2025-12-31"}
 LAST = 0
 ROBOTS = RobotFileParser()
 
 LIST_PDF = {
+    '03': HOST+'/download/18.5069148016f1ab4b8a31f654/1738846198422/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter.pdf',
+    '04': HOST+'/download/18.8a2d3da19bf0cc568b213b2/1769504968129/04FS%202026-2%20F%C3%B6rteckning%20%C3%B6ver%20f%C3%B6reskrifter%20och%20allm%C3%A4nna%20r%C3%A5d%20utf%C3%A4rdade%20av%20L%C3%A4nsstyrelsen%20i%20S%C3%B6dermanlands%20l%C3%A4n%20och%20som%20g%C3%A4ller%20den%2031%20december%202025.pdf',
+    '06': HOST+'/download/18.4a4eb7416faedec125b02b/1579871762878/L%C3%A4nsstyrelsen%20i%20J%C3%B6nk%C3%B6pings%20l%C3%A4ns%20f%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6rfattningar%20beslutade%20av%20L%C3%A4nsstyrelsen%20till%20och%20med%20den%2031%20december%202019%2006%20FS%202020.2%20.pdf',
+    '08': HOST+'/download/18.3dd45f8719c47a47e8223802/1770994485406/Regelf%C3%B6rteckning%20fr%C3%A5n%20den%2031%20december%202025.pdf',
+
     "01": HOST+"/download/18.4d4b5c5e193deb716c7ae917/1736948100143/01FS%202025-01.pdf",
     "12": HOST+"/download/18.3310b5dd19bfec8bd5d21963/1769768763748/Regelf%C3%B6rteckning%202026.pdf",
     "14": HOST+"/download/18.20bdd3211946e2c352323da3/1768920497162/F%C3%B6rteckning%20%C3%B6ver%20g%C3%A4llande%20f%C3%B6reskrifter%20beslutade%20av%20L%C3%A4nsstyrelsen%20i%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4n.pdf",
 }
+LIST07 = HOST+"/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling/regelforteckning.html"
 XLSX = HOST+"/download/18.3cbd77a19f96d2923420bd0/1794901814107/Register%20%C3%B6ver%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4ns%20f%C3%B6rfattningssamling.xlsx"
 ARCHIVE14=HOST+"/vastra-gotaland/om-oss/om-lansstyrelsen-vastra-gotaland/forfattningar/lanets-forfattningssamling-1922-2019.html"
 
@@ -91,6 +97,57 @@ def base_rows(code):
         for m in re.finditer(r"(?m)^\s*(\d{2}FS \d{4}:\d+)([^\n]*)\n([^\n]+)",text):
             r=num(m[1]); bases.setdefault(r,plain(m[3]))
             am[r].update(num(n) for n in re.findall(r"\d{2}FS \d{4}:\d+",m[2]))
+    elif code=="03":
+        # Table: one parenthesized FS per base, amendments in the right column.
+        matches=list(re.finditer(r"\(03FS\s+(\d{4}):\s*(\d+)\)", text))
+        for i,m in enumerate(matches):
+            r=f"03FS {m[1]}:{int(m[2])}"
+            block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            bases[r]=plain(block)[:200]
+            am[r].update(num(a) for a in re.findall(r"Ändrade genom\s+(03FS \d{4}:\d+)",block))
+            if r=="03FS 1992:9": am[r].add("03FS 1993:7")
+        bases.pop("03FS 2020:4",None)  # explicitly superseded
+        for m in re.finditer(r"Kungörelse \((\d{4} B nr\. \d+)\) ([^\n]+)",text):
+            bases["CLK "+m[1]]=m[2]
+    elif code=="04":
+        text=text[text.index("Kronologisk förteckning"):text.rindex("Sökordsförteckning")]
+        matches=list(re.finditer(r"(?m)^\s*\d{4}-\d{2}-\d{2}\s+04FS\s+(\d{4}):\s*(\d+)\s*",text))
+        for i,m in enumerate(matches):
+            r=f"04FS {m[1]}:{int(m[2])}"
+            block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            title=plain(block)
+            # The separately maintained nature register is outside this sample;
+            # retain expressly listed water-protection rules as in batch 7.
+            if re.search(r"naturreservat|naturvårdsområde|fågel-?\s*skyddsområde|säl-?\s*skyddsområde|strandskydd|naturminne",title,re.I) and not re.search(r"vattenskydd|grundvatten",title,re.I): continue
+            bases[r]=title[:200]
+            am[r].update(num(a) for a in re.findall(r"04FS\s+\d{4}:\d+",block))
+    elif code=="06":
+        # Latest located list is from 2019; no current status inferred from it.
+        # Table has older kungörelser, Dnr-only decisions and Ö-series identifiers.
+        pat=r"(?P<reg>06FS\s+\d{4}(?:\s+Ö)?:\s*\d+|F LK\s+\d{4}:\d+|\d{4}-\d{4}-\d{2}\s*\(R-län\))\s+(?:Saknr [^\n]+\s+)?(?:\d{4}-\d{2}-\d{2})"
+        matches=[m for m in re.finditer(pat,text) if not text[max(0,m.start()-4):m.start()].strip().endswith(";")]
+        for i,m in enumerate(matches):
+            r=num(re.sub(r"\s+"," ",m['reg']))
+            block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            if r=="06FS 2011:31": continue  # separately registered strandskydd
+            bases[r]=plain(block)[:200]
+            am[r].update(num(re.sub(r"\s+"," ",a)) for a in re.findall(r"06FS\s+\d{4}(?:\s+Ö)?:\s*\d+",block) if num(re.sub(r"\s+"," ",a))!=r and not a.endswith("2020:2"))
+        for r in set().union(*am.values()): bases.pop(r,None)
+    elif code=="07":
+        matches=list(re.finditer(r"(?m)^(Ändring )?(07FS \d{4}:\d+)\s*$",text))
+        last=None
+        for i,m in enumerate(matches):
+            r=num(m[2]); block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            if m[1]: am[last].add(r)
+            else: last=r; bases[r]=plain(block).split("Bemyndigande:")[0][:200]
+    elif code=="08":
+        matches=list(re.finditer(r"(?m)^(08FS \d{4}:\s*\d+|KLAK \d{4}(?: [AB])? nr \d+)[ \t]*(?:\((ändrings\w+)\))?[^\n]*",text))
+        last=None
+        for i,m in enumerate(matches):
+            r=num(m[1].replace(": ",":")); block=text[m.end():matches[i+1].start() if i+1<len(matches) else len(text)]
+            if m[2]: am[last].add(r); continue
+            if r=="08FS 2025:8": am["08FS 2021:11"].add(r); continue
+            last=r; bases[r]=plain(block).split("Bemyndigande:")[0][:200]
     else:
         matches=list(INDEX.finditer(text))
         last=None
@@ -120,6 +177,16 @@ def urls(code,bases,am):
         n=entry["number"]
         if n.startswith(code+"FS") and entry["files"]:
             paths[n]=(entry["files"][0]["url"],"")
+    if code in {"03","04","06","07","08"}:
+        # Exact designations in official filenames; only unique matches.
+        links=defaultdict(set)
+        for link in re.findall(r'"((?:https://www\.lansstyrelsen\.se)?/download/[^"<>]+?\.pdf)"',(WORK/f"{code}FS.html").read_text(),re.I):
+            link=urljoin(HOST,html.unescape(link)); name=unquote(link.rsplit("/",1)[-1])
+            m=re.search(rf"(?:^|\b){code}\s*FS\s*(\d{{4}})\s*[-:._ ]\s*0*(\d+)\b",name,re.I)
+            if not m: m=re.match(r"^(\d{4})[-:._ ]0*(\d+)\b",name)
+            if m: links[f"{code}FS {m[1]}:{int(m[2])}"].add(link)
+        for r,links_for_r in links.items():
+            if len(links_for_r)==1: paths[r]=(next(iter(links_for_r)),"")
     if code=="14":
         def norm_name(name):
             return re.sub(r"^(\d{4}-)0+(?=\d)",r"\1",name).casefold().replace(" m fl ", " med flera ")
@@ -168,9 +235,16 @@ def prepare(code):
     """Retrieve fixed, verified sources for this batch; cache the original documents."""
     WORK.mkdir(parents=True,exist_ok=True)
     ROBOTS.parse(get(HOST+"/robots.txt",WORK/"robots.txt",pdf=False,robots=False).decode().splitlines())
-    lst=WORK/f"{code}FS-forteckning.pdf"
-    content=get(LIST_PDF[code],lst)
-    lst.with_suffix(".txt").write_text(extract(content))
+    if code=="07":
+        lst=WORK/"07FS-forteckning.html"
+        content=get(LIST07,lst,pdf=False).decode()
+        content=re.sub(r"<script\b.*?</script>","",content,flags=re.S)
+        content=html.unescape(re.sub(r"<[^>]+>","\n",content))
+        lst.with_suffix(".txt").write_text("\n".join(x.strip() for x in content.splitlines() if x.strip()))
+    else:
+        lst=WORK/f"{code}FS-forteckning.pdf"
+        content=get(LIST_PDF[code],lst)
+        lst.with_suffix(".txt").write_text(extract(content))
     inventory=list(csv.DictReader((ROOT/"data/inventory.csv").open()))
     landing=next(r["url"] for r in inventory if r["prefix"]==code+"FS")
     get(landing,WORK/f"{code}FS.html",pdf=False)
@@ -186,6 +260,8 @@ def prepare(code):
         (WORK/"01-extra.json").write_text(json.dumps({"01FS 2024:20":[url,"Föreskrifter och allmänna råd om åtgärder mot penningtvätt och finansiering av terrorism"]}))
 
 def main(code):
+    global WORK
+    if code in {"03","04","06","07","08"}: WORK=ROOT/"work"/"_batch8"
     prepare(code)
     out=ROOT/"work"/f"LST{code}"
     for sub in ["raw","txt"]: (out/sub).mkdir(parents=True,exist_ok=True)
