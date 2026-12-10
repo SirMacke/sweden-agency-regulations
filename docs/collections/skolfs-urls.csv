@@ -1,0 +1,62 @@
+reg,kind,base_reg,url,url_verified
+SKOLFS 2010:29,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2010:29/pdf,yes
+SKOLFS 2011:191,amendment,SKOLFS 2010:29,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2011:191/pdf,no
+SKOLFS 2015:9,amendment,SKOLFS 2010:29,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2015:9/pdf,no
+SKOLFS 2024:660,amendment,SKOLFS 2010:29,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2024:660/pdf,no
+SKOLFS 2010:30,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2010:30/pdf,yes
+SKOLFS 2010:259,amendment,SKOLFS 2010:30,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2010:259/pdf,no
+SKOLFS 2011:192,amendment,SKOLFS 2010:30,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2011:192/pdf,no
+SKOLFS 2010:31,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2010:31/pdf,yes
+SKOLFS 2011:193,amendment,SKOLFS 2010:31,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2011:193/pdf,no
+SKOLFS 2025:439,amendment,SKOLFS 2010:31,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:439/pdf,no
+SKOLFS 2010:32,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2010:32/pdf,yes
+SKOLFS 2011:194,amendment,SKOLFS 2010:32,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2011:194/pdf,no
+SKOLFS 2019:21,amendment,SKOLFS 2010:32,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2019:21/pdf,no
+SKOLFS 2010:33,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2010:33/pdf,yes
+SKOLFS 2010:260,amendment,SKOLFS 2010:33,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2010:260/pdf,no
+SKOLFS 2011:195,amendment,SKOLFS 2010:33,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2011:195/pdf,no
+SKOLFS 2012:93,amendment,SKOLFS 2010:33,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2012:93/pdf,no
+SKOLFS 2011:155,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2011:155/pdf,yes
+SKOLFS 2012:25,amendment,SKOLFS 2011:155,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2012:25/pdf,no
+SKOLFS 2013:153,amendment,SKOLFS 2011:155,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2013:153/pdf,no
+SKOLFS 2014:54,amendment,SKOLFS 2011:155,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2014:54/pdf,no
+SKOLFS 2014:106,amendment,SKOLFS 2011:155,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2014:106/pdf,no
+SKOLFS 2011:157,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2011:157/pdf,yes
+SKOLFS 2012:5,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2012:5/pdf,no
+SKOLFS 2015:48,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2015:48/pdf,no
+SKOLFS 2019:8,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2019:8/pdf,no
+SKOLFS 2020:57,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2020:57/pdf,no
+SKOLFS 2022:17,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2022:17/pdf,no
+SKOLFS 2023:118,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2023:118/pdf,no
+SKOLFS 2024:614,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2024:614/pdf,no
+SKOLFS 2025:9,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:9/pdf,no
+SKOLFS 2025:433,amendment,SKOLFS 2011:157,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:433/pdf,no
+SKOLFS 2012:8,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2012:8/pdf,yes
+SKOLFS 2012:88,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2012:88/pdf,no
+SKOLFS 2013:150,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2013:150/pdf,no
+SKOLFS 2014:22,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2014:22/pdf,no
+SKOLFS 2016:52,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2016:52/pdf,no
+SKOLFS 2018:7,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2018:7/pdf,no
+SKOLFS 2020:58,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2020:58/pdf,no
+SKOLFS 2020:169,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2020:169/pdf,no
+SKOLFS 2021:30,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2021:30/pdf,no
+SKOLFS 2021:67,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2021:67/pdf,no
+SKOLFS 2022:18,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2022:18/pdf,no
+SKOLFS 2023:119,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2023:119/pdf,no
+SKOLFS 2024:682,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2024:682/pdf,no
+SKOLFS 2025:31,amendment,SKOLFS 2012:8,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2025:31/pdf,no
+SKOLFS 2013:137,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2013:137/pdf,yes
+SKOLFS 2015:50,amendment,SKOLFS 2013:137,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2015:50/pdf,no
+SKOLFS 2023:128,amendment,SKOLFS 2013:137,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2023:128/pdf,no
+SKOLFS 2013:151,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2013:151/pdf,yes
+SKOLFS 2016:56,amendment,SKOLFS 2013:151,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2016:56/pdf,no
+SKOLFS 2020:171,amendment,SKOLFS 2013:151,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2020:171/pdf,no
+SKOLFS 2021:32,amendment,SKOLFS 2013:151,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2021:32/pdf,no
+SKOLFS 2023:122,amendment,SKOLFS 2013:151,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2023:122/pdf,no
+SKOLFS 2024:684,amendment,SKOLFS 2013:151,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2024:684/pdf,no
+SKOLFS 2016:66,base,,https://skolfs.skolverket.se/api/document/GRUNDFORFATTNING/2016:66/pdf,yes
+SKOLFS 2017:3,amendment,SKOLFS 2016:66,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2017:3/pdf,no
+SKOLFS 2018:31,amendment,SKOLFS 2016:66,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2018:31/pdf,no
+SKOLFS 2019:17,amendment,SKOLFS 2016:66,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2019:17/pdf,no
+SKOLFS 2020:219,amendment,SKOLFS 2016:66,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2020:219/pdf,no
+SKOLFS 2026:61,amendment,SKOLFS 2016:66,https://skolfs.skolverket.se/api/document/ANDRINGSFORFATTNING/2026:61/pdf,no
