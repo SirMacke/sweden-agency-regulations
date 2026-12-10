@@ -10,30 +10,32 @@ SKOLFS 2009:6,1980:100,4,3,historical,,4 §,,"Grundförfattningen avser uttryckl
 SKOLFS 2009:7,1980:100,4,3,historical,,5 §,,"Grundförfattningen avser uttryckligen ett avslutat läsår 2008/09, 2009/10 eller 2010/11. Formell giltighet och eventuella senare ändringar ej fastställda."
 SKOLFS 2009:8,1980:100,4,3,historical,,2 §,,"Grundförfattningen avser uttryckligen ett avslutat läsår 2008/09, 2009/10 eller 2010/11. Formell giltighet och eventuella senare ändringar ej fastställda."
 SKOLFS 2009:9,1980:100,4,3,historical,,2 §,,"Grundförfattningen avser uttryckligen ett avslutat läsår 2008/09, 2009/10 eller 2010/11. Formell giltighet och eventuella senare ändringar ej fastställda."
-SKOLFS 2010:29,1992:394,1,6a,unverified,,1 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:30,1992:394,2,4,unverified,,1 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:30,1992:394,2,3,unverified,,2 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:31,1992:394,2,14,unverified,,1 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:31,1992:394,,,unverified,,2 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:32,1992:394,2,22,unverified,,1 och 5 §§,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:32,1992:394,2,24,unverified,,2 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:32,1996:1206,2,1c,unverified,,4 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:33,1992:394,2,26,unverified,,1 och 4 §§,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2010:33,1996:1206,2,1c,unverified,,3 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
+SKOLFS 2010:29,1992:394,1,6a,superseded,,1 §,2010:2039,1 § ändrades genom SKOLFS 2011:191 och senast SKOLFS 2024:660; hänvisar nu till 1 kap. 6 § gymnasieförordningen (2010:2039). SKOLFS 2015:9 ändrade bara 2 §.
+SKOLFS 2010:30,1992:394,2,4,superseded,,1 §,2010:2039,SKOLFS 2011:192 ersatte 1 § med en hänvisning till 5 kap. 1 och 2 §§ gymnasieförordningen (2010:2039). SKOLFS 2010:259 införde dessförinnan 2 a §.
+SKOLFS 2010:30,1992:394,2,3,superseded,,2 §,2010:2039,SKOLFS 2011:192 ersatte 2 § med en hänvisning till 5 kap. 5 och 6 §§ gymnasieförordningen (2010:2039).
+SKOLFS 2010:31,1992:394,2,14,superseded,,1 §,2010:2039,SKOLFS 2011:193 ersatte 1–4 §§; i gällande 1 § enligt SKOLFS 2025:439 anges bestämmelser i 5 kap. gymnasieförordningen (2010:2039).
+SKOLFS 2010:31,1992:394,,,superseded,,2 §,2010:2039,"SKOLFS 2011:193 ersatte 1–4 §§; gällande 2 § enligt SKOLFS 2025:439 hänvisar till 5 kap. 14, 20 och 22 §§ gymnasieförordningen (2010:2039)."
+SKOLFS 2010:32,1992:394,2,22,superseded,,1 och 5 §§,2010:2039,SKOLFS 2011:194 ersatte 1 § med hänvisning till 5 kap. 23 § gymnasieförordningen (2010:2039) och upphävde 5 §. SKOLFS 2019:21 ändrade endast 3 och 4 §§.
+SKOLFS 2010:32,1992:394,2,24,superseded,,2 §,2010:2039,SKOLFS 2011:194 ersatte 2 § med hänvisning till 5 kap. 25 § gymnasieförordningen (2010:2039); SKOLFS 2019:21 ändrade endast 3 och 4 §§.
+SKOLFS 2010:32,1996:1206,2,1c,superseded,,4 §,,"SKOLFS 2011:194 upphävde gamla 4 §, omnumrerade gamla 3 § till 4 § och gav den ny lydelse. SKOLFS 2019:21 gav nya 4 § ännu en lydelse utan hänvisningen."
+SKOLFS 2010:33,1992:394,2,26,superseded,,1 och 4 §§,2010:2039,SKOLFS 2011:195 ersatte 1 § med hänvisning till 5 kap. 27 § gymnasieförordningen (2010:2039) och upphävde 4 §. SKOLFS 2010:260 ändrade gamla 2 §; SKOLFS 2012:93 ändrade nya 3 §.
+SKOLFS 2010:33,1996:1206,2,1c,superseded,,3 §,,SKOLFS 2011:195 upphävde gamla 3 § och gav gamla 2 § beteckningen 3 § och ny lydelse. SKOLFS 2012:93 ersatte den nya 3 §; hänvisningen återinfördes inte.
+SKOLFS 2010:33,2010:2039,15,2,historical,,ingress,,"Hänvisningen finns endast i ingresserna till SKOLFS 2011:195 och 2012:93, som uppger dåvarande bemyndigande; inte i någon materiell bestämmelse. Skannern klassade den senare ingressen som live."
 SKOLFS 2011:123,2010:2039,13,23,superseded,,1 och 14 §§,,1 § saknar hänvisningen i indexerad senaste lydelse t.o.m. SKOLFS 2025:435; 14 § upphävd genom SKOLFS 2013:149. Gällande författning enligt https://www.skolverket.se/styrning-och-ansvar/anordna-utbildning/administrera-betygsdokument/registrera-och-utforma-betyg. Tryck ej kontrollerat.
 SKOLFS 2011:123,1983:28,,,superseded,,2 §,,2 § hänvisar till 24 kap. 8 och 9 §§ skollagen i indexerad senaste lydelse t.o.m. SKOLFS 2025:435 i stället för 1983:28. Gällande författning enligt https://www.skolverket.se/styrning-och-ansvar/anordna-utbildning/administrera-betygsdokument/registrera-och-utforma-betyg. Tryck ej kontrollerat.
 SKOLFS 2011:123,2000:832,,2,superseded,,7 §,,7 § hänvisar i SKOLFS 2025:30 till EU-förordning 910/2014 i stället för 2000:832 enligt indexerad text. Tryck ej kontrollerat.
-SKOLFS 2011:155,2010:253,,,unverified,,1 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2011:157,1983:28,,,unverified,,2 §,,"In force not established; giltighet och aktuell lydelse ej fastställda. Gällande författning enligt https://www.skolverket.se/styrning-och-ansvar/anordna-utbildning/administrera-betygsdokument/registrera-och-utforma-betyg, men aktuell lydelse i 2 § ej verifierad."
+SKOLFS 2011:155,2010:253,,,superseded,,1 §,2011:1108,"SKOLFS 2012:25 ersatte 1 § med hänvisning till 6 kap. förordningen (2011:1108) om vuxenutbildning. SKOLFS 2013:153, 2014:54 och 2014:106 ändrade inte 1 §."
+SKOLFS 2011:157,1983:28,,,superseded,,2 §,2010:800,"SKOLFS 2020:57 ersatte 2 § med hänvisning till 24 kap. 8 § skollagen (2010:800); SKOLFS 2023:118 behöll hänvisningen. Senare SKOLFS 2024:614, 2025:9 och 2025:433 ändrade inte 2 §."
 SKOLFS 2012:102,1985:1100,,,historical,,2 och 4 §§,,2 och 4 §§ i grundtexten skiljer uttryckligen mellan utbildningar enligt den gamla och den nya skollagen; hänvisningen avser tidigare utbildningsordning.
-SKOLFS 2012:8,2000:832,,2,unverified,,7 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2012:8,2010:800,21,23,unverified,,11 och 12 §§,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2012:8,2010:800,22,28,unverified,,13 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2013:137,2010:800,15,23,unverified,,5 §,,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2013:151,2010:800,21,19,unverified,,"bilaga 1, C",,In force not established; giltighet och aktuell lydelse ej fastställda.
-SKOLFS 2013:151,2010:800,21,20b,unverified,,"bilaga 1, 5",,In force not established; giltighet och aktuell lydelse ej fastställda.
+SKOLFS 2012:8,2000:832,,2,superseded,,7 §,,"7 § ändrades genom SKOLFS 2014:22 med bibehållen hänvisning, men SKOLFS 2018:7 tog bort den och SKOLFS 2025:31 hänvisar till artikel 3 i EU-förordning 910/2014. Ingen senare ändring är listad."
+SKOLFS 2012:8,2010:800,21,23,superseded,,11 och 12 §§,2010:800,SKOLFS 2016:52 omnumrerade 11 och 12 §§ till 12 och 13 §§. Hänvisningen ersattes av bestämmelser i 20 kap. skollagen i SKOLFS 2020:169; nuvarande 12 § enligt SKOLFS 2023:119 och 13 § enligt SKOLFS 2024:682 saknar den gamla hänvisningen.
+SKOLFS 2012:8,2010:800,22,28,superseded,,13 §,2010:800,SKOLFS 2016:52 omnumrerade 13 § till 11 § och ersatte hänvisningen med 20 kap. 44 § skollagen (2010:800). Ingen av de senare ändringarna ändrade nya 11 §.
+SKOLFS 2012:8,2010:800,21,20b,superseded,,"bilaga 1, 2 C",2010:800,Hänvisningen i bilaga 1 enligt SKOLFS 2013:150 och 2016:52 ersattes genom SKOLFS 2020:169 med 20 kap. 39 § skollagen. Nuvarande bilaga 1 (2 B) enligt SKOLFS 2024:682 hänvisar också till 20 kap. 39 §.
+SKOLFS 2013:137,2010:800,15,23,superseded,,5 §,2010:800,SKOLFS 2015:50 förlängde giltighetstiden; SKOLFS 2023:128 förlängde den till utgången av juni 2027 och ersatte 5 § med hänvisning till 15 kap. 24 § skollagen (2010:800).
+SKOLFS 2013:151,2010:800,21,19,superseded,,"bilaga 1, C",2010:800,"Bilaga 1 ändrades genom SKOLFS 2016:56 och 2020:171; den senare ersatte hänvisningen i 2 C med 20 kap. 36 § skollagen. SKOLFS 2021:32, 2023:122 och 2024:684 återinförde inte den gamla hänvisningen."
+SKOLFS 2013:151,2010:800,21,20b,superseded,,"bilaga 1, 5",2010:800,"Hänvisningarna i bilaga 1 avsnitt 2 C och 5 ersattes genom SKOLFS 2020:171 med 20 kap. 39 § skollagen; efter SKOLFS 2021:32, 2023:122 och 2024:684 finns inte hänvisningen till 21 kap. kvar."
 SKOLFS 2016:11,1971:235,,,historical,,3 kap. 5 och 9 §§,,Avsiktlig hänvisning till tidigare utfärdad behörighetsförklaring; punkt 15 i övergångsbestämmelserna till SFS 2011:326 bevarar sådana behörigheter.
-SKOLFS 2016:66,2011:185,12,9a,unverified,,1 §,,In force not established; giltighet och aktuell lydelse ej fastställda. Ändringsförslag 2026 från Regelrådets remissunderlag (https://www.regelradet.se/download/18.7ab7f3da19ddcd72910125a2/1778073617181/RR_2026_090f.pdf) visar fortsatt regelarbete; senare lydelse av 1 § behöver kontrolleras.
+SKOLFS 2016:66,2011:185,12,9a,superseded,,1 §,2011:185,"SKOLFS 2018:31 ersatte 1 § med hänvisning till 9 kap. 22 b och 12 kap. 12 b §§ skolförordningen (2011:185). SKOLFS 2017:3 ändrade inte 1 §; inte heller SKOLFS 2019:17, 2020:219 eller 2026:61."
 SKOLFS 2017:5,2011:185,11,9a,superseded,,1 §,,"1 § ersattes genom SKOLFS 2024:599 enligt indexerad text och hänvisar till 11 kap. 12 b §, inte 9 a §. Tryck ej kontrollerat."
 SKOLFS 2020:227,2014:854,4a,6,misread,,1 §,,"4 a kap. 6 § i SFS 2014:854 finns: lexifinas uppdelning har placerat den som kap-4/6~2.md. Kapitlets rubrik ligger i kap-4/18.md. Fel i SFS-indexet, inte i SKOLFS."
 SKOLFS 2020:92,2019:1266,,,historical,,10 §,,10 § avser uttryckligen punkterna 10 och 11 i övergångsbestämmelserna till ändringsförordningen SFS 2019:1266; anmälningstiden löpte ut 2020 enligt 9 §.
