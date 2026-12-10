@@ -96,6 +96,11 @@ hand will cost more than the scan itself.
 16. **Versioning (Max, 10 Dec, D11a):** the minor number marks a phase, patches mark batches and corrections within it.
    The batch releases v0.2.0, v0.3.0 and v0.4.0 were deleted and re-created on the same commits as v0.1.1, v0.1.2 and
    v0.1.3 (notes renamed in `docs/releases/`). v0.2.0 = end of Phase 2; v1.0.0 = settled method.
+17. **Codex verdicts, Opus checks the hard cases (Max, 10 Dec):** Max did not want to wait two days for the Claude
+   reset (item 15). Codex now gives the second-review verdicts from the evidence file
+   ([`docs/review-verdict-brief.md`](review-verdict-brief.md)); Opus reads only the verdict file and checks the
+   `low`/`medium` items, every drop or reclassification and every redirect question. Import, Lean build and site data
+   run on Codex; Opus edits the English notes. Claude meter 78% at 16:06 UTC on 10 Dec.
 
 ## Backlog (ideas only, not started)
 
