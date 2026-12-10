@@ -101,6 +101,10 @@ hand will cost more than the scan itself.
    ([`docs/review-verdict-brief.md`](review-verdict-brief.md)); Opus reads only the verdict file and checks the
    `low`/`medium` items, every drop or reclassification and every redirect question. Import, Lean build and site data
    run on Codex; Opus edits the English notes. Claude meter 78% at 16:06 UTC on 10 Dec.
+18. **Rest of Phase 2 and the next release (Max, 10 Dec, D1/D2):** everything the server can reach is published
+   (73 of 91 collections). The main thread fetches the open browser-queue rows (1–5, 12–23) on Max's PC and pushes
+   `browser-fetch/<date>` branches; this thread merges, checks and publishes them. v0.2.0 is released when the browser
+   queue is done; if it isn't done by 17 Dec 2026, a weekly roll-up v0.1.4 is released that day instead.
 
 ## Backlog (ideas only, not started)
 
