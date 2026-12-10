@@ -79,6 +79,13 @@ hand will cost more than the scan itself.
    have goes in `docs/browser-queue.md`; Max's main thread fetches it in his Chrome and pushes a
    `browser-fetch/<date>` branch for this thread to merge.
 11. **Claude budget:** stays near the logged stop point (~70%); bulk work on Codex (35% of its weekly limit).
+12. **Releases (Max, 10 Dec):** too many versions. No release per batch; findings go to `main` and the page
+   without one. Next release at a real milestone (end of Phase 2) or at most once a week, summarising all batches
+   since. Existing releases stay. See README, "Releases".
+13. **Page v6 (Max, 10 Dec):** stat grid (2×2 on phone), no "Pilot – inte granskad av jurist" line in the hero; the
+   caveat is one short clause ("Inte juridiskt granskat.") in the footer, and in the method section only if it fits;
+   roomier grouped findings list, consistent spacing. Colour: red stays for findings; Swedish blue (~#006AA7) as the
+   UI accent, yellow (~#FECC02) only as a thin accent; AA contrast in both themes; no flag, crown or agency logos. One Fable 5.2 pass on branch `design/v6`; deploy only after Max's OK on the composite.
 
 ## Backlog (ideas only, not started)
 
@@ -86,6 +93,10 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
 
 - **Bemyndigande check:** check each föreskrift's stated bemyndigande (legal basis) against the delegation in the
   SFS act it names. Gustav did this for förordningar only; nobody has done it for myndighetsföreskrifter.
+- **References to repealed EU law:** check each föreskrift's references to EU directives and regulations against
+  EUR-Lex repeal/replacement metadata via the Cellar SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql).
+  Nobody else does this, and it reuses our fetched texts.
+- **Phase 3 candidates (Max decides later):** (1) the bemyndigande check, (2) references to repealed EU law.
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
 - **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
@@ -100,6 +111,9 @@ published finding against the printed text. Keep both prominent on the page.
 - **Observation outside our scope (SFS itself):** point 2 of the transitional provisions to socialtjänstförordningen
   (2025:468) says it repeals "socialtjänstförordningen (2001:973)"; the repealed ordinance is 2001:937. Could be
   passed to Gustav (lean-swedish-law) or Regeringskansliet in Phase 3, with Max's OK.
+- **Scanner bug (batch 4):** `tools/scan.py` loses the chapter and the range start in references like
+  `2 kap. 18–36 §§`, and classifies some references in the ingress (the "with support of" preamble) as live. Fix
+  with a test before the next large collection.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
 
 ## Outreach to Gustav (recorded 10 Dec from Max's main thread; this thread does not act on it)
