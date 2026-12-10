@@ -1,0 +1,2277 @@
+       Statens jordbruksverks                                                                                                   SJVFS 2026:4
+       författningssamling
+                                                                                                                                Saknr K3
+            ISSN 1102–0970
+                                                                                                                                Utkom från trycket
+         Föreskrifter om ändring i Statens jordbruksverks                                                                       den 27 februari 2026
+         föreskrifter (SJVFS 2023:15) om förebyggande och                                                                       Omtryck
+         bekämpning av vissa djursjukdomar;
+
+           beslutade den 26 februari 2026.
+
+           Statens jordbruksverk föreskriver1, med stöd av 1 b, 4 och 17 §§ epizooti-
+           förordningen (1999:659) samt 5 och 19 §§ förordningen (2006:806) om
+           provtagning på djur, m.m., i fråga om verkets föreskrifter (SJVFS 2023:15)
+           om förebyggande och bekämpning av vissa djursjukdomar2
+
+               dels att 2 kap. 1 § ska upphöra att gälla,
+               dels att 1 kap. 5 § samt 2 kap. 4 § och bilagan till föreskrifterna ska ha
+           följande lydelse,
+               dels att det i föreskrifterna ska införas åtta nya paragrafer, 2 kap. 7–14 §§
+           samt närmast före 2 kap. 7 § en ny rubrik av följande lydelse.
+               Författningen kommer därför att ha följande lydelse från och med den
+           dag då denna författning träder i kraft.
+
+          INNEHÅLL
+           AVDELNING 1. GEMENSAMMA BESTÄMMELSER .......................3
+           1 kap. Inledande bestämmelser .................................................................3
+           2 kap. Användning av veterinärmedicinska läkemedel för
+           förebyggande och bekämpning av vissa djursjukdomar ........................7
+
+               Vaccination mot newcastlesjukevirus ......................................................8
+           AVDELNING 2. BESTÄMMELSER OM LANDLEVANDE DJUR..10
+           3 kap. Åtgärder efter kontakt med misstänkt eller bekräftad smitta
+           hos landlevande djur ................................................................................10
+           4 kap Åtgärder och begränsningar vid misstanke om en
+           åtgärdssjukdom hos hållna landlevande djur........................................11
+
+               Anmälningsplikt m.m.............................................................................11
+
+                 1 Anmälan har gjorts enligt Europaparlamentets och rådets direktiv (EU) 2015/1535 av den 9 september 2015
+                 om ett informationsförfarande beträffande tekniska föreskrifter och beträffande föreskrifter för
+                 informationssamhällets tjänster (EUT L 241, 17.9.2015, s. 1, ELI: http://data.europa.eu/eli/dir/2025/1535/oj,
+                 (Celex 32015L1535), anmälningsnummer 2025/628/SE.
+                 2 Författningen senast omtryckt 2024:19.
+
+                                                                                                                     1
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen ..........12
+                                              Provtagning ............................................................................................14
+                                              Tillträde samt krav på biosäkerhetsåtgärder...........................................14
+                                              Förteckning vid misstanke om en åtgärdssjukdom hos hållna
+                                              landlevande djur och sällskapsdjur.........................................................16
+                                          5 kap. Åtgärder och begränsningar på en anläggning eller annan plats
+                                          där en åtgärdssjukdom har bekräftats hos hållna landlevande djur ..17
+                                              Tillträde samt krav på biosäkerhetsåtgärder...........................................17
+                                              Slakt eller avlivning av djur på en anläggning eller annan plats där en
+                                              åtgärds-sjukdom har bekräftats hos hållna landlevande djur .................18
+                                              Förflyttningar av hållna landlevande djur, produkter av sådana djur,
+                                              foder och andra material.........................................................................18
+                                              Rengöring och desinfektion på en anläggning eller annan plats där en
+                                              åtgärdssjukdom har bekräftats hos hållna landlevande djur...................20
+                                          6 kap. Åtgärder och begränsningar i en restriktionszon ......................20
+                                              Åtgärder på anläggningar i en restriktionszon som håller djur av berörda
+                                              djurarter ..................................................................................................20
+                                              Biosäkerhetsåtgärder för den som hanterar hållna djur av berörda
+                                              djurarter, produkter av sådana djur eller annat material på andra platser i
+                                              en restriktionszon än en anläggning .......................................................22
+                                              Förebyggande slakt eller annan förebyggande avlivning på anläggningar
+                                              i en restriktionszon som håller djur av berörda djurarter .......................22
+                                              Annan provtagning i en restriktionszon vid ett utbrott av en A-sjukdom
+                                              hos hållna landlevande djur....................................................................22
+                                          7 kap. Ytterligare åtgärder och begränsningar i en restriktionszon vid
+                                          ett utbrott av högpatogen aviär influensa eller newcastlesjuka ...........23
+                                          8 kap. Villkor för verksamhet i en restriktionszon, inklusive
+                                          förflyttning inom, till, från eller genom zonen vid ett utbrott av en A-
+                                          sjukdom hos hållna landlevande djur.....................................................23
+                                              Förbud mot verksamhet, inklusive förflyttning, som rör landlevande
+                                              djur, produkter av sådana djur och andra material .................................23
+                                              Tillstånd för förflyttning av hållna djur av berörda djurarter och
+                                              produkter av sådana djur inom, till och från en restriktionszon.............24
+                                              Transporter av hållna djur av berörda djurarter och produkter av sådana
+                                              djur genom en restriktionszon ................................................................25
+                                              Krav på de transportmedel som används för hållna djur av berörda
+                                              djurarter och produkter av sådana djur inom, till, från och genom en
+                                              restriktionszon ........................................................................................25
+
+                                                 2
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           9 kap. Åtgärder och begränsningar vid ett bekräftat utbrott av en
+           åtgärdssjukdom hos vilda landlevande djur ..........................................27
+
+               Åtgärder och begränsningar i en smittad zon.........................................27
+           10 kap. Högriskområde för högpatogen aviär influensa.......................28
+           AVDELNING 3. BESTÄMMELSER OM VATTENLEVANDE DJUR
+            ....................................................................................................................29
+           11 kap. Åtgärder och begränsningar vid misstanke om en
+           åtgärdssjukdom hos vattenlevande djur ................................................29
+
+               Anmälningsplikt m.m.............................................................................29
+               En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen ..........30
+               Provtagning ............................................................................................32
+               Tillträde samt krav på biosäkerhetsåtgärder...........................................32
+           12 kap. Åtgärder och begränsningar på en anläggning eller annan
+           plats där en åtgärdssjukdom har bekräftats hos vattenlevande djur..34
+               Tillträde samt krav på biosäkerhetsåtgärder...........................................34
+               Slakt eller avlivning av djur på en anläggning eller annan plats där en
+               åtgärds-sjukdom har bekräftats hos vattenlevande djur .........................35
+               Förflyttningar av vattenbruksdjur, produkter av sådana djur, foder och
+               andra material .........................................................................................35
+               Rengöring och desinfektion på en anläggning eller annan plats där en
+               åtgärds-sjukdom har bekräftats hos vattenbruksdjur..............................35
+           13 kap. Åtgärder och begränsningar vid bekräftat utbrott av en
+           åtgärdssjukdom hos vilda vattenlevande djur .......................................36
+               Ikraftträdande- och övergångsbestämmelser..........................................37
+
+          Bilagor
+           Bilaga Åtgärdssjukdomar respektive sjukdomar som omfattas av
+           epizootilagen...............................................................................................38
+
+          AVDELNING 1. GEMENSAMMA BESTÄMMELSER
+
+          1 kap. Inledande bestämmelser
+
+           1 § Dessa föreskrifter innehåller bestämmelser om förebyggande och
+           bekämpning av åtgärdssjukdomar hos landlevande djur och vattenlevande
+           djur. Föreskrifterna anger även de sjukdomar hos landlevande och
+           vattenlevande djur som omfattas av epizootilagen (1999:657).
+
+                                                                                                                     3
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:4
+
+   Med undantag av bestämmelserna om användning av veterinär-
+medicinska läkemedel för förebyggande och bekämpning av djursjukdom i
+2 kap. är dessa föreskrifter inte tillämpliga vid misstanke eller bekräftat
+utbrott av bisjukdomar. Bestämmelser om bekämpning av bisjukdomar finns
+i bisjukdomslagen (1974:211), bisjukdomsförordningen (1974:212) och
+Statens jordbruksverks föreskrifter (SJVFS 1992:38) om kontroll av
+amerikansk yngelröta, varroasjuka och trakékvalster hos bin.
+
+   Dessa föreskrifter är inte heller tillämpliga vid misstanke om eller
+bekräftat utbrott av salmonella. Bestämmelser om bekämpning av
+salmonella finns i zoonoslagen (1999:658), zoonosförordningen (1999:660)
+och Statens jordbruksverks föreskrifter (SJVFS 2004:2) om bekämpande av
+salmonella hos djur.
+
+2 § De sjukdomar som omfattas av epizootilagen (1999:657) anges i
+bilagan till dessa föreskrifter.
+
+3 § Dessa föreskrifter kompletterar följande grundläggande bestämmelser
+om förebyggande och bekämpning av åtgärdssjukdomar:
+
+   1. Europaparlamentets och rådets förordning (EU) 2016/429 av den 9
+mars 2016 om överförbara djursjukdomar och om ändring och upphävande
+av vissa akter med avseende på djurhälsa (”djurhälsolag”)3 samt till denna
+förordning antagna genomförandeförordningar och delegerade förord-
+ningar.
+
+   2. Europaparlamentets och rådets förordning (EG) nr 999/2001 av den 22
+maj 2001 om fastställande av bestämmelser för förebyggande, kontroll och
+utrotning av vissa typer av transmissibel spongiform encefalopati4.
+
+   3. Epizootilagen (1999:657).
+   4. Epizootiförordningen (1999:659).
+   5. Lagen (2006:806) om provtagning på djur, m.m.
+   6. Förordningen (2006:815) om provtagning på djur, m.m.
+
+4 § Om inte något annat anges i andra stycket betyder ord och uttryck i
+
+dessa föreskrifter samma sak som i Europaparlamentets och rådets
+
+förordning (EU) 2016/429 samt till denna förordning antagna genom-
+
+förandeförordningar och delegerade förordningar.
+
+I dessa föreskrifter används följande begrepp med nedan angiven
+
+betydelse.
+
+Begrepp                                                                                                        Betydelse
+
+Anläggning eller annan plats där en                                                                            Anläggning, livsmedels- eller
+åtgärdssjukdom har bekräftats                                                                                  foderföretag, anläggning för
+                                                                                                               animaliska biprodukter eller
+                                                                                                               annan berörd plats där ett utbrott
+
+                                                             3 EUT L 84, 31.3.2016, s. 1 (Celex 32016R0429).
+                                                             4 EGT L 147, 31.5.2001, s. 1 (Celex 32001R0999).
+
+                                                 4
+Godkänd 2026-02-26 av Olof Johansson
+Begrepp                                            SJVFS 2026:4
+Ansvarig veterinär
+A-sjukdom           Betydelse
+Berörda djurarter
+                    av en åtgärdssjukdom hos hållna
+B-sjukdom           landlevande djur eller hos
+C-sjukdom           vattenlevande djur har bekräftats
+Djurhållare         av Jordbruksverket.
+
+Driftansvarig       En veterinär som Jordbruksverket
+                    har utsett som ansvarig att utföra
+                    vissa uppgifter i samband med en
+                    misstanke om eller ett utbrott av
+                    en åtgärdssjukdom.
+
+                    Förtecknad sjukdom som avses i
+                    artikel 9.1 a i Europaparlamentets
+                    och rådets förordning (EU)
+                    2016/429.
+
+                    En djurart eller grupp av djurarter
+                    hos vilka en specifik
+                    åtgärdssjukdom ska bekämpas.
+                    Av bilagan till dessa föreskrifter
+                    framgår hos vilken djurart eller
+                    grupp av djurarter som respektive
+                    sjukdom ska bekämpas.
+
+                    Förtecknad sjukdom som avses i
+                    artikel 9.1 b i Europaparlamentets
+                    och rådets förordning (EU)
+                    2016/429.
+
+                    Förtecknad sjukdom som avses i
+                    artikel 9.1 c i Europaparlamentets
+                    och rådets förordning (EU)
+                    2016/429.
+
+                    Varje fysisk eller juridisk person
+                    som ansvarar för skötseln av ett
+                    landlevande djur eller ett
+                    vattenlevande djur, som inte är ett
+                    vattenbruksdjur, oavsett om detta
+                    sker mot ersättning eller inte,
+                    antingen tillfälligt eller
+                    permanent, även under transport.
+
+                    Aktör som ansvarar för driften
+                    inklusive djuren på en anläggning
+                    som håller vattenbruksdjur.
+
+                                                                                                                     5
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:4                                                                                                 Betydelse
+
+Begrepp                                                                                                      Vilda fåglar som tillhör landets
+Fjädervilt                                                                                                   viltbestånd.
+Förbränningsanläggning
+Steriliseringsanläggning                                                                                     Varje stationär eller mobil teknisk
+                                                                                                             enhet och utrustning avsedd för
+Veterinärmedicinska läkemedel                                                                                destruktion av avfall genom
+                                                                                                             förbränning.
+Åtgärdssjukdom
+                                                                                                             Anläggning i vilken animaliskt
+                                                                                                             avfall bearbetas genom en
+                                                                                                             värmebehandlingsprocess som
+                                                                                                             uppfyller villkoren i gällande
+                                                                                                             författningar om hantering av
+                                                                                                             animaliskt avfall.
+
+                                                                                                             Begreppet har i dessa föreskrifter
+
+                                                                                                             samma betydelse som i artikel 4.1
+
+                                                                                                             i Europaparlamentets och rådets
+
+                                                                                                             förordning (EU) 2019/6 av den 11
+
+                                                                                                             december        2018  om
+
+                                                                                                             veterinärmedicinska läkemedel
+
+                                                                                                             och om upphävande av direktiv
+
+                                                                                                             2001/82/EG.5 Begreppet omfattar
+
+                                                                                                             även vacciner.
+
+                                                                                                             Sjukdom som kan överföras
+                                                                                                             mellan djur eller mellan djur och
+                                                                                                             människor och som tillhör någon
+                                                                                                             av följande kategorier:
+
+                                                                                                             1. A-, B- och C-sjukdomar.
+
+                                                                                                             2. Sjukdomar som ska bekämpas
+                                                                                                             enligt Europaparlamentets och
+                                                                                                             rådets förordning (EG) nr
+                                                                                                             999/2001.
+
+                                                                                                             3. Sjukdomar som ska bekämpas
+                                                                                                             med stöd av epizootilagen
+                                                                                                             (1999:657).
+
+                                                             5 EUT L 4, 7.1.2019, s. 43 (Celex 32019R0006).
+
+                                                 6
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+                                                            4. Sjukdomar som ska bekämpas
+                                                            med stöd av lagen (2006:806) om
+                                                            provtagning på djur, m.m.
+
+                                                            Åtgärdssjukdomarna framgår av
+                                                            bilagan till dessa föreskrifter.
+
+           5 § Om det finns särskilda skäl kan Jordbruksverket besluta om undantag
+           från bestämmelserna i 2 kap. 7–14 §§, 3 kap. 1 och 2 §§, 4 kap. 12 §, 5 kap.
+           1, 3, 9 och 10 §§, 6 kap. 5 och 8 §§, 8 kap. 10 §, 9 kap. 4 §, 10 kap. 2 §,
+           11 kap. 12 § samt 12 kap. 1 och 3 §§ i dessa föreskrifter. (SJVFS 2026:4).
+
+          2 kap. Användning av veterinärmedicinska läkemedel för
+          förebyggande och bekämpning av vissa djursjukdomar
+
+           1 § Har upphävts genom (SJVFS 2026:4).
+
+           2 § Om inte annat anges i 3–6 §§ eller Jordbruksverket har föreskrivit eller
+           beslutat annat får veterinärmedicinska läkemedel inte användas för att
+           förebygga och bekämpa följande djursjukdomar:
+
+               1. Sjukdomar som förtecknas i artikel 5 i Europaparlamentets och rådets
+           förordning (EU) 2016/429.
+
+               2. Transmissibla spongiforma encefalopatier (TSE).
+               3. Vesikulär svinsjuka (swine vesicular disease).
+               4. Vesikulär stomatit.
+               5. Brucellos hos livsmedelsproducerande djur av andra serotyper än de
+           som omfattas av punkten 1.
+               6. Annan filovirusinfektion än Ebola hos primater.
+               7. Infektiös pankreasnekros med undantag för genogrupp 2.
+               8. Vårviremi hos karp. (SJVFS 2024:19).
+
+           3 § Trots förbudet i 2 § är användning av veterinärmedicinska läkemedel,
+           utom vaccin, tillåtet för följande åtgärder:
+
+               1. Avmaskning mot rävens dvärgbandmask (Echinococcus
+           multilocularis).
+
+               2. Behandling av smittsam livmoderinflammation hos häst (CEM).
+               3. Behandling av varroakvalster hos bin.
+               4. Behandling av Mycoplasma gallisepticum och Mycoplasma
+           meleagridis hos fjäderfä och fåglar i fångenskap, som inte hålls för avel och
+           som i artikel 4 i Europaparlamentets och rådets förordning (EU) 2016/429
+           definieras som fjäderfä och fåglar i fångenskap.
+
+           4 § Trots förbudet i 2 § är vaccination tillåten mot följande sjukdomar:
+               1. Rabies hos hund, katt, iller och häst.
+               2. Mjältbrand.
+               3. West Nile-feber hos hästdjur.
+               4. Ekvint arteritvirus.
+
+                                                                                                                     7
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              5. Newcastlesjukevirus hos fjäderfä och fåglar i fångenskap i enlighet
+                                          med 7–14 §§. (SJVFS 2026:4).
+
+                                          5 § Trots förbudet i 2 § får vaccination mot högpatogen aviär influensa
+                                          (HPAI) av fåglar i fångenskap enligt definitionen i artikel 4 i
+                                          Europaparlamentets och rådets förordning (EU) 2016/429 utföras efter
+                                          tillstånd från Jordbruksverket och under förutsättning att minst ett av
+                                          följande krav är uppfyllda:
+
+                                              1. Fåglarna hålls på en avgränsad anläggning.
+                                              2. Fåglarna hålls för vetenskapliga ändamål eller i syfte att bevara
+                                          skyddade eller utrotningshotade arter.
+                                              3. Fåglarna har officiellt registrerats som sällsynta raser.
+                                              4. Fåglarna har ett vederbörligen motiverat högt avelsvärde, kulturellt
+                                          värde eller utbildningsvärde.
+                                              Ansökan om att få utföra vaccination ska skickas till Jordbruksverket och
+                                          innehålla uppgifter om vilka djur som vaccinationen ska omfatta, vilket av
+                                          kraven i punkterna 1–4 djuren uppfyller samt underlag som styrker detta.
+
+                                          6 § Trots förbudet i 2 § får idisslare vaccineras mot blåtunga serotyp 3.
+                                              Aktörer som vaccinerar nötkreatur, får och getter mot blåtunga ska
+
+                                          registrera6 följande uppgifter hos Jordbruksverket inom en vecka från
+                                          vaccinationstillfället:
+
+                                              1. Anläggningens registreringsnummer.
+                                              2. De vaccinerade djurens identitetsnummer.
+                                              3. Datum när vaccinationen utfördes.
+                                              4. Namn på det vaccin som har använts.
+                                              5. Namn och kontaktuppgifter till den som har registrerat uppgifterna.
+                                          (SJVFS 2024:19).
+
+                                          Vaccination mot newcastlesjukevirus
+
+                                          7 § Aktörer som på en anläggning håller totalt fler än 200 fjäderfä av de
+                                          kategorier som anges i 1–6 ska se till att samtliga fjäderfän vaccineras mot
+                                          newcastlesjukevirus.
+
+                                              1. Avelshöns.
+                                              2. Värphöns.
+                                              3. Slaktkycklingar med tillgång till utevistelse och som blir äldre än 10
+                                          veckor.
+                                              4. Kalkoner.
+                                              5. Fasaner som hålls i hägn året runt.
+                                              6. Rapphöns som hålls i hägn året runt. (SJVFS 2026:4).
+
+                                                             6 Mer information om hur vaccinationen kan registreras finns på Jordbruksverkets webbplats
+                                                             www.jordbruksverket.se.
+
+                                                 8
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           8 § Aktörer som håller olika arter av fjäderfä och fåglar i fångenskap på
+           en anläggning där någon av kategorierna i 7 § ingår ska se till att samtliga
+           fjäderfä och fåglar i fångenskap på anläggningen vaccineras mot
+           newcastlesjukevirus om det totala antalet fjäderfä och fåglar i fångenskap
+           överstiger 200 stycken.
+
+               Första stycket ska inte tillämpas på duvor, ankor, gäss, gräsänder,
+           pärlhöns, vaktlar och strutsfåglar. (SJVFS 2026:4).
+
+           9 § Aktörer som håller fler än 50 duvor på en anläggning ska se till att
+           samtliga duvor på anläggningen vaccineras mot newcastlesjukevirus.
+           (SJVFS 2026:4).
+
+           10 § Aktörer som håller duvor och fjäderfä på en anläggning där någon av
+           kategorierna i 7 § ingår ska se till att samtliga duvor och fjäderfä på
+           anläggningen vaccineras mot newcastlesjukevirus om det totala antalet
+           duvor och fjäderfä på anläggningen överstiger 50 stycken.
+
+               Första stycket ska inte tillämpas på ankor, gäss, gräsänder, pärlhöns,
+           vaktlar och strutsfåglar. (SJVFS 2026:4).
+
+           11 § Aktörer som håller fjäderfä eller fåglar i fångenskap på en anläggning
+           ska se till att dessa vaccineras mot newcastlesjukevirus om aktören ska delta
+           i tävlingar, utställningar och andra arrangemang där fåglar sammanförs.
+
+               Första stycket ska inte tillämpas på ankor, gäss, gräsänder, pärlhöns,
+           vaktlar och strutsfåglar. (SJVFS 2026:4).
+
+           12 § Den vaccination mot newcastlesjukevirus som anges i 7–11 §§ ska
+           ske i enlighet med vad som framgår av Jordbruksverkets beslut om
+           fastställande av vaccinationsprogram mot newcastlesjukevirus.7 (SJVFS
+           2026:4).
+
+           13 § Aktörer som håller färre än 200 fjäderfä eller fåglar i fångenskap,
+           eller andra aktörer vars verksamhet inte omfattas av vaccinationskraven i 7–
+           11 §§, men som väljer att vaccinera sina fåglar mot newcastlesjukevirus, ska
+           se till att vaccination utförs i enlighet med vad som framgår av
+           Jordbruksverkets beslut om fastställande av vaccinationsprogram mot
+           newcastlesjukevirus.8 (SJVFS 2026:4).
+
+           14 § Aktörer ska dokumentera följande uppgifter om utförd vaccination
+           mot newcastlesjukevirus:
+
+               1. Anläggningens registreringsnummer.
+               2. Antal vaccinerade fjäderfä och fåglar i fångenskap.
+               3. Ålder på fåglarna vid vaccinationstillfället.
+
+                 7 Vaccinationsprogrammet mot newcastlesjukevirus finns publicerat på Jordbruksverkets webbplats:
+                 www.jordbruksverket.se
+                 8 Vaccinationsprogrammet mot newcastlesjukevirus finns publicerat på Jordbruksverkets webbplats:
+                 www.jordbruksverket.se
+
+                                                                                                                     9
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              4. Datum när vaccinationen utfördes.
+                                              5. Namn och batchnummer på det vaccin som använts.
+                                              6. Namn och kontaktuppgifter till den som har vaccinerat djuren.
+                                              Uppgifterna om vaccinationen enligt första stycket ska sparas i minst fem
+                                          år. Vid eventuell förflyttning av djur ska uppgifterna om vaccinationen följa
+                                          med djuret. (SJVFS 2026:4).
+
+                                       AVDELNING 2. BESTÄMMELSER OM LANDLEVANDE
+                                       DJUR
+
+                                       3 kap. Åtgärder efter kontakt med misstänkt eller bekräftad
+                                       smitta hos landlevande djur
+
+                                          1 § Den som i Sverige eller utomlands har kommit i kontakt med
+                                          landlevande djur eller produkter av sådana djur som är eller misstänks vara
+                                          smittade av eller kontaminerade med någon av de sjukdomar som anges i
+                                          tabell 1 nedan, eller har kommit i kontakt med material som kan överföra
+                                          dessa sjukdomar, ska före kontakt med djur av berörda djurarter i Sverige
+                                          vidta följande åtgärder:
+
+                                              1. Duscha eller bada samt tvätta håret.
+                                              2. Tvätta de kläder som användes vid kontakttillfället i minst 60 C.
+                                          Kläderna kan också behandlas med annan metod som oskadliggör
+                                          smittämnet.
+                                              3. Tvätta och desinficera de skodon och den utrustning som användes vid
+                                          kontakttillfället.
+                                              Åtgärderna enligt första stycket ska även vidtas av den som har vistats i
+                                          ett område där någon av de sjukdomar som anges i tabell 1 nedan
+                                          förekommer endemiskt och i området har kommit i kontakt med djur av
+                                          berörda djurarter, produkter av sådana djur eller material som kan överföra
+                                          sjukdomarna.
+
+                                         Tabell 1
+                                            Afrikansk svinpest
+                                            Aujeszkys sjukdom
+                                            Aviär influensa (lågpatogen och högpatogen form)
+                                            Får- och getkoppor
+                                            Infektiös bovin rhinotrakeit/ infektiös pustulär vulvovaginit/
+                                            infektiös bovin balanopostit
+                                            Klassisk svinpest
+                                            Lumpy skin disease
+                                            Mul- och klövsjuka
+                                            Newcastlesjuka
+                                            Peste des petits ruminants
+
+                                                 10
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+             Porcint reproduktivt och respiratoriskt syndrom (PRRS)
+             Vesikulär stomatit
+             Vesikulär svinsjuka
+
+           2 § Om kontakten enligt 1 § rör mul- och klövsjuka får personen inte ha
+           kontakt med djur av berörda djurarter i Sverige under de närmaste fem
+           dygnen efter kontakttillfället. Vid misstanke om mul- och klövsjuka upphör
+           dock kontaktförbudet att gälla så snart misstanken har avfärdats.
+
+               Vid kontakt med någon annan av de sjukdomar som anges i tabellen i 1
+           § än mul- och klövsjuka, får personen inte ha kontakt med djur av berörda
+           djurarter i Sverige under de närmaste två dygnen efter kontakttillfället. Vid
+           misstanke om någon av de angivna sjukdomarna upphör dock
+           kontaktförbudet att gälla så snart misstanken har avfärdats.
+
+           3 § Den som i Sverige deltar i utredning av en misstanke om respektive
+           bekämpning av ett utbrott av någon av sjukdomarna i tabellen i 1 § behöver
+           inte vidta de åtgärder som anges i 1 och 2 §§ om Jordbruksverket har gett
+           andra instruktioner.
+
+          4 kap Åtgärder och begränsningar vid misstanke om en
+          åtgärdssjukdom hos hållna landlevande djur
+
+           Anmälningsplikt m.m.
+
+           1 § Bestämmelser om skyldighet för aktörer och andra relevanta fysiska
+           eller juridiska personer att anmäla misstänkt förekomst av en
+           åtgärdssjukdom hos landlevande djur finns i Statens jordbruksverks
+           föreskrifter och allmänna råd (SJVFS 2021:10) om biosäkerhetsåtgärder
+           samt anmälan och övervakning av djursjukdomar och smittämnen.
+           Bestämmelser om skyldighet att anmäla misstänkt förekomst av en
+           epizootisk sjukdom hos landlevande djur finns även i 2 och 3 a §§
+           epizootilagen (1999:657).
+
+           2 § Grundläggande bestämmelser om aktörers skyldigheter vid misstanke
+           om en A-sjukdom hos hållna landlevande djur på en anläggning finns i
+           artikel 5 i kommissionens delegerade förordning (EU) 2020/687 av den 17
+           december 2019 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2016/429 vad gäller bestämmelser om förebyggande och
+           bekämpning av förtecknade sjukdomar9.
+
+           3 § En aktör som har anledning att misstänka att ett landlevande djur i hans
+           eller hennes vård har drabbats av en åtgärdssjukdom, som inte är en A-
+           sjukdom, ska till dess ett besked av en veterinär föranleder något annat vidta
+           följande åtgärder för att förhindra eller begränsa smittspridning:
+
+                 9 EUT L 174, 3.6.2020, s. 64, (Celex 32020R0687).
+
+                                                                                                                   11
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              1. Isolera alla djur av berörda djurarter som misstänks vara smittade med
+                                          sjukdomen.
+
+                                              2. Förhindra icke nödvändig förflyttning av alla hållna landlevande djur,
+                                          produkter av sådana djur, material, ämnen, personer och transportmedel som
+                                          kan överföra smittämnet till eller från anläggningen.
+
+                                              3. Vidta lämpliga kompletterande åtgärder på anläggningen för att
+                                          undvika spridning av sjukdomen till andra djur eller människor.
+
+                                          4 § Om det uppstår en misstanke om en åtgärdssjukdom, hos ett landle-
+                                          vande djur på en djurklinik, ett djursjukhus eller en motsvarande inrättning
+                                          ska den som är ansvarig för verksamheten se till att de relevanta åtgärder
+                                          som anges i 2 och 3 §§ genomförs.
+
+                                          5 § En sällskapsdjurshållare som har anledning att misstänka att ett
+                                          landlevande sällskapsdjur i hans eller hennes vård har drabbats av en
+                                          åtgärdssjukdom, ska till dess ett besked av en veterinär föranleder något
+                                          annat isolera alla landlevande djur som misstänks vara smittade med
+                                          sjukdomen för att förhindra eller begränsa smittspridning.
+
+                                              Om det uppstår en misstanke om en åtgärdssjukdom, hos ett landlevande
+                                          djur på en djurklinik, ett djursjukhus eller en motsvarande inrättning ska den
+                                          som är ansvarig för verksamheten se till att de åtgärder som anges i första
+                                          stycket genomförs.
+
+                                          6 § En aktör eller sällskapsdjurshållare som har anledning att misstänka
+                                          att ett landlevande djur i hans eller hennes vård har drabbats av en
+                                          åtgärdssjukdom, får inte avliva något djur av berörd djurart förrän
+                                          misstanken har avfärdats eller Jordbruksverket har godkänt avlivningen.
+
+                                              Förbudet enligt första stycket gäller inte om enstaka djur måste avlivas
+                                          av djurskyddsskäl.
+
+                                          7 § Hållna landlevande djur som misstänks ha drabbats av en åtgärds-
+                                          sjukdom, och som har dött eller avlivats av djurskyddsskäl ska hållas
+                                          tillgängliga för undersökning av veterinär.
+
+                                          En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen
+
+                                          8 § Av 4 § första stycket epizootilagen (1999:657) framgår att om en
+                                          veterinär har grundad anledning att anta att ett fall av en sjukdom som
+                                          omfattas av epizootilagen (1999:657)10 har inträffat hos landlevande djur,
+                                          ska veterinären, i den utsträckning som behövs för att motverka
+                                          smittspridning, besluta om förbud mot att besöka eller lämna eller utföra
+                                          transporter till eller från det område där sjukdomsfallet inträffat eller där
+                                          smitta annars kan antas förekomma (spärrförklaring).
+
+                                                             10 De sjukdomar som omfattas av epizootilagen anges i bilagan till dessa föreskrifter.
+
+                                                 12
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           9 § En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen
+           (1999:657) ska vara skriftligt och innehålla följande uppgifter:
+
+               1. Beskrivning av det spärrförklarade områdets omfattning enligt
+           följande:
+
+               a) Om det misstänkta fallet av sjukdomen har inträffat på en anläggning:
+           anläggningens registreringsnummer och eventuella namn,
+           fastighetsbeteckning och besöksadress samt i vilken kommun och vilket län
+           anläggningen är belägen.
+
+               b) Om det misstänkta fallet av sjukdomen har inträffat på en annan plats
+           än en anläggning: platsens namn och besöksadress samt i vilken kommun
+           och vilket län platsen är belägen.
+
+               2. Vilken epizootisk sjukdom som misstänks.
+               3. Vilka djur och/eller produkter som inte får föras från det
+           spärrförklarade området. Detta ska specificeras med uppgifter om: djurslag;
+           djurprodukter; foder; växtprodukter avsedda som livsmedel, såsom
+           spannmål och oljeväxter; strö och gödsel; djurkroppar eller delar av sådana;
+           övrigt avfall.
+               4. Vilka eventuella restriktioner som ska gälla för att få besöka, lämna
+           eller utföra transporter till eller från det spärrförklarade området:
+               a) Förbud mot obehörig persontrafik till och från det spärrförklarade
+           området.
+               b) Krav på rengöring och desinficering för personer som ska lämna det
+           spärrade området inklusive hur sådan smittrening ska utföras.
+               c) Förbud mot att föra transportmedel, arbetsredskap och annan
+           utrustning till eller från det spärrförklarade området utan särskilt tillstånd
+           från Jordbruksverket, eller den länsstyrelse som Jordbruksverket
+           bestämmer.
+               5. En lista med namn, person-/organisationsnummer och kontakt-
+           uppgifter (mobiltelefonnummer samt e-postadress) till följande personer:
+               a) Djurhållaren.
+               b) Djurägaren, om han eller hon är någon annan än djurhållaren.
+               c) Fastighetsägaren, om han eller hon är någon annan än djurhållaren.
+               6. Den beslutande veterinärens namn och kontaktuppgifter (mobil-
+           telefonnummer, e-postadress, arbetsplats samt kontaktuppgifter till
+           arbetsplatsen).
+               7. Datum för beslutet samt den beslutande veterinärens underskrift.11
+
+           10 § Veterinären ska lämna beslutet om spärrförklaring enligt 9 § till
+           djurhållaren samt skicka en kopia av beslutet digitalt till Jordbruksverket
+           och länsstyrelsen i det län där det misstänkta sjukdomsfallet har inträffat
+           eller där smitta annars kan antas förekomma.
+
+                 11 Beslutet kan med fördel dokumenteras på Jordbruksverkets blankett Epi 1 Beslut om spärrförklaring vid
+                 misstanke om epizootisk sjukdom som finns att hämta i Jordbruksverkets webbutik
+                 (webbutiken.jordbruksverket.se).
+
+                                                                                                                   13
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          11 § Av 4 § andra stycket epizootilagen (1999:657) framgår att veteri-
+                                          närens beslut om spärrförklaring snarast ska underställas Jordbruksverket
+                                          som snarast ska pröva om beslutet ska fortsätta att gälla.
+
+                                          Provtagning
+
+                                          12 § Provtagning för att bekräfta eller utesluta förekomst av en
+                                          åtgärdssjukdom hos hållna landlevande djur ska utföras av en veterinär som
+                                          utses av Jordbruksverket eller annan person som utses av Jordbruksverket.
+
+                                              Första stycket gäller inte för provtagning som utförs inom övervaknings-
+                                          program och kontrollprogram som har godkänts av Jordbruksverket. Första
+                                          stycket gäller inte heller för sådan provtagning som utförs inom ramen för
+                                          de regelverk som gäller vid förflyttning av landlevande djur inom unionen
+                                          samt vid export av landlevande djur.
+
+                                          13 § Den som utses av Jordbruksverket enligt 12 § ska göra följande:
+                                              1. Utföra provtagningen i enlighet med instruktioner från
+
+                                          Jordbruksverket och Statens veterinärmedicinska anstalt eller annat
+                                          laboratorium som Jordbruksverket har utsett att analysera proverna.
+
+                                              2. Skyndsamt skicka proverna för analys till Statens veterinärmedicinska
+                                          anstalt eller annat laboratorium som Jordbruksverket har utsett.
+
+                                              3. Underrätta laboratoriet om att proverna är på väg.
+
+                                          14 § Ett laboratorium som har tagit emot prover som har samlats in på ett
+                                          annat sätt än det som anges i 12 och 13 §§, får endast analysera sådana
+                                          prover för åtgärdssjukdom efter Jordbruksverkets godkännande. Detta gäller
+                                          inte sådana åtgärdssjukdomar som bekämpas med stöd av lagen (2006:806)
+                                          om provtagning på djur, m.m.
+
+                                          Tillträde samt krav på biosäkerhetsåtgärder
+
+                                          Tillträde till anläggningar, livsmedels- eller foderföretag, anläggningar för
+                                          animaliska biprodukter eller andra berörda platser vid misstanke om en
+                                          åtgärdssjukdom hos hållna landlevande djur
+
+                                          15 § Ett beslut av en veterinär eller av Jordbruksverket om förbud mot
+                                          eller begränsningar vad gäller tillträde till anläggningar, livsmedels- eller
+                                          foderföretag, anläggningar för animaliska biprodukter eller andra berörda
+                                          platser där en åtgärdssjukdom misstänks ha inträffat hos hållna landlevande
+                                          djur gäller inte för följande personer:
+
+                                              1. De som behöver tillträde i samband med förebyggande eller
+                                          bekämpning av sjukdomen.
+
+                                              2. De som behöver tillträde för att sköta djur som hålls där.
+                                              3. De som behöver tillträde för att utföra uppgifter som är av väsentlig
+                                          betydelse för en anläggnings eller företags drift.
+                                              4. Veterinärer och andra personer som behöver tillträde för att utföra
+                                          uppgifter som är av väsentlig betydelse för djurhälsan eller djurskyddet.
+
+                                                 14
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+               5. Räddningspersonal och sjukvårdspersonal.
+
+           Biosäkerhetsåtgärder vid kontakt med hållna landlevande djur eller
+           produkter av sådana djur på anläggningar, livsmedels- eller foderföretag,
+           anläggningar för animaliska biprodukter eller andra berörda platser som
+           misstänks vara smittade respektive kontaminerade med en åtgärdssjukdom
+           hos hållna landlevande djur
+
+           16 § En aktör som ansvarar för anläggningar, livsmedels- eller
+           foderföretag, anläggningar för animaliska biprodukter eller andra berörda
+           platser som misstänks vara smittade respektive kontaminerade med en
+           åtgärdssjukdom hos landlevande djur ska se till att det finns skyddskläder
+           och material för rengöring och desinficering av personer, utrustning och
+           transportmedel i enlighet med Jordbruksverkets instruktioner.
+
+           17 § Aktören enligt 16 § ska se till att alla besökare vidtar de
+           biosäkerhetsåtgärder som anges i 19 § i samband med besöket.
+
+           18 § Aktören enligt 16 § ska se till att alla transportmedel rengörs och
+           desinficeras i enlighet med Jordbruksverkets instruktioner innan de lämnar
+           anläggningen, livsmedels- eller foderföretaget, anläggningen för animaliska
+           biprodukter eller den berörda platsen.
+
+           19 § Den som enligt 15 § har rätt att besöka anläggningar, livsmedels- eller
+           foderföretag, anläggningar för animaliska biprodukter eller andra berörda
+           platser där en åtgärdssjukdom misstänks ha inträffat hos hållna landlevande
+           djur ska vidta följande biosäkerhetsåtgärder i samband med besöket:
+
+               1. Skyddskläder ska användas i enlighet med instruktioner från den
+           ansvariga veterinären eller Jordbruksverket. Byte till och från skyddskläder
+           ska ske på anvisad plats.
+
+               2. Rengöring och desinfektion av händer och andra exponerade delar av
+           kroppen ska utföras i enlighet med instruktioner från den ansvariga
+           veterinären eller Jordbruksverket.
+
+               3. Transportmedel ska rengöras och desinficeras i enlighet med
+           instruktioner från den ansvariga veterinären eller Jordbruksverket.
+
+           20 § Aktören enligt 16 § ska ta hand om använda skyddskläder i enlighet
+           med instruktioner från den ansvariga veterinären eller Jordbruksverket.
+
+           Biosäkerhetsåtgärder vid kontakt med misstänkt smittade hållna
+           landlevande djur eller misstänkt kontaminerade produkter av sådana djur
+           samt annat material
+
+           21 § Den som vid andra tillfällen och på annat sätt än vad som anges i 15
+           § hanterar hållna landlevande djur som misstänks vara smittade med den
+           aktuella åtgärdssjukdomen ska vid kontakterna med djuren vidta
+           biosäkerhetsåtgärder och använda skyddskläder i enlighet med
+
+                                                                                                                   15
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          Jordbruksverkets instruktioner. Samma sak gäller för den som hanterar hela
+                                          eller delar av djurkroppar från hållna landlevande djur, produkter av sådana
+                                          djur eller annat material som misstänks vara kontaminerade med det aktuella
+                                          smittämnet.
+
+                                          Förteckning vid misstanke om en åtgärdssjukdom hos hållna
+                                          landlevande djur och sällskapsdjur
+
+                                          22 § Vid misstanke om en åtgärdssjukdom hos hållna landlevande djur på
+                                          en anläggning ska den aktör som ansvarar för anläggningen på begäran av
+                                          Jordbruksverket utan dröjsmål upprätta en förteckning över följande:
+
+                                              1. Djurarter, djurkategorier och antalet djur som hålls på anläggningen.
+                                          När det gäller fjäderfä får antalet uppskattas.
+
+                                              2. Det individuella identifieringsnumret på alla djur som måste ha
+                                          individuell identifiering i enlighet med kommissionens delegerade
+                                          förordning (EU) 2019/2035 av den 28 juni 2019 om komplettering av
+                                          Europaparlamentets och rådets förordning (EU) 2016/429 vad gäller
+                                          bestämmelser om anläggningar som håller landlevande djur och kläckerier
+                                          samt om spårbarhet för vissa hållna landlevande djur och kläckägg12.
+
+                                              3. Djurarter, djurkategorier och antalet hållna djur av berörda djurarter
+                                          som har fötts, dött, uppvisat kliniska tecken på eller troligen är smittade med
+                                          sjukdomen på anläggningen.
+
+                                              4. Alla produkter, material och ämnen som troligen är kontaminerade
+                                          med eller troligen överför sjukdomen på anläggningen.
+
+                                              5. Om det är aktuellt, alla platser på anläggningen där det troligen är
+                                          möjligt för sjukdomsvektorer för sjukdomen att överleva.
+
+                                              Aktören ska se till att förteckningen enligt första stycket hålls uppdaterad.
+
+                                          23 § Vid misstanke om en åtgärdssjukdom hos landlevande sällskapsdjur
+                                          ska sällskapsdjurshållaren på begäran av Jordbruksverket utan dröjsmål
+                                          upprätta en förteckning över följande:
+
+                                              1. Djurarter, djurkategorier och antalet djur som finns i hushållet.
+                                              2. Det individuella identifieringsnumret på alla djur som måste ha
+                                          individuell identifiering i enlighet med kommissionens delegerade
+                                          förordning (EU) 2019/2035 eller enligt lagen (2007:1150) om tillsyn över
+                                          hundar och katter.
+                                              3. Djurarter, djurkategorier och antalet hållna djur av berörda djurarter
+                                          som har fötts, dött, uppvisat kliniska tecken på eller troligen är smittade eller
+                                          kontaminerade med sjukdomen i hushållet.
+                                              Sällskapsdjurshållaren ska se till att förteckningen enligt första stycket
+                                          hålls uppdaterad.
+
+                                                             12 EUT L 314, 5.12.2019, s. 115 (Celex 32019R2035).
+
+                                                 16
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+          5 kap. Åtgärder och begränsningar på en anläggning eller annan
+          plats där en åtgärdssjukdom har bekräftats hos hållna
+          landlevande djur
+
+           Tillträde samt krav på biosäkerhetsåtgärder
+
+           Tillträde till anläggning eller annan plats där en åtgärdssjukdom har
+           bekräftats hos hållna landlevande djur
+
+           1 § Ett beslut från Jordbruksverket om förbud mot eller begränsningar vad
+           gäller tillträde till en anläggning eller annan plats där en åtgärdssjukdom har
+           bekräftats hos hållna landlevande djur gäller inte för de personer som anges
+           i 4 kap. 15 §.
+
+               Personerna som avses i första stycket ska i samband med besök på en
+           anläggning eller annan plats där en åtgärdssjukdom har bekräftats hos
+           landlevande djur följa de biosäkerhetsåtgärder som anges i 4 kap. 19 §.
+
+           Biosäkerhetsåtgärder vid kontakt med djur eller produkter på en anläggning
+           eller annan plats där en åtgärdssjukdom har bekräftats hos hållna
+           landlevande djur
+
+           2 § En aktör som ansvarar för en anläggning eller en annan plats där en
+           åtgärdssjuk-dom har bekräftats hos landlevande djur ska se till att det på de
+           platser som den ansvariga veterinären anvisar finns skyddskläder och
+           material för rengöring och desinficering av personer, utrustning och
+           transportmedel i enlighet med Jordbruksverkets instruktioner.
+
+           3 § Aktören enligt 2 § ska se till att alla besökare vidtar de
+           biosäkerhetsåtgärder som anges i 4 kap. 19 § i samband med besöket.
+           Aktören ska även se till att alla transportmedel rengörs och desinficeras i
+           enlighet med Jordbruksverkets instruktioner innan de lämnar anläggningen.
+
+           Biosäkerhetsåtgärder vid kontakt med djur, produkter eller annat material
+           från en anläggning eller annan plats där en åtgärdssjukdom har bekräftats
+           hos landlevande djur
+
+           4 § Den som vid andra tillfällen och på annat sätt än vad som anges i 1 §
+           kommer i kontakt med hållna landlevande djur från en anläggning eller
+           annan plats där en åtgärdssjukdom har bekräftats ska vid kontakterna med
+           djuren vidta biosäkerhetsåtgärder och använda skyddskläder i enlighet med
+           Jordbruksverkets instruktioner. Samma sak gäller för den som kommer i
+           kontakt med hela eller delar av djurkroppar från hållna landlevande djur,
+           produkter av sådana djur eller andra material som kan överföra det aktuella
+           smittämnet från en anläggning eller annan plats där en åtgärdssjukdom har
+           bekräftats.
+
+                                                                                                                   17
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          Slakt eller avlivning av djur på en anläggning eller annan plats där en
+                                          åtgärds-sjukdom har bekräftats hos hållna landlevande djur
+
+                                          5 § Av 9 § epizootiförordningen (1999:659) framgår hur värdering ska
+                                          göras av hållna landlevande djur som slaktas eller avlivas på grund av en
+                                          sjukdom som omfattas av epizootilagen13. Efter tillstånd från Jordbruks-
+                                          verket får djuren slaktas eller avlivas även om de inte har värderats. En
+                                          värdering av djuren ska i så fall ske efter slakten eller avlivningen.
+
+                                          6 § En aktör som ansvarar för en anläggning eller en annan plats där en
+                                          åtgärdssjukdom har bekräftats hos hållna landlevande djur ska se till att djur
+                                          av berörda djurarter inte avlivas förrän Jordbruksverket har beslutat att så
+                                          ska ske.
+
+                                          Förflyttningar av hållna landlevande djur, produkter av sådana djur,
+                                          foder och andra material
+
+                                          7 § Förflyttningar av hållna landlevande djur, produkter av sådana djur,
+                                          foder eller andra material som kan överföra det aktuella smittämnet från en
+                                          anläggning eller en annan plats där en åtgärdssjukdom har bekräftats hos
+                                          hållna landlevande djur får endast genomföras efter beslut från
+                                          Jordbruksverket. Samma sak gäller för förflyttningar av hållna landlevande
+                                          djur, produkter av sådana djur, foder och andra material som kan överföra
+                                          det aktuella smittämnet från en anläggning eller plats som har en
+                                          epidemiologisk koppling till den bekräftat smittade anläggningen eller
+                                          platsen och som har belagts med förflyttningsrestriktioner.
+
+                                          8 § Den som förflyttar hållna landlevande djur, produkter av sådana djur,
+                                          foder eller andra material enligt 7 § ska uppfylla följande krav:
+
+                                              1. Vid transport av hållna landlevande djur till slakterier eller andra
+                                          avlivningsplatser ska föraren av transportmedlet säkerställa att lastning inte
+                                          sker förrän den ansvariga veterinären är på plats om inte Jordbruksverket
+                                          har lämnat andra instruktioner. Detta gäller även vid transport till
+                                          steriliserings- eller förbränningsanläggningar eller andra platser för
+                                          oskadliggörande av produkter av landlevande djur, foder och andra material
+                                          som kan överföra det aktuella smittämnet.
+
+                                              2. Vid på- och avlastning av hållna landlevande djur, produkter av sådana
+                                          djur och andra material som kan överföra det aktuella smittämnet ska föraren
+                                          placera transportmedlet på ett sådant sätt att risken för smittspridning i
+                                          samband med lastningen blir så liten som möjligt. Föraren ska också undvika
+                                          direkt kontakt med djuren, produkterna, fodret eller materialet när dessa
+                                          lastas på och av transportmedlet.
+
+                                              3. Vid transporter av hållna landlevande djur eller produkter av sådana
+                                          djur ska föraren av transportmedlet medföra ett sådant dokument som anges
+                                          i 9 §.
+
+                                                             13 De sjukdomar som omfattas av epizootilagen anges i bilagan till dessa föreskrifter.
+
+                                                 18
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           9 § När hållna landlevande djur, produkter av sådana djur, foder eller
+           andra material ska transporteras med tillstånd för förflyttning enligt 7 § ska
+           den ansvariga veterinären i ett dokument ange och intyga följande innan
+           transporten påbörjas:
+
+               1. Uppgifter om avsändaren:
+               a) Om transporten utgår från en anläggning: anläggningens registrerings-
+           nummer, fastighetsbeteckning och besöksadress samt i vilken kommun och
+           i vilket län anläggningen är belägen.
+           Om transporten utgår från en annan plats än en anläggning: platsens namn
+           och besöksadress samt i vilken kommun och i vilket län platsen är belägen.
+               b) Avsändarens namn och kontaktuppgifter.
+               2. Registreringsnummer på den transportbil som används vid transporten.
+           Om släp används ska även registreringsnumret på släpet anges.
+               3. Uppgifter om vad som ska transporteras:
+               a) Om det är djur som transporteras ska djurart samt om möjligt antalet
+           djur av varje djurart anges. Dessutom ska individuellt märkta djurs identitet
+           anges.
+               b) Om det är produkter som transporteras ska typ och mängd samt
+           eventuell märkning anges. Om det är kadaver som transporteras ska art och
+           om möjligt antal samt individuellt märkta kadavers identitet anges.
+               c) Om det är annat material som transporteras ska materialets volym
+           anges.
+               4. Förseglingens löpnummer, om Jordbruksverket har beslutat att en
+           försegling ska ske.
+               5. Intygande av den ansvariga veterinären om att uppgifterna enligt 1–4
+           är korrekta samt att transporten i förekommande fall är förseglad.
+               6. Den ansvariga veterinärens underskrift, namnförtydligande och
+           veterinär-nummer samt kontaktuppgifter.14
+               Den ansvariga veterinären ska överlämna dokumentet enligt första
+           stycket till den som utför förflyttningen.
+
+           10 § När hållna landlevande djur, produkter av sådana djur, foder eller
+           andra material ska transporteras med tillstånd för förflyttning enligt 7 § ska
+           den som tar emot transporten intyga mottagandet genom sin underskrift,
+           inklusive namnförtydligande, i det dokument som avses i 9 §. Om
+           transporten är förseglad ska det i dokumentet även intygas att förseglingen
+           har brutits först vid ankomsten. Mottagaren av transporten ska därefter
+           skicka kopior på dokumentet digitalt till den myndighet som har gett
+           tillstånd till transporten, till länsstyrelsen i det län där den avsändande
+           anläggningen eller platsen är belägen samt till länsstyrelsen i det län där den
+           mottagande anläggningen eller platsen är belägen.
+
+                 14 Informationen enligt den här bestämmelsen kan med fördel fyllas i på blankett Epi 6 Följesedel för transport
+                 till slakt/avlivning alternativt kadaver till destruktion som finns att hämta i Jordbruksverkets webbutik
+                 (webbutiken.jordbruksverket.se).
+
+                                                                                                                   19
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          Rengöring och desinfektion på en anläggning eller annan plats där en
+                                          åtgärdssjukdom har bekräftats hos hållna landlevande djur
+
+                                          11 § En aktör som ansvarar för en anläggning eller annan plats där en
+                                          åtgärdssjukdom har bekräftats hos hållna landlevande djur ska se till att
+                                          rengöring och desinfektion sker i enlighet med en saneringsplan som har
+                                          beslutats av Jordbruksverket. Andra rengöringsåtgärder får endast vidtas i
+                                          samråd med Jordbruksverket.
+
+                                              Med rengöring och desinfektion enligt första stycket avses preliminär
+                                          rengöring och desinfektion samt slutlig rengöring och desinfektion av
+                                          anläggningen eller platsen. I begreppet ingår också oskadliggörande av
+                                          följande:
+
+                                              1. Kadaver, djurprodukter inklusive avelsmaterial, avfall, kasserat
+                                          material och annat som är eller misstänks vara kontaminerat med smitt-
+                                          ämnet.
+
+                                              2. Fast gödsel, strö, foder och liknande som är eller misstänks vara konta-
+                                          minerat med smittämnet.
+
+                                              3. Flytgödsel, gödselvatten och urin som är eller misstänks vara konta-
+                                          minerat med smittämnet.
+
+                                              4. Avloppsvatten och spillvatten som är eller misstänks vara konta-
+                                          minerat med smittämnet.
+
+                                       6 kap. Åtgärder och begränsningar i en restriktionszon
+
+                                          1 § Bestämmelserna i 2–10 §§ gäller för andra anläggningar i en restrik-
+                                          tionszon än den anläggning där en åtgärdssjukdom har bekräftats hos hållna
+                                          landlevande djur.
+
+                                          Åtgärder på anläggningar i en restriktionszon som håller djur av
+                                          berörda djurarter
+
+                                          2 § En aktör som ansvarar för en anläggning i en restriktionszon som håller
+                                          djur av berörda djurarter ska se till att det finns skyddskläder och material
+                                          för rengöring och desinficering av personer, transportmedel och utrustning i
+                                          enlighet med Jordbruks-verkets instruktioner.
+
+                                          3 § Aktören enligt 2 § ska se till att alla besökare använder skyddskläder
+                                          och utrustning för rengöring och desinficering i enlighet med
+                                          Jordbruksverkets instruktioner. Aktören ska även se till att alla
+                                          transportmedel rengörs och desinficeras i enlighet med Jordbruksverkets
+                                          instruktioner innan de lämnar anläggningen.
+
+                                          4 § Den som besöker en anläggning i en restriktionszon som håller djur av
+                                          berörda djurarter ska använda skyddskläder samt rengöra och desinficera sig
+                                          och sitt fordon i enlighet med Jordbruksverkets instruktioner.
+                                          Instruktionerna förmedlas av den aktör som anges i 2 §.
+
+                                                 20
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           5 § En aktör som ansvarar för en anläggning i en restriktionszon som håller
+           djur av berörda djurarter ska se till att följande åtgärder vidtas:
+
+               1. Djur av berörda djurarter på en anläggning ska hållas åtskilda från
+               a) djur av berörda djurarter som hålls på andra anläggningar,
+               b) djur av icke berörda djurarter, samt
+               c) vilda djur.
+               2. Om det är aktuellt ska lämpliga metoder användas för bekämpning av
+           insekter, gnagare och andra sjukdomsvektorer på och runt anläggningen.
+               3. Journal ska föras över alla besökare på anläggningen. Journalen ska
+           omfatta besökarens namn och telefonnummer samt besöksdatum. Journalen
+           ska hållas uppdaterad och Jordbruksverket ska på begäran ges tillgång till
+           den.
+               4. Hela kroppar eller delar av döda eller avlivade hållna djur av berörda
+           arter ska bortskaffas i enlighet med Europaparlamentets och rådets
+           förordning (EG) nr 1069/2009 av den 21 oktober 2009 om
+           hälsobestämmelser för animaliska biprodukter och därav framställda
+           produkter som inte är avsedda att användas som livsmedel och om
+           upphävande av förordning (EG) nr 1774/2002 (förordning om animaliska
+           biprodukter).
+               Kravet på journalföring enligt första stycket 3 gäller inte på anläggningar
+           som håller landlevande djur av följande djurkategorier under förutsättning
+           att besökare inte har tillträde till de utrymmen och områden där djuren hålls:
+               1. Djur som hålls på en avgränsad anläggning.
+               2. Djur som hålls för vetenskapliga ändamål eller i syfte att bevara
+           skyddade eller utrotningshotade arter.
+               3. Djur som officiellt registrerats i förväg som sällsynta raser.
+               4. Djur som har ett vederbörligen motiverat högt avelsvärde, kulturellt
+           värde eller utbildningsvärde.
+
+           6 § En aktör som ansvarar för en anläggning i en restriktionszon som
+           15håller djur av berörda djurarter ska omedelbart kontakta Jordbruksverket
+           om det hos de hållna djuren uppstår
+
+               1. en ökning av sjuklighet eller dödlighet hos djuren, eller
+               2. betydande produktionsminskningar.
+               Första stycket gäller inte om det är uppenbart att den ökade sjukligheten
+           eller dödligheten hos djuren beror på olycksfall eller annan fysisk skada.
+
+           7 § Den som håller sällskapsdjur av berörda djurarter i en restriktionszon
+           ska omedelbart kontakta Jordbruksverket om det uppstår en ökning av
+           sjuklighet eller dödlighet hos djuren.
+
+               Första stycket gäller inte om det är uppenbart att den ökade sjukligheten
+           eller dödligheten hos djuren beror på olycksfall eller annan fysisk skada.
+
+                 15 EUT L 300, 14.11.2009, s. 1 (Celex 32009R1069).
+
+                                                                                                                   21
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          Biosäkerhetsåtgärder för den som hanterar hållna djur av berörda
+                                          djurarter, produkter av sådana djur eller annat material på andra
+                                          platser i en restriktionszon än en anläggning
+
+                                          8 § Den som ansvarar för ett livsmedels- eller foderföretag, en
+                                          gränskontrollstation, anläggning för animaliska biprodukter eller annan
+                                          berörd plats i en restriktionszon, inklusive ett transportmedel, där det finns
+                                          hållna djur av berörda djurarter ska vidta följande åtgärder:
+
+                                              1. Se till att det finns skyddskläder samt utrustning för rengöring och
+                                          desinficering av personer och transportmedel. Desinfektionsmedlet ska vara
+                                          verksamt mot det aktuella smittämnet och användas i enlighet med
+                                          tillverkarens instruktioner.
+
+                                              2. Se till att alla besökare vidtar de biosäkerhetsåtgärder som anges i 4
+                                          kap. 19 § i samband med besöket.
+
+                                              3. Se till att alla transportmedel rengörs och desinficeras i enlighet med
+                                          Jordbruksverkets instruktioner innan de lämnar livsmedels- eller
+                                          foderföretaget, gränskontrollstationen, anläggningen för animaliska
+                                          biprodukter eller den berörda platsen.
+
+                                              Åtgärderna enligt första stycket 1–3 ska även vidtas om det på
+                                          livsmedels- eller foderföretaget, gränskontrollstationen, anläggningen för
+                                          animaliska biprodukter eller andra berörda platsen i restriktionszonen,
+                                          inklusive transportmedlen, finns hela eller delar av djurkroppar, produkter
+                                          eller annat material med ursprung från djur av berörda djurarter.
+
+                                              Kraven i första och andra stycket gäller inte vid hantering av följande:
+                                              1. Konsumentförpackade varor.
+                                              2. Produkter av animaliskt ursprung som anses vara säkra varor, i
+                                          enlighet med bilaga VII till kommissionens delegerade förordning (EU)
+                                          2020/687, när det gäller den aktuella sjukdomen.
+                                              3. Produkter av animaliskt ursprung som har genomgått relevant
+                                          behandling i enlighet med bilaga VII till kommissionens delegerade
+                                          förordning (EU) 2020/687.
+
+                                          Förebyggande slakt eller annan förebyggande avlivning på
+                                          anläggningar i en restriktionszon som håller djur av berörda
+                                          djurarter
+
+                                          9 § Om Jordbruksverket har beslutat om förebyggande slakt eller annan
+                                          förebyggande avlivning på en anläggning i en restriktionszon som håller
+                                          djur av berörda djurarter ska den aktör som ansvarar för anläggningen följa
+                                          det som anges i 5 kap. 5 och 6 §§.
+
+                                          Annan provtagning i en restriktionszon vid ett utbrott av en A-
+                                          sjukdom hos hållna landlevande djur
+
+                                          10 § Vid ett utbrott av en A-sjukdom hos hållna landlevande djur får
+                                          provtagning för andra ändamål än att bekräfta eller utesluta förekomsten av
+
+                                                 22
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           sjukdomen, på anläggningar i en restriktionszon som håller djur av berörda
+           djurarter endast utföras efter tillstånd från Jordbruksverket.
+
+               Ansökan om tillstånd enligt första stycket ska skickas till Jordbruksverket
+           och innehålla följande uppgifter:
+
+               1. Uppgifter om anläggningen där provtagning ska utföras:
+           anläggningens registreringsnummer och adress samt vilka djurslag och typer
+           av produktion som finns på anläggningen.
+
+               2. Aktörens namn och kontaktuppgifter.
+               3. Vilken typ av provtagning som ska utföras.
+
+          7 kap. Ytterligare åtgärder och begränsningar i en
+          restriktionszon vid ett utbrott av högpatogen aviär influensa
+          eller newcastlesjuka
+
+           1 § Utöver de åtgärder och begränsningar som anges i 6 kap. gäller inom
+           en restriktionszon som har upprättats med anledning av ett utbrott av
+           högpatogen aviär influensa eller Newcastlesjuka även följande.
+
+               1. Fjäderfä och fåglar i fångenskap ska hållas inomhus.
+               2. En aktör som ansvarar för en anläggning som håller fjäderfä ska
+           regelbundet övervaka djurens hälsostatus i syfte att tidigt upptäcka
+           misstänkta fall av högpatogen aviär influensa respektive Newcastlesjuka.
+               3. Ankor, gäss, strutsfåglar samt fjäderfä som hålls i syfte att
+           vidmakthålla stammen av fjädervilt och som av djurskyddsskäl inte kan
+           hållas inomhus ska istället hållas inhägnade. De inhägnade djuren ska ges
+           foder och dricksvatten inomhus eller under ett skydd utomhus som
+           förhindrar att vilda fåglar kommer i kontakt med foder och dricksvatten.
+               4. En inhägnad för andfåglar som hålls i syfte att vidmakthålla stammen
+           av fjädervilt ska vara täckt med nät över hela ytan. Nätet ska hindra vilda
+           and- och vadarfåglar från att ta sig in i inhägnaden.
+
+           2 § En aktör som ansvarar för en anläggning som håller fjäderfä och som
+           ligger i en skyddszon som har upprättats med anledning av ett utbrott av
+           Newcastlesjuka eller högpatogen aviär influensa ska rapportera in
+           produktionsdata i enlighet med Jordbruksverkets instruktioner.
+
+          8 kap. Villkor för verksamhet i en restriktionszon, inklusive
+          förflyttning inom, till, från eller genom zonen vid ett utbrott av
+          en A-sjukdom hos hållna landlevande djur
+
+           Förbud mot verksamhet, inklusive förflyttning, som rör landlevande
+           djur, produkter av sådana djur och andra material
+
+           1 § Vid ett utbrott av en A-sjukdom hos hållna landlevande djur är följande
+           verksamheter förbjudna, om Jordbruksverket inte har beslutat annat:
+
+               1. Bedriva verksamhet med djur av berörda djurarter eller produkter av
+           sådana djur och andra material som kan vara kontaminerade med det
+
+                                                                                                                   23
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          aktuella smittämnet inom restriktionszonen i enlighet med tabellen i bilaga
+                                          VI till kommissionens delegerade förordning (EU) 2020/687.
+
+                                              2. Förflyttning av djur av berörda djurarter eller produkter av sådana djur
+                                          och andra material som kan vara kontaminerade med det aktuella smittämnet
+                                          inom, till och från restriktionszonen i enlighet med tabellen i bilaga VI till
+                                          kommissionens delegerade förordning (EU) 2020/687.
+
+                                          2 § Förbuden enligt 1 § gäller inte för följande produkter:
+                                              1. Produkter av animaliskt ursprung som anses vara säkra varor, i
+
+                                          enlighet med bilaga VII till kommissionens delegerade förordning (EU)
+                                          2020/687, när det gäller den aktuella sjukdomen.
+
+                                              2. Produkter av animaliskt ursprung som har genomgått relevant
+                                          behandling i enlighet med bilaga VII till kommissionens delegerade
+                                          förordning (EU) 2020/687.
+
+                                              3. Produkter eller andra material som kan sprida den aktuella sjukdomen
+                                          och som har framställts före den övervakningsperiod som fastställs i bilaga
+                                          II till kommissionens delegerade förordning (EU) 2020/687 för den aktuella
+                                          sjukdomen, räknat bakåt från den dag då misstanken anmäldes.
+
+                                              4. Produkter som har framställts i skyddszonen och som härrör från
+                                          hållna landlevande djur av berörda djurarter som har
+
+                                              a) hållits utanför skyddszonen,
+                                              b) hållits och slaktats utanför skyddszonen, eller
+                                              c) hållits utanför skyddszonen och slaktats i skyddszonen.
+                                              5. Framställda produkter.
+                                              Produkter enligt första stycket som under produktion, lagring och
+                                          transport inte har hållits klart åtskilda från produkter som inte får sändas från
+                                          restriktionszonen enligt 1 §, eller enligt ett av Jordbruksverket meddelat
+                                          tillstånd, omfattas av förbuden enligt 1 §.
+
+                                          Tillstånd för förflyttning av hållna djur av berörda djurarter och
+                                          produkter av sådana djur inom, till och från en restriktionszon
+
+                                          3 § Genom undantag från förbudet enligt 1 § 2 kan Jordbruksverket, eller
+                                          den länsstyrelse som Jordbruksverket bestämmer, efter en riskbedömning ge
+                                          tillstånd för förflyttning av hållna djur av berörda djurarter och produkter av
+                                          sådana djur inom, till och från en restriktionszon.16
+
+                                          4 § En ansökan om tillstånd för förflyttning enligt 3 § ska skickas till
+                                          Jordbruksverket, eller den länsstyrelse som Jordbruksverket bestämmer, och
+                                          innehålla följande uppgifter:
+
+                                              1. Avsändarens namn och kontaktuppgifter.
+                                              2. Namn och kontaktuppgifter till den som ska utföra förflyttningen.
+                                              3. Datum och tidpunkt för förflyttningen.
+
+                                                             16 Ytterligare information om ansökan om tillstånd för förflyttning enligt 3 § samt vilka förflyttningar som
+                                                             kan tillåtas inom, till och från en restriktionszon finns på Jordbruksverkets webbplats
+                                                             (www.jordbruksverket.se).
+
+                                                 24
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+               4. Orsaken till förflyttningen.
+               5. Från respektive till vilken anläggning eller annan plats djuren,
+           produkterna eller materialet förflyttas samt planerad resväg.
+               6. Registreringsnummer på den eller de transportbilar som ska användas
+           vid förflyttningen. Om släp ska användas ska även registreringsnumret på
+           släpet anges.
+               7. Uppgifter om vad som ska förflyttas:
+               a) Om det är djur som ska förflyttas ska djurart samt om möjligt antalet
+           djur av varje djurart anges. Dessutom ska individuellt märkta djurs identitet
+           anges.
+               b) Om det är produkter som ska förflyttas ska typ och mängd samt
+           eventuell märkning anges. Om det är kadaver som transporteras ska art och
+           om möjligt antal samt individuellt märkta kadavers identitet anges.
+               c) Om det är annat material som ska förflyttas ska materialets volym
+           anges.
+               En ansökan enligt första stycket ska göras senast tre arbetsdagar före den
+           planerade förflyttningen. För sådana förflyttningar som måste ske inom tre
+           dagar från beslutet om restriktionszonen ska ansökan göras så fort som
+           möjligt.
+
+           Transporter av hållna djur av berörda djurarter och produkter av
+           sådana djur genom en restriktionszon
+
+           5 § Transporter av hållna djur av berörda djurarter och produkter av
+           sådana djur som utförs genom en restriktionszon ska ske på följande sätt:
+
+               1. Utan uppehåll eller avlastning i restriktionszonen.
+               2. Företrädesvis på huvudleder för motor- och järnvägstrafik.
+               3. På avstånd från anläggningar som håller djur av berörda djurarter.
+
+           Krav på de transportmedel som används för hållna djur av berörda
+           djurarter och produkter av sådana djur inom, till, från och genom en
+           restriktionszon
+
+           6 § Den som utför en förflyttning med ett tillstånd enligt 3 § eller
+           transporterar hållna landlevande djur eller produkter genom en
+           restriktionszon enligt 5 § ska se till att de transportmedel som används
+           uppfyller följande krav:
+
+               1. De är konstruerade och underhålls på ett sådant sätt att inga djur,
+           produkter eller föremål som utgör en risk för djurhälsan läcker ut eller
+           försvinner.
+
+               2. De rengörs och desinficeras omedelbart efter varje transport av djur,
+           produkter eller föremål som utgör en risk för djurhälsan och vid behov
+           desinficeras igen och under alla omständigheter torkas eller får torka före
+           varje ny lastning av djur eller produkter.
+
+               3. De har, om det är aktuellt, varit föremål för åtgärder för bekämpning
+           av insekter och gnagare före transporten.
+
+                                                                                                                   25
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              Rengöringen och desinfektionen enligt första stycket 2 ska
+                                              1. utföras i enlighet med Jordbruksverkets instruktioner och
+                                              2. dokumenteras på lämpligt sätt.
+
+                                          7 § Den som utför en transport med tillstånd för förflyttning enligt 3 § ska
+                                          föra journaler som innehåller åtminstone följande uppgifter:
+
+                                              1. Namn och kontaktuppgifter till den som utför transporten.
+                                              2. Från respektive till vilken anläggning eller annan plats djuren eller
+                                          produkterna transporteras samt resväg.
+                                              3. Datum och tidpunkt för transporten.
+                                              4. Registreringsnummer på den transportbil som används vid transporten.
+                                          Om släp används ska även registreringsnumret på släpet anges.
+                                              5. Uppgifter om vad som transporteras:
+                                              a) Om det är djur som transporteras ska djurart samt om möjligt antalet
+                                          djur av varje djurart anges. Dessutom ska individuellt märkta djurs identitet
+                                          anges.
+                                              b) Om det är produkter som transporteras ska typ och mängd samt
+                                          eventuell märkning anges. Om det är kadaver som transporteras ska art och
+                                          om möjligt antal samt individuella märkta kadavers identitet anges.
+                                              c) Om det är annat material som transporteras ska materialets volym
+                                          anges.
+
+                                          8 § De journaler som avses i 7 § ska förvaras i fordonet under transporten
+                                          och därefter sparas i minst tre år.
+
+                                          9 § När djur eller produkter ska transporteras med tillstånd för förflyttning
+                                          enligt 3 §, och transporten utförs från en anläggning som ligger i en
+                                          skyddszon, ska den som utför transporten se till att den åtföljs av ett
+                                          dokument utfärdat av den ansvariga veterinären eller annan person som
+                                          Jordbruksverket har utsett. Den som utfärdar dokumentet ska i detta ange
+                                          och intyga följande innan transporten påbörjas:
+
+                                              1. Uppgifter om avsändaren:
+                                              a) Avsändarens namn och kontaktuppgifter.
+                                              b) Om transporten utgår från en anläggning: anläggningens namn,
+                                          registreringsnummer, fastighetsbeteckning och besöksadress samt i vilken
+                                          kommun och vilket län anläggningen är belägen.
+                                              c) Om transporten utgår från en annan plats än en anläggning: platsens
+                                          namn och besöksadress samt i vilken kommun och i vilket län platsen är
+                                          belägen.
+                                              2. Registreringsnummer på den transportbil som används vid transporten.
+                                          Om släp används ska även registreringsnumret på släpet anges.
+                                              3. Uppgifter om vad som ska transporteras:
+                                              a) Om det är djur som transporteras ska djurart samt om möjligt antalet
+                                          djur av varje djurart anges. Dessutom ska individuellt märkta djurs identitet
+                                          anges.
+
+                                                 26
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+               b) Om det är produkter som transporteras ska typ och mängd samt
+           eventuell märkning anges. Om det är kadaver som transporteras ska art och
+           om möjligt antal samt individuellt märkta kadavers identitet anges.
+
+               c) Om det är annat material som transporteras ska materialets volym
+           anges.
+
+               4. Förseglingens löpnummer, om Jordbruksverket har beslutat att en
+           försegling ska ske.
+
+               5. Intygande av den ansvariga veterinären, eller den person som
+           Jordbruksverket har utsett att utfärda dokumentet, om att uppgifterna enligt
+           1–4 är korrekta samt att transporten i förekommande fall är förseglad.
+
+               6. Den ansvariga veterinärens underskrift, namnförtydligande och
+           veterinärnummer samt kontaktuppgifter. Om Jordbruksverket har utsett en
+           annan person att utfärda dokumentet ska istället hans eller hennes
+           underskrift, namnförtydligande och kontaktuppgifter anges.17
+
+               Den ansvariga veterinären eller den person som Jordbruksverket har
+           utsett att utfärda dokumentet ska överlämna dokumentet enligt första stycket
+           till den som utför förflyttningen.
+
+           10 § När djur eller produkter ska transporteras med tillstånd för
+           förflyttning enligt 3 § och transporten genomförs från en anläggning i en
+           skyddszon ska den som tar emot transporten intyga mottagandet genom sin
+           underskrift, inklusive namnförtydligande, i det dokument som avses i 9 §.
+           Om transporten är förseglad ska det i dokumentet även intygas att
+           förseglingen har brutits först vid ankomsten. Mottagaren av transporten ska
+           därefter skicka kopior på dokumentet digitalt till den myndighet som har gett
+           tillstånd till transporten, till länsstyrelsen i det län där den avsändande
+           anläggningen eller platsen är belägen samt till länsstyrelsen i det län där den
+           mottagande anläggningen eller platsen är belägen.
+
+          9 kap. Åtgärder och begränsningar vid ett bekräftat utbrott av
+          en åtgärdssjukdom hos vilda landlevande djur
+
+           Åtgärder och begränsningar i en smittad zon
+
+           1 § Bestämmelserna i 2–5 §§ är endast tillämpliga om Jordbruksverket har
+           fattat ett särskilt beslut om att fastställa en smittad zon vid ett bekräftat
+           utbrott av en åtgärdssjukdom hos vilda landlevande djur.
+
+           2 § En aktör som ansvarar för en anläggning som håller djur av berörda
+           djurarter i den smittade zonen ska omedelbart kontakta Jordbruksverket om
+           det hos de hållna djuren uppstår
+
+               a) en ökning av sjuklighet eller dödlighet, eller
+               b) betydande produktionsminskningar.
+
+                 17 Informationen enligt den här bestämmelsen kan med fördel fyllas i på blankett Epi 6 Följesedel för transport
+                 till slakt/avlivning alternativt kadaver till destruktion som finns att hämta i Jordbruksverkets webbutik
+                 (webbutiken.jordbruksverket.se).
+
+                                                                                                                   27
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              Första stycket gäller inte om det är uppenbart att den ökade sjukligheten
+                                          eller dödligheten hos djuren beror på olycksfall eller annan fysisk skada.
+
+                                          3 § Den som håller sällskapsdjur av berörda djurarter i en smittad zon ska
+                                          omedelbart kontakta Jordbruksverket om det uppstår en ökning av sjuklighet
+                                          eller dödlighet hos djuren.
+
+                                              Första stycket gäller inte om det är uppenbart att den ökade sjukligheten
+                                          eller dödligheten hos djuren beror på olycksfall eller annan fysisk skada.
+
+                                          4 § Förflyttningar av vilda landlevande djur av berörda djurarter samt
+                                          produkter av sådana djur inom och från den smittade zonen är förbjudna, om
+                                          inte Jordbruksverket har beslutat annat.
+
+                                          5 § Den som i en smittad zon hanterar hela eller delar av djurkroppar från
+                                          vilda landlevande djur som är eller misstänks vara smittade med en
+                                          åtgärdssjukdom, ska vid kontakten med dessa vidta biosäkerhetsåtgärder
+                                          och använda skyddskläder i enlighet med Jordbruksverkets instruktioner.
+                                          Samma sak gäller för den som hanterar produkter av vilda landlevande djur
+                                          eller annat material som är eller kan vara kontaminerade med det aktuella
+                                          smittämnet.
+
+                                       10 kap. Högriskområde för högpatogen aviär influensa
+
+                                          1 § Bestämmelserna i 2 § är endast tillämpliga om Jordbruksverket har
+                                          fattat ett särskilt beslut om att upprätta ett högriskområde för högpatogen
+                                          aviär influensa i hela eller delar av landet.
+
+                                          2 § Inom ett högriskområde för högpatogen aviär influensa gäller följande,
+                                          om inte Jordbruksverket har beslutat annat:
+
+                                              1. Utställningar, tävlingar, marknader, uppvisningar, kulturella
+                                          evenemang och liknande arrangemang är förbjudna. Förbudet gäller
+                                          samtliga fågelarter och oavsett plats för arrangemanget. Förbudet gäller
+                                          dock inte verksamheten i djurparker och på cirkusar. Förbudet gäller inte
+                                          heller arrangemang där fåglar som hålls som sällskapsdjur och som
+                                          permanent hålls inomhus i privatbostäder sammanförs.
+
+                                              2. Fjäderfä ska antingen hållas inomhus eller i avgränsade utrymmen
+                                          utomhus där de förhindras att komma i kontakt med vilda fåglar med hjälp
+                                          av nät, tak, horisontella tyger eller på andra lämpliga sätt.
+
+                                              3. Fjäderfä ska ges foder och dricksvatten inomhus eller under ett skydd
+                                          som förhindrar att vilda fåglar kommer i kontakt med foder eller
+                                          dricksvatten som är avsett för fjäderfäna.
+
+                                              4. Fåglar i fångenskap som hålls utomhus ska hållas inhägnade i enlighet
+                                          med Jordbruksverkets instruktioner. Om det krävs för djurens välbefinnande
+                                          får de ges tillgång till badvatten i en behållare i inhägnaden under
+                                          förutsättning att vilda and- och vadarfåglar förhindras att förorena vattnet.
+
+                                                 28
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           Brevduvor (Columba livia) får släppas ut för korta träningsflygningar om
+           inte Jordbruksverket anger annat.
+
+               5. Aktörer som har produktion av fjäderfä och andfåglar i separata
+           utrymmen på anläggningen ska använda separata skodon och skyddskläder
+           vid besök i de olika utrymmena. Skodonen och skyddskläderna får inte
+           användas utanför de utrymmen där fåglarna hålls. Alla personer som
+           kommer i kontakt med djuren ska tvätta händerna både före och efter sådan
+           kontakt.
+
+               6. Aktörer som håller fjäderfä i syfte att vidmakthålla stammen av
+           fjädervilt får endast sätta ut fjäderfän i naturen efter tillstånd från
+           Jordbruksverket. En ansökan om tillstånd ska skickas till Jordbruksverket
+           och innehålla följande uppgifter:
+
+               a) Anläggningens registreringsnummer och adress.
+               b) Aktörens namn och kontaktuppgifter.
+               c) Vilken art av fjäderfän som ska sättas ut och i vilket antal.
+               d) Planerat datum/tidsperiod för utsättande.
+               e) Utsättningsplatsens fastighetsbeteckning eller koordinater.
+               7. Aktörer som håller fjäderfä eller fåglar i fångenskap ska regelbundet
+           övervaka fåglarnas hälsostatus i syfte att tidigt upptäcka misstänka fall av
+           aviär influensa.
+
+          AVDELNING 3. BESTÄMMELSER OM VATTENLEVANDE
+          DJUR
+
+          11 kap. Åtgärder och begränsningar vid misstanke om en
+          åtgärdssjukdom hos vattenlevande djur
+
+           Anmälningsplikt m.m.
+
+           1 § Bestämmelser om skyldighet för aktörer och andra relevanta fysiska
+           eller juridiska personer att anmäla misstänkt förekomst av en
+           åtgärdssjukdom hos vattenlevande djur finns i Statens jordbruksverks
+           föreskrifter och allmänna råd (SJVFS 2021:10) om biosäkerhetsåtgärder
+           samt anmälan och övervakning av djursjukdomar och smittämnen.
+           Bestämmelser om skyldighet att anmäla misstänkt förekomst av en
+           epizootisk sjukdom hos vattenlevande djur finns även i 2 och 3 a §§
+           epizootilagen (1999:657).
+
+           2 § Grundläggande bestämmelser om aktörers skyldigheter vid misstanke
+           om en A-sjukdom hos vattenbruksdjur finns i artikel 70 i kommissionens
+           delegerade förordning (EU) 2020/687.
+
+           3 § En aktör som har anledning att misstänka att ett vattenbruksdjur i hans
+           eller hennes vård har drabbats av en åtgärdssjukdom, som inte är en A-
+           sjukdom, ska till dess ett besked av en veterinär föranleder något annat vidta
+           följande åtgärder för att förhindra eller begränsa smittspridning:
+
+                                                                                                                   29
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                              1. Om det är tekniskt möjligt, isolera alla enheter på anläggningen där
+                                          misstänkt sjuka djur hålls.
+
+                                              2. Förhindra förflyttning av djur till och från anläggningen.
+                                              3. Journalföra alla besök och förflyttningar till och från anläggningen.
+                                              4. Hålla alla produkter, redskap, material eller ämnen som troligen är
+                                          kontaminerade med sjukdomen isolerade och skyddade från andra
+                                          vattenlevande djur.
+                                              5. Vidta lämpliga biosäkerhetsåtgärder för att undvika spridning av
+                                          sjukdomen.
+
+                                          4 § Vid misstanke om en åtgärdssjukdom hos vattenbruksdjur på en
+                                          anläggning som har godkänts som del av en grupp av
+                                          vattenbruksanläggningar enligt artikel 177 i Europaparlamentets och rådets
+                                          förordning (EU) 2016/429 ska åtgärderna enligt 2 och 3 §§ tillämpas på
+                                          samtliga anläggningar i samma grupp.
+
+                                          5 § Vid misstanke om en åtgärdssjukdom hos vattenbruksdjur på en
+                                          anläggning ska den aktör som ansvarar för anläggningen på begäran av
+                                          Jordbruksverket utan dröjsmål upprätta en förteckning över följande:
+
+                                              1. Arterna, kategorierna och kvantiteterna (antal, volym eller vikt) av alla
+                                          vattenbruksdjur som hålls på anläggningen.
+
+                                              2. Alla produkter, material eller ämnen som troligen är kontaminerade
+                                          med eller troligen överför sjukdomen på anläggningen.
+
+                                              3. Dödligheten inom varje epidemiologisk enhet på anläggningen. Denna
+                                          uppgift ska registreras dagligen.
+
+                                              Aktören ska se till att förteckningen enligt första stycket hålls uppdaterad.
+
+                                          6 § En aktör som har anledning att misstänka att ett vattenbruksdjur i hans
+                                          eller hennes vård har drabbats av en åtgärdssjukdom får inte avliva något
+                                          djur av berörd djurart förrän misstanken har avfärdats eller Jordbruksverket
+                                          har godkänt avlivningen.
+
+                                              Förbudet enligt första stycket gäller inte om enstaka djur måste avlivas
+                                          av djurskyddsskäl.
+
+                                          7 § Vattenbruksdjur som misstänks ha drabbats av en åtgärdssjukdom och
+                                          som har dött eller avlivats av djurskyddsskäl ska hållas tillgängliga för
+                                          undersökning av veterinär.
+
+                                          En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen
+
+                                          8 § Av 4 § första stycket epizootilagen (1999:657) framgår att om en
+                                          veterinär har grundad anledning att anta att ett fall av en sjukdom som
+                                          omfattas av epizootilagen (1999:657)18 har inträffat hos vattenlevande djur,
+                                          ska veterinären, i den utsträckning som behövs för att motverka
+
+                                                             18 De sjukdomar som omfattas av epizootilagen anges i bilagan till dessa föreskrifter
+
+                                                 30
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           smittspridning, besluta om förbud mot att besöka eller lämna eller utföra
+           transporter till eller från det område där sjukdomsfallet inträffat eller där
+           smitta annars kan antas förekomma (spärrförklaring).
+
+           9 § En veterinärs beslut om spärrförklaring enligt 4 § epizootilagen
+           (1999:657) ska vara skriftligt och innehålla följande uppgifter:
+
+               1. Beskrivning av det spärrförklarade områdets omfattning enligt
+           följande:
+
+               a) Om det misstänkta fallet av sjukdomen har inträffat på en anläggning:
+           anläggningens registreringsnummer och eventuella namn, fastighets-
+           beteckning och besöksadress samt i vilken kommun och vilket län
+           anläggningen är belägen.
+
+               b) Om det misstänkta fallet av sjukdomen har inträffat på en annan plats
+           än en anläggning: platsens namn och besöksadress samt i vilken kommun
+           och vilket län platsen är belägen.
+
+               2. Vilken epizootisk sjukdom som misstänks.
+               3. Vilka djur och/eller produkter som inte får föras från det
+           spärrförklarade området. Detta ska specificeras med uppgifter om: djurslag;
+           djurprodukter; foder; djurkroppar eller delar av sådana; övrigt avfall.
+               4. Vilka eventuella restriktioner som ska gälla för att få besöka, lämna
+           eller utföra transporter till eller från det spärrförklarade området:
+               a) Förbud mot obehörig persontrafik till och från det spärrförklarade
+           området.
+               b) Krav på rengöring och desinficering för personer som ska lämna det
+           spärrade området inklusive hur sådan smittrening ska utföras.
+               c) Förbud mot att föra transportmedel, arbetsredskap och annan
+           utrustning till eller från det spärrförklarade området utan särskilt tillstånd
+           från Jordbruksverket, eller den länsstyrelse som Jordbruksverket
+           bestämmer.
+               5. En lista med namn, person-/organisationsnummer och
+           kontaktuppgifter (mobiltelefonnummer samt e-postadress) till följande
+           personer:
+               a) Driftansvarig.
+               b) Djurägaren, om han eller hon är någon annan än driftansvarig.
+               c) Fastighetsägaren, om han eller hon är någon annan än driftansvarig
+           eller djurägaren.
+               6. Den beslutande veterinärens namn och kontaktuppgifter
+           (mobiltelefonnummer, e-postadress, arbetsplats samt kontaktuppgifter till
+           arbetsplatsen).
+               7. Datum för beslutet samt den beslutande veterinärens underskrift.19
+
+                 19 Beslutet kan med fördel dokumenteras på Jordbruksverkets blankett Epi 1 Beslut om spärrförklaring vid
+                 misstanke om epizootisk sjukdom som finns att hämta i Jordbruksverkets webbutik
+                 (webbutiken.jordbruksverket.se).
+
+                                                                                                                   31
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          10 § Veterinären ska lämna beslutet om spärrförklaring enligt 9 § till
+                                          djurhållaren samt skicka en kopia av beslutet digitalt till Jordbruksverket
+                                          och länsstyrelsen i det län där det misstänkta sjukdomsfallet har inträffat
+                                          eller där smitta annars kan antas förekomma.
+
+                                          11 § Av 4 § andra stycket epizootilagen (1999:657) framgår att
+                                          veterinärens beslut om spärrförklaring snarast ska underställas Jordbruks-
+                                          verket som snarast ska pröva om beslutet ska fortsätta att gälla.
+
+                                          Provtagning
+
+                                          12 § Provtagning för att bekräfta eller utesluta förekomst av en
+                                          åtgärdssjukdom hos vattenlevande djur ska utföras av en veterinär som utses
+                                          av Jordbruksverket eller annan person som utses av Jordbruksverket.
+
+                                              Första stycket gäller inte för provtagning som utförs inom
+                                          övervakningsprogram och kontrollprogram som har godkänts av
+                                          Jordbruksverket. Första stycket gäller inte heller för sådan provtagning som
+                                          utförs inom ramen för de regelverk som gäller vid förflyttning av
+                                          vattenlevande djur inom unionen samt vid export av vattenlevande djur.
+
+                                          13 § Den som utses av Jordbruksverket enligt 12 § ska göra följande:
+                                              1. Utföra provtagningen i enlighet med instruktioner från
+
+                                          Jordbruksverket och det laboratorium som ska analysera proverna.
+                                              2. Skyndsamt skicka de tagna proverna för analys till Statens
+
+                                          veterinärmedicinska anstalt eller annat laboratorium som Jordbruksverket
+                                          har utsett.
+
+                                              3. Underrätta laboratoriet om att proverna är på väg.
+
+                                          14 § Ett laboratorium som har tagit emot prover som har samlats in på ett
+                                          annat sätt än det som anges i 12 och 13 §§, får endast analysera sådana
+                                          prover för åtgärdssjukdom efter Jordbruksverkets godkännande. Detta gäller
+                                          inte sådana åtgärdssjukdomar som bekämpas med stöd av lagen (2006:806)
+                                          om provtagning på djur, m.m.
+
+                                          Tillträde samt krav på biosäkerhetsåtgärder
+
+                                          Tillträde till anläggningar som håller vattenbruksdjur, livsmedels- eller
+                                          foderföretag, anläggningar för animaliska biprodukter eller andra berörda
+                                          platser vid misstanke om en åtgärdssjukdom hos vattenbruksdjur
+
+                                          15 § Ett beslut av en veterinär eller av Jordbruksverket om förbud mot
+                                          eller begränsningar vad gäller tillträde till anläggningar som håller
+                                          vattenbruksdjur, livsmedels- eller foderföretag, anläggningar för animaliska
+                                          biprodukter eller andra berörda platser där en åtgärdssjukdom misstänks ha
+                                          inträffat hos vattenbruksdjur gäller inte för följande personer:
+
+                                              1. De som behöver tillträde i samband med förebyggande eller
+                                          bekämpning av den aktuella sjukdomen.
+
+                                                 32
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+               2. De som behöver tillträde för att sköta djur som hålls där.
+               3. De som behöver tillträde för att utföra uppgifter som är av väsentlig
+           betydelse för en anläggnings eller företags drift.
+               4. Veterinärer och andra personer som behöver tillträde för att utföra
+           uppgifter som är av väsentlig betydelse för djurhälsan eller djurskyddet.
+               5. Räddningspersonal och sjukvårdspersonal.
+
+           Biosäkerhetsåtgärder vid kontakt med vattenbruksdjur eller produkter av
+           sådana djur på anläggningar, livsmedels- eller foderföretag, anläggningar
+           för animaliska biprodukter eller andra berörda platser som misstänks vara
+           smittade respektive kontaminerade med en åtgärdssjukdom hos
+           vattenbruksdjur
+
+           16 § En aktör som ansvarar för en anläggning som håller vattenbruksdjur,
+           ett livsmedels- eller foderföretag, en anläggning för animaliska biprodukter
+           eller en annan berörd plats som misstänks vara smittad respektive
+           kontaminerad med en åtgärdssjukdom hos vattenlevande djur ska se till att
+           det finns skyddskläder och material för rengöring och desinficering av
+           personer, utrustning och transportmedel i enlighet med Jordbruksverkets
+           instruktioner.
+
+           17 § Aktören enligt 16 § ska se till att alla besökare vidtar de
+           biosäkerhetsåtgärder som anges i 19 § i samband med besöket.
+
+           18 § Aktören enligt 16 § ska se till att alla transportmedel rengörs och
+           desinficeras i enlighet med Jordbruksverkets instruktioner innan de lämnar
+           anläggningen som håller vattenbruksdjur, livsmedels- eller foderföretaget,
+           anläggningen för animaliska biprodukter eller den berörda platsen.
+
+           19 § Den som enligt 15 § har rätt att besöka anläggningar som håller
+           vattenbruksdjur, livsmedels- eller foderföretag, anläggningar för animaliska
+           biprodukter eller andra berörda platser där en åtgärdssjukdom misstänks ha
+           inträffat hos vattenbruksdjur ska vidta följande biosäkerhetsåtgärder i
+           samband med besöket:
+
+               1. Skyddskläder ska användas i enlighet med instruktioner från den
+           ansvariga veterinären eller Jordbruksverket. Byte till och från skyddskläder
+           ska ske på anvisad plats.
+
+               2. Rengöring och desinfektion av händer och andra exponerade delar av
+           kroppen ska utföras i enlighet med instruktioner från den ansvariga
+           veterinären eller Jordbruksverket.
+
+               3. Transportmedel ska rengöras och desinficeras i enlighet med
+           instruktioner från den ansvariga veterinären eller Jordbruksverket.
+
+           20 § Aktören enligt 16 § ska ta hand om använda skyddskläder i enlighet
+           med instruktioner från den ansvariga veterinären eller Jordbruksverket.
+
+                                                                                                                   33
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                          Biosäkerhetsåtgärder vid kontakt med misstänkt smittade vattenbruksdjur
+                                          eller misstänkt kontaminerade produkter av sådana djur samt annat
+                                          material
+
+                                          21 § Den som vid andra tillfällen och på annat sätt än vad som anges i 15
+                                          § hanterar vattenbruksdjur som misstänks vara smittade med den aktuella
+                                          åtgärdssjukdomen ska vid kontakterna med djuren vidta
+                                          biosäkerhetsåtgärder och använda skyddskläder i enlighet med Jord-
+                                          bruksverkets instruktioner. Samma sak gäller för den som hanterar hela eller
+                                          delar av djurkroppar från vattenbruksdjur, produkter av sådana djur eller
+                                          annat material som misstänks vara kontaminerade med det aktuella
+                                          smittämnet.
+
+                                       12 kap. Åtgärder och begränsningar på en anläggning eller
+                                       annan plats där en åtgärdssjukdom har bekräftats hos
+                                       vattenlevande djur
+
+                                          Tillträde samt krav på biosäkerhetsåtgärder
+
+                                          Tillträde till anläggning eller annan plats där en åtgärdssjukdom har
+                                          bekräftats hos vattenbruksdjur
+
+                                          1 § Ett beslut från Jordbruksverket om förbud mot eller begränsningar vad
+                                          gäller tillträde till en anläggning eller annan plats där en åtgärdssjukdom har
+                                          bekräftats hos vattenbruksdjur gäller inte för de personer som anges i 11 kap.
+                                          15 §.
+
+                                              Personerna som avses i första stycket ska i samband med besök på en
+                                          anläggning eller annan plats där en åtgärdssjukdom har bekräftats hos
+                                          vattenbruksdjur följa de biosäkerhetsåtgärder som anges i 11 kap. 19 §.
+
+                                          Biosäkerhetsåtgärder vid kontakt med djur, produkter eller annat material
+                                          från en anläggning eller annan plats där en åtgärdssjukdom har bekräftats
+                                          hos vattenbruksdjur
+
+                                          2 § En aktör som ansvarar för en anläggning eller en annan plats där en
+                                          åtgärdssjuk-dom har bekräftats hos vattenbruksdjur ska se till att det på de
+                                          platser som den ansvariga veterinären anvisar finns skyddskläder och
+                                          material för rengöring och desinficering av personer, utrustning och
+                                          transportmedel i enlighet med Jordbruksverkets instruktioner.
+
+                                          3 § Aktören enligt 2 § ska se till att alla besökare vidtar de
+                                          biosäkerhetsåtgärder som anges i 11 kap. 19 § i samband med besöket.
+                                          Aktören ska även se till att alla transportmedel rengörs och desinficeras i
+                                          enlighet med Jordbruksverkets instruktioner innan de lämnar anläggningen.
+
+                                          4 § Den som vid andra tillfällen och på annat sätt än vad som anges i 1 §
+                                          kommer i kontakt med djur från en anläggning eller annan plats där en
+
+                                                 34
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                                    SJVFS 2026:4
+
+           åtgärdssjukdom har bekräftats hos vattenbruksdjur ska vid kontakterna med
+           djuren vidta biosäkerhetsåtgärder och använda skyddskläder i enlighet med
+           Jordbruksverkets instruktioner. Samma sak gäller för den som kommer i
+           kontakt med hela eller delar av djurkroppar, produkter eller andra material
+           som kan överföra det aktuella smittämnet från en anläggning eller annan
+           plats där en åtgärdssjukdom har bekräftats hos vattenbruksdjur.
+
+           Slakt eller avlivning av djur på en anläggning eller annan plats där en
+           åtgärds-sjukdom har bekräftats hos vattenlevande djur
+
+           5 § Av 9 § epizootiförordningen (1999:659) framgår hur värdering ska
+           göras av vattenlevande djur som slaktas eller avlivas på grund av en sjukdom
+           som omfattas av epizootilagen.20 Efter tillstånd från Jordbruksverket får
+           djuren slaktas eller avlivas även om de inte har värderats. En värdering av
+           djuren ska i så fall ske efter slakten eller avlivningen.
+
+           6 § En aktör som ansvarar för en anläggning eller en annan plats där en
+           åtgärdssjukdom har bekräftats hos vattenbruksdjur ska se till att djur av
+           berörda djurarter inte avlivas förrän Jordbruksverket har beslutat att så ska
+           ske.
+
+           Förflyttningar av vattenbruksdjur, produkter av sådana djur, foder
+           och andra material
+
+           7 § Förflyttningar, inklusive utsättningar, av vattenbruksdjur, produkter av
+           sådana djur, foder eller andra material som kan överföra det aktuella
+           smittämnet från en anläggning eller en annan plats där en åtgärdssjukdom
+           har bekräftats hos vatten-bruksdjur får endast genomföras efter beslut från
+           Jordbruksverket. Samma sak gäller för förflyttningar av vattenbruksdjur,
+           produkter av sådana djur, foder och andra material som kan överföra det
+           aktuella smittämnet från en anläggning eller plats som har en epidemio-
+           logisk koppling till den bekräftat smittade anläggningen eller platsen och
+           som har belagts med förflyttningsrestriktioner.
+
+           Rengöring och desinfektion på en anläggning eller annan plats där en
+           åtgärds-sjukdom har bekräftats hos vattenbruksdjur.
+
+           8 § En aktör som ansvarar för en anläggning eller annan plats där en
+           åtgärdssjukdom har bekräftats hos vattenbruksdjur ska se till att rengöring
+           och desinfektion sker i enlighet med en saneringsplan som har beslutats av
+           Jordbruksverket. Andra rengöringsåtgärder får endast vidtas i samråd med
+           Jordbruksverket.
+
+                 20 De sjukdomar som omfattas av epizootilagen anges i bilagan till dessa föreskrifter.
+
+                                                                                                                   35
+Godkänd 2026-02-26 av Olof Johansson
+                                                 SJVFS 2026:4
+
+                                       13 kap. Åtgärder och begränsningar vid bekräftat utbrott av en
+                                       åtgärdssjukdom hos vilda vattenlevande djur
+
+                                          1 § Bestämmelserna i 2–5 §§ är endast tillämpliga om Jordbruksverket har
+                                          fattat ett särskilt beslut om att fastställa en smittad zon vid ett bekräftat
+                                          utbrott av en åtgärdssjukdom hos vilda vattenlevande djur.
+
+                                          2 § Förflyttningar av vattenlevande djur och produkter av sådana djur från
+                                          den smittade zonen får endast genomföras med tillstånd från
+                                          Jordbruksverket eller den länsstyrelse som Jordbruksverket bestämmer.
+
+                                              Ansökan om tillstånd enligt första stycket ska skickas till Jordbruksverket
+                                          eller den länsstyrelse som Jordbruksverket bestämmer och innehålla
+                                          följande uppgifter:
+
+                                              1. Avsändarens namn och kontaktuppgifter.
+                                              2. Namn och kontaktuppgifter till den som ska utföra förflyttningen.
+                                              3. Datum och tidpunkt för förflyttningen.
+                                              4. Orsaken till förflyttningen.
+                                              5. Från respektive till vilken anläggning eller annan plats djuren eller
+                                          produkterna förflyttas samt planerad resväg.
+                                              6. Registreringsnummer på den eller de transportbilar som ska användas
+                                          vid förflyttningen. Om släp ska användas ska även registreringsnumret på
+                                          släpet anges.
+                                              7. Uppgifter om vad som ska förflyttas:
+                                              a) Om det är djur som ska förflyttas ska djurart samt om möjligt antalet
+                                          djur av varje djurart alternativt djurens samlade biomassa anges.
+                                              b) Om det är produkter som ska förflyttas ska typ och mängd samt
+                                          eventuell märkning anges. Om det är kadaver som transporteras ska art och
+                                          om möjligt antal anges.
+                                              En ansökan enligt första stycket ska göras senast tre arbetsdagar före den
+                                          planerade förflyttningen. För sådana förflyttningar som måste ske inom tre
+                                          dagar från beslutet om den smittade zonen ska ansökan göras så fort som
+                                          möjligt.
+
+                                          3 § Alla material, redskap eller ämnen som är kontaminerade eller kan ha
+                                          kontaminerats av vilda vattenlevande djur av berörda arter i den smittade
+                                          zonen ska genomgå rengöring och desinfektion eller bortskaffas i enlighet
+                                          med Jordbruksverkets instruktioner.
+
+                                          4 § Animaliska biprodukter från vilda vattenlevande djur i den smittade
+                                          zonen ska bortskaffas i enlighet med Jordbruksverkets instruktioner.
+
+                                          5 § Den som i en smittad zon hanterar hela eller delar av djurkroppar från
+                                          vilda vattenlevande djur som är eller misstänks vara smittade med en
+                                          åtgärdssjukdom, ska vid kontakten med dessa vidta biosäkerhetsåtgärder
+                                          och använda skyddskläder i enlighet med Jordbruksverkets instruktioner.
+                                          Samma sak gäller för den som hanterar produkter av vilda vattenlevande
+
+                                                 36
+
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                      SJVFS 2026:4
+
+djur eller annat material som är eller kan vara kontaminerade med det
+aktuella smittämnet.
+
+Ikraftträdande- och övergångsbestämmelser
+   Denna författning21 träder i kraft den 1 augusti 2023, då Statens
+
+jordbruksverks föreskrifter (SJVFS 2021:48) om förebyggande och
+bekämpning av vissa djursjukdomar ska upphöra att gälla.
+
+   Denna författning22 träder i kraft den 19 september 2024 i fråga om 2 kap.
+2 och 6 §§ och i övrigt den 26 september 2024.
+
+   Denna författning23 träder ikraft, såvitt gäller
+   1. 1 kap. 5 §,
+   2. 2 kap. 4 § vad gäller vaccination av duvor, fjäderfän i kategorierna
+avelshöns och värphöns,
+   3. 2 kap. 7 § 1 och 2,
+   4. 2 kap. 12 § vad gäller vaccinationsprogram för duvor, fjäderfän i
+kategorierna avelshöns och värphöns,
+   5. 2 kap. 14 § vad gäller dokumentation av vaccination av duvor,
+fjäderfän i kategorierna avelshöns och värphöns, samt
+   6. bilagan till föreskrifterna,
+den 10 april 2026 och i övrigt den 10 mars 2028.
+
+OLOF JOHANSSON
+
+                Emma Johansson
+                (Stöd- och samordningsenheten)
+
+                 21 SJVFS 2023:15
+                 22 SJVFS 2024:19
+                 23 SJVFS 2026:4
+
+                                                                                                                   37
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:4
+Bilaga
+Åtgärdssjukdomar respektive sjukdomar som omfattas av epizootilagen
+
+Bilaga
+Åtgärdssjukdomar respektive sjukdomar som omfattas av
+epizootilagen
+
+I denna bilaga gäller följande:
+    I kolumn 1 anges åtgärdssjukdomarna.
+    I kolumn 2 anges de djurarter eller grupper av djurarter hos vilka respektive
+
+åtgärdssjukdom ska bekämpas. Med beteckningen ”2018/1882” i kolumn 2 avses
+de djurar,ter eller grupper av djurarter som anges i kolumnen ”Djurarter och
+kategorier av djurarter” i bilagan till kommissionens genomförandeförordning
+(EU) 2018/1882 av den 3 december 2018 om tillämpningen av vissa
+bestämmelser om förebyggande och bekämpning av sjukdom för kategorier av
+förtecknade sjukdomar och om fastställande av en förteckning över djurarter och
+grupper av djurarter som utgör en betydande risk för spridning av dessa
+förtecknade sjukdomar.24 Med beteckningen ”2021/260 bilaga III” i kolumn 2
+avses de djurarter eller grupper av djurarter som anges i kolumnen ”Mottagliga
+arter” i bilaga III till kommissionens genomförandebeslut (EU) 2021/260 av den
+11 februari 2021 om godkännande av nationella åtgärder för att begränsa
+effekterna av vissa sjukdomar hos vattenlevande djur i enlighet med artikel 226.3
+i Europaparlamentets och rådets förordning (EU) 2016/429 och om upphävande
+av kommissionens beslut 2010/221/EU.25
+
+    I kolumn 3 är de djursjukdomar som omfattas av epizootilagen markerade
+med ett ”x”.
+
+1. A-sjukdomar som ska bekämpas med stöd av Europaparlamentets och
+rådets förordning (EU) 2016/429
+
+Åtgärdssjukdom           Berörda djurarter                                                             Omfattas av epizooti-
+                                                                                                       lagen
+Afrikansk hästpest       Enligt 2018/1882                                                              x
+Afrikansk svinpest       Enligt 2018/1882                                                              x
+Boskapspest              Enligt 2018/1882                                                              x
+Elakartad lungsjuka hos  Enligt 2018/1882                                                              x
+nötkreatur (CBPP)
+Elakartad lungsjuka hos  Enligt 2018/1882                                                              X
+get (CCPP)
+Epizootisk hematopoie-   Enligt 2018/1882
+tisk nekros (EHN)
+Får- och getkoppor       Enligt 2018/1882
+
+                                                   24 EUT L 308, 4.12.2018, s. 21 (Celex 32018R1882).
+                                                   25 EUT L 98, 20.4.2010, s. 7 (Celex 32010D0221).
+
+                                         38
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                    SJVFS 2006:4
+                                                                                              Bilaga
+
+                Åtgärdssjukdomar respektive sjukdomar som omfattas av epizootilagen
+
+Åtgärdssjukdom             Berörda djurarter  Omfattas av epizooti-
+                                              lagen
+Högpatogen aviär in-       Enligt 2018/1882   X
+fluensa                    Enligt 2018/1882
+                           Enligt 2018/1882   X
+Infektion med yellow-      Enligt 2018/1882   X
+headvirus (YHD)            Enligt 2018/1882
+                                              X
+Klassisk svinpest          Enligt 2018/1882   X
+                           Enligt 2018/1882
+Lumpy skin disease         Enligt 2018/1882   X
+                                              X
+Mikrocytos (infektion      Enligt 2018/1882
+                           Enligt 2018/1882
+med        Mikrocytis      Enligt 2018/1882
+                           Enligt 2018/1882
+mackini)
+
+Mul- och klövsjuka
+
+Newcastlesjuka
+
+Perkinsos  (infektion
+med        Perkinsus
+marinus)
+
+Peste des          petits
+ruminants
+
+Rift Valley fever
+
+Rots (infektion med
+Burkholderia mallei)
+
+Taura-syndrom (TS)
+
+2. B-sjukdomar som ska bekämpas med stöd av Europaparlamentets och
+rådets förordning (EU) 2016/429
+
+Åtgärdssjukdom             Berörda djurarter  Omfattas av
+                                              epizootilagen
+Brucellos (infektion       Enligt 2018/1882   x (gäller endast livs-
+med Brucella abortus,                         medelsproducerande
+B. melitensis eller B.     Enligt 2018/1882   djur)
+suis)                      Enligt 2018/1882
+                                              X
+Rabies                                        x (gäller inte M. caprae)
+
+Tuberkulos (infektion
+med Mycobacterium
+tuberculosis-komplexet,
+MBTC (M. bovis, M.
+tuberculosis eller M.
+caprae)
+
+                                                                                                                            39
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:4
+Bilaga
+Åtgärdssjukdomar respektive sjukdomar som omfattas av epizootilagen
+
+3. C-sjukdomar som ska bekämpas med stöd av Europaparlamentets och
+rådets förordning (EU) 2016/429
+
+Åtgärdssjukdom                                      Berörda djurarter  Omfattas av
+                                                                       epizootilagen
+Alveolär echinococcos                               Enligt 2018/1882   x
+
+(infektion                                   med    Enligt 2018/1882   x
+                                                    Enligt 2018/1882   x
+Echinococcus                                        Enligt 2018/1882   x
+                                                    Enligt 2018/1882   x
+multilocularis)                                     Enligt 2018/1882
+                                                    Enligt 2018/1882
+Aujeszkys sjukdom                                   Enligt 2018/1882
+
+Blåtunga (serotyperna                               Enligt 2018/1882
+1–24)                                               Enligt 2018/1882
+                                                    Enligt 2018/1882
+Bonamios (infektion                                 Enligt 2018/1882
+med Bonamia ostreae
+eller Bonamia exitiosa)                             Enligt 2018/1882
+
+Bovin virusdiarré
+
+Enzootisk bovin leukos
+
+Epizootic haemorrhagic
+disease (EHD)
+
+Infektiös                                    bovin
+
+rhinotrakeit/ infektiös
+
+pustulär vulvovaginit/
+
+infektiös                                    bovin
+
+balanopostit
+
+Infektion med HPR-
+deleted infektiös lax-
+anemi virus (ILA)
+
+Infektion med White
+Spot Syndrome Virus
+(WSSV)
+
+Infektiös hematopoie-
+tisk nekros (IHN)
+
+Marteilios (infektion
+med Marteilia -
+refringens)
+
+Viral hemorragisk septi-
+kemi (VHS)
+
+                                         40
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                    SJVFS 2006:4
+                                                                                              Bilaga
+
+                Åtgärdssjukdomar respektive sjukdomar som omfattas av epizootilagen
+
+4. Sjukdomar som ska bekämpas med stöd av Europaparlamentets och
+rådets förordning (EG) nr 999/2001
+
+Åtgärdssjukdom             Berörda djurarter   Omfattas av epizooti-
+                                               lagen
+
+Transmissibla              Enligt artikel 3.1 h i X
+spongiforma                förordning (EG) nr
+encefalopatier (TSE)       999/2001
+
+5. Sjukdomar som ska bekämpas med stöd av epizootilagen (1999:657)
+
+Åtgärdssjukdom             Berörda djurarter   Omfattas av
+                                               epizootilagen
+
+Brucellos (infektion Enligt 2018/1882          X
+
+med Brucella ovis)
+
+Brucellos (infektion Livsmedels-               X
+
+med Brucella spp. producerande djur
+
+förutom B. abortus, B.
+
+melitensis, B. suis, B.
+
+ovis och B. canis)
+
+Filovirussjukdom hos Primater                  X
+
+primater
+
+Infektiös                  Enligt 2021/260 bilaga X
+
+pankreasnekros (IPN) III
+
+utom genotyp 2
+
+(tidigare serotyp ab)
+
+Japansk encefalit (JE) Enligt 2018/1882        X
+
+Lågpatogen          aviär Enligt 2018/1882     x (vilda fåglar är
+influensa                                      undantagna)
+
+Mjältbrand                 Enligt 2018/1882    X
+
+Paratuberkulos             Enligt 2018/1882    X
+
+Porcint reproduktivt Enligt 2018/1882          X
+
+och        respiratoriskt
+
+syndrom (PRRS)
+
+Tuberkulos (infektion Alla               mottagliga X
+
+med M. bovis eller M. djurarter utom Bison
+
+tuberculosis)              ssp., Bos ssp. och
+
+                           Bubalus spp.
+
+Venezuelansk               Enligt 2018/1882    X
+
+hästencefalomyelit
+
+(VEE)
+
+                                                                                                                            41
+Godkänd 2026-02-26 av Olof Johansson
+SJVFS 2026:4
+Bilaga
+Åtgärdssjukdomar respektive sjukdomar som omfattas av epizootilagen
+
+Åtgärdssjukdom          Berörda djurarter       Omfattas av
+                                                epizootilagen
+Vesikulär stomatit      Nötkreatur, får, get,   x
+                        hästdjur, gris
+Vesikulär  svinsjuka    Gris                    x
+(swine     vesicular
+disease)                Enligt 2021/260 bilaga  x
+                        III
+Vårviremi hos karp      Enligt 2018/1882        x
+(SVC)
+                        Enligt 2018/1882        x (hästdjur equidae är
+Västlig hästencefalom-                          undantagna)
+yelit (WEE)             Enligt 2018/1882        x
+
+West Nile-feber
+
+Östlig hästencefalom-
+yelit (EEE)
+
+6. Sjukdomar som ska bekämpas med stöd av lagen (2006:806) om
+provtagning på djur, m.m.26
+
+(SJVFS 2026:4).
+
+                                                   26 Sjukdomar som inte bekämpas med stöd av Europaparlamentets och rådets förordning (EU) 2016/429 samt till
+                                                   denna förordning antagna genomförandeförordningar och delegerade förordningar, Europaparlamentets och rådets
+                                                   förordning (EG) nr 999/2001 eller epizootilagen (1999:657). Lagen om provtagning på djur, m.m. medger att
+                                                   Jordbruksverket får besluta om åtgärder mot smittsamma djursjukdomar om det bedöms nödvändigt.
+
+                                         42
+Godkänd 2026-02-26 av Olof Johansson
+                                                                                           Östertälje Tryckeri AB, Skarpnäck, 2026
+
+                                                                                                                            43
+Godkänd 2026-02-26 av Olof Johansson
+

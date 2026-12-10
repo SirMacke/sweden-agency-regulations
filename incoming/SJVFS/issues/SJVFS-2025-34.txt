@@ -1,0 +1,2411 @@
+Statens jordbruksverks                                                                                                  SJVFS 2025:34
+författningssamling
+                                                                                                                        Utkom från trycket
+ISSN 1102–0970                                                                                                          den 1 december 2025
+                                                                                                                        Omtryck
+Föreskrifter om ändring i Statens jordbruksverks
+föreskrifter och allmänna råd (SJVFS 2022:29) om
+direktstöd och grundvillkor;
+
+beslutade den 28 november 2025.
+
+   Statens jordbruksverk föreskriver med stöd av 4 kap. 25 §, 5 kap. 19 §
+och 13 kap. 1 § förordningen (2022:1826) om EU:s gemensamma
+jordbrukspolitik, i fråga om verkets föreskrifter och allmänna råd (SJVFS
+2022:29) om direktstöd och grundvillkor1
+
+   dels att 2 kap. 1 och 2 §§, 3 kap. 10 och 11 §§, 4 kap. 1, 2 och 4 §§, 7
+kap. 1–3, 8 och 10 §§, 8 kap. 2, 6–8, 12, 14, 16, 19, 24 och 25 §§, 10 kap. 2
+§ och bilagorna 1 och 3 ska ha följande lydelse,
+
+   dels att det ska införas ett nytt kapitel, 11 kap., och en ny paragraf, 3 kap.
+10 a § av följande lydelse.
+
+   Författningen kommer därför att ha följande lydelse från och med den
+dag då denna författning träder i kraft.
+
+INNEHÅLL
+1 kap. Grundläggande bestämmelser .......................................................3
+2 kap. Gemensamma bestämmelser..........................................................4
+
+   Ersättningsformer .....................................................................................4
+   Definitioner ..............................................................................................4
+   Förfogandedag för den ansökta arealen..................................................11
+   Minsta skiftesstorlek ..............................................................................11
+   Mark där jordbruksverksamheten upphör ..............................................11
+   Jordbruksverksamhet på jordbruksmark ................................................11
+   Metod för bedömning enligt pro rata av betesmarker och slåtterängar..11
+   Undantag ................................................................................................12
+3 kap. God jordbrukshävd och goda miljöförhållanden.......................12
+   Krav på marktäckning ............................................................................12
+
+                 1 Författningen senast omtryckt SJVFS 2024:29.
+
+                                                                                                                     1
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                              Grundvillkorselement och övriga landskapselement .............................13
+                                              Växtföljd.................................................................................................13
+                                          4 kap. Skala för avdrag på grund av villkorsfel ....................................13
+                                              Bestämmelser för villkorsavdrag............................................................13
+                                              Vad är ett upprepat fel? ..........................................................................13
+                                              Dubbelt villkorsavdrag ...........................................................................14
+                                          5 kap. Nötkreatursstöd.............................................................................14
+                                              Räkningsperiod.......................................................................................14
+                                              Referensdatum........................................................................................14
+                                          6 kap. Ersättning för precisionsjordbruk – planering ..........................15
+                                              Vad kan du få ersättning för? .................................................................15
+                                              Vilka skötselvillkor gäller? ....................................................................15
+                                          7 kap. Ersättning för mellangröda för kolinlagring, fånggröda och
+                                          vårbearbetning för minskat kväveläckage .............................................18
+                                              Vad kan du få ersättning för? .................................................................18
+                                              Gemensamt för fång- och mellangröda ..................................................19
+                                              Fånggröda ...............................................................................................19
+                                              Mellangröda ...........................................................................................20
+                                              Vårbearbetning .......................................................................................20
+                                          8 kap. Ersättning för ekologisk produktion ...........................................21
+                                              Allmänna regler för växtodling och djurhållning...................................21
+                                              Regler för växtodling .............................................................................22
+                                              Regler för djurhållning ...........................................................................24
+                                          9 kap. Kapitlet har upphävts genom (SJVFS 2024:23). ........................27
+                                          10 kap. Ersättning för blommande åker och fältkant ...........................27
+                                              Vad kan du få ersättning för? .................................................................27
+                                              Vilka skötselvillkor gäller? ....................................................................28
+                                          11 kap. Ersättning för vallodling.............................................................29
+
+                                       Bilagor
+                                          Bilaga 1 Villkorsavdrag..............................................................................30
+                                          Bilaga 2 Landskapselement i betesmark och slåtteräng .............................42
+                                          Bilaga 3 Godkända örter för blommande åker och fältkant .......................43
+                                          Bilaga 4 Definitioner av landskapselement i GAEC 8 ...............................46
+
+                                                 2
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+          1 kap. Grundläggande bestämmelser
+
+           1 § Denna författning kompletterar
+               1. Europaparlamentets och rådets förordning (EU) 2018/848 av den 30
+
+           maj 2018 om ekologisk produktion och märkning av ekologiska produkter
+           och om upphävande av rådets förordning (EG) nr 834/20072,
+
+               2. Europaparlamentets och rådets förordning (EU) 2021/2115 av den 2
+           december 2021 om fastställande av regler om stöd för de strategiska planer
+           som medlemsstaterna ska upprätta inom ramen för den gemensamma
+           jordbrukspolitiken (strategiska GJP-planer) och som finansieras av
+           Europeiska garantifonden för jordbruket (EGFJ) och Europeiska jordbruks-
+           fonden för landsbygdsutveckling (Ejflu) samt om upphävande av
+           förordningarna (EU) nr 1305/2013 och (EU) nr 1307/20133,
+
+               3. Europaparlamentets och rådets förordning (EU) 2021/2116 av den 2
+           december 2021 om finansiering, förvaltning och övervakning av den
+           gemensamma jordbrukspolitiken och om upphävande av förordning (EU) nr
+           1306/20134,
+
+               4. kommissionens genomförandeförordning (EU) 2020/464 av den 26
+           mars 2020 om vissa tillämpningsföreskrifter för Europaparlamentets och
+           rådets förordning (EU) 2018/848 vad gäller de handlingar som krävs för
+           retroaktivt godkännande av perioder för omställning, produktion av
+           ekologiska produkter och information som ska tillhandahållas av
+           medlemsstaterna5,
+
+               5. kommissionens delegerade förordning (EU) 2020/2146 av den 24
+           september 2020 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2018/848 vad gäller produktionsregler vid exceptionella
+           omständigheter i ekologisk produktion6,
+
+               6. kommissionens delegerade förordning (EU) 2021/771 av den 21
+           januari 2021 om komplettering av Europaparlamentets och rådets
+           förordning (EU) 2018/848 genom fastställande av särskilda kriterier och
+           villkor för kontroller av dokumentation inom ramen för offentlig kontroll i
+           ekologisk produktion och offentlig kontroll av aktörsgrupper7,
+
+               7. kommissionens genomförandeförordning (EU) 2021/1165 av den 15
+           juli 2021 om godkännande av vissa produkter och ämnen för användning i
+           ekologisk produktion och om upprättande av förteckningar över dessa8,
+
+               8. kommissionens delegerade förordning (EU) 2021/1691 av den 12 juli
+           2021 om ändring av bilaga II till Europaparlamentet och rådets förordning
+
+                 2 EUT L 150, 14.6.2018, s. 1, ELI: http://data.europa.eu/eli/reg/2018/848/oj (Celex 32018R0848).
+                 3 EUT L 435, 6.12.2021, s. 1, ELI: http://data.europa.eu/eli/reg/2021/2115/oj (Celex 32021R2115).
+                 4 EUT L 435, 6.12.2021, s. 187, ELI: http://data.europa.eu/eli/reg/2021/2116/oj (Celex 32021R2116).
+                 5 EUT L 98, 31.3.2020, s. 2, ELI: http://data.europa.eu/eli/reg_impl/2020/464/oj (Celex 32020R0464).
+                 6 EUT L 428, 18.12.2020, s. 5, ELI: http://data.europa.eu/eli/reg_del/2020/2146/oj (Celex 32020R2146).
+                 7 EUT L 165, 11.5.21, s 25, ELI: http://data.europa.eu/eli/reg_del/2021/771/oj (Celex 32021R0771).
+                 8 EUT L 253, 16.7.2021, s. 13, ELI: http://data.europa.eu/eli/reg_impl/2021/1165/oj (Celex 32021R1165).
+
+                                                                                                                     3
+
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+
+(EU) 2018/848 vad gäller kraven på bevarande av dokumentation för aktörer
+inom ekologisk produktion9,
+
+   9. kommissionens delegerade förordning (EU) 2022/126 av den 7
+december 2021 om komplettering av Europaparlamentets och rådets
+förordning (EU) 2021/2115 med ytterligare krav för vissa interventionstyper
+som anges av medlemsstaterna i deras strategiska GJP-planer för perioden
+2023–2027 enligt den förordningen samt om andelen för norm 1 för god
+jordbrukshävd och goda miljöförhållanden (GAEC)10,
+
+   10. kommissionens delegerade förordning (EU) 2022/1172 av den 4 maj
+2022 om komplettering av Europaparlamentets och rådets förordning (EU)
+nr 2021/2116 vad gäller det integrerade administrations- och kontroll-
+systemet i den gemensamma jordbrukspolitiken och tillämpningen och
+beräkningen av administrativa avdrag för villkor11,
+
+   11. kommissionens genomförandeförordning (EU) 2022/1173 av den 31
+maj 2022 om regler för tillämpningen av Europaparlamentets och rådets
+förordning (EU) 2021/2116 vad gäller det integrerade administrations- och
+kontrollsystemet i den gemensamma jordbrukspolitiken12, och
+
+   12. förordningen (2022:1826) om EU:s gemensamma jordbrukspolitik.
+
+2 kap. Gemensamma bestämmelser
+
+Ersättningsformer
+
+1 § Denna författning gäller villkoren, stöden och ersättningarna
+   1. grundvillkor,
+   2. gårdsstöd,
+   3. stöd till unga jordbrukare,
+   4. nötkreatursstöd,
+   5. ersättning för precisionsjordbruk – planering,
+   6. ersättning för mellangröda för kolinlagring, fånggröda och vår-
+
+bearbetning för minskat kväveläckage,
+   7. ersättning för ekologisk produktion,
+   8. ersättning för blommade åker och fältkant och
+   9. ersättning för vallodling. (SJVFS 2025:34).
+
+Definitioner
+
+2 § I dessa föreskrifter används följande begrepp med nedan angiven
+betydelse.
+
+Begrepp        Betydelse
+
+                                                             9 EUT L 334, 22.9.2021, s.1, ELI: http://data.europa.eu/eli/reg_del/2021/1691/oj (Celex 32021R1891).
+                                                             10 EUT L 20, 31.1.2022, s. 52, ELI: http://data.europa.eu/eli/reg_del/2022/126/oj (Celex 32022R0126).
+                                                             11 EUT L 183, 8.7.2022, s. 12, ELI: http://data.europa.eu/eli/reg_del/2022/1172/oj (Celex 32022R1172).
+                                                             12 EUT L 183, 8.7.2022, s. 23, ELI: http://data.europa.eu/eli/reg_impl/2022/1173/oj (Celex 32022R1173).
+
+                                                 4
+
+Godkänd 2025-11-28 av Olof Johansson
+Begrepp                                                                  SJVFS 2025:34
+Anläggning
+                       Betydelse
+Betesmarker
+slåtterängar           Samma lydelse som i artikel 4.27 i Europa-
+                       parlamentets och rådets förordning (EU)
+                       2016/429 av den 9 mars 2016 om överförbara
+                       djursjukdomar och om ändring och upphävande
+                       av vissa akter med avseende på djurhälsa
+                       (”djurhälsolag”)13.
+
+              och Betesmark
+
+                       Ett jordbruksskifte som inte är åkermark och
+                       som sköts med bete, avslagning eller putsning
+                       samt är bevuxet med gräs, örter eller hävdad
+                       ljung som är dugligt som foder.
+
+                       Slåtteräng
+
+                       Ett jordbruksskifte som inte är åkermark och
+                       som används på eftersommaren till slåtter eller
+                       för slåtter kompletterat med efterbete.
+                       Slåtterängen ska vara bevuxen med gräs, örter
+                       eller hävdad ljung som är dugligt som foder.
+
+                       Generellt för betesmarker och slåtterängar
+
+                       Mark i renskötselområdet som huvudsakligen
+                       används till renbete räknas inte som betesmark
+                       eller slåtteräng. Skog samt områden där åtgärder
+                       gjorts för att väsentligt gynna trätillväxten
+                       räknas inte som betesmark eller slåtteräng.
+                       Myrmark som är bevuxen med gräs, halvgräs,
+                       fräken och örter och som används, eller kan
+                       användas till slåtter, räknas inte som slåtteräng
+                       om den ligger i Norrbottens, Västerbottens eller
+                       Jämtlands län.
+
+                       För att ett skifte ska räknas som betesmark eller
+                       slåtteräng ska marken klassificeras som ägo-
+                       slaget betesmark i blockdatabasen. Mark som
+                       inte är klassificerad som ägoslaget betesmark i
+                       blockdatabasen kan klassificeras som betesmark
+                       eller slåtteräng om marken har tydliga inslag av
+                       hävdgynnade arter eller har höga natur- eller
+                       kulturvärden knutna till slåtter- eller beteshävd.
+
+                       Ytor tätt med träd- och buskskikt, naturliga
+                       impediment eller värdefulla landskapselement
+
+                 13 EUT L 84, 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj (Celex 32016R0429).
+
+                                                                                                                     5
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+
+Begrepp                                             Betydelse
+
+Brukningscentrum                                    eller som saknar tillräckligt med gräs eller örter,
+Blockdatabas                                        ska bedömas i enlighet med 2 kap. 7 §. Naturliga
+Ekologisk                                           impediment och värdefulla landskapselement
+djurhållning                                        enligt bilaga 2 som är bevuxna med gräs, örter
+Ekologisk odling                                    eller hävdad ljung ingår alltid i skiftesarealen.
+Ekologisk produktion
+                                                    Det block eller det närmast belägna blocket där
+Gräs eller annat                                    de för jordbruksföretagets drift viktigaste
+örtartat foder                                      ekonomibyggnader är belägna.
+Gröda
+                                                    Jordbruksverkets digitala register över
+Gårdsstöd                                           jordbruksmarken i Sverige.
+
+                                                    Djurhållning som har certifierats av ett kontroll-
+                                                    organ, enligt reglerna i artikel 3.1 och 3.27 i
+                                                    Europaparlamentets och rådets förordning (EU)
+                                                    2018/848.
+
+                                                    Ekologisk odling som har certifierats enligt
+                                                    reglerna i Europaparlamentets och rådets
+                                                    förordning (EU) 2018/848.
+
+                                                    Användning av produktionsmetoder som
+                                                    överensstämmer med nedanstående förordning i
+                                                    samtliga produktions-, berednings- och
+                                                    distributionsled, inklusive under den
+                                                    omställningsperiod som avses i artikel 10 enligt
+                                                    artikel 3.1 i Europaparlamentets och rådets
+                                                    förordning (EU) 2018/848.
+
+                                                    Alla örtartade växter som är vanliga i naturlig
+                                                    betesmark eller brukar ingå i fröblandningar för
+                                                    betes- eller ängsmark i medlemsstaten, oavsett
+                                                    om marken används för betesdjur eller inte.
+
+                                                    En odling av något av de olika släkten som
+                                                    definieras i den botaniska indelningen av grödor,
+                                                    en odling av någon av arterna när det gäller
+                                                    korsblommiga växter, potatisväxter och
+                                                    gurkväxter, mark i träda, gräs eller annat örtartat
+                                                    foder. Höstgrödor och vårgrödor ska anses som
+                                                    olika grödor, även om de hör till samma släkte.
+
+                                                    Grundläggande inkomststöd för hållbarhet enligt
+                                                    artikel 21 i Europaparlamentets och rådets
+                                                    förordning (EU) 2021/2115.
+
+                                                 6
+Godkänd 2025-11-28 av Olof Johansson
+                       SJVFS 2025:34
+
+Begrepp                Betydelse
+Handläggande
+myndighet              Den myndighet som prövar frågor om stödet.
+Hållandeperiod
+                       Denna period börjar dagen efter det att ansökan
+Jordbruksareal         om utbetalning kommer in till stödmyndigheten.
+                       Under perioden ska den som söker för djuren
+Jordbruksverksamhet    hålla minst det antal djur som finns med i
+                       ansökan.
+Naturliga impediment
+                       Den totala areal som upptas av åkermark,
+Nötkreatursstöd        permanent gräsmark, betesmarker och slåtter-
+                       ängar och permanenta grödor. Jordbruksareal
+Omställning      till  benämns även som jordbruksmark.
+
+ekologisk produktion   Utöver vad som anges i 1 kap. 7 b § förordningen
+                       (2022:1826) om EU:s gemensamma jordbruks-
+Permanent gräsmark     politik klassas även mekanisk jordbearbetning,
+                       odling med etablerade metoder, bete eller
+                       putsning, avslagning eller motsvarande som
+                       jordbruksaktivitet. Grön träda, betesuppehåll
+                       eller liknande utan putsning eller avslagning
+                       räknas inte som jordbruksverksamhet. På en
+                       åkermark i träda anses en odling med etablerade
+                       metoder ske om växtligheten består av en
+                       blandning av grödor som är särskilt framtagen
+                       för att ge vilt, fåglar eller insekter en god
+                       livsmiljö där. På blommande åker och fältkant
+                       som avses i 10 kap. anses odling med etablerade
+                       metoder ske om växtligheten domineras av god-
+                       kända sorter i blandning.
+
+                       Med naturliga impediment menas naturligt
+                       förekommande sandområden, stenar, hällar,
+                       berg i dagen och naturliga vattensamlingar.
+
+                       Kopplat inkomststöd för produktion av nöt-
+                       kreatur enligt 5 kap. 29 § förordningen om EU:s
+                       gemensamma jordbrukspolitik.
+
+                       Fodertillverkning, växtodling eller djurhållning,
+                       under omställning, som kontrolleras enligt
+                       reglerna i artikel 10 i Europaparlamentets och
+                       rådets förordning (EU) 2018/848.
+
+                       Åkermark som utnyttjas till att odla gräs eller
+                       annat örtartat foder och som inte har ingått i
+                       växtföljden på jordbruksföretaget under fem år
+
+                                                                                                                     7
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34  Betydelse
+
+                                          Begrepp               eller mer. Även betesmarker och slåtterängar
+                                                                räknas som permanent gräsmark.
+                                          Permanenta grödor
+                                          Plantskolor           Åkermark som består av växtlighet av gräs eller
+                                                                annat örtartat foder ska inte ingå i klassningen av
+                                          Registrerad aktör     permanent gräsmark under de år som marken
+                                          Satta i avel          fått ersättning enligt 10 kap.
+                                          Sista ansökningsdag
+                                          Sista ändringsdag     Grödor som inte ingår i växtföljden, förutom
+                                                                permanent gräsmark, som växer på marken i fem
+                                                 8              år eller mer och ger upprepade skördar,
+Godkänd 2025-11-28 av Olof Johansson                            inbegripet plantskolor, samt skottskog med kort
+                                                                omloppstid.
+
+                                                                Arealer med unga växter som odlas utomhus för
+                                                                senare utplantering, nämligen
+
+                                                                - plantskolor för vinstockar och grundstammar,
+
+                                                                - plantskolor för träd och buskar för frukt, nötter
+                                                                och bär,
+
+                                                                - plantskolor för prydnadsväxter,
+
+                                                                - kommersiella plantskolor för skogsträd, utom
+                                                                sådana som odlas för jordbruksföretagets eget
+                                                                behov på skogsmark,
+
+                                                                - plantskolor för träd och buskar för utplantering
+                                                                i trädgårdar, parker, utmed gator och vattendrag
+                                                                (t.ex. häckplantor, rosenbuskar och andra
+                                                                prydnadsbuskar, prydnadsbarrträd), i samtliga
+                                                                fall inbegripet grundstammar och unga plantor.
+
+                                                                Aktör enligt artikel 4.24 i Europaparlamentets
+                                                                och rådets förordning (EU) 2016/429 som är
+                                                                registrerad i Jordbruksverkets anläggnings-
+                                                                register.
+
+                                                                Hondjur som är seminerade, betäckta eller
+                                                                släppta med handjur i avelssyfte och handjur
+                                                                som har betäckt eller är släppta med hondjur i
+                                                                avelssyfte.
+
+                                                                Datumet för sista dag för ansökan om stöd som
+                                                                fastställs i Statens jordbruksverks föreskrifter
+                                                                (SJVFS 2022:30) om ansökan om jordbrukar-
+                                                                stöd.
+
+                                                                Datumet för sista dag att ändra i stöd-
+                                                                ansökningar. Datumet fastställs i Statens jord-
+                    SJVFS 2025:34
+
+Begrepp             Betydelse
+
+Skottskog med kort  bruksverks föreskrifter om ansökan om
+omloppstid          jordbrukarstöd.
+
+Stöd till unga      Salix med ett maximalt skördeintervall på 10 år
+jordbrukare         samt poppel och hybridasp med ett maximalt
+                    skördeintervall på 20 år.
+Stödberättigande
+hektar              Kompletterande inkomststöd för unga jord-
+                    brukare enligt artikel 30 i Europaparlamentets
+                    och rådets förordning (EU) 2021/2115.
+
+                    All jordbruksmark som sökanden under stödåret
+                    förfogar över och som sökanden bedriver
+                    jordbruksverksamhet på. Om det förekommer
+                    annan verksamhet på jordbruksmarken ska
+                    marken anses vara stödberättigande hektar så
+                    länge den huvudsakliga verksamheten på
+                    marken fortfarande är jordbruksverksamhet.
+
+                    För att jordbruksmarken ska räknas som stöd-
+                    berättigande ska den uppfylla kraven på stöd-
+                    berättigande från och med den 1 mars till och
+                    med den 31 oktober, förutom i de fall där en
+                    betesmark ska besiktas efter restaurering. I dessa
+                    fall ska marken vara stödberättigande från det
+                    datum som kontrollanten har besiktat den, dock
+                    senast den 15 juni innevarande år.
+
+                    Landskapselement i åkermark som traditionellt
+                    är en del av goda jordbruksmetoder och gott
+                    markutnyttjande ingår i den stödberättigande
+                    arealen, förutsatt att deras bredd inte överstiger
+                    två meter. Ej stödberättigande ytor som är under
+                    100 kvadratmeter ingår i den stödberättigande
+                    arealen.
+
+                    Vändtegar som behövs för odlingen ingår i den
+                    stödberättigande arealen och räknas som en del
+                    av huvudgrödan på skiftet i de stöd som berörs.
+
+                    Landskapselement som omfattas av
+                    skyldigheten till bibehållande inom ramen för
+                    GAEC 8 i grundvillkoren ingår i den stöd-
+                    berättigande arealen.
+
+                    Pro rata ska användas för att fastställa den stöd-
+                    berättigande arealen på betesmarker och slåtter-
+                    ängar.
+
+                                                                                                                     9
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+
+Begrepp               Betydelse
+Torvmark
+                      En mark som är angiven som torvmark på
+Träda                 Sverige geologiska undersöknings torvkarta.
+Trädjordbruk
+                      Om lantbrukaren kan påvisa att de översta 40 cm
+Uppföljning av jord-  av jordprofilen i marken innehåller under 30 %
+bruksmark med ny      organiskt material ska marken inte räknas som
+teknik                torvmark.
+Vall
+Växtskyddsmedel       Åkermark där det inte sker någon produktion
+                      förrän tidigast den 16 juli.
+Åkermark
+                      Trädjordbruk innebär samodling av träd med ett-
+                      eller fleråriga grödor.
+
+                      Träden kan vara placerade i rader, grupper eller
+                      enskilt. Träden ska vara planterade och
+                      producera livsmedel, foder eller andra eko-
+                      systemtjänster. Ytorna där träden står ska skötas
+                      så att de inte växer igen.
+
+                      Ytorna som inte upptas av träd ska vara möjliga
+                      att jordbearbeta med gängse jordbruksmetoder
+                      och jordbruksmaskiner. Det ska vara möjligt att
+                      skörda den ett- eller fleråriga grödan mellan
+                      träden. Ytorna som ska gå att jordbearbeta ska
+                      täcka minst 50 procent av blocket.
+
+                      Samma betydelse som för arealövervaknings-
+                      systemet i artikel 65.4 b i Europaparlamentets
+                      och rådets förordning (EU) 2021/2116.
+
+                      En gröda på åkermark som består av vallgräs
+                      eller vallbaljväxter eller en blandning av dessa.
+
+                      Samma betydelse som i Europaparlamentets och
+                      rådets förordning (EG) nr 1107/2009 av den 21
+                      oktober 2009 om utsläppande av växtskydds-
+                      medel på marknaden och om upphävande av
+                      rådets direktiv 79/117/EEG och 91/414/EEG14.
+
+                      Jordbruksmark som används för växtodling eller
+                      som hålls i ett sådant tillstånd att den kan
+                      användas för växtodling. Marken ska kunna
+                      användas utan någon särskild förberedande
+                      åtgärd annat än användande av gängse jord-
+                      bruksmetoder och jordbruksmaskiner. Marken
+                      ska kunna användas för växtodling varje år.
+
+                                                             14 EUT L 309, 24.11.2009, s. 1, ELI: http://data.europa.eu/eli/reg/2009/1107/oj (Celex 32009R1107).
+
+                                                 10
+Godkänd 2025-11-28 av Olof Johansson
+Begrepp                                                  SJVFS 2025:34
+
+         Betydelse
+         Undantag kan göras för ett enskilt år om
+         särskilda omständigheter föreligger. (SJVFS
+         2025:34).
+
+Förfogandedag för den ansökta arealen
+
+3 § Den 15 juni det aktuella stödåret ska sökanden förfoga över de skiften
+som ingår i stödansökan.
+
+Minsta skiftesstorlek
+
+4 § För att stöd ska lämnas för gårdsstödet och stödet till unga jordbrukare
+ska ett jordbruksskifte vara minst 0,10 hektar.
+
+   Undantag från första stycket gäller för skiften som ligger i direkt
+anslutning till ett annat skifte med gårdsstödsberättigande gröda på samma
+block. Den totala arealen för blocket får dock inte understiga 0,10 hektar.
+
+Mark där jordbruksverksamheten upphör
+
+5 § Jordbruksmark upphör att vara stödberättigande när markarbeten för
+en permanent förändring till annat än jordbruksmark påbörjas på skiftet. På
+skiften som används för produktion det aktuella året, upphör stöd-
+berättigandet på den yta där markarbetet utförs. På skiften som inte används
+för produktion, upphör stödberättigandet på den del av skiftet där
+markanvändningen ska förändras permanent.
+
+Jordbruksverksamhet på jordbruksmark
+
+6 § Jordbruksmarken ska vara synbart påverkad av jordbruksverksamhet
+senast den 31 oktober, det år verksamheten ska utföras för att den ska vara
+godkänd som stödberättigande hektar i berörda stöd.
+
+   Undantag från första stycket gäller för
+   1. åkermark som läggs i träda, vilken inte behöver ha jordbruks-
+verksamhet under det första året som träda,
+   2. mark som ingår i ett åtagande för skyddzoner mot vattenområden och
+anpassade skyddszoner, vilka istället får hållas i ett skick som bevarar
+förmågan att begränsa läckage av växtnäring och bekämpningsmedel, eller
+   3. betesmark och slåtteräng som ingår i ett miljöersättningsåtagande vilka
+ska ha jordbruksverksamhet minst vartannat år enligt villkoren för
+åtagandet. (SJVFS 2024:23).
+
+Metod för bedömning enligt pro rata av betesmarker och slåtterängar
+
+7 § För betesmarker och slåtterängar ska tillämpning av pro rata
+bedömning göras för följande element:
+
+                                                                                                                   11
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                              1. Ytor med träd- eller buskskikt som saknar tillräcklig mängd gräs, örter,
+                                          hävdad ljung eller som är svåråtkomliga för betesdjuren.
+
+                                              2. Ytor med naturliga impediment.
+                                              3. Värdefulla landskapselement som inte är bevuxna med gräs, örter eller
+                                          hävdad ljung. De värdefulla landskapselement som berörs är fornlämnings-
+                                          lokal, odlingsröse, stentipp, byggnadsgrund, stenmur samt öppet dike, som
+                                          uppfyller definitionen i bilaga 2.
+                                              Enskilda element som är 0,05 hektar eller mindre ska ingå i arealen om
+                                          de tillsammans täcker högst 10 procent av blockets areal. För block där dessa
+                                          element täcker mer än 10 procent men maximalt 30 procent av arealen ska
+                                          arealen minskas med 20 procent. För block där dessa element täcker mer än
+                                          30 procent men maximalt 50 procent ska arealen minskas med 40 procent.
+                                              Sammanhängande områden med element som var för sig är 0,05 hektar
+                                          eller mindre men tillsammans täcker mer än 50 procent av arealen får inte
+                                          ingå i blocket. Om storleken på ett enskilt element är större än 0,05 hektar
+                                          får det inte ingå i blocket.
+
+                                          Undantag
+
+                                          8 § Om det finns särskilda skäl kan den handläggande myndigheten
+                                          besluta om undantag från 3 och 6 §§. (SJVFS 2024:23).
+
+                                       3 kap. God jordbrukshävd och goda miljöförhållanden
+
+                                          Krav på marktäckning
+
+                                          1 § Som godkänd marktäckning för kraven i GAEC 6 enligt bilaga III i
+                                          Europaparlamentets och rådets förordning (EU) 2021/2115 räknas
+
+                                              1. vall,
+                                              2. höstsådd,
+                                              3. sockerbetor, fodersocker, foderbetor, morötter, rödbetor och andra
+                                          liknande rotväxter,
+                                              4. sent skördade kålväxter,
+                                              5. mellangrödor,
+                                              6. fånggrödor,
+                                              7. bevuxen träda,
+                                              8. stubb som har lämnats obearbetad efter skörd av spannmål eller
+                                          oljeväxter, och
+                                              9. fleråriga grödor som ger upprepade skördar, inbegripet energiskog.
+                                          (SJVFS 2023:29).
+
+                                          2 § har upphävts genom (SJVFS 2024:23).
+
+                                          3 § har upphävts genom (SJVFS 2024:23).
+
+                                          4 § har upphävts genom (SJVFS 2024:23).
+
+                                                 12
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           5 § har upphävts genom (SJVFS 2024:23).
+
+           6 § har upphävts genom (SJVFS 2024:23).
+
+           7 § har upphävts genom (SJVFS 2024:23).
+
+           8 § har upphävts genom (SJVFS 2024:23).
+
+           9 § har upphävts genom (SJVFS 2024:23).
+
+           Grundvillkorselement och övriga landskapselement
+
+           10 § De grundvillkorselement och övriga landskapselement som räknas
+           upp i 4 kap. 19 och 20 §§ förordningen (2022:1826) om EU:s gemensamma
+           jordbrukspolitik definieras i bilaga 4. (SJVFS 2025:34).
+
+           10 a § Solitärträd bevaras genom att de ska omges av en minst två meter
+           bred zon där jorden inte får bearbetas.
+
+               Småvatten bevaras genom att de inte får utsättas för tippning. (SJVFS
+           2025:34).
+
+           Växtföljd
+
+           11 § De grödor som är sådda före den 30 juni med syfte att skördas under
+           sommaren eller hösten räknas som huvudgröda under det året i kraven på
+           växtföljd enligt 4 kap. 10 § förordningen (2022:1826) om EU:s
+           gemensamma jordbrukspolitik. (SJVFS 2025:34).
+
+          4 kap. Skala för avdrag på grund av villkorsfel
+
+           Bestämmelser för villkorsavdrag
+
+           1 § Reglerna i detta kapitel gäller avdrag på grund av villkorsfel för
+           ersättning för ekologisk produktion, ersättning för mellangröda för
+           kolinlagring, fånggröda och vårbearbetning för minskat kväveläckage,
+           ersättning för precisionsjordbruk – planering, ersättning för blommande åker
+           och fältkant samt ersättning för vallodling. (SJVFS 2025:34).
+
+           2 § Om sökanden inte följt ett villkor ska den handläggande myndigheten
+           göra ett avdrag från utbetalningen. Det framgår av 3–6 §§ och bilaga 1 till
+           föreskrifterna hur stora avdragen ska vara. Villkorsavdragen får inte vara
+           större än årets utbetalning av ersättning för det aktuella skiftet eller en sådan
+           grupp som avses i 3 kap. 23 § andra stycket förordningen (2022:1826) om
+           EU:s gemensamma jordbrukspolitik. (SJVFS 2025:34).
+
+           Vad är ett upprepat fel?
+
+           3 § Den handläggande myndigheten ska bedöma om sökanden har
+           upprepat ett fel när följande förutsättningar är uppfyllda:
+
+                                                                                                                   13
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                              1. Felet konstaterades det år som villkoret senast kontrollerades.
+                                              2. Den handläggande myndigheten meddelade sökanden om det felet då.
+                                              3. Det är samma villkor som inte är uppfyllt. Felet behöver inte vara
+                                          upprepat på samma mark eller djur.
+                                              4. Felet återkommer eller har inte åtgärdats inom strategisk plan 2023–
+                                          2027.
+
+                                          Dubbelt villkorsavdrag
+
+                                          4 § Om sökanden har upprepat ett villkorsfel enligt 3 § ska den hand-
+                                          läggande myndigheten göra ett dubbelt villkorsavdrag för det konstaterade
+                                          upprepade felet, under förutsättning att inget annat framgår av bilaga 1.
+
+                                          4 a § Villkor som följs upp genom uppföljning av jordbruksmark med ny
+                                          teknik omfattas inte av reglerna för upprepade fel i 3 och 4 §§. (SJVFS
+                                          2024:23).
+
+                                          5 § I följande situationer kan den handläggande myndigheten göra
+                                          undantag från bestämmelserna i det här kapitlet och göra mindre villkor-
+                                          savdrag eller inget avdrag alls:
+
+                                              1. Extremt väder som inte är tillräckligt allvarligt för att vara force
+                                          majeure så som regn under hela skördeperioden.
+
+                                              2. Försenad sådd då grödan blivit förstörd och behöver sås om.
+                                              3. Gröda som blivit uppäten eller förstörd av vilt på ett sätt som varit svårt
+                                          att förebygga.
+                                              4. Rovdjursangrepp som var svåra att förutse eller förebygga.
+                                              5. Bekämpning av växt- eller djursjukdomar och invasiva arter.
+                                              6. Sökanden meddelar själv myndigheten om villkorsfelet. Det gäller
+                                          dock inte om sökanden är informerad om en kommande kontroll.
+
+                                          6 § Om det finns särskilda skäl kan den handläggande myndigheten medge
+                                          undantag från bestämmelserna i 2–4 §§. (SJVFS 2025:34).
+
+                                       5 kap. Nötkreatursstöd
+
+                                          Räkningsperiod
+
+                                          1 § Räkningsperioden för djurinnehavet är från och med den 1 augusti året
+                                          före ansökningsåret till och med den 31 juli ansökningsåret. För stödår 2023
+                                          startar räkningsperioden den 1 augusti 2022.
+
+                                          Referensdatum
+
+                                          2 § Enligt 5 kap. 30 § förordningen (2022:1826) om EU:s gemensamma
+                                          jordbrukspolitik ska nötkreatursstöd baseras på det djurinnehav under
+                                          räkningsperioden som har rapporterats till det Centrala nötkreatursregistret
+                                          (CDB) på villkor att kraven på identifiering och registrering av djur är
+
+                                                 14
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           uppfyllda. Nötkreatursstöd ska baseras på djurinnehavet och på villkor att
+           kraven på identifiering och registrering av djur är uppfyllda utifrån djurens
+           vistelseperioder i CDB per den 31 juli under det gällande ansökningsåret.
+
+               Vid bedömningen av om villkoren är uppfyllda ska hänsyn tas till den
+           tidsfrist som registrerad aktör har på sig för rapportering av förändringar av
+           djurinnehavet som avser händelser som inträffat före eller senast detta
+           datum.
+
+          6 kap. Ersättning för precisionsjordbruk – planering
+
+           Vad kan du få ersättning för?
+
+           1 § Sökande med åkermark kan få ersättning för precisionsjordbruk –
+           planering. Åkermark i träda eller med permanenta grödor är inte berättigad
+           till ersättning. Det framgår av 5 kap. 24 § förordningen (2022:1826) om
+           EU:s gemensamma jordbrukspolitik. (SJVFS 2024:23).
+
+           Vilka skötselvillkor gäller?
+
+           Växtodlingsplan
+
+           2 § Sökanden ska upprätta en växtodlingsplan för innevarande stödår, som
+           ska finnas tillgänglig för kontroll senast sista ansökningsdag. I
+           växtodlingsplanen ska företagets alla åkermarksskiften finnas med. Skiftena
+           ska anges med samma ordningsnummer för block och bokstav för skifte som
+           i SAM-ansökan. För varje skifte ska sökanden ange
+
+               1. förfrukt och årets planerade gröda eller grödor,
+               2. areal,
+               3. grödans behov av fosfor och kalium,
+               4. grödans behov av kväve enligt uppskattad skördenivå, förfruktseffekt,
+           mulljord (om mulljord odlas) och långtidseffekt av stallgödsel, och
+               5. mängden mineralgödsel, stallgödsel eller andra organiska gödselmedel
+           som sökanden planerar att använda samt mängden lättillgängligt kväve,
+           fosfor och kalium i gödselmedlen. Med lättillgängligt kväve avses
+           ammoniumkväve, nitratkväve och urea.
+               Den sökande kan välja att ersätta uppgifterna i punkt 5 med uppgifter om
+           genomförd spridning av mineralgödsel, stallgödsel eller andra organiska
+           gödselmedel och tillförd mängd lättillgängligt kväve, fosfor och kalium per
+           hektar när spridningen av gödsel genomförts på skiftet. (SJVFS 2023:29).
+
+           3 § har upphävts genom (SJVFS 2023:29).
+
+           3 a § Undantag från 2 § gäller för skiften som inte ingår i ansökan om
+           ersättning för Precisionsjordbruk – planering och som förvärvats eller
+           arrenderats efter sista dag för SAM-ansökan aktuellt stödår. Sökande kan
+           utesluta dessa skiften ur växtodlingsplanen. (SJVFS 2023:29).
+
+                                                                                                                   15
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                          Växtnäringsbalans
+
+                                          4 § Varje produktionsenhet i sökandens företag ska ha en egen
+                                          växtnäringsbalans. Om driften är gemensam mellan produktionsenheterna
+                                          kan en gemensam växtnäringsbalans göras. Detta gäller för växtnärings-
+                                          balansen:
+
+                                              1. Den ska vara baserad på uppgifter från en period på 12 månader under
+                                          något av de tre föregående kalenderåren.
+
+                                              2. Den ska finnas tillgänglig för kontroll senast sista dagen för SAM-
+                                          ansökan.
+
+                                              3. Den ska innehålla uppgifter om skillnaden mellan tillförda och
+                                          bortförda produkter i växt- och djurproduktion som innehåller kväve, fosfor
+                                          eller kalium.
+
+                                              4. Den ska innehålla uppgifter om tillförsel av kväve genom
+                                          kvävefixering.
+
+                                              5. Den ska beräknas per hektar åkermark som används för produktion.
+                                              För en produktionsenhet där majoriteten av skiftena är frilandsodling av
+                                          grönsaker och bär kan den sökande istället välja att göra
+                                          växtnäringsbalansen per skifte enligt 1–4 för bara dessa skiften på
+                                          produktionsenheten. (SJVFS 2023:29).
+
+                                          5 § har upphävts genom (SJVFS 2023:29).
+
+                                          5 a § I följande situationer kan undantag från 4 § göras:
+                                              1. När en produktionsenhet tillkommit sökandes företag under
+
+                                          föregående år eller aktuellt stödår. Sökande behöver i dessa fall inte
+                                          uppdatera eller upprätta en växtnäringsbalans med uppgifter som tillhör
+                                          denna produktionsenhet.
+
+                                              2. När sökande har förvärvat ett jordbruksföretag under föregående år
+                                          eller aktuellt stödår. Sökande behöver i dessa fall inte upprätta någon
+                                          växtnäringsbalans med uppgifter som tillhör det förvärvade
+                                          jordbruksföretaget. (SJVFS 2023:29).
+
+                                          Markkartering
+
+                                          6 § Alla skiften som ingår i ansökan om ersättning för precisionsjordbruk
+                                          – planering ska vara markkarterad. Markkarteringen ska uppfylla dessa
+                                          villkor:
+
+                                              1. Markkarteringen får inte vara äldre än 10 år vid sista dag för SAM-
+                                          ansökan det aktuella stödåret.
+
+                                              2. Jordprovplatserna ska märkas ut på en karta och lätt kunna utläsas.
+                                              3. Analys ska göras av pH, P-AL (lättlösligt fosfor) och K-AL (lättlösligt
+                                          kalium) på tagna jordprover.
+                                              4. Minst ett jordprov ska tas per hektar markkarterad mark men på skiften
+                                          som är mindre än tre hektar där jordprov tagits räcker det med ett jordprov.
+
+                                                 16
+
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+               5. Markkarteringen ska vara upprättad och finnas tillgänglig för kontroll
+           senast sista dag för SAM-ansökan. (SJVFS 2023:29).
+
+           7 § har upphävts genom (SJVFS 2023:29).
+
+           7 a § Skiften med ett åtagande om skyddszoner mot vattenområden och
+           anpassade skyddszoner omfattas inte av kraven i 6 §. (SJVFS 2023:29).
+
+           Stallgödselanalys
+
+           8 § Om flytgödsel används i företaget ska minst en stallgödselanalys göras
+           per år. Analysen ska vara upprättad och finnas tillgänglig för kontroll senast
+           sista ändringsdag för SAM-ansökan och får vid den dagen inte vara äldre än
+           ett år. Analysen ska påvisa mängden ammoniumkväve, fosfor och kalium i
+           flytgödseln.
+
+           8 a § Undantag från 8 § kan göras vid överlåtelse av hel SAM-ansökan om
+           överlåtelsen sker efter sista ansökningsdag. Sökande behöver då inte göra
+           en stallgödselanalys för aktuellt stödår. (SJVFS 2023:29).
+
+           Dräneringsbrunnar
+
+           9 § Alla dräneringsbrunnar ska vara omgivna av en bevuxen zon som
+           minskar risken för att växtskyddsmedel transporteras ut i vattenmiljön om
+           dräneringsbrunnen
+
+               1. ligger ovan mark,
+               2. har ytvattenintag,
+               3. ligger på ett skifte som ingår i ansökan om ersättning för
+           precisionsjordbruk – planering, och
+               4. är helt omgiven av åkermark.
+               Den omgivande zonen ska
+               1. vara sådd eller redan bevuxen senast i samband med etablering av
+           huvudgrödan och ligga obruten resten av det år som ansökan avser,
+               2. ha växtlighet som är tillräcklig med hänsyn tagen till lokala
+           förhållanden och väderlek,
+               3. till största del bestå av vallgräs, och
+               4. vara minst två meter bred runt hela dräneringsbrunnen, räknat från
+           mark lämplig för sådd.
+               En bevuxen zon får sås om i samband med höstsådd av nästa års
+           huvudgröda. (SJVFS 2023:29).
+
+           10 § har upphävts genom (SJVFS 2023:29).
+
+           11 § Ersättning för precisionsjordbruk – planering kan inte kombineras
+           med ett åtagande med anpassade skyddszoner på samma skifte om det finns
+           dräneringsbrunnar som ligger ovan mark och har ytvattenintag.
+
+                                                                                                                   17
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                              Sökande måste i ansökan om precisionsjordbruk – planering lämna
+                                          information om förekomsten av dräneringsbrunnar som ligger ovan mark
+                                          och har ytvattenintag om skiftet ingår i ett åtagande för anpassade
+                                          skyddszoner. (SJVFS 2023:29).
+
+                                       7 kap. Ersättning för mellangröda för kolinlagring, fånggröda
+                                       och vårbearbetning för minskat kväveläckage
+
+                                          Vad kan du få ersättning för?
+
+                                          1 § Sökanden med åkermark inom nitratkänsligt område kan få ersättning
+                                          för odling av fånggröda för minskat kväveläckage. Sökanden med åkermark
+                                          inom nitratkänsligt område kan få ersättning för vårbearbetning för minskat
+                                          kväveläckage. Det framgår av 5 kap. 22 § förordningen (2022:1826) om
+                                          EU:s gemensamma jordbrukspolitik.
+
+                                              Med fånggröda avses växtlighet som har sin huvudsakliga tillväxt mellan
+                                          två huvudgrödor och som odlas med syftet att minska växtnäringsförlusterna
+                                          efter huvudgrödans skörd. Jordgubbar, slåtter-, frö- eller betesvall eller
+                                          bevuxen träda får inte vara huvudgröda under stödåret. Stöd får inte lämnas
+                                          för odling av fånggröda om majs har odlats på marken under samma år vilket
+                                          framgår av 5 kap. 21 § förordningen om EU:s gemensamma
+                                          jordbrukspolitik. Åkermark med permanenta grödor är inte berättigad till
+                                          ersättning vilket framgår av 5 kap. 22 § förordningen om EU:s gemensamma
+                                          jordbrukspolitik.
+
+                                              Med vårbearbetning avses att ingen jordbearbetning sker efter skörd av
+                                          en huvudgröda, efter en vall eller efter en bevuxen träda förrän efter årets
+                                          slut. Med nitratkänsligt område avses de områden som anges som känsliga i
+                                          2 § i Statens jordbruksverks föreskrifter och allmänna råd (SJVFS 2004:62)
+                                          om miljöhänsyn i jordbruket vad avser växtnäring. Åkermark med
+                                          permanenta grödor är inte berättigad till ersättning vilket framgår av 5 kap.
+                                          22 § förordningen om EU:s gemensamma jordbrukspolitik. (SJVFS
+                                          2025:34).
+
+                                          2 § Sökanden med åkermark inom stödområde 6–12 samt inom område 13
+                                          utan kompensationsstöd kan få ersättning för odling av mellangröda för
+                                          kolinlagring. Stödområdena definieras i bilaga 6 till förordningen
+                                          (2022:1826) om EU:s gemensamma jordbrukspolitik. Det framgår av 5 kap.
+                                          22 § förordningen om EU:s gemensamma jordbrukspolitik
+
+                                              Med mellangröda avses växtlighet som har sin huvudsakliga tillväxt
+                                          mellan två huvudgrödor och som odlas med syftet att öka inlagringen av kol
+                                          i marken efter huvudgrödans skörd. Jordgubbar, slåtter-, frö- eller betesvall
+                                          eller bevuxen träda får inte vara huvudgröda under stödåret. Stöd får inte
+                                          lämnas för odling av mellangröda om majs har odlats på marken under
+                                          samma år vilket framgår av 5 kap. 21§ förordningen om EU:s gemensamma
+                                          jordbrukspolitik. Åkermark med permanenta grödor är inte berättigad till
+
+                                                 18
+
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           ersättning vilket framgår av 5 kap. 22 § förordningen om EU:s gemensamma
+           jordbrukspolitik. (SJVFS 2025:34).
+
+           Gemensamt för fång- och mellangröda
+
+           Vilka skötselvillkor gäller för sådd och etablering av fång- eller
+           mellangröda?
+
+               3 § Fånggrödan ska sås vid en tidpunkt och på ett sådant sätt att den
+           utvecklas väl och tar upp kväve efter skörden av huvudgrödan fram till
+           tidigaste tillåtna brytdatum enligt 8 §.
+
+               Mellangrödan ska sås vid en tidpunkt och på ett sådant sätt att den
+           utvecklas väl och lagrar in kol efter skörden av huvudgrödan fram till
+           tidigaste tillåtna brytdatum enligt 10 §. (SJVFS 2025:34).
+
+           4 § Uppkomsten av fång- eller mellangrödan ska vara tillräcklig med
+           hänsyn tagen till lokala förhållanden och väderlek.
+
+           Hur får fång- eller mellangröda inte användas?
+
+           5 § Sökanden får inte använda fång- eller mellangrödan för slåtter, bete,
+           foder eller annan produktion före det datum då fång- eller mellangrödan
+           tidigast får brytas. Fång- eller mellangrödan får inte övergå i huvudgröda.
+
+           När får gödselmedel spridas?
+
+           6 § Gödselmedel får inte spridas på marken mellan skörd av huvudgrödan
+           och det datum då fång- eller mellangrödan tidigast får brytas.
+
+           Fånggröda
+
+           Vilka skötselvillkor gäller för sådd och etablering av fånggröda?
+
+           7 § Följande utsäde är godkänt vid sådd av fånggröda:
+               1. Vallgräs eller vallgräs i blandning med vallbaljväxter. Högst 15
+
+           viktprocent av utsädesblandningen får utgöras av vallbaljväxter. Fång-
+           grödan ska sås in i en annan huvudgröda än potatis, rotfrukter eller grön-
+           saker.
+
+               2. Vitsenap, oljerättika eller rättika. Fånggrödan ska sås in i eller direkt
+           efter skörd av en annan huvudgröda än potatis, rotfrukter eller grönsaker.
+           Den kan också sås direkt efter skörd av potatis, rotfrukter eller grönsaker.
+
+               3. Höstråg eller westerwoldiskt rajgräs. Fånggrödan ska sås direkt efter
+           skörd av potatis, rotfrukter eller grönsaker.
+
+           När och hur får fånggrödan brytas?
+
+           8 § Om fånggrödan är vallgräs, vallgräs i blandning med vallbaljväxter,
+           vitsenap, oljerättika eller rättika, får den brytas genom kemisk avdödning
+           eller mekanisk bearbetning tidigast den 10 oktober. I Blekinge, Skåne och
+
+                                                                                                                   19
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                          Hallands län får dock dessa fånggrödor brytas genom kemisk avdödning
+                                          eller mekanisk bearbetning tidigast den 20 oktober.
+
+                                              Om fånggrödan är höstråg eller westerwoldiskt rajgräs får den brytas
+                                          genom kemisk avdödning eller mekanisk bearbetning tidigast den 1 januari
+                                          året efter stödåret. (SJVFS 2025:34).
+
+                                          Mellangröda
+
+                                          Vilka skötselvillkor gäller för sådd och etablering av mellangröda?
+
+                                          9 § Mellangrödan ska vara insådd i eller sådd efter skörd av huvudgrödan.
+                                          Om huvudgrödan är potatis, rotfrukter eller grönsaker ska mellangrödan sås
+                                          in direkt efter skörd av huvudgrödan. Högst 30 viktprocent av frön i utsädet
+                                          till mellangrödan får vara baljväxter.
+
+                                          När och hur får mellangrödan brytas?
+
+                                          10 § Mellangrödan får brytas genom kemisk avdödning eller mekanisk
+                                          bearbetning tidigast den 10 oktober. I Blekinge, Skåne och Hallands län får
+                                          dock mellangrödan brytas genom kemisk avdödning eller mekanisk
+                                          bearbetning tidigast den 20 oktober. (SJVFS 2025:34).
+
+                                          Vårbearbetning
+
+                                          Vad kan sökanden få ersättning för?
+
+                                          11 § Sökanden kan få ersättning för vårbearbetning om följande villkor är
+                                          uppfyllda:
+
+                                              1. Markanvändningen det aktuella stödåret är huvudgröda, vall eller
+                                          bevuxen träda,
+
+                                              2. marken inte jordbearbetas mellan skörd av huvudgröda, vall eller
+                                          bevuxen träda och den 31 december det aktuella stödåret. Sökanden får dock
+                                          utföra en grund jordbearbetning inför sådd av fånggrödorna vitsenap,
+                                          oljerättika eller rättika och inför sådd av mellangrödan samt
+
+                                              3. marken sås med ny huvudgröda eller vall senast den 30 juni året efter
+                                          aktuellt stödår.
+
+                                          12 § Skörd av potatis, rotfrukter eller grönsaker betraktas som jord-
+                                          bearbetning. Därför kan huvudgrödan potatis, rotfrukter eller grönsaker inte
+                                          kombineras med vårbearbetning.
+
+                                          När får växtskyddsmedel spridas?
+
+                                          13 § har upphävts genom (SJVFS 2024:23).
+
+                                          14 § Efter skörd av en huvudgröda, efter den sista skörden av en vall eller
+                                          efter en bevuxen träda får växtskyddsmedel som avdödar den totala
+
+                                                 20
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           växtligheten spridas på marken tidigast den 1 januari året efter stödåret.
+           (SJVFS 2024:23).
+
+          8 kap. Ersättning för ekologisk produktion
+
+           Allmänna regler för växtodling och djurhållning
+
+           1 § Villkoren för ekologisk produktion gäller under hela det år som
+           ansökan avser.
+
+           2 § För att vara ersättningsberättigad till ekologisk djurhållning krävs att
+           sökanden har ekologisk växtodling och söker stöd för denna.
+
+               Sökanden ska dessutom uppfylla villkoren för djurhållning under
+           hållandeperioden eller räkningsperioden. (SJVFS 2025:34).
+
+           3 § För att få ersättning för ekologisk produktion ska sökanden anmäla
+           produktionen till ett kontrollorgan senast sista ansökningsdag det aktuella
+           stödåret.
+
+               Sökanden anmäler produktionen genom att skriva under och lämna in ett
+           avtal till ett kontrollorgan.
+
+           4 § Senast den 15 juni ska sökanden
+               1. anmäla all växtproduktion som ingår i ansökan om ersättning för
+
+           ekologisk produktion till ett kontrollorgan, och
+               2. anmäla all djurhållning som ingår i ansökan om ersättning för
+
+           ekologisk produktion till ett kontrollorgan. (SJVFS 2024:23).
+
+           5 § Den som söker ersättning för ekologisk produktion ska följa
+           Europaparlamentets och rådets förordning (EU) 2018/848, kommissionens
+           genomförandeförordning (EU) 2020/464, kommissionens delegerade
+           förordning (EU) 2020/2146, kommissionens delegerade förordning (EU)
+           2021/771 och kommissionens genomförandeförordning (EU) 2021/1165.
+
+           Kontroll
+
+           6 § Ersättning för ekologisk produktion lämnas endast till den som
+           godkänner att den handläggande myndigheten får kontrollera
+
+               1. anslutningen till ett kontrollorgan,
+               2. anslutningens omfattning, och
+               3. de resultat av kontrollorganets kontroller som har betydelse för
+           bedömning av om sökanden har uppfyllt villkoren för ersättningen.
+               Sökanden ska se till att information och handlingar från kontrollorganet
+           lämnas till den handläggande myndigheten inom begärd tid. (SJVFS
+           2025:34).
+
+           7 § Sökanden ska göra det möjligt för den handläggande myndigheten att
+           kontrollera de uppgifter som denne har lämnat och som Europaparlamentets
+
+                                                                                                                   21
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                          och rådets förordning (EU) 2018/848, kommissionens genomförande-
+                                          förordning (EU) 2020/464, kommissionens delegerade förordning (EU)
+                                          2020/2146, kommissionens delegerade förordning (EU) 2021/771,
+                                          kommissionens genomförandeförordning (EU) 2021/1165 och
+                                          kommissionens delegerade förordning (EU) 2021/1691 ställer krav på.
+
+                                              Kontrollerna ska ske mot bokföring, verifikationer, stödjande dokument
+                                          eller motsvarande. Alla uppgifter som är relevanta för den typ av produktion
+                                          som sökanden bedriver ska dokumenteras. Sökanden ska spara all
+                                          dokumentation som påverkar ansökan om ersättning för ekologisk
+                                          produktion. Dokumentationen ska sparas under det stödår som ansökan
+                                          avser samt det efterföljande året. (SJVFS 2025:34).
+
+                                          Regler för växtodling
+
+                                          8 § Ersättning för ekologisk produktion lämnas om grödan odlas för det
+                                          syfte som redovisats i SAM-ansökan. (SJVFS 2025:34).
+
+                                              Allmänt råd till 8 §
+                                              Grödan bör användas genom att till exempel skördas, betas eller tröskas
+                                              med undantag de år där grödan inte har växt som den ska trots att gängse
+                                              jordbruksmetoder har använts.
+
+                                          Vilka särskilda villkor finns för slåtter- och betesvall?
+
+                                          9 § Vallen är godkänd som gröda om växterna som täcker marken har ett
+                                          fodervärde och består av vallgräs, vallbaljväxter eller en blandning av dessa,
+                                          dessutom får smakliga smalbladiga gräs och örter ingå.
+
+                                              Smakliga örter och insektsfrämjande fröblandning får blandas in vid
+                                          sådden av slåtter- och betesvall. Rörflen får ingå i grödan om den sköts som
+                                          en vall och används som foder.
+
+                                              Allmänt råd till 9 §
+                                              En äldre vall som betas eller slås och fortfarande har fodervärde kan
+                                              vara godkänd även om smakliga smalbladiga gräs och örter dominerar
+                                              och den till karaktären mer liknar betesmark.
+
+                                          Vilka särskilda villkor finns för grönfoder?
+
+                                          10 § Grönfoder ska bestå av ettåriga lantbruksgrödor och vara dugligt som
+                                          foder för att ge rätt till ersättning för ekologisk produktion. Vallgräs,
+                                          vallbaljväxter och andra arter för vallodling får ingå som insådd i grönfoder.
+                                          (SJVFS 2024:23).
+
+                                          Vilka särskilda villkor finns för frövall?
+
+                                          11 § En frövall får endast bestå av en sort av vallbaljväxter eller vallgräs.
+                                          Den som söker ersättning för frövall ska följa de regler som finns för en
+                                          certifierad fröodlare.
+
+                                                 22
+Godkänd 2025-11-28 av Olof Johansson
+                                                              SJVFS 2025:34
+
+   Sökanden ska kunna visa att det finns ett avtal med utsädesleverantör.
+Detta avtal ska finnas tillgängligt vid kontroll på plats.
+
+Allmänt råd till 11 §
+Frövall bör vara i renbestånd med undantag för de fall då det växer
+rester från förra årets gröda. Förra årets gröda får inte riskera att
+förstöra årets skörd.
+
+Vilka särskilda villkor finns för frukt, nöt- och bärodling?
+
+12 § För att en fruktodling ska ge rätt till ersättning för ekologisk
+produktion, ska den ha minst det antal träd per hektar som framgår av
+följande tabell:
+
+Sort                          Antal träd per hektar
+
+aprikos (Prunus spp)          400
+
+körsbär (Prunus spp.)         400
+
+persika (Prunus spp.)         400
+
+plommon (Prunus spp.)         400
+
+päron (Pyrus spp.)            400
+
+surskörsbär (Prunus cerasus) 300
+
+äpple (Malus spp.)            400
+
+(SJVFS 2025:34).
+
+13 § Fruktodling ger rätt till ersättning för ekologisk produktion även de
+år odlingen etableras eller föryngras. Sökande ska dokumentera sina
+åtgärder i odlingen och visa upp dokumentationen vid kontroll. (SJVFS
+2024:23).
+
+14 § För att en nötodling ska ge rätt till ersättning, ska den ha minst det
+antal buskar eller träd per hektar som framgår av följande tabell:
+
+Sort                   Antal buskar eller träd per hektar
+
+hassel (Corylus spp) 400
+
+ valnötter (Juglans spp) 150
+(SJVFS 2025:34).
+
+15 § Nötodling ger rätt till ersättning för ekologisk produktion även de år
+odlingen etableras eller föryngras. Sökanden ska dokumentera sina åtgärder
+i odlingen och visa upp dokumentationen vid kontroll. (SJVFS 2024:23).
+
+16 § För att en bärodling ska ge rätt till ersättning för ekologisk
+produktion, ska den ha minst det antal plantor per hektar som framgår av
+följande tabell:
+
+                                                                                                                   23
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+
+Sort                                                 Antal plantor per hektar
+
+aronia (Aronia spp.)                                 1 500
+
+björnbär (Rubus spp.)                                2 000
+
+björnbärskorsningar (Rubus spp.)                     2 000
+
+blåbär (Vaccinium spp.)                              1 500
+
+blåbärstry (Lonicera spp)                            1 500
+
+bärhäggmispel (Amelanchier alnifolia) 1 200
+
+fläder (Sambucus nigra)                              600
+
+gojibär (Lycium spp)                                 1 500
+
+hallon (Rubus spp.)                                  2 000
+
+havtorn (Hippophae rhamnoides)                       1 200
+
+hjortron (Rubus chamaemorus)                         3 000
+
+jordgubbar (Fragaria ananassa)                       16 000
+
+kiwi (Actinidia spp)                                 1 200
+
+krusbär (Ribes uva-crispa)                           1 500
+
+lingon (Vaccinium vitis-idaea)                       30 000
+
+minikiwi (Actinidia spp)                             1 200
+
+nypon (Rosa spp.)                                    1 500
+
+rosenkvitten (Chaenomeles spp.)                      1 500
+
+sibiriskt blåbär (Lonicera spp)                      1 500
+
+smultron (Fragaria vesca)                            30 000
+
+tranbär (Vaccinium spp.)                             16 000
+
+vinbär (Ribes spp.)                                  1 500
+
+vindruvor (Vitis ssp.)                               1 500
+
+ åkerbär (Rubus arcticus, R x stellarcticus) 16 000
+(SJVFS 2025:34).
+
+17 § Bärodling ger rätt till ersättning för ekologisk produktion även de år
+odlingen etableras eller föryngras. Sökanden ska dokumentera sina åtgärder
+i odlingen och visa upp dokumentationen vid kontroll. (SJVFS 2024:23).
+
+Regler för djurhållning
+
+Vilken åkermark kan ge ytterligare ersättning för djurhållning?
+
+18 § Det är endast åkermark som är certifierad för ekologisk produktion
+som ska användas vid beräkningen av ersättningen för ekologisk
+djurhållning.
+
+   Åkermarken berättigar till ersättning för ekologisk djurhållning, endast i
+de fall den odlas med slåtter- och betesvall eller med grödor som ger rätt till
+ersättning för växtodling. (SJVFS 2024:23).
+
+                                                 24
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           Hur redovisas tackor, getter och suggor i ansökan om ersättning för
+           ekologisk produktion?
+
+           19 § Sökanden ska hålla minst det antal djur som anges i ansökan under
+           en hållandeperiod av minst 60 dagar. Det ska framgå av stalljournal eller
+           annan likvärdig dokumentation att den sökande håller djuren under
+           hållandeperioden. (SJVFS 2025:34).
+
+           20 § Med tackor och getter avses de hondjur som har satts in i avel eller
+           som är äldre än ett år. Villkoret ska uppfyllas senast under hållandeperioden
+           för ansökningsåret.
+
+           Hur får ersättningsberättigade tackor, getter och suggor bytas ut?
+
+           21 § Tackor, getter och suggor som angetts i ansökan om ersättning för
+           ekologisk produktion får bytas ut mot andra ersättningsberättigade tackor,
+           getter eller suggor under hållandeperioden.
+
+               Bytet ska göras inom 10 dagar från det att de utbytta djuren togs från
+           företaget. Antalet djurenheter får, genom bytet, inte bli mindre än det som
+           angivits i ansökan om ersättning för ekologisk produktion. (SJVFS
+           2024:23).
+
+           Hur beräknas antalet nötkreatur?
+
+           22 § Uppgifter om nötkreatur som ska utgöra underlag för ersättning
+           hämtas ur centrala nötkreatursregistret (CDB).
+
+               Räkningsperioden är från och med den 1 augusti året före ansökningsåret
+           till och med den 31 juli ansökningsåret. Om det inte finns en ansökan om
+           ersättning för ekologisk produktion för nötkreatur i ekologisk produktion
+           under det föregående stödåret är räkningsperioden från och med den 1
+           januari till och med den 31 juli ansökningsåret.
+
+               För sökanden som har haft ett åtagande för ekologisk produktion eller
+           omställning till ekologisk produktion i programperiod 2014–2022 och sökt
+           utbetalning för ekologisk produktion och ersättning för omställning till
+           ekologisk produktion av nötkreatur i ersättningen under föregående stödår,
+           är räkningsperioden från och med den 1 augusti året före ansökningsåret till
+           och med den 31 juli ansökningsåret för ersättningen för ekologisk
+           produktion. Om sökanden inte har haft ett åtagande för ekologisk produktion
+           eller omställning till ekologisk produktion i programperiod 2014–2022 är
+           räkningsperioden från och med den 1 januari till och med den 31 juli
+           ansökningsåret. (SJVFS 2024:23).
+
+           23 § Sökanden får bara tillgodoräkna sig de nötkreatur som finns
+           redovisade på anläggningen och som är anmälda till CDB i tid.
+
+               Ett djur får endast tillgodoräknas en sökande vid ett och samma
+           räkningstillfälle. Den dag ett djur rapporteras ut från en anläggning anses
+           djuret tillhöra den utrapporterande anläggningen.
+
+                                                                                                                   25
+
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                              Under förutsättning att det inte beror på sökanden kan den handläggande
+                                          myndigheten medge att ett djur som inte är anmält till CDB får räknas, om
+                                          det finns särskilda skäl. (SJVFS 2023:29).
+
+                                          Hur redovisas och beräknas slaktsvin?
+
+                                          24 § Sökanden kan få ersättning för det antal slaktsvin på sökandens
+                                          anläggning som slakterierna rapporterar till Jordbruksverkets slaktregister i
+                                          enlighet med Statens jordbruksverks föreskrifter (SJVFS 2009:43) om
+                                          slakteriers rapportering avseende slaktade djur.
+
+                                              Räkningsperioden är från och med den 1 augusti året före ansökningsåret
+                                          till och med den 31 juli ansökningsåret. Om det inte finns en ansökan om
+                                          ersättning för ekologisk produktion för slaktsvin i ekologisk produktion
+                                          under det föregående stödåret är räkningsperioden från och med den 1
+                                          januari till och med den 31 juli ansökningsåret.
+
+                                              För sökanden som har haft ett åtagande för ekologisk produktion eller
+                                          omställning till ekologisk produktion i programperiod 2014–2022 och sökt
+                                          utbetalning för ekologisk produktion eller omställning till ekologisk
+                                          produktion av slaktsvin i ersättningen under föregående stödår, är
+                                          räkningsperioden från och med den 1 augusti året före ansökningsåret till
+                                          och med den 31 juli ansökningsåret för ersättningen för ekologisk
+                                          produktion. Om sökanden inte har haft ett åtagande för ekologisk produktion
+                                          eller omställning till ekologisk produktion i programperiod 2014–2022 är
+                                          räkningsperioden från och med den 1 januari till och med den 31 juli
+                                          ansökningsåret.
+
+                                              Under förutsättning att det inte beror på sökanden kan den handläggande
+                                          myndigheten medge att ett djur som inte är anmält till Jordbruksverkets
+                                          slaktregister får räknas, om det finns särskilda skäl. (SJVFS 2025:34).
+
+                                          Hur redovisas och beräknas värphöns och slaktkycklingar?
+
+                                          25 § Sökanden kan få ersättning för det genomsnittliga antalet värphöns
+                                          och slaktkycklingar som hålls under räkningsperioden. Det ska framgå av
+                                          stalljournal eller annan likvärdig dokumentation att den sökande håller
+                                          djuren under räkningsperioden.
+
+                                              Det genomsnittliga antalet värphöns och slaktkycklingar beräknas genom
+                                          att antalet djur som sätts in, oavsett om de satts in före räkningsperioden,
+                                          eller inte, multipliceras med antalet dagar som djuren hålls under
+                                          räkningsperioden samt delas med antalet dagar i räkningsperioden.
+                                          Värphöns ger rätt till utbetalning av ersättning först efter 16 veckors ålder.
+                                          Vid omgångsuppfödning behöver man inte räkna bort slaktkycklingar och
+                                          värphöns som dör eller behöver avlivas innan hela omgången tas ur
+                                          produktion.
+
+                                              Räkningsperioden är från och med den 1 augusti året före ansökningsåret
+                                          till och med den 31 juli ansökningsåret. Om det inte finns en ansökan om
+                                          utbetalning för värphöns och slaktkycklingar under föregående stödår, är
+
+                                                 26
+
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                                   SJVFS 2025:34
+
+           räkningsperioden från och med den 1 januari till och med den 31 juli
+           ansökningsåret.
+
+               För sökanden som har haft ett åtagande för ekologisk produktion eller
+           omställning till ekologisk produktion i programperiod 2014–2022 och sökt
+           utbetalning för ekologisk produktion eller omställning till ekologisk
+           produktion av värphöns och slaktkycklingar i ersättningen under föregående
+           stödår, är räkningsperioden från och med den 1 augusti året före
+           ansökningsåret till och med den 31 juli ansökningsåret för ersättningen för
+           ekologisk produktion. Om sökanden inte har haft ett åtagande för ekologisk
+           produktion eller omställning till ekologisk produktion i programperiod
+           2014–2022 är räkningsperioden från och med den 1 januari till och med den
+           31 juli ansökningsåret. (SJVFS 2025:34).
+
+           Vilka undantag finns vid omställning till ekologisk produktion?
+
+           26 § Den som söker ersättning för ekologisk djurhållning och som
+           antingen ställer om till ekologisk växtodling eller lägger till en djurart till
+           sin djurhållning undantas från kraven på ekologiskt foder i
+           Europaparlamentets och rådets förordning (EU) 2018/848, kommissionens
+           genomförandeförordning (EU) 2020/464, kommissionens delegerade
+           förordning (EU) 2020/2146, kommissionens delegerade förordning (EU)
+           2021/771 och kommissionens genomförandeförordning (EU) 2021/1165 för
+           den eller de djurarter som omställningen berör. Det gäller under
+           förutsättning att sökanden inte fått ersättning för ekologisk produktion
+           föregående ansökningsår för den aktuella djurarten eller djurarterna.
+
+               Undantaget gäller från och med den 1 januari det år sökanden lägger till
+           djurarten i sin ansökan till och med den dag sökanden anmäler
+           djurhållningen till ett kontrollorgan. Senast sista ansökningsdag det år
+           sökanden börjar med att ställa om till ekologisk djurhållning för den aktuella
+           djurarten eller djurarterna ska sökanden anmäla djurhållningen till ett
+           kontrollorgan. (SJVFS 2024:23).
+
+          9 kap. Kapitlet har upphävts genom (SJVFS 2024:23).
+
+          10 kap. Ersättning för blommande åker och fältkant
+
+           Vad kan du få ersättning för?
+
+           1 § Sökande med åkermark kan få ersättning för blommande åker och
+           fältkant. Åkermark med permanenta grödor eller permanent gräsmark är inte
+           berättigad till ersättning. Det framgår av 5 kap. 28 a § förordningen
+           (2022:1826) om EU:s gemensamma jordbrukspolitik.
+
+               För att räknas som blommande åker och fältkant behöver marken tas ur
+           produktion från och med den 1 januari stödåret och får inte användas för
+           produktion fram till det datum den blommande åkern eller fältkanten får
+           brytas. (SJVFS 2024:23).
+
+                                                                                                                   27
+
+Godkänd 2025-11-28 av Olof Johansson
+                                                 SJVFS 2025:34
+
+                                          Vilka skötselvillkor gäller?
+
+                                          Vilka örter ska användas och hur de ska sås?
+
+                                          2 § Blommande åker och fältkant ska vid etablering sås med minst tre
+                                          godkända arter av pollen- eller nektarrika örter som framgår av bilaga 3. De
+                                          godkända örterna ska dominera på skiftet och förekomma i blandning över
+                                          hela skiftet. Växtligheten på skiftet får inte övergå i huvudgröda avsedd för
+                                          produktion. (SJVFS 2025:34).
+
+                                          3 § De pollen- och nektarrika örterna ska sås på ett sådant sätt att de
+                                          utvecklas väl och blommar innan det datum då skiftet tidigast får brytas.
+                                          Uppkomsten av örterna ska vara tillräcklig med hänsyn tagen till lokala
+                                          förhållanden och väderlek. (SJVFS 2024:23).
+
+                                          4 § De pollen- och nektarrika örterna ska vara etablerade senast den 15 juli
+                                          stödåret. (SJVFS 2024:23).
+
+                                          Vad du inte får göra på skiftet?
+
+                                          5 § Blommande åker och fältkant får inte putsas under perioden den 1 april
+                                          till och med den 30 juni stödåret. (SJVFS 2024:23).
+
+                                          6 § Blommande åker och fältkant får inte jordbearbetas efter att örterna
+                                          har etablerats fram till det datum när blommande åker och fältkant tidigast
+                                          får brytas. (SJVFS 2024:23).
+
+                                          När och hur får blommande åker och fältkant brytas?
+
+                                          7 § Blommande åker och fältkant får brytas genom kemisk avdödning
+                                          eller mekanisk bearbetning tidigast den 10 oktober stödåret. I Blekinge,
+                                          Skåne och Hallands län får dock blommande åker och fältkant brytas genom
+                                          kemisk avdödning eller mekanisk bearbetning tidigast den 20 oktober
+                                          stödåret. (SJVFS 2024:23).
+
+                                          När får växtskyddsmedel spridas?
+
+                                          8 § Växtskyddsmedel får inte spridas på marken mellan den 1 januari och
+                                          fram till det datum då blommande åker och fältkant tidigast får brytas under
+                                          stödåret. (SJVFS 2024:23).
+
+                                          9 § Den handläggande myndigheten får besluta om undantag från förbudet
+                                          i 8 § om detta krävs för att förhindra introduktion, etablering och spridning
+                                          av invasiva främmande arter, karantänskadegörare samt flyghavre enligt
+                                          annan lagstiftning. (SJVFS 2024:23).
+
+                                                 28
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                     SJVFS 2025:34
+
+11 kap. Ersättning för vallodling
+
+1 § Ersättning för vallodling lämnas för åkermark och åkermark med
+permanent gräsmark utanför området med kompensationsstöd enligt bilaga
+6 till förordningen (2022:1826) om EU:s gemensamma jordbrukspolitik.
+Åkermark med permanenta grödor är inte berättigad till ersättning. Det
+framgår av 5 kap. 28 a § förordningen om EU:s gemensamma
+jordbrukspolitik.
+
+   Ersättning lämnas för vall avsedd för produktion. (SJVFS 2025:34).
+
+2 § Vallen ska vara anlagd på sätt som ger en etablerad växtlighet senast
+den 1 april under stödåret. (SJVFS 2025:34).
+
+3 § Vallen ska skördas eller betas minst en gång senast det datum då vallen
+får brytas. Betet ska motsvara en vallskörd. (SJVFS 2025:34).
+
+4 § Vallen får brytas genom kemisk avdödning eller mekanisk bearbetning
+tidigast den 10 oktober. I Blekinge, Skåne och Hallands län får dock vallen
+brytas genom kemisk avdödning eller mekanisk bearbetning tidigast den 20
+oktober. (SJVFS 2025:34).
+
+   1. Denna författning15 träder i kraft den 1 januari 2023. De allmänna
+råden ska börja gälla samma dag.
+
+   2. Genom författningen upphävs Statens jordbruksverks föreskrifter
+(SJVFS 2014:41) om direktstöd.
+
+   3. Äldre föreskrifter gäller fortfarande för ansökningar som avser
+stödåret 2022 eller tidigare år.
+
+   Denna författning16 träder i kraft den 1 januari 2024.
+
+   1. Denna författning17 träder i kraft den 1 januari 2025. Det allmänna
+rådet börjar gälla samma dag.
+
+   2. De upphävda paragraferna 3 kap. 2–9 §§ och 7 kap 13 § gäller
+fortfarande för ansökningar som avser stödåret 2023 eller 2024.
+
+   Denna författning18 träder i kraft den 1 januari 2026.
+
+           OLOF JOHANSSON             Amanda Björkström
+                                      (Process-och regelenheten)
+                 15 SJVFS 2022:29
+                 16 SJVFS 2023:29                                                   29
+                 17 SJVFS 2024:23.
+                 18 SJVFS 2025:34.
+
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Bilaga 1
+Villkorsavdrag
+
+Precisionsjordbruk - planering
+
+Villkor 6 kap.                               Avdrag                 Upprepat fel
+
+1 § Odlat annan gröda 100 % av ersättningen
+
+än gröda som berättigar för arealen där felet
+
+till ersättning                              finns.
+
+2 § Bristfällig                              Obetydlig omfattning:
+växtodlingsplan                              0 % av ersättningen
+                                             Mindre omfattning:
+2 § Växtodlingsplan                          5 % av ersättningen
+saknas helt eller är för                     Medelstor omfattning:
+gammal                                       15 % av ersättningen
+4 § Bristfällig                              Större omfattning:
+växtnäringsbalans                            25 % av ersättningen
+                                             100% av ersättningen
+4 § Växtnäringsbalans
+saknas helt eller är för                     Obetydlig omfattning:
+gammal                                       0 % av ersättningen
+6 § Bristfällig                              Mindre omfattning:
+markkartering                                5 % av ersättningen
+                                             Medelstor omfattning:
+                                             15 % av ersättningen
+                                             Större omfattning:
+                                             25 % av ersättningen
+                                             100 % av ersättningen
+
+                                             Obetydlig omfattning:
+                                             0 % av ersättningen
+                                             Mindre omfattning:
+                                             5 % av ersättningen
+                                             Medelstor omfattning:
+                                             15 % av ersättningen
+                                             Större omfattning:
+                                             25 % av ersättningen
+
+                                         30
+Godkänd 2025-11-28 av Olof Johansson
+                                                            SJVFS 2025:34
+                                                                     Bilaga 1
+
+                                                             Villkorsavdrag
+
+Villkor 6 kap.            Avdrag                 Upprepat fel
+
+6 § Markkartering         100% av ersättningen
+saknas helt eller är för
+gammal
+
+8 § Bristfällig           Mindre omfattning:
+stallgödselanalys         5 % av ersättningen
+                          Medelstor omfattning:
+                          15 % av ersättningen
+
+8 § Stallgödselanalys     50 % av ersättningen
+saknas helt eller är för
+gammal
+
+9 § Bevuxen zon runt 100 % av ersättningen
+dräneringsbrunn saknas för skiftet där felet
+helt eller är bristfällig finns
+
+11 § Inte uppgett att     15 % av ersättningen
+dräneringsbrunn finns
+på skifte med åtagande
+om anpassad
+skyddszon
+
+Ersättning för mellangröda för kolinlagring, fånggröda och
+vårbearbetning för minskat kväveläckage
+
+Villkor 7 kap.            Avdrag                 Upprepat fel
+
+Fång- och                 100 % av ersättningen
+mellangröda               för arealen där felet
+                          finns.
+Skötselvillkor
+3 § Fång-eller
+mellangrödan är inte
+sådd på ett sådant sätt
+att den tar upp kväve
+eller lagrar in kol
+
+Skötselvillkor            100 % av ersättningen
+
+4 § Uppkomsten är inte för arealen där felet
+
+tillräcklig               finns.
+
+5 § Fång- eller mellan-   100 % av ersättningen
+grödan har övergått till  för arealen där felet
+huvudgröda                finns.
+
+                                                                                                                            31
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Villkor 7 kap.                               Avdrag                 Upprepat fel
+
+5 § Fång- eller mellan-                      100% av ersättningen
+grödan har använts till                      för arealen där felet
+produktion före tillåtet                     finns.
+brytdatum
+                                             100 % av ersättningen
+Skötselvillkor                               för skiftet där felet
+6 § Gödsla inte mellan                       finns.
+tidpunkt för skörd och
+första brytningsdatum.                       100 % av ersättningen
+                                             för arealen där felet
+Fånggröda                                    finns.
+
+Odlat annan gröda än
+gröda som berättigar
+till ersättning
+1§
+
+Inte fånggröda                               100 % av ersättningen
+7§                                           för arealen där felet
+                                             finns.
+Skötselvillkor
+8 § Fånggrödan är                            100 % av ersättningen
+bruten före tillåtet                         för arealen där felet
+datum                                        finns.
+
+Skötselvillkor                               100 % av ersättningen
+8 § Fånggrödan är                            för arealen där felet
+bruten före tillåtet                         finns.
+datum
+
+Mellangröda
+
+Odlat annan gröda än 100 % av ersättningen
+
+gröda som berättigar till för arealen där felet
+
+ersättning                                   finns.
+
+2§
+
+Inte mellangröda                             100 % av ersättningen
+9§                                           för arealen där felet
+                                             finns.
+Skötselvillkor
+10 § Mellangrödan är                         100 % av ersättningen
+bruten före tillåtet                         för arealen där felet
+datum                                        finns.
+
+Vårbearbetning
+
+                                         32
+Godkänd 2025-11-28 av Olof Johansson
+                                                           SJVFS 2025:34
+                                                                    Bilaga 1
+
+                                                            Villkorsavdrag
+
+Villkor 7 kap.             Avdrag                 Upprepat fel
+
+Fel markanvändning         100 % av ersättningen
+11 § punkt 1               för arealen där felet
+                           finns.
+
+Skötselvillkor             100 % av ersättningen
+11 § punkt 2               för arealen där felet
+Jordbearbetning har        finns.
+skett före tillåtet datum
+
+Skötselvillkor             100 % av ersättningen
+11 § punkt 3               för arealen där felet
+Ingen ny huvudgröda        finns.
+sådd
+
+Skötselvillkor             100 % av ersättningen
+
+14 § Otillåten spridning för skiftet där felet
+
+av växtskyddsmedel finns.
+
+Ersättning för ekologisk produktion
+
+Villkor                              Avdrag                Upprepat fel
+                                                           Vid stor
+Skötselvillkor:                      100 % av              omfattning
+5 kap. 16 § förordningen             ersättningen ska      uteblir
+(2022:1826) om EU:s gemensamma       dras av från den yta  ersättningen.
+jordbrukspolitik                     villkorsfelet finns
+                                     på.                   Vid stor
+                                                           omfattning
+Skötselvillkor:                      100 % av              uteblir
+8 kap. 8, 10 §§                      ersättningen ska      ersättningen.
+                                     dras av från den yta
+                                     villkorsfelet finns
+                                     på.
+
+8 kap. 11 §                          100 % av
+                                     ersättningen ska
+                                     dras av från den yta
+                                     villkorsfelet finns
+                                     på.
+
+                                                                                                                            33
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Villkor                                      Avdrag               Upprepat fel
+Skötselvillkor:
+8 kap. 12, 14, 16 §§                         100 % avdrag för
+                                             arealen där felet
+                                             finns. Det ska
+                                             däremot inte bli
+                                             någon arealsanktion
+                                             under förutsättning
+                                             att marken är
+                                             godkänd
+                                             jordbruksmark.
+
+Villkor för växtodling:                      Obetydlig
+Artikel 9, 11, 12 i samt bilaga II del       omfattning:
+I till Europaparlamentets och rådets         5% av ärendet
+förordning (EU) 2018/848                     Mindre omfattning:
+(Om villkoret avser ett allvarligt fel       25% av ärendet
+eller rör dokumentationskrav ska             Större omfattning:
+avdraget bedömas efter skalorna              50% av ärendet
+nedan under ”Allvarligt fel” samt
+”Dokumentationskrav”).
+
+Villkor för djurhållning:                    Obetydlig
+Artikel 9, 10, 11, 14 i Europa-              omfattning:
+parlamentets och rådets förordning           5% av ersättningen
+(EU) 2018/848 samt bilaga II del II          för djurslaget
+(Om villkoret avser ett allvarligt fel       Mindre omfattning:
+eller rör dokumentationskrav ska             25% av ersättningen
+avdraget bedömas efter skalorna              för djurslaget
+nedan under ”Allvarligt fel” samt            Större omfattning:
+”Dokumentationskrav”).                       50% av ersättningen
+                                             för djurslaget
+Allvarliga fel
+
+                                         34
+Godkänd 2025-11-28 av Olof Johansson
+                                                              SJVFS 2025:34
+                                                                       Bilaga 1
+
+                                                               Villkorsavdrag
+
+Villkor                                Avdrag                 Upprepat fel
+
+Skötselvillkor:                        Obetydlig
+Djurens skötsel, art. 14.1, bilaga II  omfattning:
+del II                                 100 euro, med
+p. 1.5 Hälsa och sjukvård, p. 1.7      obetydlig
+Djurvälfärd i Europaparlamentets       omfattning avses i
+och rådets förordning (EU)             detta fall enstaka
+2018/848                               djur.
+                                       Större omfattning än
+                                       obetydlig:
+                                       Ersättningen uteblir.
+
+Skötselvillkor:                        Obetydlig
+Kemiskt betat utsäde, art 14.1,        omfattning:
+bilaga II del I P. 1.8.5.3 i Europa-   100 euro
+parlamentets och rådets förordning     Större omfattning än
+(EU) 2018/848                          obetydlig:
+                                       Ersättningen uteblir.
+
+Skötselvillkor:                        Obetydlig
+Hantering av skadegörare och ogräs:    omfattning:
+Art 12.1                               100 euro
+Bilaga II del I p. 1.10.1,             Större omfattning än
+p. 1.10.2,                             obetydlig:
+p. 1.10.3 i Europaparlamentets och     Ersättningen uteblir.
+rådets förordning (EU) 2018/848
+
+Bilaga 3 till rådets direktiv          Obetydlig
+91/676/EEG av den 12 december          omfattning:
+1991 om skydd mot att vatten           50 % av
+förorenas av nitrater från             ersättningen.
+jordbruket19,                          Större omfattning än
+19 a § Statens jordbruksverks          obetydlig:
+föreskrifter och allmänna råd          Ersättningen uteblir.
+(SJVFS 2004:62) om miljöhänsyn i
+jordbruket vad avser växtnäring.
+
+                   19 EGT L 375, 31.12.1991, s.1, ELI: http://data.europa.eu/eli/dir/1991/676/oj (Celex31991L0676).
+
+                                                                                                                            35
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Villkor                                      Avdrag                  Upprepat fel
+
+Bilaga II del II p. 1.5.1.4 i                Obetydlig
+Europaparlamentets och rådets                omfattning:
+förordning (EU) 2018/848                     100 euro, med
+                                             obetydlig
+                                             omfattning avses i
+                                             detta fall enstaka
+                                             djur.
+                                             Större omfattning än
+                                             obetydlig:
+                                             Ersättningen för
+                                             djurtillägget uteblir.
+
+Bilaga II del II p. 1.7.1 i                  Obetydlig
+Europaparlamentets och rådets                omfattning:
+förordning (EU) 2018/848                     100 euro, med
+                                             obetydlig
+                                             omfattning avses i
+                                             detta fall enstaka
+                                             djur.
+                                             Större omfattning än
+                                             obetydlig:
+                                             Ersättningen för
+                                             djurtillägget uteblir.
+
+Bilaga II del II p.1.5.2.1 och 1.5.2.2       Obetydlig
+i Europaparlamentets och rådets              omfattning:
+förordning (EU) 2018/848                     100 euro, med
+                                             obetydlig
+                                             omfattning avses i
+                                             detta fall enstaka
+                                             djur.
+                                             Större omfattning än
+                                             obetydlig:
+                                             Ersättningen för
+                                             djurtillägget uteblir.
+
+                                         36
+Godkänd 2025-11-28 av Olof Johansson
+                                                             SJVFS 2025:34
+                                                                      Bilaga 1
+
+                                                              Villkorsavdrag
+
+Villkor                              Avdrag                  Upprepat fel
+
+5 kap. Statens jordbruksverks        Obetydlig
+föreskrifter (SJVFS 2019:25) om      omfattning:
+operativa ingrepp samt skyldigheter  100 euro, med
+för djurhållare och personal inom    obetydlig
+djurens hälso- och sjukvård.         omfattning avses i
+                                     detta fall enstaka
+                                     djur.
+                                     Större omfattning än
+                                     obetydlig:
+                                     Ersättningen för
+                                     djurtillägget uteblir.
+
+Bilaga II del II p. 1.5.2.7 i        Obetydlig
+Europaparlamentets och rådets        omfattning:
+förordning (EU) 2018/848             100 euro, med
+                                     obetydlig
+                                     omfattning avses i
+                                     detta fall enstaka
+                                     djur.
+                                     Större omfattning än
+                                     obetydlig:
+                                     Ersättningen för
+                                     djurtillägget uteblir.
+
+2 kap. 12 § Statens jordbruksverks   Obetydlig
+föreskrifter (SJVFS 2019:23) om      omfattning:
+fjäderfähållning i lantbruket.       100 euro, med
+                                     obetydlig
+                                     omfattning avses i
+                                     detta fall enstaka
+                                     djur.
+                                     Större omfattning än
+                                     obetydlig:
+                                     Ersättningen för
+                                     djurtillägget uteblir.
+
+                                                                                                                            37
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Villkor                                      Avdrag                  Upprepat fel
+
+Statens jordbruksverks föreskrifter          Obetydlig
+(SJVFS 2019:18) om nötkreaturs-              omfattning:
+hållning i lantbruket, för utrymme           100 euro, med
+inomhus och utomhus.                         obetydlig
+Statens jordbruksverks föreskrifter          omfattning avses i
+(SJVFS 2019:20) om grishållning.             detta fall enstaka
+Statens jordbruksverks föreskrifter          djur.
+(SJVFS 2019:21) om fårhållning.              Större omfattning än
+Statens jordbruksverks föreskrifter          obetydlig:
+(SJVFS 2019:22) om gethållning.              Ersättningen för
+Statens jordbruksverks föreskrifter          djurtillägget uteblir.
+(SJVFS 2019:23) om fjäderfä-
+hållning i lantbruket, för utrymme
+inomhus och utomhus.
+
+4 kap. 4 och 10 §§ Statens                   Obetydlig
+jordbruksverks föreskrifter (SJVFS           omfattning:
+2019:18) om nötkreaturshållning i            100 euro, med
+lantbruket.                                  obetydlig
+4 kap. 6 och 13 §§ Statens                   omfattning avses i
+jordbruksverks föreskrifter (SJVFS           detta fall enstaka
+2019:20) om grishållning.                    djur.
+4 kap. 4 och 9 §§ Statens                    Större omfattning än
+jordbruksverks föreskrifter (SJVFS           obetydlig:
+2019:21) om fårhållning.                     Ersättningen för
+4 kap. 4 och 9 §§ Statens                    djurtillägget uteblir.
+jordbruksverks föreskrifter (SJVFS
+2019:22) om gethållning.
+1 kap. 24 och 30 §§ Statens
+jordbruksverks föreskrifter (SJVFS
+2019:23) om fjäderfähållning i
+lantbruket.
+
+                                         38
+Godkänd 2025-11-28 av Olof Johansson
+                                                            SJVFS 2025:34
+                                                                     Bilaga 1
+
+                                                             Villkorsavdrag
+
+Dokumentationskrav för ersättning för ekologisk produktion
+
+Avdragen i tabellen är dokumentationskrav enligt följande regelverk:
+    Artikel 38 och 39 samt tabell II i Europaparlamentets och rådets förordning
+
+(EU) 2018/848.
+    För växtodling gäller särskilt: Bilaga II del I p. 1.10.2 och 1.12 i
+
+Europaparlamentets och rådets förordning (EU) 2018/848.
+    För djurhållning gäller särskilt: Bilaga II del II i Europaparlamentet och
+
+rådets förordning (EU) 2018/848.
+   Dokumentationskrav kopplade till grundvillkoren ska inte bedömas enligt
+
+tabellen nedan.
+
+Omfattning av fel på dokumentation           Avdrag i procent av
+och stödjande handlingar                     ersättningen eller högsta
+                                             belopp
+
+- Mer än två enskilda uppgifter saknas som   5 % eller högst 500 euro.
+inte är avgörande för att kunna kontrollera
+att villkor är uppfyllda.
+- Högst två enskilda uppgifter saknas, som
+är avgörande för att kunna kontrollera att
+villkor är uppfyllda.
+
+- Tre eller fler enskilda uppgifter saknas   10 % eller högst 1 000 euro.
+som alla är avgörande för att kunna
+kontrollera att villkor är uppfyllda.
+
+- Sökanden har inte aktivt dokumenterat      25 % vid upprepat fel uteblir
+någon uppgift utan kan enbart visa           ersättningen.
+stödjande handlingar. Dessutom saknas tre
+eller fler enskilda uppgifter som alla är
+avgörande för att kunna kontrollera att
+villkor är uppfyllda.
+
+Ersättning för blommande åker och fältkant20
+
+Villkor 10 kap.         Avdrag                 Upprepat fel
+
+1 § Åkermarken          100 % av ersättningen
+används för produktion  för arealen där felet
+mellan 1 januari och    finns.
+innan tillåtet
+brytdatum.
+
+                   20 Avdraget i tabellen för 1 § ”Åkermarken har inte tagits ur produktion senast den 1 januari stödåret.” har tagits
+                   bort.
+
+                                                                                                                            39
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 1
+Villkorsavdrag
+
+Villkor 10 kap.                              Avdrag                 Upprepat fel
+
+2 § Skiftet domineras                        100 % av ersättningen
+inte av minst tre                            för arealen där felet
+godkända arter av                            finns.
+pollen- eller nektarrika
+örter.
+
+2 § De pollen- och                           100 % av ersättningen
+nektarrika örterna                           för arealen där felet
+förekommer inte i                            finns.
+blandning över hela
+skiftet.
+
+2 § Växtligheten på                          100 % av ersättningen
+skiftet har övergått i                       för arealen där felet
+huvudgröda avsedd för                        finns.
+produktion.
+
+3 § De pollen- och                           100 % av ersättningen
+nektarrika örterna har                       för arealen där felet
+inte såtts på ett sådant                     finns.
+sätt att de utvecklas väl
+och blommar innan
+tillåtet brytdatum.
+
+4 § De pollen- och                           100 % av ersättningen
+nektarrika örterna är                        för arealen där felet
+inte etablerade senast                       finns.
+den 15 juli stödåret.
+
+5 § Blommande åker                           100 % av ersättningen
+och fältkant har putsats                     för arealen där felet
+under perioden den 1                         finns.
+april till den 30 juni
+stödåret.
+
+6 § Jordbearbetning har                      100 % av ersättningen
+skett under perioden                         för arealen där felet
+från den blommande                           finns.
+åkern och fältkanten
+etablerats fram till
+tidigast tillåtet
+brytdatum.
+
+                                         40
+Godkänd 2025-11-28 av Olof Johansson
+                                                  SJVFS 2025:34
+                                                           Bilaga 1
+
+                                                   Villkorsavdrag
+
+Villkor 10 kap.            Avdrag                 Upprepat fel
+                           100 % av ersättningen
+7 § Blommande åker         för arealen där felet
+och fältkant har brutits   finns.
+genom kemisk
+avdödning eller            100 % av ersättningen
+mekanisk bearbetning       för arealen där felet
+innan tillåtet             finns.
+brytdatum.
+
+8 § Växtskyddsmedel
+har spridits på
+blommande åker och
+fältkant mellan 1
+januari och tillåtet
+brytdatum.
+
+Ersättning för vallodling
+
+Villkor 11 kap.            Avdrag
+
+1 § Odlat annan gröda      100 % av ersättningen
+än vall avsedd för         för skiftet där felet
+produktion                 finns.
+
+2 § Vallodlingen saknar    100 % av ersättningen
+en etablerad växtlighet    för skiftet där felet
+senast den 1 april under   finns.
+stödåret.
+
+3 § Vallodlingen har       100 % av ersättningen
+inte skördats eller        för skiftet där felet
+betats minst en gång       finns.
+senast det datum då
+vallen får brytas.
+
+ 4 § Vallodlingen har      100 % av ersättningen
+ brutits före tillåtet     för skiftet där felet
+ datum.                    finns.
+
+(SJVFS 2025:34).
+
+                                                                                                                            41
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 2
+Landskapselement i betesmark och slåtteräng
+
+Bilaga 2
+Landskapselement i betesmark och slåtteräng
+
+Landskapselement                             Definition
+
+Punktelement                                 En högst 200 kvadratmeter stor
+Byggnadsgrund                                byggnadsgrund eller byggnad utan
+                                             fungerande tak som hör samman
+Fornlämning                                  med tidigare markanvändning/
+Odlingsröse, stentipp                        hushållning. Grunden består av en
+Linjeelement                                 eller flera tydliga grundstenar eller
+Stenmur                                      hörnstenar samt eventuellt
+                                             spismurs-röse. Marken innanför
+Öppet dike                                   grundens ytterväggar inkluderas.
+
+                                             Fornlämningar      enligt
+
+                                             kulturmiljölagen (1988:950) och
+
+                                             som är ovan jord.
+
+                                             Odlingssten samlad i rösen eller
+                                             tippar.
+
+                                             Murarna är uppförda i ursprungligt
+                                             syfte att hägna in eller stänga ute
+                                             boskap eller att avgränsa
+                                             bruknings-enheter. Muren är
+                                             ursprungligen upplagd med
+                                             huvudsakligen flera skikt sten.
+
+                                             Öppet, i huvudsak anlagt, dike för
+                                             dränering. Diket är vattenförande
+                                             någon del av året.
+
+                                         42
+Godkänd 2025-11-28 av Olof Johansson
+                                                              SJVFS 2025:34
+                                                                       Bilaga 3
+
+                      Godkända örter för blommande åker och fältkant
+
+Bilaga 3
+Godkända örter för blommande åker och fältkant
+
+Gröda            Ettårig Tvåårig Flerårig              Flerårig
+                                           kategori A  kategori B
+
+Alexandrinerklöver x                                   x
+                                                       x
+Alsikeklöver             x                             x
+
+Blodklöver       x                                     x
+                                                       x
+Blåeld                x                                x
+                                                       x
+Blålupin         x                                     x
+
+Bondböna         x
+
+Bosyska                  x
+
+Bovete           x
+
+Brudbröd
+
+Brunört
+
+Cikoria
+
+Dansk Körvel     x
+
+Dill             x
+
+Doftklöver       x
+
+Esparsett                x
+
+Fodergetruta             x
+
+Foderlusern              x
+
+Fodervicker      x
+
+Fältvädd
+
+Fänkål                   x
+
+Färgkulla                x
+
+Getväppling
+
+Grävklöver       x
+
+Gul sötväppling       x
+
+Gullupin         x
+
+Gulmåra
+
+Gulvial
+
+Gurkört          x
+
+Gyllenlack               x
+
+Honungsfacelia   x
+
+Humlelusern
+
+                                                                                                                            43
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 3
+Godkända örter för blommande åker och fältkant
+
+Gröda                                        Ettårig Tvåårig Flerårig              Flerårig
+                                                                       kategori A  kategori B
+Hårkörvel                                                                          x
+Höskallra                                                              x           x
+Jordviva                                     x
+Koriander                                                                          x
+Kråkvicker                                   x                                     x
+Kummin                                       x                                     x
+Kungsmynta                                   x                                     x
+Käringtand                                   x                                     x
+Liten blåklocka                                                                    x
+Luddvicker                                                             x           x
+Lungörter                                                              x
+Oljedådra                                    x                                     x
+Oljerättika                                                            x
+Prästkrage                                   x                                     x
+Ringblomma                                   x                                     x
+Rosenskära                                                             x           x
+Rotfibbla                                                                          x
+Rödklint                                                 x
+Rödklöver                                                              x           x
+Rödkämpar                                                                          x
+Rödmalva                                     x
+Röllika                                                                            x
+Serradella                                                                         x
+Skuggnäva
+Slöjsilja
+Solros
+Stormåra
+Svartkämpar
+Vildmorot
+Vit sötväppling
+Vitklöver
+Vitplister
+Vitsenap
+Väddklint
+
+                                         44
+Godkänd 2025-11-28 av Olof Johansson
+                                                          SJVFS 2025:34
+                                                                   Bilaga 3
+
+                  Godkända örter för blommande åker och fältkant
+
+Gröda             Ettårig Tvåårig Flerårig              Flerårig
+                                            kategori A  kategori B
+Åkervädd                                                x
+Äkta johannesört                            x           x
+Ängsnäva
+Ängsvädd                                                x
+
+   Allmänt råd
+   För grödor i kategori B bör utsädet vara av inhemskt ursprung för att undvika
+   hybridisering med vilda växter.
+
+(SJVFS 2025:34).
+
+                                                                                                                            45
+Godkänd 2025-11-28 av Olof Johansson
+SJVFS 2025:34
+Bilaga 4
+Definitioner av landskapselement i GAEC 8
+
+Bilaga 4
+Definitioner av landskapselement i GAEC 8
+
+Grundvillkorselement Definition
+
+Solitärträd                                  Enstaka fristående lövträd helt omgivet av
+                                             åkermark. Trädet ska ha en kronvidd om minst 5
+Småvatten                                    meter. Avstånd till fältkant ska vara minst 10
+Öppet dike                                   meter från stammen. Avstånd till närmaste
+                                             grundvillkorselement ska vara minst 10 m från
+Stenmur                                      stammen till elementet. Två eller flera stammar
+Skydd av fåglar                              som växer intill varandra på en yta mindre än 1
+Häck                                         m² räknas som ett träd.
+
+                                             Mindre vattensamling helt omgiven av åkermark.
+                                             Småvattnet är anlagt, alternativt utgörs av en
+                                             naturlig vattensänka. Arealen ska vara mindre än
+                                             0,10 hektar (1000 m²). Småvattnet ska ständigt
+                                             hålla ytvatten eller fuktig markyta. Omgivande
+                                             slänt från åkern inkluderas i arealen.
+
+                                             Öppet, i huvudsak anlagt dike för dränering av
+                                             åkermark beläget i åkermark eller mellan
+                                             angränsande åkermarksblock. För att åkermarks-
+                                             blocken ska räknas som angränsande ska
+                                             avståndet från dikets mittlinje i snitt vara
+                                             maximalt 5 meter till vardera åkerkanten. Diken
+                                             där vattenspegeln överstiger 6 meters bredd ska
+                                             inte ses som stödberättigande areal. Diket ska i
+                                             sin helhet vara minst 0,5 meter brett i snitt, mätt
+                                             vid släntkanten och minst 0,3 meter djupt i snitt.
+
+                                             Muren är ursprungligen upplagd med
+                                             huvudsakligen flera skikt sten och belägen i
+                                             åkermark eller mellan angränsande
+                                             åkermarksblock. För att åkermarksblocken ska
+                                             räknas som angränsande ska avståndet från
+                                             stenmurens mittlinje i snitt vara maximalt 5
+                                             meter till vardera åkerkanten.
+
+                                             Definition
+
+                                             Minst 5 meter lång, tätt växande rad med flera
+                                             buskar eller träd som är förgrenade från
+                                             marknivå; vanligen för att utgöra ett skydd eller
+                                             avgränsa ett område eller markstycke.
+
+                                         46
+Godkänd 2025-11-28 av Olof Johansson
+                                                                                           Östertälje Tryckeri AB, Skarpnäck, 2025
+
+                                                                                                                            47
+Godkänd 2025-11-28 av Olof Johansson
+

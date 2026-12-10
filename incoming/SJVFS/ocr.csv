@@ -1,0 +1,13 @@
+reg,text_file,pages,pages_ocr,mean_confidence,note
+SJVFS 1991:101,ocr/SJVFS-1991-101.txt,10,10,82.6,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1991:139,ocr/SJVFS-1991-139.txt,9,9,84.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1991:2,ocr/SJVFS-1991-2.txt,15,15,87.9,Unverified Swedish machine OCR; compare against printed PDF before citation
+LBS 1976:7,ocr/LBS-1976-7.txt,3,3,83.7,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1991:85,ocr/SJVFS-1991-85.txt,4,4,82.8,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1991:87,ocr/SJVFS-1991-87.txt,1,1,88.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1991:136,ocr/SJVFS-1991-136.txt,4,4,61.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+LSFS 1986:18 [base LSFS 1986:18],ocr/LSFS-1986-18-base-LSFS-1986-18-.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 1986:18,ocr/SJVFS-1986-18.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+LSFS 1986:18 [base LBS 1976:7],ocr/LSFS-1986-18-base-LBS-1976-7-.txt,1,1,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 2002:61,ocr/SJVFS-2002-61.txt,3,3,58.0,Unverified Swedish machine OCR; compare against printed PDF before citation
+SJVFS 2002:82,ocr/SJVFS-2002-82.txt,5,5,85.0,Unverified Swedish machine OCR; compare against printed PDF before citation

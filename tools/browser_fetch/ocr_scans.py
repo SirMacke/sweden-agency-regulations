@@ -27,17 +27,24 @@ def main():
     parser.add_argument("collection")
     parser.add_argument("staging", type=Path)
     parser.add_argument("runtime", type=Path)
+    parser.add_argument("--image-manifest", type=Path, help="Explicit local image-only issue list (reg, local), instead of collection manifest")
     args = parser.parse_args()
     stage = args.staging.resolve() / args.collection
     out = ROOT / "incoming" / args.collection
     image_dir = stage / "ocr-images"
     image_dir.mkdir(exist_ok=True)
-    docs = {row["reg"] for row in rows(out / "docs.csv")}
-    missing = {row["reg"] for row in rows(out / "pdfs.csv") if row["reg"] not in docs}
-    manifest = json.loads((stage / "manifest.json").read_text(encoding="utf-8"))
+    if args.image_manifest:
+        parts = json.loads(args.image_manifest.read_text(encoding="utf-8"))
+        missing = {part["reg"] for part in parts}
+    else:
+        docs = {row["reg"] for row in rows(out / "docs.csv")}
+        missing = {row["reg"] for row in rows(out / "pdfs.csv") if row["reg"] not in docs}
+        parts = json.loads((stage / "manifest.json").read_text(encoding="utf-8"))["documents"]
+    existing = rows(out / "ocr.csv") if (out / "ocr.csv").exists() else []
+    completed = {row["reg"] for row in existing if row["pages"] == row["pages_ocr"] and (out / row["text_file"]).exists()}
     jobs = []
-    for part in manifest["documents"]:
-        if part["reg"] not in missing or not part.get("local"):
+    for part in parts:
+        if part["reg"] not in missing or part["reg"] in completed or not part.get("local"):
             continue
         pdf = pdfium.PdfDocument(part["local"])
         try:
@@ -60,7 +67,7 @@ def main():
     for result in json.loads(resultfile.read_text(encoding="utf-8")):
         by_reg[result["reg"]].append(result)
     (out / "ocr").mkdir(exist_ok=True)
-    summary = []
+    summary = [row for row in existing if row["reg"] not in by_reg]
     for reg, pages in by_reg.items():
         name = re.sub(r"[^\w.-]+", "-", reg) + ".txt"
         text = "\n\n".join(f"=== OCR PAGE {page['page']} (confidence {page.get('confidence', 'failed')}) ===\n" + page.get("text", page.get("error", "")) for page in pages)

@@ -39,6 +39,16 @@ def sort_key(value):
     return (int(m[1]), int(m[2])) if m else (0, 0)
 
 
+def printed_header(text):
+    header = "\n".join(text.splitlines()[:35])
+    match = re.search(r"(?im)(?:^|[ \t]{2,})([A-ZÅÄÖ]+(?:FS|BS))\s+(\d{4})\s*[:_-]\s*0*(\d+)[ \t]*$", header)
+    if not match:
+        # Some recent layouts print the prefix and issue number on adjacent
+        # lines in the right margin rather than on one line.
+        match = re.search(r"(?im)(?:^|[ \t]{2,})([A-ZÅÄÖ]+(?:FS|BS))[ \t]*$\n[^\n]*?[ \t]{2,}(\d{4})\s*:\s*0*(\d+)[ \t]*$", header)
+    return f"{match[1].upper()} {match[2]}:{int(match[3])}" if match else ""
+
+
 def parse_catalog(capture, register_text, today):
     result = json.loads(capture.read_text(encoding="utf-8-sig"))[0]
     # Section 2.1 only: exclude table-of-contents matches, wrapped references,
@@ -48,10 +58,17 @@ def parse_catalog(capture, register_text, today):
     if start < 0 or end < 0:
         raise ValueError("June register section headings not found")
     register_identifiers = set()
+    register_amendments = defaultdict(list)
+    current = None
     for line in register_text[start:end].splitlines():
         m = re.match(r"\s*([A-ZÅÄÖ]+(?:FS|BS))\s+(\d{4}:\d+)\b(.*)$", line)
         if m and (not m[3].strip() or "Uppgifter om författningar" in m[3] or "Författningsnamn" in m[3]):
-            register_identifiers.add(f"{m[1]} {m[2]}")
+            current = f"{m[1]} {m[2]}"
+            register_identifiers.add(current)
+        elif current and len(line)-len(line.lstrip()) < 35:
+            change = re.match(r"\s*(\d{4}:\d+)\s+(?:ändr\.|upph\.|ny(?:a|tt)?\b|omtryck|rättelse|utgår|rubr\.|ikraft)", line, re.I)
+            if change:
+                register_amendments[current].append("SJVFS " + change[1])
     rows = []
     for page in result["pages"]:
         for link in page["links"]:
@@ -75,7 +92,7 @@ def parse_catalog(capture, register_text, today):
             present = "yes" if base in register_identifiers else "yes (register heading JVFS)" if base == "SJVFS 2022:29" and "JVFS 2022:29" in register_identifiers else "no"
             rows.append({"base_reg": base, "printed_reg": printed, "title": title, "source_url": link["href"],
                          "page": page["number"], "in_june_register": present, "scope": scope})
-    return rows, register_identifiers
+    return rows, register_identifiers, register_amendments
 
 
 def main():
@@ -94,7 +111,7 @@ def main():
     today = datetime.date.today().isoformat()
     register_sources = json.loads((stage / "register-sources.json").read_text(encoding="utf-8"))
     register_text = (stage / "register-jan-juni-2026.txt").read_text(encoding="utf-8")
-    all_rows, regset = parse_catalog(args.capture, register_text, today)
+    all_rows, regset, register_amendments = parse_catalog(args.capture, register_text, today)
     rows = [r for r in all_rows if r["scope"] == "candidate"]
     printed_counts = Counter(r["printed_reg"] for r in rows)
     def local_name(r):
@@ -119,9 +136,11 @@ def main():
             status_by_url[result["url"]] = result.get("error", "PDF downloaded" if result.get("downloads") else "not downloaded")
     (out / "txt").mkdir(exist_ok=True)
     (out / "issues").mkdir(exist_ok=True)
-    pdfs, docs, by_base = [], [], defaultdict(list)
+    pdfs, docs, by_base, supporting, scans = [], [], defaultdict(list), defaultdict(dict), []
     for row in all_rows:
         row["download_status"] = row["scope"]
+        row["actual_printed_reg"] = ""
+        row["verification_note"] = ""
         if row["scope"] != "candidate":
             continue
         filename = local_name(row)
@@ -133,42 +152,77 @@ def main():
         if not data.startswith(b"%PDF-"):
             row["download_status"] = "local file not PDF"
             continue
-        pdfs.append({"reg": row["base_reg"], "file_role": "base" if row["base_reg"] == row["printed_reg"] else row["printed_reg"],
-                     "source_url": row["source_url"], "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)})
+        evidence = {"reg": row["base_reg"], "file_role": "base" if row["base_reg"] == row["printed_reg"] else row["printed_reg"],
+                    "source_url": row["source_url"], "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
+        pdfs.append(evidence)
         extracted = stage / (filename + ".txt")
         if not extracted.exists():
             subprocess.run([args.pdftotext, "-enc", "UTF-8", "-layout", str(local), str(extracted)], check=True)
         text = extracted.read_text(encoding="utf-8")
         if not text.strip():
             row["download_status"] = "image-only"
+            if evidence["sha256"] == "656cf5b0d9d5717a042117a799ba1e9167f23be590fbc254f147ef963b686c54":
+                # Three observed catalog links returned this identical scan;
+                # its visible printed heading is LSFS 1986:18.
+                row["actual_printed_reg"] = "LSFS 1986:18"
+                row["verification_note"] = "Identical printed scan across three catalog links; heading confirmed visually"
+                evidence["file_role"] = "base" if row["base_reg"] == "LSFS 1986:18" else "LSFS 1986:18"
+            label = row["printed_reg"] if printed_counts[row["printed_reg"]] == 1 else row["printed_reg"] + " [base " + row["base_reg"] + "]"
+            scans.append({"reg":label,"local":str(local)})
             continue
         (out / "issues" / (filename + ".txt")).write_text(text, encoding="utf-8", newline="\n")
-        match = re.search(r"(\d{4}):(\d+)", row["printed_reg"])
-        number = re.search(r"(?<!\d)"+match[1]+r"\s*[:_-]\s*0*"+str(int(match[2]))+r"(?!\d)", text[:4000]) if match else None
-        if not number:
-            row["download_status"] = "text extracted; printed number not confirmed"
-            continue
         if "bilaga" in row["printed_reg"]:
             row["download_status"] = "annex text; supporting issue"
             continue
-        reprint = bool(re.search(r"\bomtryck\b", text[:3500], re.I))
-        row["download_status"] = "printed reprint" if reprint else "base text" if row["base_reg"] == row["printed_reg"] else "amendment text (not reprint)"
-        if reprint or row["base_reg"] == row["printed_reg"]:
+        actual = printed_header(text)
+        if not actual:
+            row["download_status"] = "text extracted; printed header not confirmed"
+            continue
+        row["actual_printed_reg"] = actual
+        evidence["file_role"] = "base" if row["base_reg"] == actual else actual
+        if sort_key(actual) != sort_key(row["printed_reg"]) or actual.split()[0] != row["printed_reg"].split()[0]:
+            row["verification_note"] = "Printed header differs from catalog issue label"
+            # Require the assigned base to appear in the document before using
+            # an unexpectedly labelled issue as evidence for that base.
+            base_number = re.search(r"(\d{4}):(\d+)", row["base_reg"])
+            if not base_number or not re.search(r"(?<!\d)"+base_number[1]+r"\s*:\s*0*"+str(int(base_number[2]))+r"(?!\d)",text[:4000]):
+                row["download_status"] = "text extracted; unexpected printed header"
+                continue
+        reprint = bool(re.search(r"(?im)(?:^|[ \t]{2,})[ \t]*Omtryck[ \t]*$", "\n".join(text.splitlines()[:35])))
+        row["download_status"] = "printed reprint" if reprint else "base text" if row["base_reg"] == actual else "amendment text (not reprint)"
+        supporting[row["base_reg"]][sort_key(actual)] = (row, text)
+        if reprint or row["base_reg"] == actual:
             by_base[row["base_reg"]].append((row, reprint, text))
     for base, values in by_base.items():
-        row, reprint, text = max(values, key=lambda v: sort_key(v[0]["printed_reg"]))
+        row, reprint, text = max(values, key=lambda v: sort_key(v[0]["actual_printed_reg"]))
+        printed = row["actual_printed_reg"]
         name = "txt/" + slug(base) + ".txt"
-        (out / name).write_text(text, encoding="utf-8", newline="\n")
         related = [r for r in rows if r["base_reg"] == base and r["printed_reg"] != base]
-        later = [r for r in related if sort_key(r["printed_reg"]) > sort_key(row["printed_reg"]) and "bilaga" not in r["printed_reg"]]
-        note = (f"Printed omtryck {row['printed_reg']}" if reprint else "Printed base; amendment completeness not independently established")
-        if later:
-            note += "; later listed amendment(s): " + ", ".join(r["printed_reg"] for r in later) + " (see issues/)"
-        docs.append({"reg":base,"title":row["title"],"text_file":name,"text_kind":"consolidated" if reprint else "base-only",
+        later = [r for r in related if sort_key(r.get("actual_printed_reg") or r["printed_reg"]) > sort_key(printed) and "bilaga" not in r["printed_reg"]]
+        note = (f"Printed omtryck {printed}" if reprint else "Printed base; amendment completeness not independently established")
+        expected = {sort_key(issue) for issue in register_amendments.get(base, []) if sort_key(issue)>sort_key(printed)}
+        expected.update(sort_key(r.get("actual_printed_reg") or r["printed_reg"]) for r in later)
+        kind = "consolidated" if reprint else "base-only"
+        if expected and expected.issubset(supporting[base]):
+            for key in sorted(expected):
+                amend, amended_text = supporting[base][key]
+                text += f"\n=== AMENDMENT {amend['actual_printed_reg']} ===\n" + amended_text
+            note += "; all later amendments located in June register/current search appended"
+            if not reprint:
+                kind = "base+amendments"
+        elif expected:
+            missing = expected-set(supporting[base])
+            note += "; later known amendment(s) incomplete: " + ", ".join(f"SJVFS {y}:{n}" for y,n in sorted(missing))
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
+        docs.append({"reg":base,"title":row["title"],"text_file":name,"text_kind":kind,
                      "version_note":note,"source_url":row["source_url"],"retrieved":today})
-    write_csv(out / "catalog.csv", ["base_reg","printed_reg","title","source_url","page","in_june_register","scope","download_status"], all_rows)
+    write_csv(out / "catalog.csv", ["base_reg","printed_reg","actual_printed_reg","title","source_url","page","in_june_register","scope","download_status","verification_note"], all_rows)
     write_csv(out / "docs.csv", "reg,title,text_file,text_kind,version_note,source_url,retrieved".split(","), docs)
     write_csv(out / "pdfs.csv", "reg,file_role,source_url,sha256,bytes".split(","), pdfs)
+    write_csv(out / "register-checklist.csv", ["register_heading", "apparent_amendments", "current_search_rows"],
+              [{"register_heading": reg, "apparent_amendments": "; ".join(dict.fromkeys(register_amendments[reg])),
+                "current_search_rows": sum(r["base_reg"] == reg for r in all_rows)} for reg in sorted(regset, key=sort_key)])
+    (stage / "ocr-manifest.json").write_text(json.dumps(scans, ensure_ascii=False, indent=2), encoding="utf-8")
     notes = ["# SJVFS browser fetch", "", f"Search: {LISTING}",
              "Official register as of 30 June 2026 plus January–September publication register; see register texts and register-pdfs.csv.",
              f"The search's Aktuell filter returned {len(all_rows)} rows on all seven pages; {len(rows)} selected printed issues for {len({r['base_reg'] for r in rows})} candidate base identifiers after excluding repeal-only, advice-only and not-yet-effective issues. The register's Section 2.1 has {len(regset)} distinct apparent issue headings (not a count of strictly current bases).",
