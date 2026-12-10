@@ -14,6 +14,9 @@ PDF filename). The result contains page text, links and any downloaded paths.
 For the public SKOLFS search only, jobs can specify `search` (a year:number),
 `filterCurrent: true` to select Gällande, and `nextPage: true` to inspect the
 next results page. This uses the site's visible search and filter controls.
+For länsstyrelsen.se folder lists, `openFolders: ["2026"]` clicks the visible
+folder control and records its resulting links. Use a new job per sibling
+folder, since opening a folder replaces its directory listing.
 Keep jobs, results, and PDFs in a temporary directory. The helper processes
 jobs sequentially and spaces top-level navigations/downloads by 1.5 s per host.
 

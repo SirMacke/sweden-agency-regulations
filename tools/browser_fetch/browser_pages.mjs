@@ -28,7 +28,9 @@ let ws, send, sessionId;
 const results = [];
 const last = new Map();
 const downloads = new Map();
-const challenge = /request rejected|access denied|verify (that )?you are human|captcha|checking your browser|bot (check|detection|protection)|attention required|security check|är du en robot/i;
+// A footer link to "Friendly Captcha" is not itself a challenge. Stop on
+// challenge instructions, interstitial titles, or explicit denial instead.
+const challenge = /request rejected|access denied|verify (that )?you are human|solve (the )?captcha|enter (the )?captcha|captcha challenge|what code is in the image|checking your browser|bot (check|detection|protection)|attention required|security check|är du en robot/i;
 const blocked = new Set();
 
 async function pace(url) {
@@ -103,6 +105,21 @@ try {
         await sleep(500);
         page = await capture();
         Object.assign(record,page);
+      }
+      if (job.openFolders) {
+        if (new URL(page.url).hostname !== 'www.lansstyrelsen.se') throw new Error('Unexpected folder-list host');
+        record.folders = [];
+        for (const name of job.openFolders) {
+          await pace(job.url);
+          const label = name + ', öppna mapp';
+          const clicked = await evaluate(`(()=>{const buttons=[...document.querySelectorAll('button')].filter(b=>b.getAttribute('aria-label')===${JSON.stringify(label)});if(buttons.length!==1)return false;buttons[0].click();return true})()`);
+          if (!clicked) throw new Error(`Folder control not found: ${name}`);
+          await sleep(1700);
+          page = await capture();
+          record.folders.push({name,main:page.main,links:page.links});
+          Object.assign(record,page);
+          if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Folder returned possible challenge; stopping host'); }
+        }
       }
       if (job.search) {
         // Only the observed public SKOLFS search control, never account/login forms.
