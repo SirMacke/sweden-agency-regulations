@@ -11,3 +11,6 @@ Result: 48 confirmed live and 7 typos kept; 18 held; 5 historical; 1 misread.
   from the municipality's own page is not verified. The M2 run retries these municipalities' own pages.
 - **2000:208 items (3, 13, 17, 32, 41) historical:** 2021:750 point 2 keeps the old ordinance for bulbs made
   before 2023 (as M0-11).
+
+**Update (chain check, data/kommun/chains.csv):** Sundbyberg's chain is verified; 52, 54, 55 (live) and 53 (typo)
+released. Sigtuna (43) not found; stays held.

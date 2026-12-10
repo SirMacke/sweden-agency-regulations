@@ -9,3 +9,6 @@ Result: 64 confirmed live and 7 typos kept; 40 held; 8 historical; 1 redirected;
 - 88 (Oskarshamn) held: it cites the specific penalty provision 24 § renhållningslagen (1979:596); whether 3 §
   1998:811 reaches it needs the counterpart in miljöbalken. 89 (Tranås) is a general mention, redirected.
 - Lamp-ordinance items (2000:208) historical, as M0-11.
+
+**Update (chain check, data/kommun/chains.csv):** Eksjö, Vaggeryd, Sävsjö, Vetlanda and Uppvidinge verified. Their
+items were held in the first pass before substantive review, so they go to a short re-verdict with batch M4.
