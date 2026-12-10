@@ -19,12 +19,16 @@ noncomputable def findings : List Finding := [
   ⟨"P2-TVFS-3", .refToInactive,
    ⟨"TVFS", "TVFS 2016:1", "11 § (allmänt råd till punkt 6)", "no amendments listed by ESF-rådet", "https://www.esf.se/app/uploads/2024/10/Foreskrifter-Socialfonden-2014-2020_TA.pdf"⟩,
    "lagen (2007:1091)", "2007:1091",
-   .actInactive SweLaw.S.y2007.cat 226 "sfs-2007-1091", "Det allmänna rådet om upphandlingsunderlag hänvisar till lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020."⟩
+   .actInactive SweLaw.S.y2007.cat 226 "sfs-2007-1091", "Det allmänna rådet om upphandlingsunderlag hänvisar till lagen (2007:1091). Lagen ersattes den 1 januari 2017 av lagen (2016:1145) under programperioden 2014–2020."⟩,
+  ⟨"P2-TVFS-S1", .refToInactive,
+   ⟨"TVFS", "TVFS 2015:1", "2 § 6", "omtryck TVFS 2019:1", "https://tillvaxtverket.se/download/18.11d2c7de185c4e35fb537931/1675410834777/F%C3%B6reskrifter%20om%20%C3%A4ndring%20av%20Tillv%C3%A4xtverkets%20f%C3%B6reskrifter%20(TVFS%202015:1)%20om%20st%C3%B6d%20fr%C3%A5n%20de%20regionala%20strukturfondsprogrammen%20inom%20m%C3%A5let%20Investering%20f%C3%B6r%20tillv%C3%A4xt%20och%20syssels%C3%A4ttning.pdf"⟩,
+   "lagen (2007:459)", "2007:459",
+   .actInactive SweLaw.S.y2007.cat 55 "sfs-2007-459", "Omtrycket TVFS 2019:1 hänvisar till lagen (2007:459) om strukturfondspartnerskap, upphävd 2025-08-01 genom lagen (2025:680). Föreskrifterna avser programperioden 2014–2020."⟩
 ]
 
 /-- Every finding in TVFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 3 := by decide +kernel
+theorem count : findings.length = 4 := by decide +kernel
 
 end AgencyLaw.F.TVFS

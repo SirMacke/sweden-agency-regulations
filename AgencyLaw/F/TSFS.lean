@@ -1,6 +1,7 @@
 import AgencyLaw.Kernel
 import SweLaw.S.d1960
 import SweLaw.S.y1982
+import SweLaw.S.y1992
 import SweLaw.S.y1993
 import SweLaw.S.y1994
 import SweLaw.S.y2000
@@ -88,12 +89,16 @@ noncomputable def findings : List Finding := [
   ⟨"P2-TSFS-18", .refToInactive,
    ⟨"TSFS", "TSFS 2009:97", "Bilaga 1 regel 5 punkt 3", "official Transportstyrelsen PDF; publication history checked; listed amendments TSFS 2013:95, TSFS 2014:5, TSFS 2014:139, TSFS 2015:52, TSFS 2015:70, TSFS 2016:88, TSFS 2019:6, TSFS 2019:60, TSFS 2021:97, TSFS 2021:91, TSFS 2022:6, TSFS 2022:53, TSFS 2022:65, TSFS 2025:57; consolidation through TSFS 2025:57", "https://www.transportstyrelsen.se/TSFS/TSFS%202009_97k.pdf"⟩,
    "förordningen (2002:187)", "2002:187",
-   .actInactive SweLaw.S.y2002.cat 29 "sfs-2002-187", "Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen."⟩
+   .actInactive SweLaw.S.y2002.cat 29 "sfs-2002-187", "Bestämmelsen hänvisar till den tidigare förordningen (2002:187) om ämnen som bryter ned ozonskiktet, upphävd 1 januari 2008. Nuvarande svensk förordning är (2016:1129) om ozonnedbrytande ämnen."⟩,
+  ⟨"P2-TSFS-S6", .refToInactive,
+   ⟨"TSFS", "TSFS 2011:2", "1 kap. 2 § (definition test-ASP)", "official Transportstyrelsen PDF; publication history checked; listed amendments TSFS 2012:71, TSFS 2014:120, TSFS 2016:93, TSFS 2017:11, TSFS 2017:51, TSFS 2018:30, TSFS 2018:80, TSFS 2026:36; consolidation through TSFS 2026:36", "https://www.transportstyrelsen.se/TSFS/TSFS%202011_2k.pdf"⟩,
+   "lagen (1992:1119)", "1992:1119",
+   .actInactive SweLaw.S.y1992.cat 190 "sfs-1992-1119", "Definitionen av test-ASP hänvisar till ackreditering enligt lagen (1992:1119) om teknisk kontroll, upphävd 2011-08-01 genom lagen (2011:791). Definitionen har inte ändrats av senare ändringar i 1 kap. 2 §."⟩
 ]
 
 /-- Every finding in TSFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 18 := by decide +kernel
+theorem count : findings.length = 19 := by decide +kernel
 
 end AgencyLaw.F.TSFS

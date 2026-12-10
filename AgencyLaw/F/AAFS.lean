@@ -1,5 +1,6 @@
 import AgencyLaw.Kernel
 import SweLaw.S.d1960
+import SweLaw.S.y1994
 import SweLaw.S.y1996
 import SweLaw.S.y2003
 import SweLaw.S.y2008
@@ -38,12 +39,24 @@ noncomputable def findings : List Finding := [
   ⟨"P2-AAFS-9", .refToInactive,
    ⟨"AAFS", "ÅFS 2023:7", "11 kap. 2 §", "official current page; register 2026-09-30; listed amendments ÅFS 2024:2, ÅFS 2024:4, ÅFS 2025:4, ÅFS 2026:1, ÅFS 2026:2", "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-202307.pdf"⟩,
    "5 a § förordningen (1963:194)", "1963:194",
-   .actInactive SweLaw.S.d1960.cat 151 "sfs-1963-194", "Hänvisningen till 5 a § förordningen (1963:194) i lydelsen enligt ÅFS 2025:4 avser en förordning upphävd den 1 juli 2026."⟩
+   .actInactive SweLaw.S.d1960.cat 151 "sfs-1963-194", "Hänvisningen till 5 a § förordningen (1963:194) i lydelsen enligt ÅFS 2025:4 avser en förordning upphävd den 1 juli 2026."⟩,
+  ⟨"P2-AAFS-S1", .refToInactive,
+   ⟨"AAFS", "ÅFS 2005:9", "Bilagan, Specialstraffrätt", "official current page; register 2026-09-30; listed amendments ÅFS 2007:4, ÅFS 2008:3, ÅFS 2009:2, ÅFS 2011:3, ÅFS 2011:4, ÅFS 2012:1, ÅFS 2012:7, ÅFS 2014:1, ÅFS 2017:3, ÅFS 2017:4, ÅFS 2017:9, ÅFS 2019:2", "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-09.pdf"⟩,
+   "lotterilagen (1994:1000)", "1994:1000",
+   .actInactive SweLaw.S.y1994.cat 155 "sfs-1994-1000", "Bilagan anger lotterilagen (1994:1000) bland brott där saken som regel anses vara av enkel beskaffenhet. Lagen upphävdes 2019-01-01 och ersattes av spellagen (2018:1138)."⟩,
+  ⟨"P2-AAFS-S2", .refToInactive,
+   ⟨"AAFS", "ÅFS 2005:9", "Bilagan, Specialstraffrätt", "official current page; register 2026-09-30; listed amendments ÅFS 2007:4, ÅFS 2008:3, ÅFS 2009:2, ÅFS 2011:3, ÅFS 2011:4, ÅFS 2012:1, ÅFS 2012:7, ÅFS 2014:1, ÅFS 2017:3, ÅFS 2017:4, ÅFS 2017:9, ÅFS 2019:2", "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-09.pdf"⟩,
+   "vapenlagen (1996:67)", "1996:67",
+   .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "Bilagan anger vapenlagen (1996:67) bland brott där saken som regel anses vara av enkel beskaffenhet. Lagen upphävdes 2026-06-01 och ersattes av vapenlagen (2026:408)."⟩,
+  ⟨"P2-AAFS-S3", .refToInactive,
+   ⟨"AAFS", "ÅFS 2013:3", "Bilagan, punkt 28", "official current page; register 2026-09-30; listed amendments ÅFS 2013:8, ÅFS 2019:1, ÅFS 2020:3", "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201303.pdf"⟩,
+   "lagen (1996:95)", "1996:95",
+   .actInactive SweLaw.S.y1996.cat 20 "sfs-1996-95", "Punkt 28 anger brott mot lagen (1996:95) om vissa internationella sanktioner. Lagen upphävdes 2025-06-10 genom lagen (2025:327); 1 § i föreskriften har redan uppmärksammats i P2-AAFS-1."⟩
 ]
 
 /-- Every finding in AAFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 7 := by decide +kernel
+theorem count : findings.length = 10 := by decide +kernel
 
 end AgencyLaw.F.AAFS

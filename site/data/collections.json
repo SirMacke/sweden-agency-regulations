@@ -735,9 +735,9 @@
     "in_force": 37,
     "in_force_is_estimate": false,
     "estimate_method": "",
-    "status": "checked_clean",
+    "status": "findings",
     "checked_scope": "Alla 37 gällande grundföreskrifter; två ändringar som träder i kraft först 2027 utelämnade.",
-    "findings": 0,
+    "findings": 1,
     "url": ""
   },
   {
@@ -763,7 +763,7 @@
     "estimate_method": "",
     "status": "findings",
     "checked_scope": "Alla åtta gällande grundföreskrifter (sju från Tillväxtverket och en från Svenska ESF-rådet).",
-    "findings": 3,
+    "findings": 4,
     "url": "https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varverksamhet/foreskrifter.595.html"
   },
   {
@@ -802,7 +802,7 @@
     "estimate_method": "",
     "status": "findings",
     "checked_scope": "Alla 324 gällande grundföreskrifter i Transportstyrelsens sökning (188 i konsoliderad version, 136 utan ändringar).",
-    "findings": 18,
+    "findings": 19,
     "url": "https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/"
   },
   {
@@ -893,7 +893,7 @@
     "estimate_method": "",
     "status": "findings",
     "checked_scope": "22 gällande grundföreskrifter.",
-    "findings": 7,
+    "findings": 10,
     "url": "https://www.aklagare.se/om-oss/dokument/forfattningssamling"
   },
   {
@@ -1114,7 +1114,7 @@
     "estimate_method": "",
     "status": "findings",
     "checked_scope": "112 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024; ändringar 2025–2026 har sökts. Fem granskade grundförfattningar saknar fullständig ändringstext.",
-    "findings": 47,
+    "findings": 48,
     "url": "https://www.lansstyrelsen.se/vasternorrland/om-oss/om-lansstyrelsen-i-vasternorrlands-lan/lanets-forfattningssamling.html"
   },
   {

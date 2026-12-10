@@ -1,0 +1,11 @@
+id,coll,reg,prov,cited_sfs,verdict,status,cls,decided_by
+P2-AAFS-S1,AAFS,ÅFS 2005:9,"Bilagan, Specialstraffrätt",1994:1000,keep,confirmed,live,codex
+P2-AAFS-S2,AAFS,ÅFS 2005:9,"Bilagan, Specialstraffrätt",1996:67,keep,confirmed,live,codex
+P2-AAFS-S3,AAFS,ÅFS 2013:3,"Bilagan, punkt 28",1996:95,keep,confirmed,live,codex
+P2-LST22-S1,LST22,22FS 1981:18,3 §,1961:568,keep,confirmed,live,opus override
+P2-STAFS-S1,STAFS,STAFS 2022:9,2 kap. 2 §,2010:853,keep,confirmed,live,codex
+TYPO-TSFS 2020:29,TSFS,TSFS 2020:29,5 kap. 2 §,2017:1470,keep,typo,,codex
+TYPO-TSFS 2012:67 (3 kap. 1 a §),TSFS,TSFS 2012:67,3 kap. 1 a §,2011:1553,keep,typo,,codex
+TYPO-TSFS 2012:67 (4 kap. 11 a §),TSFS,TSFS 2012:67,4 kap. 11 a §,2011:1553,keep,typo,,codex
+P2-TSFS-S6,TSFS,TSFS 2011:2,1 kap. 2 § (definition test-ASP),1992:1119,keep,confirmed,live,codex
+P2-TVFS-S1,TVFS,TVFS 2015:1,2 § 6,2007:459,keep,confirmed,legacy,codex

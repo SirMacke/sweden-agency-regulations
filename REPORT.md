@@ -11,25 +11,20 @@ gaps. Phase 2 continues with the same method on more collections.
 
 ## Summary
 
-- **303 references to SFS law that is no longer in force**, in 182 regulations. Each was checked against the current
+- **310 references to SFS law that is no longer in force**, in 185 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **215 are in provisions that still apply** (142 regulations). These are editorial errors that the agency can fix
+  - **221 are in provisions that still apply** (145 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **88 are in regulations that serve a scheme or act that has ended** (40 regulations). Here the question is
+  - **89 are in regulations that serve a scheme or act that has ended** (40 regulations). Here the question is
     rather whether the regulation is still needed.
-- **37 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **40 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
 - **5 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   published Phase 2 finding was withdrawn.
-- Candidates reviewed: 739 (BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2,
-  HVMFS 9, EIFS 8, KFMFS 0, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, IAFFS 0,
-  IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16,
-  TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, AFFS 1, ELSÄK-FS 0, SIFS 1, TRVFS 3, KOVFS 2, NFS 15, SvKFS 2, FFS 30,
-  TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10,
-  FKFS 40, ÅFS 9, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0,
-  21FS 6, 22FS 92, 24FS 3, RFS 6, STAFS 6). Unpublished candidates include transitional provisions, provisions already amended, references
+- Candidates reviewed: 1,053 from the scanner and one found by hand (counts per collection in
+  [RAPPORT.md](RAPPORT.md)). Unpublished candidates include transitional provisions, provisions already amended, references
   redirected by a rule in SFS, law that enters into force after 28 October 2026 and items still awaiting
   verification.
 
@@ -236,8 +231,10 @@ amendment.
 | RFS | Riksdagsförvaltningen | 36 of 37 in the register as of 1 October 2026 (RFS 1988:1 exists only as an image) | riksdagen.se, printed and consolidated texts; one text from lagar |
 | STAFS | Swedac | 37 (two amendments in force only from 2027 left out) | regelverk.swedac.se |
 
-2,545 regulations in all, with 15,775 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
-1,398, 1,758, 430, 485, 223, 402 and 401 in Phase 2 batches 1–11; and 2,158 in TSFS). The text read is the current wording: the agency's
+2,545 regulations in all, with 15,839 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
+1,398, 1,758, 430, 485, 223, 402 and 401 in Phase 2 batches 1–11; 2,158 in TSFS; and 64 more after the scanner
+fixes of 10 December). Those fixes (context of a citation, a number that belongs to a different act than the one
+named, and bare "SFS" numbers) gave 89 more candidates, of which 7 findings and 3 misprints are published. The text read is the current wording: the agency's
 consolidated version if it covers the latest amendment, otherwise the base regulation followed by every amending
 regulation.
 For the county boards the scope is the latest list of regulations in force that could be found (18 c §
@@ -303,7 +300,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 303 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
+All 310 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
 withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
@@ -338,7 +335,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (303 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (310 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

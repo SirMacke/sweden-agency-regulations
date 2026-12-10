@@ -99,7 +99,8 @@ def main():
             "lean_module": f"AgencyLaw.F.{f['coll'].replace('-', '')}",
         })
     pub.sort(key=lambda r: (r["collection"], r["id"].rsplit("-", 1)[0],
-                            int(r["id"].rsplit("-", 1)[1])))
+                            r["id"].rsplit("-", 1)[1].startswith("S"),
+                            int(r["id"].rsplit("-", 1)[1].removeprefix("S"))))
 
     # Scanner rows and verification rows use different keys from findings.csv.
     # Match scanner quotes exactly within the collection; for verification-only
@@ -119,16 +120,24 @@ def main():
             continue
         rows = read(p)
         if rows and {"reg", "cited_sfs", "kap", "par", "status"} <= rows[0].keys():
-            verified[p.stem] = {key(r): r for r in rows}
+            by_key = defaultdict(list)
+            for r in rows:
+                by_key[key(r)].append(r)
+            verified[p.stem] = by_key
 
     cand_rows = []
     totals = Counter()
     excluded = Counter()
     for c in sorted((scanners.keys() | verified.keys()) & checked_dirs()):
         ver = verified.get(c, {})
-        rows = [(r, ver.get(key(r))) for r in scanners.get(c, [])]
-        scanner_keys = {key(r) for r in scanners.get(c, [])}
-        rows.extend((None, v) for k, v in ver.items() if k not in scanner_keys)
+        # Distinct printed provisions can cite the same act without a paragraph
+        # reference. Their verification and scanner rows are archived in the
+        # same occurrence order (for example TSFS 2012:67's two title typos).
+        rows = []
+        for r in scanners.get(c, []):
+            matches = ver.get(key(r), [])
+            rows.append((r, matches.pop(0) if matches else None))
+        rows.extend((None, v) for matches in ver.values() for v in matches)
         totals[c] = len(rows)
         for r, v in rows:
             base = (c, (r or v)["reg"], (r or v)["cited_sfs"])
@@ -159,9 +168,15 @@ def main():
                     if len(matches_pc) == 1:
                         pc = matches_pc[0]
                 elif status == "typo":
-                    pc = prints.get("TYPO-" + v["reg"])
+                    pc = prints.get(f"TYPO-{v['reg']} ({v['prov']})") or prints.get("TYPO-" + v["reg"])
                     if pc and pc["found"] == "no":
                         status = "typo_consolidated_only"
+                elif status == "unverified":
+                    matches_pc = [p for p in print_rows
+                                  if p["reg"] == v["reg"] and p["prov"] == v["prov"]
+                                  and p["found"] == "unclear"]
+                    if len(matches_pc) == 1:
+                        pc = matches_pc[0]
             elif c == "BFS" and base[1:] in BFS_TYPOS:
                 status = "typo"
             else:

@@ -15,13 +15,13 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **303 hänvisningar till lag som inte längre gäller**, i 182 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **215 i bestämmelser som fortfarande tillämpas** (142 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
-  - **88 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **37 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **310 hänvisningar till lag som inte längre gäller**, i 185 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **221 i bestämmelser som fortfarande tillämpas** (145 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+  - **89 i föreskrifter som hör till en ordning som har upphört** (40 föreskrifter). Här är frågan snarare om föreskriften behövs.
+- **40 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 19, FFFS 31, Socialstyrelsen 28, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 8, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 1, SvKFS 2, FFS 30, MEMYFS 0, MDFFS 2, MTFS 0, KRFS 4, TVFS 16, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 37, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 39, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 9, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 92, 24FS 3, RFS 6, STAFS 6. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 0, 17FS 0, 21FS 6, 22FS 94, 24FS 3, RFS 70, STAFS 7. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -111,9 +111,10 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | RFS | Riksdagsförvaltningen | 36 av 37 grundförfattningar i registret per den 1 oktober 2026; RFS 1988:1 finns bara som bild och kunde inte läsas. | riksdagen.se, tryckta och konsoliderade texter; en text från lagar |
 | STAFS | Swedac | Alla 37 gällande grundföreskrifter; två ändringar som träder i kraft först 2027 utelämnade. | regelverk.swedac.se, ändringsförfattningar och textversioner |
 
-Sammanlagt 2 545 föreskrifter med 15 775 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402 och 401 i omgång 1–11 av fas 2; samt 2 158 i TSFS) och 964 kandidater från skannern.
-Dessutom granskades en manuellt identifierad kandidat i 04FS (965 kandidater i resultatfilerna). I omgångarna 5–6
+Sammanlagt 2 545 föreskrifter med 15 839 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402 och 401 i omgång 1–11 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar) och 1 053 kandidater från skannern.
+Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
+Dessutom granskades en manuellt identifierad kandidat i 04FS (1 054 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS och SJVFS har ännu inte granskats. För AGVFS innehåller lagar bara metadata, och robots.txt tillåter inte
@@ -275,13 +276,13 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
 | Statens kulturråd (KRFS) | 0 | 0 |
-| Tillväxtverket (TVFS) | 0 | 3 |
+| Tillväxtverket (TVFS) | 0 | 4 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
 | Kriminalvården (KVFS) | 1 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
 | Konsumentverket (KOVFS) | 0 | 0 |
-| Transportstyrelsen (TSFS) | 15 | 3 |
+| Transportstyrelsen (TSFS) | 16 | 3 |
 | Valmyndigheten (VALFS) | 0 | 0 |
 | Vetenskapsrådet (VRFS) | 0 | 0 |
 | Riksarkivet (RA-FS) | 1 | 0 |
@@ -293,7 +294,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Patent- och registreringsverket (PRVFS) | 0 | 2 |
 | Domstolsverket (DVFS) | 1 | 0 |
 | Försäkringskassan (FKFS) | 0 | 0 |
-| Åklagarmyndigheten (ÅFS) | 7 | 0 |
+| Åklagarmyndigheten (ÅFS) | 10 | 0 |
 | Länsstyrelsen i Stockholms län (01FS) | 1 | 0 |
 | Länsstyrelsen i Skåne län (12FS) | 0 | 0 |
 | Länsstyrelsen i Västra Götalands län (14FS) | 2 | 2 |
@@ -306,10 +307,10 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | Länsstyrelsen i Hallands län (13FS) | 0 | 0 |
 | Länsstyrelsen i Värmlands län (17FS) | 0 | 0 |
 | Länsstyrelsen i Gävleborgs län (21FS) | 0 | 0 |
-| Länsstyrelsen i Västernorrlands län (22FS) | 47 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 48 | 0 |
 | Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
 | Riksdagsförvaltningen (RFS) | 4 | 0 |
-| Swedac (STAFS) | 0 | 0 |
+| Swedac (STAFS) | 1 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -530,6 +531,12 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-FFS-12 | FFS 2019:3 | 3 kap. 2 § | 1 § förordningen (2010:1472) | 2026-07-01 | SFS 2026:611 | Hänvisningen avser 1 § förordningen (2010:1472), upphävd den 1 juli 2026 och ersatt av förordningen (2026:611). |
 | P2-FFS-13 | FFS 2019:3 | 3 kap. 11 § | säkerhetsskyddsförordningen (2018:658) | 2021-12-01 | SFS 2021:955 | Hänvisningen avser säkerhetsskyddsförordningen (2018:658), upphävd den 1 december 2021 och ersatt av (2021:955). |
 | P2-RAFS-1 | RA-FS 2009:1 | 1 kap. 12 § | lagen (1994:1383) | 2016-01-01 | SFS 2015:602 | Den konsoliderade lydelsen t.o.m. RA-FS 2026:3 hänvisar alltjämt till lagen (1994:1383), upphävd den 1 januari 2016 och ersatt av lagen (2015:602). |
+| P2-AAFS-S1 | ÅFS 2005:9 | Bilagan, Specialstraffrätt | lotterilagen (1994:1000) | 2019-01-01 | SFS 2018:1138 | Bilagan anger lotterilagen (1994:1000) bland brott där saken som regel anses vara av enkel beskaffenhet. Lagen upphävdes 2019-01-01 och ersattes av spellagen (2018:1138). |
+| P2-AAFS-S2 | ÅFS 2005:9 | Bilagan, Specialstraffrätt | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | Bilagan anger vapenlagen (1996:67) bland brott där saken som regel anses vara av enkel beskaffenhet. Lagen upphävdes 2026-06-01 och ersattes av vapenlagen (2026:408). |
+| P2-AAFS-S3 | ÅFS 2013:3 | Bilagan, punkt 28 | lagen (1996:95) | 2025-06-10 | SFS 2025:327 | Punkt 28 anger brott mot lagen (1996:95) om vissa internationella sanktioner. Lagen upphävdes 2025-06-10 genom lagen (2025:327); 1 § i föreskriften har redan uppmärksammats i P2-AAFS-1. |
+| P2-LST22-S1 | 22FS 1981:18 | 3 § | SFS1961:568 | 1989-07-01 | SFS 1988:1145 | 3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
+| P2-STAFS-S1 | STAFS 2022:9 | 2 kap. 2 § | förordningen (2010:853) | 2026-01-01 | SFS 2025:1258 | 2 kap. 2 § i lydelse enligt STAFS 2024:9 hänvisar till förordningen (2010:853) om ursprungsgarantier för el, upphävd 2026-01-01 genom förordningen (2025:1258). Äldre beslut kan dock ännu gälla enligt övergångsbestämmelserna. |
+| P2-TSFS-S6 | TSFS 2011:2 | 1 kap. 2 § (definition test-ASP) | lagen (1992:1119) | 2011-08-01 | SFS 2011:791 | Definitionen av test-ASP hänvisar till ackreditering enligt lagen (1992:1119) om teknisk kontroll, upphävd 2011-08-01 genom lagen (2011:791). Definitionen har inte ändrats av senare ändringar i 1 kap. 2 §. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -623,6 +630,7 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | P2-LST14-2 | 14FS 2013:67 | 8 a § lotteriförordningen (1994:1451) | 2019-01-01 | 2 § hänvisar till 8 a § lotteriförordningen (1994:1451) för betalningsansvar för länsstyrelsens avgifter. Förordningen upphävdes den 1 januari 2019 och ersattes av spelförordningen (2018:1475). Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 | P2-LST04-4 | 04FS 1994:19 | SFS 1994:577 | 2000-06-01 | Föreskriften avgränsar områden för landsbygdsstöd enligt förordningen (1994:577), upphävd 1 juni 2000. Äldre stödordning har ersatts; föreskriften upptagen i förteckningen per 2025-12-31. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 | P2-LST07-1 | 07FS 1994:28 | djurskyddsförordningen (1988:539) | 2019-04-01 | 3 § anger taxa för förprövning och besiktning enligt djurskyddsförordningen (1988:539), upphävd 1 april 2019. Ny djurskyddsförordning reglerar förprövning och avgiftsbemyndigande. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| P2-TVFS-S1 | TVFS 2015:1 | lagen (2007:459) | 2025-08-01 | Omtrycket TVFS 2019:1 hänvisar till lagen (2007:459) om strukturfondspartnerskap, upphävd 2025-08-01 genom lagen (2025:680). Föreskrifterna avser programperioden 2014–2020. |
 
 ### Felskrivna SFS-nummer (inte bevisade i Lean)
 
@@ -647,6 +655,9 @@ Omgång 11 gav fyra fynd i RFS, i bestämmelser som fortfarande tillämpas, och 
 | TSFS | TSFS 2013:63 | 1 kap. 4 § | Förordningen om vägtrafikdefinitioner anges med nummer (2001:265). Rätt beteckning är (2001:651). |
 | TSFS | TSFS 2011:2 | 2 kap. 6 § | Brottsbalken anges som (1986:1104), vilket är den ändringslag som ändrade 16 kap. 15 §, inte balkens beteckning (1962:700). |
 | TSFS | TSFS 2010:4 | 2 kap. 6 § | Fordonsförordningen anges som (2009:2011). Rätt beteckning är (2009:211), som också anges i 2 kap. 5 §. |
+| TSFS | TSFS 2020:29 | 5 kap. 2 § | 5 kap. 2 § anger förordningen (2017:1470) om yrkesförarkompetens. Det avsedda numret är (2007:1470), som även används i de övriga bestämmelserna. |
+| TSFS | TSFS 2012:67 | 3 kap. 1 a § | Paragrafen anger förordningen (2011:1553) om behörigheter för sjöpersonal; rätt nummer är (2011:1533). Trycket TSFS 2012:114 visar samma fel. |
+| TSFS | TSFS 2012:67 | 4 kap. 11 a § | Paragrafen anger förordningen (2011:1553) om behörigheter för sjöpersonal; rätt nummer är (2011:1533). Trycket TSFS 2012:114 visar samma fel. |
 | SJOFS | SJÖFS 2004:25 | 4 § | Definitionen av vägfärja anger väglagen (1971:498). Rätt SFS-nummer är 1971:948. TSFS 2014:108, 2018:69 och 2026:29 ändrar endast 1 §. |
 | LST14 | 14FS 2001:122 | ingressen/enda bestämmelsen | I den tryckta föreskriften står sjötrafikförordningen (1998:300), men den korrekta beteckningen är sjötrafikförordningen (1986:300), som också anges i länsstyrelsens regelförteckning. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
 | LST03 | 03FS 2001:2 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |

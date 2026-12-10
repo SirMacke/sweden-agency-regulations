@@ -128,8 +128,9 @@ published finding against the printed text. Keep both prominent on the page.
   passed to Gustav (lean-swedish-law) or Regeringskansliet in Phase 3, with Max's OK.
 - **Scanner gaps (D2, fixed 10 Dec):** sentence-context fallback, number/title mismatch (catches TSFS 2012:67's
   "2011:1553", print-checked in TSFS 2012:114) and bare "SFS 1976:725" references. The rerun over 73 collections gave
-  89 new candidates (`data/pending/scanfix_candidates.csv`, `data/pending/scanfix_report.md`); they need the normal
-  verification, print check and second review before publishing. Four TSFS PDFs still have partly garbled text.
+  89 new candidates (`data/pending/scanfix_candidates.csv`, `data/pending/scanfix_report.md`); verification, print check
+  and second review yielded seven findings (six live, one legacy) and three typos, with the rest unpublished. Four TSFS PDFs still have partly garbled text.
+- **RFS 1983:1 appendix:** whether the notice has independent normative effect remains open; no findings published.
 - **Page refinement (Max):** more separation between the pipeline graphic and the map.
 - **KBVFS 2026:1:** 23 § repeats the reference to 1981:1057 and enters into force 1 Jan 2027; check and publish as a new finding then.
 

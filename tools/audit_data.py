@@ -36,8 +36,8 @@ def print_checks():
 def matching_print_check(coll, row, prints, *, typo=False, required=True):
     """Require an exact provision and SFS number in the evidence, not row order."""
     candidates = [p for p in prints.values()
-                  if (re.fullmatch(rf"P2-{re.escape(coll)}-[0-9]+", p["id"]) or
-                      (typo and p["id"] == f"TYPO-{row['reg']}"))
+                  if (re.fullmatch(rf"P2-{re.escape(coll)}-S?[0-9]+", p["id"]) or
+                      (typo and p["id"] in (f"TYPO-{row['reg']}", f"TYPO-{row['reg']} ({row['prov']})")))
                   and p["reg"] == row["reg"] and p["prov"] == row["prov"]]
     sfs = re.escape(row["cited_sfs"].strip())
     matches = [p for p in candidates
