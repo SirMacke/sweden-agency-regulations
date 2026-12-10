@@ -40,6 +40,10 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 28 | Karlskrona (municipality) | https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling (verification challenge) | current waste and local public-order regulations, including any separate market/harbour rules | `incoming/kommun/karlskrona/` | open |
 | 29 | Höör (municipality) | robots.txt disallows PDFs; see `data/kommun/manifest_M4.csv` (2 links) and `docs/collections/kommun-M4.md` | current waste and local public-order regulations, printed PDFs | `incoming/kommun/hoor/` | open |
 | 30 | Staffanstorp (municipality) | robots.txt disallows PDFs; see `data/kommun/manifest_M4.csv` (3 links) | current waste, general and market regulations, printed PDFs | `incoming/kommun/staffanstorp/` | open |
+| 31 | Landskrona (municipality) | CMS robots.txt redirects; 3 PDFs in `data/kommun/manifest_M5.csv` | current waste, general and market regulations | `incoming/kommun/landskrona/` | open |
+| 32 | Trelleborg (municipality) | robots.txt disallows PDF paths; 4 PDFs in `data/kommun/manifest_M5.csv` | current waste, general, market and harbour regulations | `incoming/kommun/trelleborg/` | open |
+| 33 | Falkenberg (municipality) | official waste PDF returned 404 and Vivab redirect malformed; see `docs/collections/kommun-M5.md` | current waste regulation and adopted annex | `incoming/kommun/falkenberg/` | open |
+| 34 | Munkedal and Tanum (municipalities) | https://www.rambo.se/om-rambo/var-verksamhet/avfallsplan-och-foreskrifter/ (TLS verification failed on VM) | current waste rules for both municipalities, if the browser validates TLS normally; otherwise stop | `incoming/kommun/munkedal/`, `incoming/kommun/tanum/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
