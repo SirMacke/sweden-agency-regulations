@@ -1,0 +1,6 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.rambo.se/wp-content/uploads/2023/04/Avfallsforeskrifter-for-Tanums-kommun.pdf,c79da65b0d9d1191002d5a772bda796518760da7aa81fd0cd2e24df62f73e943,319688
+avfall-bilaga1,base,https://www.rambo.se/wp-content/uploads/2023/04/Bilaga-1-Sortering-och-lamning-av-avfall-m.m.pdf,58584ba6c47c51dc1b475279dd93603723ff2bd456e7400e7d4d79f042402ed7,217055
+avfall-bilaga2,base,https://www.rambo.se/wp-content/uploads/2023/04/Bilaga-2-Krav-pa-vandplatser-och-anvisningar-gallande-hamtning-av-karlavfall-vid-fastighet-ver-2.pdf,f3f51f9ef7c67b71fba8d01f991e67f74ca230c50e9ee811dcfd050d8562be92,517866
+avfall-bilaga3,base,https://www.rambo.se/wp-content/uploads/2023/04/Bilaga-3-Utformning-av-utrymmen-for-avfall-2.pdf,d9347ababf8f1c98854df8db619b6f485a96f007e73ffc85ab21fd6f3de3426d,503496
+avfall-bilaga4,base,https://www.rambo.se/wp-content/uploads/2026/03/bilaga-4-handlaggningen-av-arenden-inom-ramen-for-avfallsforeskrifterna.pdf,13a7856f1a4c9f959e274c40daf0ea275c78d67f7afad2b8a73ed08597571a5f,184036

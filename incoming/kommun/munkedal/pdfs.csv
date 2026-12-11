@@ -1,0 +1,5 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.rambo.se/wp-content/uploads/2021/07/avfallsfreskrifter-fr-munkedals-kommun-20170208-4-reviderad-2021-74.pdf,20f074e3b782b56860b86f205fce0a883e9fe3b3695b4264b1d9eb33ace45f7a,261418
+avfall-bilaga1,base,https://www.rambo.se/wp-content/uploads/2016/12/avfallsfreskrifter-fr-munkedals-kommun-bilaga-1-sorteringsanvisningar.pdf,58fec55ce20506dbe547a02ebd4337dc6e211d1013a273a24a1271f6a0563b24,112431
+avfall-bilaga2,base,https://www.rambo.se/wp-content/uploads/2016/12/avfallsfreskrifter-fr-munkedals-kommun-bilaga-2-anvisningar-fr-transportvgar.pdf,f235729d25d3cdd9dcaa0faf13444a7265c322c91b27a6cfcea5f5053d6b754e,67071
+avfall-bilaga3,base,https://www.rambo.se/wp-content/uploads/2016/12/avfallsfreskrifter-fr-munkedals-kommun-bilaga-3-definitioner.pdf,085c3fb3d54ffeb09787cd8fc7958435efcd936a6241879a89fed9576f936ddc,91702

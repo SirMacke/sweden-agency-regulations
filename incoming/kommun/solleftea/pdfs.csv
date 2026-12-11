@@ -1,0 +1,4 @@
+reg,file_role,source_url,sha256,bytes
+ordning,base,"https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf",f92492d186ab11b30ad7931d3e56bd8deaa01669d1a9c14bf8e9785b2629892a,230879
+torg,base,"https://www.solleftea.se/download/18.7a78a6818d5ab9b0de1007/1710488912245/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel,%20KF%202015-06-01%20%C2%A7%2073%20reviderad%202024-02-26%20%C2%A7%2010.pdf",d01952d6218ae5072c1f2a990d389bd8cf0e8c31531578bc3b8c500bcf95f45f,232589
+avfall,base,https://www.solleftea.se/download/18.7a78a6818d5ab9b0de1475/1712752108112/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering%20f%C3%B6r%20Sollefte%C3%A5%20kommun%2020240226.pdf,8c4828122e3dd906460b03450fd6606facdeac4911c2a6d0955a96f463eb2893,498571
