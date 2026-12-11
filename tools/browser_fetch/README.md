@@ -68,6 +68,14 @@ an exact previously recorded or observed public HTTPS PDF URL. The same
 ordinary PDF reader download action is used; HTML, access denial, and
 interactive challenges are not solved or worked around.
 
+The municipal run also used `openFolders: ["Samhällsbyggnad"]` on Tidaholm,
+`skovdeMarketSearch: true` on Skövde's public document search, and
+`clickLabels: [{"label": "<exact visible label>", "name": "file.pdf"}]` on
+Gävle and Lidingö's public document widgets. These perform normal visible UI
+actions, retaining the stable official list/folder URL (rather than temporary
+signed download URLs) in provenance. No private APIs are used. The Storfors
+order accordion yielded HTML, not a downloadable print.
+
 In Max's everyday Chrome (approved per run), `tar_pack.js` packs files fetched
 in-page into one uncompressed tar and triggers a single download, so he sees
 one Save dialog. `prepare_skvfs.py UNPACK_DIR REGISTER_CSV OUT_DIR --pdftotext
