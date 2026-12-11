@@ -65,6 +65,6 @@ per-batch coverage reports and [browser queue](browser-queue.md) identify concre
   list of applicable law can still count, but should be flagged separately from operative requirements.
 - M10 has six corrected print locations in `data/kommun/print_corrections_M10.csv`, overriding the first-pass
   page pointer by ID; retain original evidence and use the corrected pointer on import.
-- The municipal site section must first be drafted by Fable after the Claude reset and approved by Max. No
-  integration into the agency totals, Lean or the live site before that gate. Browser gaps may be processed independently.
-  The current final verdicts are a prerelease decision record, not a claim that every municipality was fully checked.
+- GPT-6.3 Astra (high) drafts the municipal site section under [plan item 27](plan.md). Max approves the
+  composite before merge and deployment. The final verdicts document partial coverage and supply the separate
+  municipal totals.

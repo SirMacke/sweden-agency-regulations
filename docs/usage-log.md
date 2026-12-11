@@ -87,3 +87,7 @@ VM meter 13:00 UTC 69%, 13:30 UTC 71% (past the ~70% checkpoint; Claude work pau
 VM meter 72% at ~14:30 UTC, 76% after the batch 6 verdicts (10 Dec). Claude work paused until the weekly reset (Sat 12 Dec 22:00 UTC), plan item 15.
 
 Releases v0.2.0, v0.3.0 and v0.4.0 above were renumbered on 10 Dec to v0.1.1, v0.1.2 and v0.1.3 (plan item 16).
+
+## Municipal site section
+
+GPT-6.3 Astra (high), UI trial approved by Max 11 Dec. Draft PR and composite review follow plan item 27.

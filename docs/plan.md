@@ -130,14 +130,14 @@ hand will cost more than the scan itself.
 
 22. **Codex-only pause (Max, 10 Dec, via the main thread):** Claude weekly allowance is nearly exhausted.
    Until Saturday 12 Dec 2026 at 22:00 UTC, no new Claude, Opus or Fable runs; continue municipal first passes,
-   independent second reviews and hard-case checks on Codex (high). The municipal site section and other UI
-   work wait until the reset. The existing publication gates and separation of municipal and agency totals remain.
+   independent second reviews and hard-case checks on Codex (high). Item 27 authorizes an immediate municipal
+   UI trial. Other UI work waits until the reset.
 
 23. **Municipal batch audit complete (11 Dec):** all 290 investigated, 276 with documents, 782 files examined.
    M0–M10 final independent verdicts: 539 confirmed live references, 84 typos, 895 held, 233 other exclusions.
    See [`docs/municipal-summary.md`](municipal-summary.md). Browser queue rows 26–58 remain open, including the
-   14 municipalities with no retrieved document. Municipal publication/Lean integration awaits the approved
-   Fable site section after the reset; no findings enter agency totals.
+   14 municipalities with no retrieved document at that stage. Municipal publication and Lean integration
+   await approval of the site section (item 27).
 
 24. **Municipal browser queue run 4 (11 Dec):** merged f51ac31, 64 regulation PDF extracts, 9 supporting PDFs,
    and 1 HTML extract. 7 blocked rows closed, 6 partial with gaps documented; 20 done. Independent B4 reviews
@@ -156,6 +156,11 @@ hand will cost more than the scan itself.
    waits until the municipal work is further along and the separate municipal site section is approved and live.
    This supersedes any weekly-release deadline or v0.1.4 fallback date in items 12 and 18.
 
+27. **Municipal site trial (Max, 11 Dec):** GPT-6.3 Astra (high) starts D2 now, replacing the Fable step in
+   item 25 for this section. Put municipalities below the central-agency and county grids. Use second-reviewed
+   municipal findings and separate totals. Send a draft PR with one captioned BEFORE/AFTER composite at desktop
+   and one phone width. Number options in the composite if offered. Max reviews the draft before merge or deploy.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
@@ -169,7 +174,7 @@ Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's reque
   to repealed EU law.
 - **3 § 1998:811 and later moves into miljöbalken:** does the 1999 redirect cover provisions moved into MB later
   (2026:507 moved 1 kap. 5 a § and 5 kap. 18 § of 2020:614)? Three municipal items held (data/kommun/opus_check_M0.md).
-- **Municipalities (item 21):** all 290 in batches of about 30; site section after second review (UI by Fable).
+- **Municipalities (item 21):** all 290 in batches of about 30. The site section follows item 27.
 - **Differential testing (later):** formalize one narrow benefit or tax rule and test it against an official
   calculator or Skatteverket's "Rättsliga regler" JSON rule files.
 - **Weekly re-fetch (later):** a workflow that re-runs fetching and scanning and reports changes.
