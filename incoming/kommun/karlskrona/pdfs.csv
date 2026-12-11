@@ -1,0 +1,5 @@
+reg,file_role,source_url,sha256,bytes
+torg,base,https://www.karlskrona.se/globalassets/kommun-och-politik/forfattningssamling/allmanna-foreskrifter/lokala-ordningsf%C3%B6reskrifter/lokala-ordningsforeskrifter-for-torghandeln.pdf,c1bab85a521935481a1eab25439f8362bdd3947ec61a1bc0b38ae6b4d6966a64,2415078
+hamn,base,https://www.karlskrona.se/globalassets/kommun-och-politik/forfattningssamling/allmanna-foreskrifter/hamnordning-2021-05-25.pdf,65edf10792a1a9993c42dd422dc9d679e310e6e33a3f58023f4ce16ca2e2ca50,140143
+avfall,base,https://www.karlskrona.se/globalassets/kommun-och-politik/forfattningssamling/allmanna-foreskrifter/foreskrifter-om-avfallshantering-for-karlskrona-kommun.pdf,f60ea387c47ab10a26579d51a4f09ce04ddd6c0898f4f78a6b981b417fc894ea,364240
+ordning,base,https://www.karlskrona.se/globalassets/kommun-och-politik/forfattningssamling/allmanna-foreskrifter/lokala-ordningsf%C3%B6reskrifter/allmanna-lokala-ordningsforeskrifter-for-karlskrona-kommun_galler-fran-15-juli-2025.pdf,3b022ad3ba4698adb2c29f25bee2bec64d2df474cd9a532b44e13b0de7bcac1b,179593

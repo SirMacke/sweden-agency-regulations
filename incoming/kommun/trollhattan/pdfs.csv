@@ -1,0 +1,5 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.trollhattan.se/File/Download?contentRef=192422,cad57df0460b09fd218328ae9e8bacb84c1775db965ae342aa8b0beb069df6c1,993766
+hamn,base,https://www.trollhattan.se/File/Download?contentRef=192425,07b5b4c8caca7b22323c136756fd79474f7329ed63f7c09e2d57f79967621160,94625
+ordning,base,https://www.trollhattan.se/File/Download?contentRef=192408,28ea1f1af5239ccadb0b945100ff11a69e3cb66cd0ab74d7ff8e3d5d0b32963c,9582994
+torg,base,https://www.trollhattan.se/File/Download?contentRef=192426,e3a6501bf27736775f6bd00b7bb40912250621c3500d170afd8d256e3bdcf428,99980

@@ -1,0 +1,5 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.trelleborg.se/app/uploads/2020/06/avfallsforeskrifter-2021-2030.pdf,e3421c8c5bb43897dedd7945e39359da1e0ae4e788f79a7c867bed06f7b9470f,885106
+hamn,base,https://www.trelleborg.se/app/uploads/2020/06/lokala_ordnings-_och_sakerhetsforeskrifter_for_trelleborgs_hamn.pdf,808d6d95400167603e2a40a3e05115c6397bdfb9e478bedf062a6c3f7ad1c7bb,93319
+ordning,base,https://www.trelleborg.se/app/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf,1f7b4794680f646e5b4bb07312e0272f7d346290163b54e933a75fbdc3f64292,3696572
+torg,base,https://www.trelleborg.se/app/uploads/2020/06/lokala-foreskrifter-for-torghandel.pdf,ee0730ffe251bff81128e0c21a17c583a542726794c1cc6d58ad2b6727a95d15,354447

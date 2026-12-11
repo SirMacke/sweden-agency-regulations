@@ -92,7 +92,8 @@ try {
     documentResponses = [];
     try {
       if (blocked.has(host)) throw new Error('Previous browser request on this host was blocked');
-      if (job.viewerDownload && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url))
+      const publicPdf = job.publicPdf === true && /^https:\/\//.test(job.url);
+      if (job.viewerDownload && !publicPdf && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url))
         throw new Error('Unrecognised public PDF viewer URL');
       await pace(job.url);
       downloads.clear();
@@ -120,13 +121,16 @@ try {
           // The public SharePoint link visibly opens Chrome's built-in PDF
           // reader rather than starting a file download. Use the reader's
           // ordinary Download button, never its private network APIs.
-          if (!/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url)) throw new Error('Unrecognised public PDF URL');
+          if (!publicPdf && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url)) throw new Error('Unrecognised public PDF URL');
           if (record.frames.frameTree.frame.mimeType !== 'application/pdf') {
             const observed = await capture().catch(()=>null);
             if (observed) Object.assign(record,observed);
             if (documentResponses.some(r=>r.status===404) && !challenge.test(observed?.title+'\n'+observed?.text)) throw new Error('Public PDF link returned 404');
-            blocked.add(host);
-            throw new Error('Public PDF link did not open a PDF viewer; stopping host');
+            if (documentResponses.some(r=>[403,429].includes(r.status)) || challenge.test(observed?.title+'\n'+observed?.text)) {
+              blocked.add(host); throw new Error('Public PDF link returned access denial or challenge; stopping host');
+            }
+            if (!publicPdf) blocked.add(host);
+            throw new Error('Public PDF link did not open a PDF viewer');
           }
           const frame = record.targets.targetInfos.find(t=>t.type==='iframe' && t.parentId===targetId && t.url==='chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html');
           if (!frame) throw new Error('Chrome PDF viewer frame not found');
@@ -169,7 +173,7 @@ try {
       }
       if (!page || !(page.title || page.text)) throw new Error('Page not loaded or empty');
       Object.assign(record, page);
-      if (challenge.test(page.title + '\n' + page.text.slice(0, 4000))) {
+      if (documentResponses.some(r=>[403,429].includes(r.status)) || challenge.test(page.title + '\n' + page.text.slice(0, 4000))) {
         blocked.add(host); throw new Error('Browser page shows possible bot challenge or access denial; stopping host');
       }
       if (page.buttons.some(b=>b.text==='Godkänn nödvändiga kakor')) {
@@ -179,7 +183,7 @@ try {
         Object.assign(record,page);
       }
       if (job.openFolders) {
-        if (new URL(page.url).hostname !== 'www.lansstyrelsen.se') throw new Error('Unexpected folder-list host');
+        if (!['www.lansstyrelsen.se','www.tidaholm.se'].includes(new URL(page.url).hostname)) throw new Error('Unexpected folder-list host');
         record.folders = [];
         for (const name of job.openFolders) {
           await pace(job.url);
@@ -191,6 +195,47 @@ try {
           record.folders.push({name,main:page.main,links:page.links});
           Object.assign(record,page);
           if (challenge.test(page.title+'\n'+page.text.slice(0,4000))) { blocked.add(host); throw new Error('Folder returned possible challenge; stopping host'); }
+        }
+      }
+      if (job.inspectLabels) {
+        if (!['www.gavle.se','docweb.evolution.lidingo.se'].includes(new URL(page.url).hostname)) throw new Error('Unexpected public document widget');
+        record.labelControls=await evaluate(`(()=>{const labels=${JSON.stringify(job.inspectLabels)};return [...document.querySelectorAll('body *')].filter(e=>e.getClientRects().length&&labels.includes(e.innerText?.replace(/\\s+/g,' ').trim())&&!Array.from(e.children).some(c=>labels.includes(c.innerText?.replace(/\\s+/g,' ').trim()))).map(e=>({tag:e.tagName,outer:e.outerHTML.slice(0,1200),parent:e.parentElement?.outerHTML.slice(0,1600)}))})()`);
+      }
+      if (job.skovdeMarketSearch) {
+        if(new URL(page.url).hostname!=='www.skovde.se')throw new Error('Unexpected registry host');
+        await pace(job.url);
+        const found=await evaluate(`(()=>{const a=[...document.querySelectorAll('input[placeholder="Sök dokument"]')].filter(e=>e.getClientRects().length);if(a.length!==1)return false;const e=a[0];e.focus();Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,'torghandel');e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));return true})()`);
+        if(!found)throw new Error('Visible document search not unique');
+        await sleep(1800);page=await capture();Object.assign(record,page);
+      }
+      if (job.clickLabels) {
+        const widgetHost=new URL(page.url).hostname;
+        if (!['www.gavle.se','docweb.evolution.lidingo.se','storfors.se'].includes(widgetHost)) throw new Error('Unexpected public document widget');
+        const selector=widgetHost==='www.gavle.se'?'p.document-name':widgetHost==='storfors.se'?'button':'td[aria-label="Ladda ner fil eller gå till nästa mapp"]';
+        for(const file of job.clickLabels) {
+          const name=basename(file.name);
+          if(name!==file.name||!name.endsWith('.pdf')||existsSync(join(staging,name)))throw new Error('Invalid/existing widget file name');
+          await pace(job.url); downloads.clear();
+          const before=new Set((await send('Target.getTargets')).targetInfos.map(t=>t.targetId));
+          const clicked=await evaluate(`(()=>{const a=[...document.querySelectorAll(${JSON.stringify(selector)})].filter(e=>e.getClientRects().length&&e.innerText.trim()===${JSON.stringify(file.label)});if(a.length!==1)return false;a[0].click();return true})()`);
+          if(!clicked){(record.downloadFailures||=[]).push({name,error:'Visible document label not unique'});continue;}
+          let done, opened;
+          for(let i=0;i<35;i++){
+            await sleep(500);done=[...downloads.values()].find(d=>d.state==='completed'||d.state==='canceled');if(done)break;
+            opened=(await send('Target.getTargets')).targetInfos.find(t=>t.type==='page'&&!before.has(t.targetId)&&t.url!=='about:blank');if(opened)break;
+          }
+          if(opened&&!done){
+            (record.openedDocuments||=[]).push({name,label:file.label,url:opened.url});
+            await send('Target.closeTarget',{targetId:opened.targetId});
+            break;
+          }
+          const after=await capture();
+          if(widgetHost==='storfors.se')Object.assign(record,after);
+          if(challenge.test(after.title+'\n'+after.text.slice(0,4000))||documentResponses.some(r=>[403,429].includes(r.status))){blocked.add(host);throw new Error('Document widget returned interactive challenge or access denial; stopping host');}
+          if(!done||done.state!=='completed'){(record.downloadFailures||=[]).push({name,error:'Widget did not complete a file download'});break;}
+          const src=done.filePath||join(staging,done.guid);
+          if(!readFileSync(src).subarray(0,5).equals(Buffer.from('%PDF-'))){blocked.add(host);throw new Error('Widget file was not PDF; stopping host');}
+          copyFileSync(src,join(staging,name));record.downloads.push({href:done.url,local:join(staging,name),label:file.label});
         }
       }
       if (job.search) {

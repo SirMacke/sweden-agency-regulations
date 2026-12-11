@@ -1,0 +1,4 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf,a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421,11493984
+ordning,base,https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf,0789aaa76d81512c2ab6b70d7f54c4cf960007cb2d470ad0c8dfda3c9f54be2a,2380039
+torg,base,https://www.tidaholm.se/download/18.1c83b21019ed479869363b9/1781733589989/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf,415f3c012212b1ac59b52ce5c010c6fc600553c8531a78154671e4609e621a17,131166

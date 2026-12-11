@@ -1,0 +1,6 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://www.rambo.se/wp-content/uploads/2023/04/Avfallsforeskrifter-Lysekils-kommun-1.pdf,49f4a4042932622d40a2eb0ad9b639d17e4672c0b26e33714661aa79975bedf6,294664
+avfall-bilaga1,base,https://www.rambo.se/wp-content/uploads/2023/04/Bilaga-1-Sortering-och-lamning-av-avfall.pdf,d646e724308e0b27079c37d112c14c300e1d70e03b89d2f380d717f59f00699d,211042
+avfall-bilaga2,base,https://www.rambo.se/wp-content/uploads/2023/04/Bilaga-2-Krav-pa-vandplatser-och-anvisningar-gallande-hamtning-av-karlavfall-vid-fastighet.pdf,8d1c9571d8f023190888099865870fd28474439ce1900a3d05d19afbfc141fd3,511698
+avfall-bilaga3,base,https://www.rambo.se/wp-content/uploads/2025/12/bilaga-3-utformning-av-utrymmen-for-avfall.pdf,71978f3478762050416818115df7a9014ad91d78ff1152241f0d9330e8d518cc,496792
+avfall-bilaga4,base,https://www.rambo.se/wp-content/uploads/2025/12/bilaga-4-handlaggningen-av-arenden-inom-ramen-for-avfallsforeskrifterna.pdf,e1583791e5cf7b9895bc793cb4334b0df89daa2ffeeaa800e5308bedf72575a0,170738
