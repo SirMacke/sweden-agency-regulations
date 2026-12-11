@@ -175,6 +175,59 @@
     #sel { margin-top: .6rem; max-width: 50rem; }
     #sel:empty { margin: 0; }   /* stays in the layout: it is a live region */
 
+    /* Each municipality has one equal cell. Zero means no confirmed finding in the available text. */
+    #kommun-karta { margin-top: 1.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+    .municipal-head { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; align-items: baseline; font-size: 1rem; }
+    .municipal-head h2 { font-size: 1rem; }
+    .municipal-head a:first-of-type { margin-left: auto; }
+    #municipal-key { max-width: none; }
+    #municipal-grid { --cols: 10; margin-top: .75rem; }
+    .municipal-row {
+      display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+      gap: 2px; align-items: center; color: var(--muted); font-size: .875rem;
+    }
+    .municipal-row + .municipal-row { margin-top: .55rem; }
+    .municipal-row > span { grid-row: 1; grid-column: 1 / 6; }
+    .municipal-row > span:last-child { grid-column: -6 / -1; text-align: right; }
+    #municipal-grid .box {
+      position: relative; align-items: center; justify-content: center; padding: 0;
+      height: 1.85rem; font-size: .875rem; font-weight: bold; border: 0;
+    }
+    #municipal-grid .zero { background: var(--tint); color: var(--muted); font-weight: 400; }
+    #municipal-grid .box:focus-visible { outline-width: 3px; }
+    @media (min-width: 36rem) {
+      #municipal-grid { --cols: 10; }
+      .municipal-row { grid-template-columns: 7rem repeat(var(--cols), minmax(0, 1fr)) 7rem; }
+      .municipal-row + .municipal-row { margin-top: 2px; }
+      .municipal-row > span { grid-column: 1; }
+      .municipal-row > span:last-child { grid-column: -2; }
+    }
+    @media (min-width: 42rem) { #municipal-grid { --cols: 15; } }
+    @media (min-width: 52rem) { #municipal-grid { --cols: 20; } }
+    @media (min-width: 65rem) { #municipal-grid { --cols: 29; } }
+    @media (max-width: 44rem) {
+      .municipal-head h2 { width: 100%; }
+      .municipal-head a:first-of-type { margin-left: 0; }
+    }
+    #municipal-toggle { margin-top: .6rem; }
+    @media (min-width: 36rem) { #municipal-toggle { display: none; } }
+    @media (max-width: 35.999rem) {
+      #municipal-grid.folded > :nth-child(n+5) { display: none; }
+    }
+    #kommuner .act { overflow-wrap: anywhere; }
+    #kommuner .src { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: baseline; }
+    #kommuner .src a { white-space: nowrap; }
+    #kommuner .cite { align-items: baseline; }
+    #kommuner .cite > div { padding: .8rem 0 .9rem; }
+    #kommuner .cite .scope { margin-top: .25rem; }
+    #kommuner .cite .src { margin-top: .25rem; font-size: .9375rem; }
+    #kommuner .cite code { color: var(--muted); }
+    @media (max-width: 47.999rem) { #kommuner .cite > div { padding-top: .25rem; } }
+    @media (max-width: 22rem) {
+      #kommuner .pager { gap: 0; }
+      #kommuner .pager button { min-width: 2.4rem; }
+    }
+
     /* Sections: an index, one line per section with its count at the right; beside the chosen section on wide
        screens and above it on narrow ones */
     .below { margin-top: 2.5rem; scroll-margin-top: .5rem; }
@@ -321,6 +374,7 @@
     <div class="top">
       <nav data-t-label="navLabel">
         <a href="#fynd" data-t="navFindings">Fynd</a>
+        <a href="#kommuner" data-t="municipalities" hidden>Kommuner</a>
         <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md" data-t="navReproduce">Återskapa</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
@@ -357,12 +411,24 @@
       <p id="sel" aria-live="polite"></p>
     </section>
 
+    <section id="kommun-karta" aria-labelledby="municipal-heading" hidden>
+      <div class="municipal-head">
+        <h2 id="municipal-heading"></h2>
+        <a href="#kommuner" id="municipal-live"></a>
+        <a href="#kommuner" id="municipal-typos"></a>
+      </div>
+      <p class="note" id="municipal-key"></p>
+      <div id="municipal-grid" class="folded" role="group" aria-labelledby="municipal-heading" aria-describedby="municipal-key"></div>
+      <button class="textbtn" type="button" id="municipal-toggle" aria-controls="municipal-grid" aria-expanded="false"></button>
+    </section>
+
     <div class="below" id="avsnitt">
       <div class="rail" id="rail" role="tablist" data-t-label="sectionsLabel">
         <button type="button" role="tab" id="tab-fynd" aria-controls="fynd" aria-selected="true"><span data-t="tabFindings"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-felskrivningar" aria-controls="felskrivningar" aria-selected="false" tabindex="-1"><span data-t="tabTypos"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-konsolidering" aria-controls="konsolidering" aria-selected="false" tabindex="-1"><span data-t="tabConsolidation"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-samlingar" aria-controls="samlingar" aria-selected="false" tabindex="-1"><span data-t="tabCollections"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-kommuner" aria-controls="kommuner" aria-selected="false" tabindex="-1" hidden><span data-t="municipalTab"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-metod" aria-controls="metod" aria-selected="false" tabindex="-1"><span data-t="tabMethod"></span></button>
       </div>
 
@@ -386,6 +452,22 @@
         <section class="panel" id="felskrivningar" role="tabpanel" aria-labelledby="tab-felskrivningar" tabindex="0" hidden></section>
         <section class="panel" id="konsolidering" role="tabpanel" aria-labelledby="tab-konsolidering" tabindex="0" hidden></section>
         <section class="panel" id="samlingar" role="tabpanel" aria-labelledby="tab-samlingar" tabindex="0" hidden></section>
+        <section class="panel" id="kommuner" role="tabpanel" aria-labelledby="tab-kommuner" hidden>
+          <h2 id="h-kommuner" tabindex="-1" data-t="municipalTitle"></h2>
+          <p class="intro" id="municipal-intro"></p>
+          <p class="note" id="municipal-limit"></p>
+          <form class="filters" id="municipal-filters" role="search" data-t-label="municipalTitle">
+            <div><label for="m-query" data-t="searchField"></label><input type="search" id="m-query" autocomplete="off" spellcheck="false"></div>
+            <div class="pick"><label for="m-place" data-t="municipality"></label><select id="m-place"></select></div>
+            <div class="pick"><label for="m-kind" data-t="municipalKind"></label><select id="m-kind"></select></div>
+          </form>
+          <div class="listhead">
+            <p class="count" id="m-count" role="status" tabindex="-1"></p>
+            <button type="button" class="textbtn" id="m-reset" data-t="resetFilters" hidden></button>
+          </div>
+          <div id="m-results"></div>
+          <div id="m-pager"></div>
+        </section>
         <section class="panel" id="metod" role="tabpanel" aria-labelledby="tab-metod" tabindex="0" hidden></section>
       </div>
     </div>
@@ -414,10 +496,39 @@
     //   remain unaudited, and no lawyer has reviewed the results."
     const I18N = {
       sv: {
+        municipalities: "Kommuner",
+        municipality: "Kommun",
+        municipalTab: "Kommunala fynd",
+        municipalTitle: "Kommunala föreskrifter",
+        municipalHeading: "Kommuner ({total})",
+        municipalCoverage: "Källtext finns för {covered} av {total} kommuner. För {missing} saknas källtext.",
+        municipalKey: "Varje ruta visar antalet fynd i en kommun, från A till Ö. Välj en ruta för att se resultatet.",
+        municipalExpand: "Visa alla {total} kommuner",
+        municipalFold: "Visa färre kommuner",
+        municipalMissing: "Källtext saknas",
+        municipalIntro: "I avfalls- och ordningsföreskrifterna hittade vi {live} inaktuella hänvisningar och {typos} felskrivna SFS-nummer. Resultaten har granskats två gånger och räknas separat från de statliga fynden.",
+        municipalLimit: "Noll fynd gäller bara granskade texter. Det finns ännu inga Lean-bevis för kommunernas fynd.",
+        municipalKind: "Visa",
+        municipalAll: "Alla kommuner",
+        municipalSearch: "Kommun, län eller SFS-nummer",
+        municipalTypos: "{n} felskrivningar",
+        municipalNone: "Inga träffar i det granskade materialet.",
+        municipalList: "Förteckning över gällande författningar",
+        municipalLayer: "Kontrollerad i PDF-filens textlager",
+        municipalPage: "PDF s. {n}",
+        municipalSection: "Paragrafen saknas i gällande lydelse",
+        municipalCorrection: "Troligen avses {sfs}",
+        municipalTypoNote: "Det föreslagna numret kan i sin tur vara inaktuellt.",
+        resetFilters: "Rensa filter",
+        avfall: "Avfallsföreskrifter",
+        bilaga: "Avfallsföreskrifter, bilaga",
+        torg: "Torghandel",
+        ordning: "Lokala ordningsföreskrifter",
+        hamn: "Hamnordning",
         pageTitle: "Inaktuella hänvisningar i myndighetsföreskrifter – pilotgranskning",
         title: "Inaktuella hänvisningar i myndighetsföreskrifter",
         ledeLoading: "En pilotgranskning av svenska myndigheters författningssamlingar.",
-        lede: "En pilotgranskning av {checked} svenska författningssamlingar hittade {found} hänvisningar till författningar eller paragrafer som inte gäller.",
+        lede: "I {checked} statliga författningssamlingar hittade vi {found} hänvisningar till författningar eller paragrafer som inte gäller.",
         numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
         navLabel: "Länkar",
         navFindings: "Fynd",
@@ -457,7 +568,7 @@
         selWebsite: "Samlingens webbsida",
 
         sectionsLabel: "Avsnitt",
-        tabFindings: "Fynd",
+        tabFindings: "Statliga fynd",
         tabTypos: "Felskrivna SFS-nummer",
         tabConsolidation: "Konsolideringsavvikelser",
         tabCollections: "Alla samlingar",
@@ -510,7 +621,7 @@
         collNote: "Samlingar utan anmärkning är inte granskade.",
         exactMethod: "Exakt antal.",
 
-        methodHeading: "Metod",
+        methodHeading: "Metod för statliga föreskrifter",
         method1: "<strong>Hänvisningar.</strong> Ett program med fasta regler, utan språkmodell, läste ut {citations} hänvisningar till lagar och förordningar ur {regs} föreskrifter i {checked} författningssamlingar.",
         method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och visar vad som gällde den 28 oktober 2026.",
         method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
@@ -522,14 +633,43 @@
         footIndependent: "Oberoende granskning, inte en myndighets webbplats. Ingen myndighet har kontaktats.",
         notReviewed: "Inte juridiskt granskat.",
         footCredits: "Bevisen bygger på Gustav Fredriksons ramverk <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026. Kartidén kommer från <a href=\"{mapUrl}\">Harald Schillys karta över österrikisk lag</a>.",
-        footFetched: "Granskningen gäller texter som hämtades den {date}.",
+        footFetched: "Granskningen av statliga föreskrifter uppdaterades den {date}.",
         footSource: "Källkod, Lean-bevis och data för den här granskningen: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       },
       en: {
+        municipalities: "Municipalities",
+        municipality: "Municipality",
+        municipalTab: "Municipal findings",
+        municipalTitle: "Municipal regulations",
+        municipalHeading: "Municipalities ({total})",
+        municipalCoverage: "Source text is available for {covered} of {total} municipalities. No text was available for {missing}.",
+        municipalKey: "Each box shows the finding count for one municipality in Swedish alphabetical order. Select a box to see results.",
+        municipalExpand: "Show all {total} municipalities",
+        municipalFold: "Show fewer municipalities",
+        municipalMissing: "No source text",
+        municipalIntro: "A review of waste and local public order regulations found {live} outdated references and {typos} misprinted SFS numbers. These results passed a second review and are counted separately from agency findings.",
+        municipalLimit: "A count of zero applies only to the material reviewed. Municipal findings do not yet have Lean proofs.",
+        municipalKind: "Show",
+        municipalAll: "All municipalities",
+        municipalSearch: "Municipality, county or SFS number",
+        municipalTypos: "{n} misprints",
+        municipalNone: "No matches in the material reviewed.",
+        municipalList: "List of applicable legislation",
+        municipalLayer: "Checked in the PDF text layer",
+        municipalPage: "PDF p. {n}",
+        municipalSection: "Section absent from the current text",
+        municipalCorrection: "Likely intended number {sfs}",
+        municipalTypoNote: "The intended number may itself be out of date.",
+        resetFilters: "Clear filters",
+        avfall: "Waste regulations",
+        bilaga: "Waste regulations, annex",
+        torg: "Market trading",
+        ordning: "Local public order regulations",
+        hamn: "Harbour regulations",
         pageTitle: "Outdated references in Swedish agency regulations – pilot audit",
         title: "Outdated references in Swedish agency regulations",
         ledeLoading: "A pilot audit of Swedish agencies' regulation collections.",
-        lede: "A pilot audit of {checked} Swedish regulation collections found {found} references to acts or sections that are no longer in force.",
+        lede: "Across {checked} regulation collections from Swedish government agencies and the Riksdag, we found {found} references to acts or sections no longer in force.",
         numberWords: "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve",
         navLabel: "Links",
         navFindings: "Findings",
@@ -569,7 +709,7 @@
         selWebsite: "Collection website",
 
         sectionsLabel: "Sections",
-        tabFindings: "Findings",
+        tabFindings: "National findings",
         tabTypos: "Misprinted SFS numbers",
         tabConsolidation: "Consolidation differences",
         tabCollections: "All collections",
@@ -622,7 +762,7 @@
         collNote: "Collections with no status shown have not been audited.",
         exactMethod: "Exact count.",
 
-        methodHeading: "Method",
+        methodHeading: "Method for national regulations",
         method1: "<strong>Citations.</strong> A program with fixed rules, and no language model, extracted {citations} citations of acts and ordinances from {regs} regulations in {checked} regulation collections.",
         method2: "<strong>Status.</strong> Each citation was looked up in the structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from the Riksdag's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and shows what was in force on 28 October 2026.",
         method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
@@ -634,7 +774,7 @@
         footIndependent: "Independent audit, not an agency website. No agency has been contacted.",
         notReviewed: "Not legally reviewed.",
         footCredits: "The proofs build on Gustav Fredrikson's framework <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Data from the Swedish Code of Statutes (SFS) comes from Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and reflects the text in force on 28 October 2026. The map idea comes from <a href=\"{mapUrl}\">Harald Schilly's map of Austrian law</a>.",
-        footFetched: "The audit covers texts fetched on {date}.",
+        footFetched: "The national audit was updated on {date}.",
         footSource: "Source code, Lean proofs and data for this audit: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       }
     };
@@ -662,15 +802,15 @@
     const state = {q: "", coll: "", cls: "", picked: null, open: new Set(), error: ""};
     // A list longer than PAGE rows is shown one page at a time; pageOf is the page each section is on.
     const PAGE = 25;
-    const pageOf = {fynd: 1, felskrivningar: 1, konsolidering: 1};
+    const pageOf = {fynd: 1, felskrivningar: 1, konsolidering: 1, kommuner: 1};
     const roomy = matchMedia("(min-width: 40rem)");   // room for the neighbouring page numbers and the words
     const remember = (key, value) => { try { localStorage.setItem("foreskrifter-" + key, value); } catch (e) { /* not stored */ } };
 
     // Texts. t() gives plain text; html() gives markup with the filled-in values escaped.
     const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (whole, key) => key in vars ? vars[key] : whole);
     // Singular nouns when a count is 1 (also "~1"), e.g. "1 föreskrift", "1 regulation".
-    const SINGULAR = { sv: [["föreskrifter", "föreskrift"], ["grundförfattningar", "grundförfattning"]],
-                       en: [["regulations", "regulation"], ["findings", "finding"]] };
+    const SINGULAR = { sv: [["föreskrifter", "föreskrift"], ["grundförfattningar", "grundförfattning"], ["felskrivningar", "felskrivning"]],
+                       en: [["regulations", "regulation"], ["findings", "finding"], ["misprints", "misprint"]] };
     const t = (key, vars = {}) => {
       let out = fill(I18N[lang][key] || I18N.sv[key], vars);
       const c = String(vars.n ?? vars.count ?? "").replace(/^~/, "");
@@ -944,7 +1084,7 @@
         item.hidden = !n;
         item.querySelector(".ln").textContent = t("legendCount", {n: num(n)});
       }
-      const counts = [D.findings.length, D.typos.length, D.diffs.length, D.collections.length];
+      const counts = [D.findings.length, D.typos.length, D.diffs.length, D.collections.length, D.municipal?.live || 0];
       document.querySelectorAll("#rail .n").forEach((el, i) => { el.textContent = num(counts[i]); });
     }
 
@@ -955,8 +1095,9 @@
       if (state.error) $("sel").textContent = t("loadError", {error: state.error});
       else if (!r) $("sel").textContent = "";
       else $("sel").replaceChildren(h("strong", r.prefix), " – ", data("span", r, "agency"),
-        ". " + cap(t("actsCount", {count: count(r), basis: basis(r)})) + ". " +
-        (r.findings ? t("selFindings", {n: num(r.findings)}) : statusText(r.status) + ".") + " ",
+        ". " + cap(t("actsCount", {count: count(r), basis: basis(r)})) + ". ",
+        r.findings ? h("a", {href: "#fynd"}, t("selFindings", {n: num(r.findings)})) : statusText(r.status) + ".",
+        " ",
         r.url ? h("a", {href: r.url, rel: "noopener"}, t("selWebsite")) : "");
     }
 
@@ -1165,6 +1306,166 @@
         h("div.prose", end, limits));
     }
 
+    // Municipalities have their own coverage, filters and totals. No entries in the agency treemap.
+    function setupMunicipal({municipalities, records}) {
+      const places = municipalities.map(m => ({...m, live: 0, typos: 0})).sort((a, b) => a.name.localeCompare(b.name, "sv"));
+      const byCode = new Map(places.map(m => [m.kommunkod, m]));
+      let live = 0;
+      for (const r of records) {
+        r.place = byCode.get(r.kommunkod);
+        r.place[r.intended ? "typos" : "live"]++;
+        if (!r.intended) live++;
+      }
+      records.sort((a, b) => a.place.name.localeCompare(b.place.name, "sv") ||
+        a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true}));
+      D.municipal = {places, records, byCode, live, typos: records.length - live};
+      SECTIONS.splice(SECTIONS.indexOf("metod"), 0, "kommuner");
+      document.querySelector('nav a[href="#kommuner"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
+      const grid = $("municipal-grid"), toggle = $("municipal-toggle");
+      const select = (code, kind) => {
+        $("m-place").value = code;
+        $("m-kind").value = kind;
+        $("m-query").value = "";
+        pageOf.kommuner = 1;
+        municipalResults();
+      };
+      $("municipal-live").addEventListener("click", () => select("", "live"));
+      $("municipal-typos").addEventListener("click", () => select("", "typos"));
+      $("m-reset").addEventListener("click", () => {
+        select("", $("m-kind").value);
+        $("m-query").focus();
+      });
+      $("municipal-filters").addEventListener("submit", e => e.preventDefault());
+      $("municipal-filters").addEventListener("input", () => { pageOf.kommuner = 1; municipalResults(); });
+      toggle.addEventListener("click", () => {
+        const folded = grid.classList.toggle("folded");
+        toggle.setAttribute("aria-expanded", String(!folded));
+        toggle.textContent = t(folded ? "municipalExpand" : "municipalFold", {total: places.length});
+        if (folded) grid.scrollIntoView({block: "nearest"});
+      });
+      const cells = places.map((m, i) => {
+        const cell = h("button.box." + (m.live ? "st-findings" : m.source ? "zero" : "st-not_checked.est"),
+          {type: "button", tabindex: i ? "-1" : "0"}, m.source ? num(m.live) : "–");
+        const hint = e => tipAt(e, h("b", m.name), municipalCounts(m));
+        cell.addEventListener("pointermove", e => { if (e.pointerType === "mouse") hint(e); });
+        cell.addEventListener("focus", () => {
+          if (!cell.matches(":focus-visible")) return;
+          const box = cell.getBoundingClientRect();
+          hint({clientX: box.left, clientY: box.bottom});
+        });
+        for (const event of ["pointerleave", "blur"]) cell.addEventListener(event, () => { $("tip").hidden = true; });
+        cell.addEventListener("click", () => {
+          $("tip").hidden = true;
+          select(m.kommunkod, !m.live && m.typos ? "typos" : "live");
+          show("kommuner");
+          history.replaceState(null, "", "#kommuner");
+          $("h-kommuner").focus({preventScroll: true});
+          $("kommuner").scrollIntoView({block: "start"});
+        });
+        return cell;
+      });
+      let columns;
+      function layout() {
+        const n = Number(getComputedStyle(grid).getPropertyValue("--cols"));
+        if (n === columns) return;
+        columns = n;
+        const rows = [];
+        for (let i = 0; i < cells.length; i += n) {
+          const end = Math.min(i + n, cells.length);
+          const label = index => h("span", {"aria-hidden": "true"}, places[index].name);
+          rows.push(h("div.municipal-row", label(i), ...cells.slice(i, end), label(end - 1)));
+        }
+        grid.replaceChildren(...rows);
+      }
+      layout();
+      new ResizeObserver(layout).observe(grid);
+      grid.addEventListener("keydown", e => {
+        if (e.key === "Escape") { $("tip").hidden = true; return; }
+        const step = {ArrowRight: 1, ArrowLeft: -1, ArrowDown: columns, ArrowUp: -columns}[e.key];
+        if (!step && e.key !== "Home" && e.key !== "End") return;
+        e.preventDefault();
+        const last = toggle.offsetWidth && grid.classList.contains("folded") ? 4 * columns - 1 : cells.length - 1;
+        const index = e.key === "Home" ? 0 : e.key === "End" ? last : cells.indexOf(e.target) + step;
+        cells[Math.max(0, Math.min(last, index))].focus();
+      });
+    }
+
+    const municipalCounts = m => !m.source ? t("municipalMissing") :
+      t("headAll", {n: m.live}) + " · " + t("municipalTypos", {n: m.typos});
+    function municipalLabels() {
+      const {places, live, typos} = D.municipal;
+      const total = places.length, missing = places.filter(m => !m.source);
+      $("municipal-heading").textContent = t("municipalHeading", {total});
+      $("municipal-live").textContent = t("headAll", {n: live});
+      $("municipal-typos").textContent = t("municipalTypos", {n: typos});
+      const coverage = t("municipalCoverage", {total, covered: total - missing.length,
+        missing: missing.map(m => m.name).join(", ")});
+      $("municipal-key").textContent = coverage + " " + t("municipalKey");
+      $("municipal-limit").textContent = coverage + " " + t("municipalLimit");
+      $("municipal-toggle").textContent = t($("municipal-grid").classList.contains("folded")
+        ? "municipalExpand" : "municipalFold", {total});
+      $("municipal-intro").textContent = t("municipalIntro", {live, typos});
+      $("m-query").placeholder = t("municipalSearch");
+      const place = $("m-place").value, kind = $("m-kind").value || "live";
+      const cells = $("municipal-grid").querySelectorAll("button");
+      $("m-place").replaceChildren(new Option(t("municipalAll"), ""), ...places.map((m, i) => {
+        const label = m.name + " · " + municipalCounts(m);
+        cells[i].setAttribute("aria-label", label);
+        return new Option(label, m.kommunkod);
+      }));
+      $("m-kind").replaceChildren(new Option(t("headAll", {n: live}), "live"),
+        new Option(t("municipalTypos", {n: typos}), "typos"));
+      $("m-kind").value = kind;
+      $("m-place").value = place;
+      municipalResults();
+    }
+
+    const municipalReg = r => t(r.reg.startsWith("avfall-") ? "bilaga" : r.reg);
+    function municipalRow(r) {
+      const ref = (r.chapter ? r.chapter + " kap. " : "") +
+        (r.section ? r.section.replace(/(\d)([a-z])/, "$1 $2") + " § " : "");
+      const act = r.intended
+        ? h("p.act", h("s", "SFS " + (r.printed || r.cited_sfs)), h("span.when", t("municipalCorrection", {sfs: r.intended})))
+        : h("p.act", r.repealed ? h("s", {lang: "sv"}, ref + r.title)
+          : h("span", {lang: "sv"}, h("s", ref.trim()), " " + r.title),
+          h("span.when", r.repealed ? t("repealedOn", {date: day(r.repealed)}) : t("municipalSection")));
+      return h("li.cite", act, h("div", h("b", municipalReg(r)),
+        r.list_only ? h("p.scope", t("municipalList")) : "",
+        h("p.src", ...r.pages.map(n => h("a", {href: r.url + "#page=" + n,
+          "aria-label": r.place.name + " · " + municipalReg(r) + " · " + t("municipalPage", {n})}, t("municipalPage", {n}))),
+          h("code", r.id)),
+        r.text_layer ? h("p.scope", t("municipalLayer")) : ""));
+    }
+
+    function municipalResults() {
+      const {records, places, byCode} = D.municipal, place = byCode.get($("m-place").value);
+      const typo = $("m-kind").value === "typos";
+      const terms = $("m-query").value.toLocaleLowerCase("sv").split(/\s+/).filter(Boolean);
+      const rows = records.filter(r => {
+        if (!!r.intended !== typo || (place && r.place !== place)) return false;
+        const text = [r.place.name, r.place.county, r.kommunkod, r.id, r.title, r.cited_sfs, r.printed,
+          r.intended, r.chapter, r.section, municipalReg(r)].join(" ").toLocaleLowerCase("sv");
+        return terms.every(term => text.includes(term));
+      });
+      const p = paginate("kommuner", rows);
+      const count = p.range || t(typo ? "municipalTypos" : "headAll", {n: rows.length});
+      const exact = place || places.find(m => m.name.toLocaleLowerCase("sv") === terms.join(" "));
+      $("m-count").textContent = exact && (place || !rows.length)
+        ? exact.name + " · " + municipalCounts(exact) + (place && place.source && terms.length ? " · " + count : "") : count;
+      $("m-reset").hidden = !place && !terms.length;
+      const groups = new Map();
+      for (const r of p.rows) {
+        if (!groups.has(r.place)) groups.set(r.place, []);
+        groups.get(r.place).push(municipalRow(r));
+      }
+      $("m-results").replaceChildren(
+        typo && rows.length ? h("p.scope", t("municipalTypoNote")) : "",
+        !rows.length && (!exact || exact.source) ? h("p.none", t("municipalNone")) : "",
+        ...[...groups].map(([m, items]) => h("section.coll", h("h3", m.name),
+          h("p.scope", {lang: "sv"}, m.county), h("ul", {role: "list"}, ...items))));
+      $("m-pager").replaceChildren(pager(p, municipalResults));
+    }
+
     // Draw the whole page in the current language.
     function render() {
       chrome();
@@ -1172,6 +1473,7 @@
       if (!D) return;
       opening();
       map.relabel();
+      if (D.municipal) municipalLabels();
       filters();
       findings();
       others();
@@ -1189,6 +1491,7 @@
     }
     function goTo(id, smooth) {
       show(id);
+      if (id === "kommuner") $("h-kommuner").focus({preventScroll: true});
       $("avsnitt").scrollIntoView({block: "start", behavior: smooth && !calm() ? "smooth" : "auto"});
     }
     function controls() {
@@ -1243,7 +1546,7 @@
         narrow();
         $("q").focus();
       });
-      roomy.addEventListener("change", () => { if (D) { findings(); others(); } });
+      roomy.addEventListener("change", () => { if (D) { findings(); others(); if (D.municipal) municipalResults(); } });
     }
 
     // A box in the map: say what it is under the map and narrow the findings to that collection.
@@ -1265,7 +1568,13 @@
     async function main() {
       controls();
       render();
-      const [collections, found, s] = await Promise.all(["collections", "findings", "summary"].map(load));
+      const [collections, found, s, municipal] = await Promise.all([
+        load("collections"), load("findings"), load("summary"), load("kommuner").catch(err => {
+          $("kommun-karta").hidden = false;
+          $("kommun-karta").replaceChildren(h("p.note", t("loadError", {error: err.message})));
+          console.error(err);
+        })
+      ]);
       D = {collections, findings: found.findings, typos: found.typos, diffs: found.consolidation_diffs, s};
       LINKS.lean = s.links["lean-swedish-law"];
       LINKS.data = s.links["lexifina/sweden-law"];
@@ -1273,6 +1582,7 @@
       // A finding with no end date to state starts open: its note has to explain.
       state.open = new Set(D.findings.filter(r => !r.repealed).map(r => r.id));
       map = treemap(collections, pick);
+      if (municipal) setupMunicipal(municipal);
       render();
       const id = decodeURIComponent(location.hash.slice(1));
       if (SECTIONS.includes(id)) goTo(id);

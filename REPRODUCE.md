@@ -76,7 +76,7 @@ git status
   and fetch dates. The two reporting scripts read this registry, the archived scanner inputs and the positive
   printed-text checks. `report_tables.py` rewrites the generated parts of `RAPPORT.md` (between `<!-- FINDINGS-SUMMARY -->`,
   `<!-- FINDINGS-TABLE -->` and the next section) from `data/findings.csv` and `data/verified/`.
-- `build_site_data.py` writes `site/data/*.json`.
+- `build_site_data.py` writes the agency files `collections.json`, `findings.json` and `summary.json` in `site/data/`.
 - `export_results.py` writes:
   - `results/findings.csv`: the published findings, that is rows of `data/findings.csv` with `status=confirmed`
     **and** `found=yes` in `data/verified/print_check.csv`. These are the findings Lean proves.
@@ -113,7 +113,35 @@ written with Phase 2 files in `data/verified/` and `work/` that are not all in g
 With only the Phase 1 data, `results/summary.json` has `published_findings: 33`, `candidates_total: 78` and
 `candidates_not_published: 45`.
 
-### Municipal data preview (separate from the agency results)
+### Municipal site preview (separate from the agency results)
+
+Use the pinned sweden-law checkout above. This step works offline without Lean or the original PDFs.
+
+```sh
+python3 -I tools/build_kommun_site.py --laws ../sweden-law/laws.csv
+git diff --exit-code -- site/data/kommuner.json
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
+
+Open `http://127.0.0.1:8000/#kommuner`. The builder writes only `site/data/kommuner.json`.
+It reads the registry and document inventories (including the M0b add-on and B4, excluding support PDFs),
+then joins final M0–M10 and B4 verdicts to print records. It applies the six M10 page corrections before
+checking all 150 prior rows and 22 joins in `final_reconcile_B4.csv`. The 39 qualified B4 rows include five
+previously held keys. Each municipality, regulation, SFS, chapter and section combination occurs at most once.
+The preview preserves the pilot's K IDs and assigns subsequent numbers in batch and file order without
+writing the publication registry. It includes 574 live findings, 88 misprints and source coverage for 289
+of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers. No municipal proofs or
+release files are generated. See [the review summary](docs/municipal-summary.md).
+
+Misprint targets are likely readings, including historical numbers. For M3's printed 1994:208 the final
+review identifies 1994:1236 (2023:133 is its successor). For M7-30/31/40 the verified sheets and pinned
+catalogue identify the named ordinance as 2003:789. The review prose says 2003:799, an unrelated amendment.
+M7-215/216 display the full printed 2018:14:62 while retaining the scanner key 2018:14.
+
+### Historical municipal pilot export (M0)
+
+The following describes the original pilot builder at the M0 stage. It expects publication sheets for all
+batches and does not handle M0b or B4. Use the site preview command above for the current review.
 
 ```sh
 python3 -I tools/build_kommun_data.py --laws ../sweden-law/laws.csv
