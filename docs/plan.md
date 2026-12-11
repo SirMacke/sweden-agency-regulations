@@ -105,6 +105,7 @@ hand will cost more than the scan itself.
    (73 of 91 collections). The main thread fetches the open browser-queue rows (1–5, 12–23) on Max's PC and pushes
    `browser-fetch/<date>` branches; this thread merges, checks and publishes them. v0.2.0 is released when the browser
    queue is done; if it isn't done by 17 Dec 2026, a weekly roll-up v0.1.4 is released that day instead.
+   **Resolved:** v0.2.0 was released; the fallback v0.1.4 date no longer applies (see item 26).
 19. **Next phase: municipalities, pilot first (Max, 10 Dec, via the main thread):** about 10 municipalities of
    different size and region, two document types only (avfallsföreskrifter/renhållningsordning and lokala
    ordningsföreskrifter; no local traffic rules). Same pipeline as Phase 2, sources from each municipality's own
@@ -150,6 +151,10 @@ hand will cost more than the scan itself.
    site section (D2), proposing how to add municipalities to the front-page graphic below the central-agency and
    county grids. Draft PR only, one captioned before/after composite (desktop and at most one phone width; numbered
    options if any). No deployment before Max approves.
+
+26. **Next release (Max, 11 Dec):** no data-only municipal release. The next milestone release (likely v0.3.0)
+   waits until the municipal work is further along and the separate municipal site section is approved and live.
+   This supersedes any weekly-release deadline or v0.1.4 fallback date in items 12 and 18.
 
 ## Backlog (ideas only, not started)
 
