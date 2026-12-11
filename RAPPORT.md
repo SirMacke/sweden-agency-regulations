@@ -7,10 +7,20 @@ i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
 ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstexter har inte alltid kunnat hämtas.
-Fas 2 fortsätter med samma metod på fler samlingar. Kort version på engelska: [REPORT.md](REPORT.md). Så
+Fas 2 är slutförd för de samlingar som gick att nå. Siffrorna och tabellerna i rapporten avser de publicerade fynden
+för myndigheter och länsstyrelser, inte den separata kommungranskningen. Kort version på engelska: [REPORT.md](REPORT.md). Så
 återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
+
+## Kommuner – lägesbild den 11 december 2026
+
+I den separata granskningen av avfallsföreskrifter och lokala ordningsföreskrifter har vi fått fram underlag från
+**289 av 290 kommuner** (Karlstad saknas). En oberoende andra granskning har bekräftat **574 hänvisningar till lag
+som inte längre gäller i bestämmelser som fortfarande tillämpas** och **88 felskrivningar**. Ytterligare
+**1 029 kandidater** avvaktar underlag eller bedömning. Kommunfynden finns ännu inte på webbplatsen eller i de
+publicerade Lean-bevisen och ingår inte i myndigheternas eller länsstyrelsernas totalsiffror nedan.
+Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
 
 ## Sammanfattning
 

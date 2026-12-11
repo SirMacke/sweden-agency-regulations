@@ -8,6 +8,11 @@ There are two levels:
 - **B. Re-run the whole pipeline** from the agencies' websites. Fetching gives today's texts, not those of
   9 December 2026, and two steps are done by agents reading documents, not by scripts. Expect differences.
 
+**Scope:** the published agency and county-board proofs, report tables and exports are reproduced below. The
+separate municipal audit has passed independent second review but is not yet imported or published on the site.
+Its source coverage, verdicts and reconciliation are documented in [docs/municipal-summary.md](docs/municipal-summary.md);
+municipal numbers must not be added to the agency totals.
+
 ## Requirements
 
 - git and a Unix shell.

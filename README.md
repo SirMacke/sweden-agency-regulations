@@ -1,11 +1,12 @@
 # sweden-agency-regulations
 
 Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no
-longer in force, with every confirmed finding proved in Lean 4. Built on Gustav Fredrikson's
+longer in force, with every published agency finding proved in Lean 4. Built on Gustav Fredrikson's
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-So far 78 of the 91 regulation collections have been checked (3,283 regulations, 19,764 citations). They contain
+Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked
+(3,283 regulations, 19,764 citations). They contain
 **406 references to law that is no longer in force**, in 254 regulations. **256** of them are in provisions that
 still apply; the other 150 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
@@ -15,10 +16,18 @@ version differs from the printed regulation.
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
 [RAPPORT.md](RAPPORT.md) (svenska) or [REPORT.md](REPORT.md) (English).
 
-**Status: pilot, Phase 2 in progress, 10 December 2026.** No lawyer has reviewed the results, and no agency has been
-contacted.
+**Status: pilot, Phase 2 complete, municipal review complete, 11 December 2026.** No lawyer has reviewed the
+results, and no agency or municipality has been contacted.
 
-## How a finding is made
+## Municipalities
+
+Separately, we have investigated local waste and public-order regulations in all 290 Swedish municipalities.
+**289/290** yielded source text (Karlstad is missing), with **574 confirmed live references**, **88 misprints**
+and **1,029 candidates held** pending further evidence or interpretation. The municipal findings have passed
+independent second review, but are not yet on the site or imported into the published Lean proofs and agency
+totals. Coverage is not exhaustive. See the [municipal audit summary](docs/municipal-summary.md).
+
+## How a published agency finding is made
 
 1. **Text.** The current text of each regulation in force, from the agency's site. Where the site can't be read by a
    script, the text comes from the [lagar](https://github.com/jacksonmafra-umain/lagar) corpus.
@@ -59,7 +68,8 @@ contacted.
 | `data/findings.csv` | the findings, with quoted words, version of the text read and source link |
 | `data/verified/` | every candidate's verdict and the printed-text check (`print_check.csv`) |
 | `data/checked.csv` | each collection: what was checked, from where, and why anything was skipped |
-| `site/` | the page |
+| `data/kommun/` | separate, second-reviewed municipal evidence and verdicts, awaiting publication |
+| `site/` | the page (published agency and county results) |
 
 ## Build
 
@@ -75,8 +85,8 @@ lake build   # check the proofs; GitHub Actions runs the same on every push
 
 Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (Phase 1) and v0.1.1–v0.1.3 are
 Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 marks the end
-of Phase 2 (all reachable agency collections), and v1.0.0 a settled method. New findings go to `main` and the page as
-they are checked; releases come at the end of a phase, or at most once a week.
+of Phase 2 (all reachable agency collections), and v1.0.0 a settled method. New agency findings go to `main` and the page as they are checked; municipal findings await their separate approved site section. Releases come at the end of a
+phase, or at most once a week.
 Notes are in [`docs/releases/`](docs/releases/).
 
 ## Credit
@@ -98,4 +108,5 @@ copyright (1 kap. 9 § upphovsrättslagen).
 Rules for agents (Lean memory cap, polite fetching): [AGENTS.md](AGENTS.md). Decisions and backlog:
 [docs/plan.md](docs/plan.md). Time and usage: [docs/usage-log.md](docs/usage-log.md). Phase 0 notes (prior work,
 inventory, feasibility sample, gotchas): [docs/phase0-notes.md](docs/phase0-notes.md). Phase 1 checkpoint:
-[docs/phase1-checkpoint.md](docs/phase1-checkpoint.md). Per-collection notes: [docs/collections/](docs/collections/).
+[docs/phase1-checkpoint.md](docs/phase1-checkpoint.md). Per-collection notes: [docs/collections/](docs/collections/). Municipal work:
+[docs/municipal-summary.md](docs/municipal-summary.md) and [docs/municipal-brief.md](docs/municipal-brief.md).

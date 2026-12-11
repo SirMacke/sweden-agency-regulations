@@ -145,6 +145,12 @@ hand will cost more than the scan itself.
    accepted unambiguous text-layer evidence as in M0b. Use `final_reconcile_B4.csv` on later import; no duplicate
    positives. [`docs/municipal-summary.md`](municipal-summary.md) updated. UI approval gate and D5 unchanged.
 
+25. **Feature the municipal work (Max, 11 Dec):** text-only progress in README and reports now, totals separate
+   from agencies/county boards. After the Claude reset (12 Dec 22:00 UTC), Fable 5.2 alone drafts the municipal
+   site section (D2), proposing how to add municipalities to the front-page graphic below the central-agency and
+   county grids. Draft PR only, one captioned before/after composite (desktop and at most one phone width; numbered
+   options if any). No deployment before Max approves.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

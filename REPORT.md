@@ -1,4 +1,4 @@
-# References to repealed law in Swedish agency regulations: a pilot of 76 collections
+# References to repealed law in Swedish agency regulations: a pilot of 78 collections
 
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the page or the data, and no agency has been contacted.
@@ -8,7 +8,15 @@ collections each in batches 1–3, seven in batch 4, ten in batch 5, twelve in b
 batch 8, three each in batches 9 and 10 two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, SJVFS in
 batch 17 and SKVFS in batches 18–19; batch 14, SKOLFS, gave no findings), with TSFS checked between batches 5 and 6. Batches
 7–10 are the county boards' collections, checked against dated lists of regulations in force, often with large
-gaps. Phase 2 continues with the same method on more collections.
+gaps. Phase 2 is complete for the collections that could be reached. The figures and tables in this report
+refer to the published agency and county-board results, not the separate municipal audit.
+
+## Municipal progress (11 December 2026)
+
+The separate audit of local waste and public-order regulations has obtained source text from **289 of 290 municipalities**
+(Karlstad is missing). Independent second review has confirmed **574 live references** and **88 misprints**; another
+**1,029 candidates remain held**. These municipal results are not yet on the site or in the published Lean proofs,
+and are excluded from the agency/county totals below. See [municipal audit summary](docs/municipal-summary.md).
 
 ## Summary
 
@@ -372,8 +380,8 @@ is not the intended act, and a consolidation difference is about which text is r
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
-- Phase 2, which runs the same pipeline on more collections, is under way. This report includes batches 1–13
-  and TSFS.
+- Phase 2 is complete for reachable collections. This report includes batches 1–19 and TSFS; the municipal
+  audit remains a separate, second-reviewed dataset awaiting publication.
   Time and usage per phase: `docs/usage-log.md`.
 
 ## Sources and credit
