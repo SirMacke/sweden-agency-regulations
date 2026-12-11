@@ -1,0 +1,48 @@
+# Municipal map prototype · 11 December 2026
+
+Can readers find their home municipality and still see the numbers? This is a throwaway comparison
+on `t3/sweden-municipality-map-prototype`, based on PR #2 at `8c150a9`. [Review image](site-2026-12-11-map-prototype.png).
+
+Run from the repository root with Python 3.
+
+```sh
+python3 -m http.server 8792 --bind 127.0.0.1 --directory site
+```
+
+1. [Larger map with a separate result](http://127.0.0.1:8792/?variant=1) gives the whole phone width to the map and search. Recommended for finding one municipality.
+2. [List with a locator map](http://127.0.0.1:8792/?variant=2) lets readers compare exact counts before choosing a municipality. On phones the map and long names get less room.
+
+Switch with the floating arrows or Left and Right. Both options keep the current selection.
+[Without a variant](http://127.0.0.1:8792/#kommun-karta) the grid remains. The trial loads only on loopback.
+No external map service, additional package, or live deployment is needed.
+
+Try Mora, Sundbyberg or a four-digit code. Use Down and Enter to choose a search result,
+or tap an outline. Zoom with + and −, drag while zoomed, and reset with ↺. Starting a zoom
+after picking a municipality centres it. Use a nonzero local count to open the corresponding results,
+or the links at the top for all municipalities. The existing agency and county figures stay separate.
+
+The colour scale counts confirmed outdated references only. The reviewed data in
+`site/data/kommuner.json` give 574 such findings and 88 misprints. Among 289 municipalities with
+source text, 84 have zero confirmed outdated references in the text examined. They can still have
+misprints. Karlstad lacks source text and has no numerical result.
+
+## Boundary source and rebuild
+
+[Statistics Sweden, Digitala gränser](https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/digitala-granser/)
+offers simplified boundaries for statistical maps under CC0. The
+[ArcView archive shape_svenska_260225.zip](https://www.scb.se/contentassets/3443fea3fa6640f7a57ea15d9a372d33/shape_svenska_260225.zip)
+retrieved on 11 December 2026 contains `Kommun_Sweref99TM.zip`. Its municipal layer files are dated
+16 May 2023. These outlines are approximate. They are unsuitable for identifying legal boundaries.
+
+The converter checks the archive SHA-256, reads each polygon and all its rings in SWEREF 99 TM
+(EPSG:3006), translates to the north-west origin and rounds to 100 m for SVG. It matches all 290
+distinct four-digit `KnKod` values to `kommunkod` and cross-checks `KnNamn`. The output contains
+only path geometry keyed by code and the map dimensions. The reviewed figures come from PR #2 at runtime.
+
+To reproduce from the saved archive, follow the repository's fetching rules in [AGENTS.md](../../AGENTS.md)
+if a new download is needed. From the repository root run
+
+```sh
+python3 -I tools/build_map_prototype.py /path/to/shape_svenska_260225.zip
+git diff --exit-code -- site/data/map-prototype.json
+```

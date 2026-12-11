@@ -1331,6 +1331,15 @@
       };
       $("municipal-live").addEventListener("click", () => select("", "live"));
       $("municipal-typos").addEventListener("click", () => select("", "typos"));
+      // Throwaway local comparison only. Leave the PR #2 grid as the default and fallback.
+      const variant = new URLSearchParams(location.search).get("variant");
+      if (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) && ["1", "2"].includes(variant)) {
+        import("./map-prototype.js").then(async ({mount}) => {
+          const shapes = await load("map-prototype");
+          D.municipal.relabelMap = mount({variant, shapes, places, select, $, h, t, tipAt, municipalCounts});
+          D.municipal.relabelMap();
+        }).catch(console.error);
+      }
       $("m-reset").addEventListener("click", () => {
         select("", $("m-kind").value);
         $("m-query").focus();
@@ -1418,6 +1427,7 @@
       $("m-kind").value = kind;
       $("m-place").value = place;
       municipalResults();
+      D.municipal.relabelMap?.();
     }
 
     const municipalReg = r => t(r.reg.startsWith("avfall-") ? "bilaga" : r.reg);
