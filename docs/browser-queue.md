@@ -67,6 +67,7 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 55 | Åsele (municipality) | indexed general PDF returned 404; waste service only links 2026 consultation draft | current general order and current adopted waste rules | `incoming/kommun/asele/` | open |
 | 56 | Malå (municipality) | market official DOC only; conflicting 2017 and 2023 waste editions | current printed market regulation and final adopted waste text/chain | `incoming/kommun/mala/` | open |
 | 57 | Boden (municipality) | current general order not located in official collection | current general local public-order regulation | `incoming/kommun/boden/` | open |
+| 58 | Lidingö (municipality) | https://docweb.evolution.lidingo.se/?folderId=db351e4a-67c0-4c27-889a-1280378e072c returns JavaScript shell; M1 coverage | current waste and local public-order regulations | `incoming/kommun/lidingo/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.

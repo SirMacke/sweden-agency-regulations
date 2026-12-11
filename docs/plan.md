@@ -132,6 +132,12 @@ hand will cost more than the scan itself.
    independent second reviews and hard-case checks on Codex (high). The municipal site section and other UI
    work wait until the reset. The existing publication gates and separation of municipal and agency totals remain.
 
+23. **Municipal batch audit complete (11 Dec):** all 290 investigated, 276 with documents, 782 files examined.
+   M0–M10 final independent verdicts: 539 confirmed live references, 84 typos, 895 held, 233 other exclusions.
+   See [`docs/municipal-summary.md`](municipal-summary.md). Browser queue rows 26–58 remain open, including the
+   14 municipalities with no retrieved document. Municipal publication/Lean integration awaits the approved
+   Fable site section after the reset; no findings enter agency totals.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
