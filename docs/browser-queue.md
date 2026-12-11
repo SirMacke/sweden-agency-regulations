@@ -57,6 +57,11 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 45 | Hallstahammar (municipality) | collection transitioning to new document publishing system; direct links inaccessible | current general order and municipal-specific Vafab waste regulation/adoption | `incoming/kommun/hallstahammar/` | open |
 | 46 | Kungsör (municipality) | KF 2026-05-11 §51 adoption, current final text not found; see `docs/collections/kommun-M8.md` | final general order effective 2026-06-01; current Vafab adoption/text | `incoming/kommun/kungsor/` | open |
 | 47 | Rättvik (municipality) | own order page supplies summary only; current complete text not found | full current local public-order regulation | `incoming/kommun/rattvik/` | open |
+| 48 | Sollefteå (municipality) | municipal collection and waste service robots.txt HTTP 307; `docs/collections/kommun-M9.md` | current waste and local public-order regulations | `incoming/kommun/solleftea/` | open |
+| 49 | Sundsvall (municipality) | 2022-12-19 adoption protocol returned 404; `docs/collections/kommun-M9.md` | signed adoption decision for the 2023 waste regulation | `incoming/kommun/sundsvall/` | open |
+| 50 | Ånge (municipality) | general order official DOC only, no print PDF located | current official printed general order | `incoming/kommun/ange/` | open |
+| 51 | Ovanåker (municipality) | KF 2026-05-04 §34 successor waste rules known but final text missing | current adopted waste regulation and commencement | `incoming/kommun/ovanaker/` | open |
+| 52 | Gävle (municipality) | general/market meeting attachments have placeholders or redlines; final copies not located | final adopted 2022 general and 2025 market regulations | `incoming/kommun/gavle/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
