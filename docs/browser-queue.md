@@ -62,6 +62,11 @@ batches find new gaps; mark a row `done (<branch>)` when its files are pushed.
 | 50 | Ånge (municipality) | general order official DOC only, no print PDF located | current official printed general order | `incoming/kommun/ange/` | open |
 | 51 | Ovanåker (municipality) | KF 2026-05-04 §34 successor waste rules known but final text missing | current adopted waste regulation and commencement | `incoming/kommun/ovanaker/` | open |
 | 52 | Gävle (municipality) | general/market meeting attachments have placeholders or redlines; final copies not located | final adopted 2022 general and 2025 market regulations | `incoming/kommun/gavle/` | open |
+| 53 | Vindeln (municipality) | municipal governing-document listing robots.txt HTTP 301; see `docs/collections/kommun-M10.md` | current waste and local public-order regulations, including verification of 2026 consultation outcome | `incoming/kommun/vindeln/` | open |
+| 54 | Övertorneå (municipality) | indexed roads service returned 404; current general order not located | current general local public-order regulation | `incoming/kommun/overtornea/` | open |
+| 55 | Åsele (municipality) | indexed general PDF returned 404; waste service only links 2026 consultation draft | current general order and current adopted waste rules | `incoming/kommun/asele/` | open |
+| 56 | Malå (municipality) | market official DOC only; conflicting 2017 and 2023 waste editions | current printed market regulation and final adopted waste text/chain | `incoming/kommun/mala/` | open |
+| 57 | Boden (municipality) | current general order not located in official collection | current general local public-order regulation | `incoming/kommun/boden/` | open |
 
 Print checks of single findings whose PDF host blocks the server will be added here as rows of the form
 `print check P2-<COLL>-<n>: <reg> <prov>, PDF <url>` → put the PDF's extracted text in `incoming/print/<reg>.txt`.
