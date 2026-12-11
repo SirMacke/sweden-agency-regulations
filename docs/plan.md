@@ -138,6 +138,13 @@ hand will cost more than the scan itself.
    14 municipalities with no retrieved document. Municipal publication/Lean integration awaits the approved
    Fable site section after the reset; no findings enter agency totals.
 
+24. **Municipal browser queue run 4 (11 Dec):** merged f51ac31, 64 regulation PDF extracts, 9 supporting PDFs,
+   and 1 HTML extract. 7 blocked rows closed, 6 partial with gaps documented; 20 done. Independent B4 reviews
+   reconcile 150 prior records, 22 exact-key matches and 197 new keys. Effective totals 574 live, 88 typos,
+   1,029 held, 257 other; 289/290 with some source text, 842 files examined. No original B4 PDF bytes on VM;
+   accepted unambiguous text-layer evidence as in M0b. Use `final_reconcile_B4.csv` on later import; no duplicate
+   positives. [`docs/municipal-summary.md`](municipal-summary.md) updated. UI approval gate and D5 unchanged.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

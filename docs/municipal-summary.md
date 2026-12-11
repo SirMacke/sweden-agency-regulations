@@ -25,9 +25,33 @@ publication stage; all confirmed findings are live, none legacy. Other exclusion
 six misreads or duplicates, one redirected and one superseded. A key is a municipal regulation and cited SFS
 act/section combination, not every occurrence. Separate municipal adoptions of a shared text count separately.
 
+## Browser run 4 — updated totals (11 Dec)
+
+The browser add-on (B4) covered 13 of the 14 municipalities with no earlier source text. The table above is the
+original M0–M10 baseline, not the current cumulative result. **Current coverage: 289/290 municipalities with some
+source text (Karlstad is the only one without any); 842 examined scoped file instances.** Storfors has HTML only.
+The browser supplied 64 regulation PDF extracts, nine supporting PDF extracts and one HTML extract. Five repeated
+exact PDFs are excluded from the increased file count. Supporting decisions are not counted as regulations.
+
+| | M0–M10 baseline | After B4 reconciliation |
+|---|---:|---:|
+| Unique candidate keys | 1,751 | 1,948 |
+| Confirmed live | 539 | **574** |
+| Typos | 84 | **88** |
+| Held | 895 | 1,029 |
+| Other exclusions | 233 | 257 |
+
+B4 reviewed 219 candidate keys, including 22 exact prior-key matches and 197 new keys. There are 35 additional
+live references and four typos; five of these were previously held, and no prior positive was removed. Do not sum
+all B4 verdict counts with the baseline: the final overlay is in `data/kommun/final_reconcile_B4.csv` and explained
+in `data/kommun/codex_check_B4.md`. Apply B4's 22 exact-key joins and preserve older occurrence records without
+counting them twice. B4 positives use the official PDF's supplied text layer and recorded original hash, as in M0b;
+there are no original PDF bytes or page images on the VM for independent rehash/render. The remaining source
+and adoption gaps are in [B4 coverage](collections/kommun-B4.md); no blocked-source retries or outreach.
+
 ## Coverage gaps and caveats
 
-No document obtained for: Lidingö, Trosa, Linköping, Karlskrona, Staffanstorp, Höör, Landskrona, Trelleborg, Trollhättan, Tidaholm, Storfors, Karlstad, Sollefteå, Vindeln. These are unknown, not clean results.
+Before B4, no document obtained for: Lidingö, Trosa, Linköping, Karlskrona, Staffanstorp, Höör, Landskrona, Trelleborg, Trollhättan, Tidaholm, Storfors, Karlstad, Sollefteå, Vindeln. Karlstad remains unknown; partial coverage elsewhere is not a clean result.
 Other municipalities have partial coverage, unresolved dates/adoption chains or HTML-only source material. The
 per-batch coverage reports and [browser queue](browser-queue.md) identify concrete missing documents.
 
