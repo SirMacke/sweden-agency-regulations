@@ -63,6 +63,11 @@ requests, sign-ins, private APIs, or challenge workarounds are used. The
 June 18 c register and the current-search catalog are separate evidence;
 an amendment without a printed reprint is retained but not a full base text.
 
+Municipal queue jobs may use `publicPdf: true` with `viewerDownload` for
+an exact previously recorded or observed public HTTPS PDF URL. The same
+ordinary PDF reader download action is used; HTML, access denial, and
+interactive challenges are not solved or worked around.
+
 In Max's everyday Chrome (approved per run), `tar_pack.js` packs files fetched
 in-page into one uncompressed tar and triggers a single download, so he sees
 one Save dialog. `prepare_skvfs.py UNPACK_DIR REGISTER_CSV OUT_DIR --pdftotext

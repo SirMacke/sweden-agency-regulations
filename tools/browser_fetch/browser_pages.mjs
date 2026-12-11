@@ -92,7 +92,8 @@ try {
     documentResponses = [];
     try {
       if (blocked.has(host)) throw new Error('Previous browser request on this host was blocked');
-      if (job.viewerDownload && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url))
+      const publicPdf = job.publicPdf === true && /^https:\/\//.test(job.url);
+      if (job.viewerDownload && !publicPdf && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url))
         throw new Error('Unrecognised public PDF viewer URL');
       await pace(job.url);
       downloads.clear();
@@ -120,13 +121,16 @@ try {
           // The public SharePoint link visibly opens Chrome's built-in PDF
           // reader rather than starting a file download. Use the reader's
           // ordinary Download button, never its private network APIs.
-          if (!/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url)) throw new Error('Unrecognised public PDF URL');
+          if (!publicPdf && !/^https:\/\/jvdoc\.sharepoint\.com\/:b:\/s\/sjvfs\/[A-Za-z0-9_-]+\?download=1$/.test(job.url)) throw new Error('Unrecognised public PDF URL');
           if (record.frames.frameTree.frame.mimeType !== 'application/pdf') {
             const observed = await capture().catch(()=>null);
             if (observed) Object.assign(record,observed);
             if (documentResponses.some(r=>r.status===404) && !challenge.test(observed?.title+'\n'+observed?.text)) throw new Error('Public PDF link returned 404');
-            blocked.add(host);
-            throw new Error('Public PDF link did not open a PDF viewer; stopping host');
+            if (documentResponses.some(r=>[403,429].includes(r.status)) || challenge.test(observed?.title+'\n'+observed?.text)) {
+              blocked.add(host); throw new Error('Public PDF link returned access denial or challenge; stopping host');
+            }
+            if (!publicPdf) blocked.add(host);
+            throw new Error('Public PDF link did not open a PDF viewer');
           }
           const frame = record.targets.targetInfos.find(t=>t.type==='iframe' && t.parentId===targetId && t.url==='chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html');
           if (!frame) throw new Error('Chrome PDF viewer frame not found');
@@ -169,7 +173,7 @@ try {
       }
       if (!page || !(page.title || page.text)) throw new Error('Page not loaded or empty');
       Object.assign(record, page);
-      if (challenge.test(page.title + '\n' + page.text.slice(0, 4000))) {
+      if (documentResponses.some(r=>[403,429].includes(r.status)) || challenge.test(page.title + '\n' + page.text.slice(0, 4000))) {
         blocked.add(host); throw new Error('Browser page shows possible bot challenge or access denial; stopping host');
       }
       if (page.buttons.some(b=>b.text==='Godkänn nödvändiga kakor')) {

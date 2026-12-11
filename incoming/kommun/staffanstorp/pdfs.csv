@@ -1,0 +1,4 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://staffanstorp.se/app/uploads/2023/03/foreskrifter-om-avfallshantering.pdf,63654c1723411b8a8594c80bddd9c9c0be14bc226f5cfcb49fa23f9ea3adccea,636606
+ordning,base,https://staffanstorp.se/app/uploads/2023/03/lokala-ordningsforeskrifter.pdf,32ad1b2ad51218e8c6b6ab7a0435f164fe46563c43bfe61c3abebfdc6123c855,11990570
+torg,base,https://staffanstorp.se/app/uploads/2023/03/lokala-ordningsforeskrifter-for-torghandel.pdf,8d54feb8b8d9964544d3ff490ed939c2ae33137e77a5e1ff9c90a056d0d60eb1,66138

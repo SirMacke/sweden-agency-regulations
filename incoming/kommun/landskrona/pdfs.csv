@@ -1,0 +1,4 @@
+reg,file_role,source_url,sha256,bytes
+avfall,base,https://cms.landskrona.se/wp-content/uploads/2024/09/avfallsforeskrifter-2024-landskrona-stad_kf_2023-11-27.pdf,4b5d96ae9f126e348ba48989c509711827843ab24980f63c7ca3f83cbd904f4f,288713
+ordning,base,https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf,ca493d9885ac04042ea4387cf10928fd39a1e9f0f301163a77dffd28f5808257,239954
+torg,base,https://cms.landskrona.se/wp-content/uploads/2026/08/torghandel-landskrona-ordningsforeskrifter_teknik-service_kf_2017-04-24.pdf,1f6bb21bf18916ef03ad978a8648b17b27439d42b3be46004302fd2420f09c72,701158

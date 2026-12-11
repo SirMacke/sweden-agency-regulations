@@ -1,0 +1,4 @@
+reg,file_role,source_url,sha256,bytes
+ordning,base,https://www.trosa.se/app/uploads/2022/12/lokala-ordningsforeskrifter-for-trosa-kommun.pdf,2566d88ac8ae62b284aae9a44fe10203220bd7b37eb4e72e72c43e2bbd968577,1659405
+torg,base,https://www.trosa.se/app/uploads/2022/12/lokala-ordningsforeskrifter-for-torghandeln.pdf,91ea7c143868a10862f3ba521a1b63aecde9ec575f4b13521d77b7c6b78a3698,1281016
+avfall,base,https://www.trosa.se/app/uploads/2025/09/tsn_2025_46-trosa-kommuns-avfallsforeskrifter-inklusive-bilagor.pdf,3da18403cce0a76e1a8a3b2c41942a8abd8c1fff646f91fed6db4f2bdbd99f43,737192
