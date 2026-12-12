@@ -1,8 +1,8 @@
 # Municipal map prototype · 12 December 2026
 
 **Option 1 selected.** The larger map gives readers more room to tap their home municipality.
-The [before and after comparison](site-2026-12-12-map-green.png) shows the change from blue to green
-for zero confirmed findings. This local prototype is based on PR #2 at `8c150a9`.
+The [before and after comparison](site-2026-12-12-map-context.png) shows Mora selected between the
+agency and county grids and the results navigation. This local prototype is based on PR #2 at `8c150a9`.
 
 Run from the repository root with Python 3.
 
@@ -13,7 +13,7 @@ python3 -m http.server 8792 --bind 127.0.0.1 --directory site
 1. [Larger map with a separate result](http://127.0.0.1:8792/?variant=1) gives the whole phone width to the map and search.
 2. [List with a locator map](http://127.0.0.1:8792/?variant=2) remains available for comparison.
 
-Switch with the floating arrows or Left and Right. Both options keep the current selection.
+Switch with the arrows below the coverage note or the Left and Right keys. Both options keep the current selection.
 [Without a variant](http://127.0.0.1:8792/#kommun-karta) the grid remains. The trial loads only on loopback.
 No external map service, additional package, or live deployment is needed.
 
@@ -22,12 +22,13 @@ or tap an outline. Zoom with + and −, drag while zoomed, and reset with ↺. S
 after picking a municipality centres it. Use a nonzero local count to open the corresponding results,
 or the links at the top for all municipalities. The existing agency and county figures stay separate.
 
-The colour scale counts confirmed outdated references only. The reviewed data in
-`site/data/kommuner.json` give 574 such findings and 88 misprints. Among 289 municipalities with
-source text, 84 have zero confirmed outdated references in the text examined. They can still have
-misprints. Both layouts use the agency and county treemap green (`--green-fill`) for zero on the
-map and in the key in both themes. Blue marks the selection. Hatching marks Karlstad, which
-lacks source text and has no numerical result.
+The map uses the treemaps’ red and green at lower saturation so the two graphics can be read together.
+The legend counts municipalities. Muted red marks the 205 with confirmed outdated references.
+Green and a check in the legend mark the 84 with zero confirmed findings in the texts examined.
+They can still have misprints. Hatching marks Karlstad, which lacks source text and has no numerical result.
+An outline and label identify the selection without replacing its fill. Select a municipality to see
+its exact counts and open the records. The reviewed data in `site/data/kommuner.json` give 574 findings
+and 88 misprints in total.
 
 ## Boundary source and rebuild
 

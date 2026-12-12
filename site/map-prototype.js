@@ -19,27 +19,27 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     h("small", "SCB · 2023"));
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("aria-hidden", "true"); // The searchable list provides the same choices.
-  svg.innerHTML = '<defs><pattern id="absent" patternUnits="userSpaceOnUse" width="70" height="70" patternTransform="rotate(45)"><rect width="70" height="70" fill="white"/><rect width="34" height="70" fill="#404659"/></pattern></defs>';
+  svg.innerHTML = '<defs><pattern id="absent" patternUnits="userSpaceOnUse" width="90" height="90" patternTransform="rotate(-45)"><rect width="90" height="90" fill="var(--bg)"/><rect width="42" height="90" fill="var(--ink)"/></pattern></defs>';
   frame.append(svg, marker);
   const title = h("label", {for: "geo-search"});
   const query = h("input", {type: "search", id: "geo-search", autocomplete: "off", "aria-controls": "geo-list"});
   const choices = h("div", {id: "geo-list"});
   const finder = h("div.geo-finder", title, query, choices);
   const detail = h("div.geo-detail", {"aria-live": "polite", "aria-atomic": "true", tabindex: "-1"});
-  const key = h("div.geo-key");
+  const key = h("ul.geo-key.legend");
   const panel = h("div.geo-panel", finder, frame, detail, key);
   const label = h("span", {"aria-live": "polite"});
   const prev = button("←", flip), next = button("→", flip);
   const switcher = h("div.geo-switch", prev, label, next);
   let picked, scale = 1, cx, cy, drag, moved;
   const paths = new Map(), rows = new Map();
-  const bucket = m => !m.source ? "missing" : m.live >= 5 ? 5 : m.live >= 3 ? 3 : m.live;
+  const status = m => !m.source ? "missing" : m.live ? "findings" : "clean";
 
   for (const m of places) {
     const path = document.createElementNS(svg.namespaceURI, "path");
     path.setAttribute("d", shapes.paths[m.kommunkod]);
     path.dataset.code = m.kommunkod;
-    path.dataset.count = bucket(m);
+    path.dataset.status = status(m);
     path.onpointermove = e => {
       if (!drag && e.pointerType === "mouse") tipAt(e, h("b", m.name), municipalCounts(m));
     };
@@ -141,9 +141,8 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
   }
   function results() {
     if (!picked) {
-      detail.replaceChildren(h("h3", sv("Välj en kommun", "Choose a municipality")),
-        h("p", sv("Tryck på kartan eller sök på namn för att se kommunens resultat.",
-          "Tap the map or search by name to see local results.")));
+      detail.replaceChildren(h("p", sv("Välj en kommun på kartan eller i sökresultatet för att se fynd och felskrivningar.",
+          "Choose a municipality on the map or in the search results to see findings and misprints.")));
       return;
     }
     const headings = h("div.geo-heading", h("h3", picked.name), h("span", picked.county));
@@ -153,11 +152,10 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     }
     const stat = (kind, caption) => {
       const n = picked[kind];
-      const node = h(n ? "a" : "span", h("b", n), caption);
+      const node = h(n ? "a" : "span", h("b", n), h("span", caption));
       if (n) {
         node.href = "#kommuner";
         node.onclick = () => select(picked.kommunkod, kind);
-        node.append(h("i", {"aria-hidden": "true"}, " ↗"));
       }
       return node;
     };
@@ -241,7 +239,7 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
   document.head.append(css);
   document.querySelector('nav a[href="#kommuner"]').href = "#kommun-karta";
   $("municipal-key").before(panel);
-  document.body.append(switcher);
+  section.append(switcher);
   new ResizeObserver(draw).observe(frame);
   return () => {
     title.textContent = sv("Hitta din kommun", "Find your municipality");
@@ -251,9 +249,15 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
       b.title = text;
     }
     for (const [m, row] of rows) row.setAttribute("aria-label", m.name + " · " + municipalCounts(m));
-    const swatches = ["0", "1", "2", "3–4", "5+", t("municipalMissing")];
-    key.replaceChildren(h("b", sv("Bekräftade fynd", "Confirmed findings")),
-      ...[0, 1, 2, 3, 5, "missing"].map((n, i) => h("span", h("i", {"data-count": n}), swatches[i])));
+    const item = (state, symbol, caption) => {
+      const count = places.filter(m => status(m) === state).length;
+      const unit = count === 1 ? sv("kommun", "municipality") : sv("kommuner", "municipalities");
+      return h("li", h("span.sw", {"data-status": state, "aria-hidden": "true"}, symbol),
+        h("span", caption), h("span.geo-total", count + " " + unit));
+    };
+    key.replaceChildren(item("findings", "1+", sv("Med bekräftade fynd", "With confirmed findings")),
+      item("clean", "✓", sv("Granskade utan fynd", "Reviewed, no findings")),
+      item("missing", "", t("municipalMissing")));
     $("municipal-key").textContent = t("municipalCoverage", {total: places.length,
       covered: places.filter(m => m.source).length, missing: places.filter(m => !m.source).map(m => m.name).join(", ")})
       + " " + sv("Noll gäller bara granskade texter.", "Zero applies only to the texts reviewed.");
