@@ -1,11 +1,11 @@
-// PROTOTYPE. Do readers find their municipality more easily with a large map (1)
-// or a searchable A–Ö list and locator map (2)? Switch on the existing page with ?variant=.
-export function mount({variant, shapes, places, select, $, h, t, tipAt, municipalCounts}) {
-  if (places.length !== 290 || Object.keys(shapes.paths).length !== 290 ||
-      places.some(m => !shapes.paths[m.kommunkod])) throw Error("Municipal map mismatch");
+export function mount({shapes, places, select, $, h, t, tipAt, municipalCounts}) {
+  // The converter emits one or more closed polygon rings per four-digit code.
+  const polygon = /^(?:M\d+,\d+(?: \d+,\d+){2,}Z)+$/;
+  if (![shapes.width, shapes.height].every(n => Number.isFinite(n) && n > 0) ||
+      places.length !== 290 || Object.keys(shapes.paths).length !== 290 ||
+      places.some(m => !polygon.test(shapes.paths[m.kommunkod]))) throw Error("Municipal map mismatch");
 
   const sv = (se, en) => document.documentElement.lang === "sv" ? se : en;
-  const section = $("kommun-karta");
   const button = (text, click) => {
     const b = h("button", {type: "button"}, text);
     b.onclick = click;
@@ -22,15 +22,14 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
   svg.innerHTML = '<defs><pattern id="absent" patternUnits="userSpaceOnUse" width="90" height="90" patternTransform="rotate(-45)"><rect width="90" height="90" fill="var(--bg)"/><rect width="42" height="90" fill="var(--ink)"/></pattern></defs>';
   frame.append(svg, marker);
   const title = h("label", {for: "geo-search"});
-  const query = h("input", {type: "search", id: "geo-search", autocomplete: "off", "aria-controls": "geo-list"});
+  const help = h("span.sr-only", {id: "geo-help"});
+  const query = h("input", {type: "search", id: "geo-search", autocomplete: "off",
+    "aria-controls": "geo-list", "aria-describedby": "geo-help"});
   const choices = h("div", {id: "geo-list"});
-  const finder = h("div.geo-finder", title, query, choices);
+  const finder = h("div.geo-finder", title, help, query, choices);
   const detail = h("div.geo-detail", {"aria-live": "polite", "aria-atomic": "true", tabindex: "-1"});
   const key = h("ul.geo-key.legend");
   const panel = h("div.geo-panel", finder, frame, detail, key);
-  const label = h("span", {"aria-live": "polite"});
-  const prev = button("←", flip), next = button("→", flip);
-  const switcher = h("div.geo-switch", prev, label, next);
   let picked, scale = 1, cx, cy, drag, moved;
   const paths = new Map(), rows = new Map();
   const status = m => !m.source ? "missing" : m.live ? "findings" : "clean";
@@ -128,16 +127,9 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     draw();
     query.value = "";
     query.blur();
-    listing();
+    choices.hidden = true;
     results();
-    if (variant === "2") revealRow();
-    if (keyboard) detail.focus({preventScroll: true});
-  }
-  function revealRow() {
-    if (!picked || !rows.get(picked).isConnected) return;
-    const row = rows.get(picked);
-    choices.scrollTop += row.getBoundingClientRect().top - choices.getBoundingClientRect().top
-      - (choices.clientHeight - row.offsetHeight) / 2;
+    if (keyboard) detail.focus();
   }
   function results() {
     if (!picked) {
@@ -176,7 +168,7 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     return first.concat(rest);
   }
   function listing() {
-    choices.hidden = variant === "1" && !query.value.trim();
+    choices.hidden = !query.value.trim() || document.activeElement !== query;
     const found = matches();
     choices.replaceChildren(h("div.geo-columns", h("span", t("municipality")),
       h("span", t("statusFindings")), h("span", sv("Felskr.", "Typos"))), ...found.map(m => rows.get(m)));
@@ -203,48 +195,19 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     }
   };
   for (const event of ["pointerdown", "focusin"]) document.addEventListener(event, e => {
-    if (variant === "1" && !finder.contains(e.target)) choices.hidden = true;
+    if (!finder.contains(e.target)) choices.hidden = true;
   });
   query.onfocus = listing;
 
-  function layout() {
-    section.dataset.layout = variant;
-    query.placeholder = variant === "2" ? sv("Sök kommun", "Find municipality")
-      : sv("Sök på namn eller kommunkod", "Search by name or municipal code");
-    label.textContent = variant === "1" ? sv("Prototyp 1 · Karta", "Prototype 1 · Map")
-      : sv("Prototyp 2 · Lista", "Prototype 2 · List");
-    listing();
-    draw();
-    if (variant === "2") revealRow();
-  }
-  function flip() {
-    variant = variant === "1" ? "2" : "1";
-    const url = new URL(location.href);
-    url.searchParams.set("variant", variant);
-    history.replaceState(null, "", url);
-    layout();
-    section.scrollIntoView();
-  }
-  document.addEventListener("keydown", e => {
-    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.target.isContentEditable ||
-        e.target.closest("input,textarea,select,[role=tablist]")) return;
-    if (["ArrowLeft", "ArrowRight"].includes(e.key)) { e.preventDefault(); flip(); }
-  });
-
-  const css = h("link", {rel: "stylesheet", href: "./map-prototype.css"});
-  css.onload = () => {
-    draw();
-    if (!location.hash || location.hash === "#kommun-karta") section.scrollIntoView();
-  };
-  document.head.append(css);
-  document.querySelector('nav a[href="#kommuner"]').href = "#kommun-karta";
   $("municipal-key").before(panel);
-  section.append(switcher);
   new ResizeObserver(draw).observe(frame);
   return () => {
+    query.placeholder = sv("Sök på namn eller kommunkod", "Search by name or municipal code");
+    help.textContent = sv("Sök på namn eller kommunkod. Använd piltangenterna upp och ned och välj med Enter.",
+      "Search by name or municipal code. Use the up and down arrows and press Enter to select.");
     title.textContent = sv("Hitta din kommun", "Find your municipality");
     for (const [b, text] of [[zoomIn, sv("Zooma in", "Zoom in")], [zoomOut, sv("Zooma ut", "Zoom out")],
-        [reset, sv("Hela Sverige", "All of Sweden")], [prev, sv("Föregående", "Previous")], [next, sv("Nästa", "Next")]]) {
+        [reset, sv("Hela Sverige", "All of Sweden")]]) {
       b.setAttribute("aria-label", text);
       b.title = text;
     }
@@ -258,10 +221,8 @@ export function mount({variant, shapes, places, select, $, h, t, tipAt, municipa
     key.replaceChildren(item("findings", "1+", sv("Med bekräftade fynd", "With confirmed findings")),
       item("clean", "✓", sv("Granskade utan fynd", "Reviewed, no findings")),
       item("missing", "", t("municipalMissing")));
-    $("municipal-key").textContent = t("municipalCoverage", {total: places.length,
-      covered: places.filter(m => m.source).length, missing: places.filter(m => !m.source).map(m => m.name).join(", ")})
-      + " " + sv("Noll gäller bara granskade texter.", "Zero applies only to the texts reviewed.");
-    layout();
+    listing();
+    draw();
     results();
   };
 }

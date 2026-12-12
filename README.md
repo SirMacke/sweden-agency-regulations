@@ -16,7 +16,7 @@ version differs from the printed regulation.
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
 [RAPPORT.md](RAPPORT.md) (svenska) or [REPORT.md](REPORT.md) (English).
 
-**Status: pilot, Phase 2 complete, municipal review complete, 11 December 2026.** No lawyer has reviewed the
+**Status: pilot, Phase 2 complete, municipal review complete, 12 December 2026.** No lawyer has reviewed the
 results, and no agency or municipality has been contacted.
 
 ## Municipalities
@@ -24,8 +24,10 @@ results, and no agency or municipality has been contacted.
 Separately, we have investigated local waste and public-order regulations in all 290 Swedish municipalities.
 **289/290** yielded source text (Karlstad is missing), with **574 confirmed live references**, **88 misprints**
 and **1,029 candidates held** pending further evidence or interpretation. The municipal findings have passed
-independent second review, but are not yet on the site or imported into the published Lean proofs and agency
-totals. Coverage is not exhaustive. See the [municipal audit summary](docs/municipal-summary.md).
+independent second review. The [municipal map](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
+links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Municipal results have
+no Lean proofs and are excluded from agency and county totals. Coverage is partial. See the
+[municipal audit summary](docs/municipal-summary.md) and [boundary source](docs/review/municipal-map.md).
 
 ## How a published agency finding is made
 
@@ -68,8 +70,8 @@ totals. Coverage is not exhaustive. See the [municipal audit summary](docs/munic
 | `data/findings.csv` | the findings, with quoted words, version of the text read and source link |
 | `data/verified/` | every candidate's verdict and the printed-text check (`print_check.csv`) |
 | `data/checked.csv` | each collection: what was checked, from where, and why anything was skipped |
-| `data/kommun/` | separate, second-reviewed municipal evidence and verdicts, awaiting publication |
-| `site/` | the page (published agency and county results) |
+| `data/kommun/` | separate municipal evidence and verdicts, including held candidates excluded from the site |
+| `site/` | the agency and county results, plus the separate municipal map and reviewed records |
 
 ## Build
 
@@ -85,8 +87,8 @@ lake build   # check the proofs; GitHub Actions runs the same on every push
 
 Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (Phase 1) and v0.1.1–v0.1.3 are
 Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 marks the end
-of Phase 2 (all reachable agency collections), and v1.0.0 a settled method. New agency findings go to `main` and the page as they are checked; municipal findings await their separate approved site section. Releases come at the end of a
-phase, or at most once a week.
+of Phase 2 (all reachable agency collections), and v1.0.0 a settled method. The next milestone
+release waits until the separate municipal section is live. There is no data-only municipal release.
 Notes are in [`docs/releases/`](docs/releases/).
 
 ## Credit

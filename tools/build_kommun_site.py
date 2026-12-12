@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build only the public municipal preview from the final M0–M10 and B4 reviews."""
+"""Build the municipal site data from the final M0–M10 and B4 reviews."""
 import argparse
 import json
 import re

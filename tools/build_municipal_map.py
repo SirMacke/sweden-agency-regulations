@@ -1,4 +1,4 @@
-"""Convert the pinned SCB thematic map to local SVG path data for the throwaway trial."""
+"""Convert the pinned SCB thematic map to SVG paths for the municipal map."""
 
 import hashlib
 import io
@@ -59,4 +59,4 @@ def build(archive):
 
 if __name__ == "__main__":
     data = build(Path(sys.argv[1]).read_bytes())
-    (SITE / "data/map-prototype.json").write_text(json.dumps(data, indent=2) + "\n")
+    (SITE / "data/municipal-map.json").write_text(json.dumps(data, indent=2) + "\n")

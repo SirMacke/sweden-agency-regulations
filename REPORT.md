@@ -15,8 +15,9 @@ refer to the published agency and county-board results, not the separate municip
 
 The separate audit of local waste and public-order regulations has obtained source text from **289 of 290 municipalities**
 (Karlstad is missing). Independent second review has confirmed **574 live references** and **88 misprints**; another
-**1,029 candidates remain held**. These municipal results are not yet on the site or in the published Lean proofs,
-and are excluded from the agency/county totals below. See [municipal audit summary](docs/municipal-summary.md).
+**1,029 candidates remain held**. The [municipal section](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
+shows the reviewed results separately. They have no Lean proofs and are excluded from the agency and county totals
+below. See [municipal audit summary](docs/municipal-summary.md).
 
 ## Summary
 
@@ -381,7 +382,7 @@ is not the intended act, and a consolidation difference is about which text is r
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
 - Phase 2 is complete for reachable collections. This report includes batches 1–19 and TSFS; the municipal
-  audit remains a separate, second-reviewed dataset awaiting publication.
+  audit has its own map and second-reviewed records.
   Time and usage per phase: `docs/usage-log.md`.
 
 ## Sources and credit

@@ -9,9 +9,9 @@ There are two levels:
   9 December 2026, and two steps are done by agents reading documents, not by scripts. Expect differences.
 
 **Scope:** the published agency and county-board proofs, report tables and exports are reproduced below. The
-separate municipal audit has passed independent second review but is not yet imported or published on the site.
-Its source coverage, verdicts and reconciliation are documented in [docs/municipal-summary.md](docs/municipal-summary.md);
-municipal numbers must not be added to the agency totals.
+municipal map and its independently reviewed records have their own [build steps](#municipal-site).
+See [the municipal audit summary](docs/municipal-summary.md) for coverage, verdicts and reconciliation.
+Keep the municipal totals separate from agency and county figures.
 
 ## Requirements
 
@@ -113,7 +113,7 @@ written with Phase 2 files in `data/verified/` and `work/` that are not all in g
 With only the Phase 1 data, `results/summary.json` has `published_findings: 33`, `candidates_total: 78` and
 `candidates_not_published: 45`.
 
-### Municipal site preview (separate from the agency results)
+### Municipal site
 
 Use the pinned sweden-law checkout above. This step works offline without Lean or the original PDFs.
 
@@ -123,15 +123,20 @@ git diff --exit-code -- site/data/kommuner.json
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-Open `http://127.0.0.1:8000/#kommuner`. The builder writes only `site/data/kommuner.json`.
+Open `http://127.0.0.1:8000/` and select Municipalities, or use `#kommun-karta` for the map and `#kommuner`
+for the records. The builder writes only `site/data/kommuner.json`.
 It reads the registry and document inventories (including the M0b add-on and B4, excluding support PDFs),
 then joins final M0–M10 and B4 verdicts to print records. It applies the six M10 page corrections before
 checking all 150 prior rows and 22 joins in `final_reconcile_B4.csv`. The 39 qualified B4 rows include five
 previously held keys. Each municipality, regulation, SFS, chapter and section combination occurs at most once.
-The preview preserves the pilot's K IDs and assigns subsequent numbers in batch and file order without
+The site builder preserves the pilot's K IDs and assigns subsequent numbers in batch and file order without
 writing the publication registry. It includes 574 live findings, 88 misprints and source coverage for 289
 of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers. No municipal proofs or
 release files are generated. See [the review summary](docs/municipal-summary.md).
+
+The 290 simplified municipal outlines in `site/data/municipal-map.json` are already included. To rebuild
+them separately, use the [pinned SCB archive and converter](docs/review/municipal-map.md#boundary-source-and-rebuild).
+The map uses no third-party service. If a map asset is unavailable, the alphabetical grid still opens the records.
 
 Misprint targets are likely readings, including historical numbers. For M3's printed 1994:208 the final
 review identifies 1994:1236 (2023:133 is its successor). For M7-30/31/40 the verified sheets and pinned
@@ -141,7 +146,7 @@ M7-215/216 display the full printed 2018:14:62 while retaining the scanner key 2
 ### Historical municipal pilot export (M0)
 
 The following describes the original pilot builder at the M0 stage. It expects publication sheets for all
-batches and does not handle M0b or B4. Use the site preview command above for the current review.
+batches and does not handle M0b or B4. Use the municipal site command above for the current review.
 
 ```sh
 python3 -I tools/build_kommun_data.py --laws ../sweden-law/laws.csv
