@@ -26,11 +26,9 @@
 .geo-tools button + button { border-top: 1px solid var(--rule); }
 .geo-tools button:disabled { color: var(--muted); opacity: .5; cursor: default; }
 .geo-tools button:enabled:hover { background: var(--tint); }
-/* Keep the treemap status hues, with a lightness difference even in greyscale. */
-.geo-panel [data-status="clean"] { --color: color-mix(in srgb, var(--green-fill) 30%, var(--bg)); }
-:root[data-theme=dark] .geo-panel [data-status="clean"] { --color: color-mix(in srgb, var(--green-fill) 55%, var(--bg)); }
-.geo-panel [data-status="findings"] { --color: color-mix(in srgb, var(--red-fill) 52%, var(--muted)); }
-.geo-frame path { fill: var(--color); fill-rule: evenodd; stroke: var(--bg); stroke-width: .8; vector-effect: non-scaling-stroke; cursor: pointer; }
+.geo-panel [data-status="clean"] { --b-fill: var(--green-fill); --b-ink: var(--green-ink); }
+.geo-panel [data-status="findings"] { --b-fill: var(--red-fill); --b-ink: var(--red-ink); }
+.geo-frame path { fill: var(--b-fill); fill-rule: evenodd; stroke: var(--bg); stroke-width: .8; vector-effect: non-scaling-stroke; cursor: pointer; }
 .geo-frame path[data-status="missing"] { fill: url(#absent); stroke: var(--ink); }
 .geo-frame path.chosen { stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
 .geo-marker {
@@ -84,8 +82,6 @@
 .geo-stats a:hover span { text-decoration-thickness: 3px; }
 .geo-key { grid-area: key; display: grid; gap: 0; }
 .geo-key li { grid-template-columns: 1.375rem 1fr auto; padding: .55rem 0; border-top: 1px solid var(--rule); }
-.geo-key .sw { background: var(--color); color: var(--grey-ink); }
-.geo-key [data-status="findings"] { color: var(--bg); }
 .geo-key [data-status="missing"] { background: repeating-linear-gradient(45deg, var(--ink) 0 2px, var(--bg) 2px 5px); border: 1px solid var(--ink); }
 .geo-total { font-variant-numeric: tabular-nums; color: var(--muted); }
 [data-layout="2"] .geo-panel {

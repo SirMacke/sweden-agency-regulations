@@ -1,8 +1,9 @@
 # Municipal map prototype · 12 December 2026
 
 **Option 1 selected.** The larger map gives readers more room to tap their home municipality.
-The [before and after comparison](site-2026-12-12-map-context.png) shows Mora selected between the
-agency and county grids and the results navigation. This local prototype is based on PR #2 at `8c150a9`.
+The [before and after comparison](site-2026-12-12-map-colours.png) shows the change from muted colours
+to the agency and county palette at 1440 and 390 px, with Mora selected in both views.
+This local prototype is based on PR #2 at `8c150a9`.
 
 Run from the repository root with Python 3.
 
@@ -22,8 +23,8 @@ or tap an outline. Zoom with + and −, drag while zoomed, and reset with ↺. S
 after picking a municipality centres it. Use a nonzero local count to open the corresponding results,
 or the links at the top for all municipalities. The existing agency and county figures stay separate.
 
-The map uses the treemaps’ red and green at lower saturation so the two graphics can be read together.
-The legend counts municipalities. Muted red marks the 205 with confirmed outdated references.
+The map and legend use the same red and green as the treemaps in both light and dark themes.
+The legend counts municipalities. Red marks the 205 with confirmed outdated references.
 Green and a check in the legend mark the 84 with zero confirmed findings in the texts examined.
 They can still have misprints. Hatching marks Karlstad, which lacks source text and has no numerical result.
 An outline and label identify the selection without replacing its fill. Select a municipality to see
