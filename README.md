@@ -6,11 +6,11 @@ longer in force, with every published agency finding proved in Lean 4. Built on 
 itself.
 
 Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked at least in part
-(3,336 regulations, 19,807 citations). They contain
-**406 references to law that is no longer in force**, in 254 regulations. **256** of them are in provisions that
+(3,525 regulations, 20,175 citations). They contain
+**429 references to law that is no longer in force**, in 264 regulations. **279** of them are in provisions that
 still apply; the other 150 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
-repealed in 2018. The check also found 48 misprinted SFS numbers and 5 places where an agency's consolidated
+repealed in 2018. The check also found 50 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
 
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
@@ -62,6 +62,7 @@ no Lean proofs and are excluded from agency and county totals. Coverage is parti
 | No numbered issue located | FRAFS and UBMFS. We could not verify that either series is empty. |
 | Future series | MTTAFS from 1 January 2027 and DMYFS from 2 January 2027 |
 
+We read 1,145 of 1,343 selected entries on the 14 county lists we located. The other seven counties have no verified count.
 See the [county breakdown](docs/collections/county-coverage.md) and [central collection checks](docs/collections/central-gaps-2026-12.md).
 
 ## What is in it

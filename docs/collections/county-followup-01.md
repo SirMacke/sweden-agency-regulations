@@ -36,15 +36,31 @@ consolidation. The 284 source uses represent 265 distinct PDFs. The scanner
 counts references in each assembled text, including historical passages and
 amendments that apply to several orders. These are not unique printed passages.
 
-## What the first review covers
+## Review outcome
+
+The [final review](../../data/pending/final_check_county_01.md) and
+[decisions](../../data/pending/final_verdicts_county_01.csv) cover
+all 70 keys. **23 live references and two misprints** passed review against
+the printed pages. Another 36 were historical, six were redirected by other
+legislation and three remain unverified. These 23 additions bring Stockholm
+to 24 published findings. The two misprints are counted separately.
+
+The [second review](../../data/pending/verdicts_county_01.md) resolved the
+Bornsjön amendment. The [supplement review](../../data/pending/review_county_01_supplement.md)
+checked two citations lost to spacing and the additional historical reference.
+The [transition review](../../data/pending/review_county_01_transitions.md)
+checked Bornsjön again and resolved seven further holds against the original
+repeal clauses. The source archive had an expired certificate. The review
+records the public key check, PDF hashes and limits of the currency search.
+
+## What the first review covered
 
 The 67 new keys represent 71 occurrences in 39 bases. The first pass proposes
 13 live references and two wrong numbers. It treats 35 keys as historical
 and six as redirected. Eleven remain unverified. The [review evidence](../../data/pending/evidence_county_01.md)
 gives the print passages, register pages, statutory checks and unresolved issues.
 The first 67 rows of the decision file follow the original candidate order.
-The previous 01FS 2024:33 result is outside this increment. No publication or
-second-review decision is included.
+The previous 01FS 2024:33 result is outside this increment.
 
 Before the supplement the [document table](../../incoming/LST01/docs.csv) had 176 base-only
 texts and 11 assembled with amendment texts. The [PDF manifest](../../incoming/LST01/pdfs.csv)
@@ -78,15 +94,15 @@ stems follow the archive names.
 - The printed register spans page breaks that the parsed amendment field
   misses. For 2001:74 add 2016:39 to the review trail (pp. 11–12, point 92
   fourth paragraph). The register and archive title confine the change to
-  point 92. The proposed finding concerns introductory text before point 1.
+  point 92. The finding concerns introductory text before point 1.
   For 2001:138 the register also lists 2016:12 (pp. 17–18, before the
   2018:48 reprint) and 2022:11 (pp. 19–20, point 124). The supplement adds all three PDFs. Other stand-alone orders can repeal single
   points. The manifest describes the recovered text, with no guarantee of
   complete amendment chains.
 - The archived road order 2003:13 requires a check of the electronically
   published wording. The survival of protected-area decisions behind
-  2001:138 ch. 6 remains unclear. Two ordinance chains lack original
-  transition texts in the local law corpus. These cases stay unverified.
+  2001:138 ch. 6 remains unclear. These are the three remaining holds
+  (K53, K57 and K58).
 - OCR and parsing can miss citations. In 1988:24 § 7 and 1990:9 § 8,
   the print shows 1961:568 but the extracted text has a space before the
   colon. The supplement corrects these spaces and recovers both keys. The printed 1990:9

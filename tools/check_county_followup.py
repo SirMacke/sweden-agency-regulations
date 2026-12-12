@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # Counts refer to dated list selections, not regulations currently in force.
-EXPECTED = {"01": (226, 187, 355, 67), "03": (55, 4, 1, 1), "07": (15, 3, 2, 0),
+EXPECTED = {"01": (226, 189, 368, 70), "03": (55, 4, 1, 1), "07": (15, 3, 2, 0),
             "08": (147, 2, 0, 0), "12": (59, 44, 40, 0)}
 
 
@@ -19,8 +19,27 @@ def read(path):
         return list(csv.DictReader(f))
 
 
+def key(r):
+    return r["reg"], r["cited_sfs"], r["kap"].strip(), r["par"].strip()
+
+
 def keys(rows):
-    return Counter((r["reg"], r["cited_sfs"], r["kap"].strip(), r["par"].strip()) for r in rows)
+    return Counter(map(key, rows))
+
+
+def check_reviews(decisions):
+    pending = ROOT / "data/pending"
+    first = read(pending / "first_county_01.csv")
+    final = read(pending / "final_verdicts_county_01.csv")
+    assert len(first) == len(final) == 70 and keys(first) == keys(decisions)
+    by_key = {key(r): r for r in decisions}
+    assert len(by_key) == len(decisions)
+    assert {int(v["id"]) for v in final} == set(range(1, 71))
+    for v in final:
+        original = first[int(v["id"]) - 1]
+        assert all(v[k] == original[k] for k in ("reg", "cited_sfs", "prov"))
+        match = by_key[key(original)]
+        assert (v["status"], v["class"]) == (match["status"], match["class"])
 
 
 def check(code, sources):
@@ -53,13 +72,25 @@ def check(code, sources):
         assert [{"best_match": ""} | r for r in previous] == rows, path
     decisions = [r for r in read(verified.with_suffix(".csv")) if r["reg"] in regs]
     assert keys(candidates) == keys(decisions), coll
+    if code == "01":
+        check_reviews(decisions)
     if sources:
         listed = {r["reg"]: r for r in read(ROOT / "work" / coll / "list.csv")}
         assert found | gaps == listed.keys()
-        assert Counter((r["reg"], r["file_role"]) for r in pdfs) == Counter(
-            (reg, item) for reg in regs for item in ["base", *filter(None, listed[reg]["amendments"].split("; "))])
+        roles = Counter((reg, item) for reg in regs
+                        for item in ["base", *filter(None, listed[reg]["amendments"].split("; "))])
+        if code == "01":
+            # Register continuation lines. 2015:35 uses the county's consolidation.
+            roles.update([("01FS 2001:74", "01FS 2016:39"), ("01FS 2001:138", "01FS 2016:12"),
+                          ("01FS 2001:138", "01FS 2022:11")])
+            assert roles.pop(("01FS 2015:35", "01FS 2022:34")) == 1
+            assert any(r["reg"] == "01FS 2015:35" and r["text_kind"] == "consolidated" for r in docs)
+        assert Counter((r["reg"], r["file_role"]) for r in pdfs) == roles
         raw = ROOT / "work/county-recovery/raw"
         by_url = {p.read_text().strip(): p.with_suffix(".pdf") for p in raw.glob("*.url")}
+        if code == "01":
+            for r in read(src / "supplement.csv"):
+                assert sha256(by_url[r["url"]].read_bytes()).hexdigest() == r["sha256"]
         for r in pdfs:
             pdf = by_url[r["source_url"]]
             assert pdf.stat().st_size == int(r["bytes"]) and sha256(pdf.read_bytes()).hexdigest() == r["sha256"]

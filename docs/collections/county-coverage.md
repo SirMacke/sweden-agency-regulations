@@ -1,10 +1,14 @@
 # County coverage on 12 December 2026
 
 **14 of 21 county boards have a dated or identifiable list in the audit.** Of
-1,343 selected entries on those lists we have read 956, up from 903. The
-remaining 387 are gaps in that selection. Another seven counties have no
+1,343 selected entries on those lists we have read 1,145, up from 903. The
+remaining 198 are gaps in that selection. Another seven counties have no
 established denominator. The 200 per grey county used to size the graphic is
 a placeholder. It does not enter any coverage calculation.
+
+The site now marks the size of each county collection as an estimate.
+For the 14 with lists, the area uses the selected list count. The entry
+under *Alla samlingar* gives the number actually read and the list date.
 
 “Read” counts a base text once even when several amendments were scanned.
 Some lists use designations that may overlap. Some texts are OCR, some
@@ -15,7 +19,7 @@ nationwide percentage of current regulations covered.
 
 | County | List date | Read / selected | Missing | Limits and evidence |
 |---|---|---:|---:|---|
-| 01 Stockholm | 2024-12-31 | 32 / 226 | 194 | [01FS designations](counties-platform.md) only. Older series and difficult rows omitted. |
+| 01 Stockholm | 2024-12-31 | 221 / 226 | 5 | [189 added](county-followup-01.md). Only 01FS designations. Older series and difficult rows omitted. |
 | 03 Uppsala | Posted 2025-02-06 | 50 / 55 | 5 | Undated. [Four added](../../data/pending/evidence_county_03_08.md), including two bulletins read by OCR. One place name conflicts with the print. |
 | 04 Södermanland | 2025-12-31 | 50 / 53 | 3 | [176 nature decisions excluded](counties-batch8-coverage.md), two amendments missing. |
 | 05 Östergötland | Unknown | — | — | No current list located. |
@@ -46,6 +50,11 @@ accepted 53 additions across four counties with 43 new scanner citations.
 One was flagged and describes authority for a decision in 1989. No new
 finding was published. Older date-and-number citations still need manual work.
 
+[Stockholm](county-followup-01.md) added another 189 entries, 368 scanner
+citations and 70 candidates. After review, 23 live references and 2 misprints
+were added to the published records. The five unresolved entries and
+incomplete evidence about some later changes limit these results.
+
 For the other seven counties the [archive search](county-archive-screen.md)
 covered 5,319 designations. Of those, 14 had no readable text. Reading 83
 selected texts yielded 23 preliminary candidates. These are outside the
@@ -67,9 +76,9 @@ Use the pinned index and local repositories described in [REPRODUCE.md](../../RE
 The following commands use the saved text without accessing the network.
 
 ```sh
-.venv/bin/python -I tools/import_county_followup.py 03 08
+.venv/bin/python -I tools/import_county_followup.py 01 03 08
 .venv/bin/python -I tools/import_county_07_12.py
-python3 -I tools/check_county_followup.py 03 07 08 12
+python3 -I tools/check_county_followup.py 01 03 07 08 12
 ```
 
 With the local lists and original PDFs, add `--sources` to the last command

@@ -99,7 +99,7 @@ def main():
             count = median
             method = f"Medianen ({median}) av positiva antal beteckningar på centrala listsidor."
         if record.get("estimate_note"):
-            method += " " + record["estimate_note"]
+            method = (method + " " + record["estimate_note"]).strip()
         scope = record.get("scope_sv", "")
         if record.get("status") == "skipped":
             reason = "Ej granskad: " + record["skip_reason"]
