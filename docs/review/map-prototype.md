@@ -1,7 +1,8 @@
-# Municipal map prototype · 11 December 2026
+# Municipal map prototype · 12 December 2026
 
-Can readers find their home municipality and still see the numbers? This is a throwaway comparison
-on `t3/sweden-municipality-map-prototype`, based on PR #2 at `8c150a9`. [Review image](site-2026-12-11-map-prototype.png).
+**Option 1 selected.** The larger map gives readers more room to tap their home municipality.
+The [before and after comparison](site-2026-12-12-map-green.png) shows the change from blue to green
+for zero confirmed findings. This local prototype is based on PR #2 at `8c150a9`.
 
 Run from the repository root with Python 3.
 
@@ -9,8 +10,8 @@ Run from the repository root with Python 3.
 python3 -m http.server 8792 --bind 127.0.0.1 --directory site
 ```
 
-1. [Larger map with a separate result](http://127.0.0.1:8792/?variant=1) gives the whole phone width to the map and search. Recommended for finding one municipality.
-2. [List with a locator map](http://127.0.0.1:8792/?variant=2) lets readers compare exact counts before choosing a municipality. On phones the map and long names get less room.
+1. [Larger map with a separate result](http://127.0.0.1:8792/?variant=1) gives the whole phone width to the map and search.
+2. [List with a locator map](http://127.0.0.1:8792/?variant=2) remains available for comparison.
 
 Switch with the floating arrows or Left and Right. Both options keep the current selection.
 [Without a variant](http://127.0.0.1:8792/#kommun-karta) the grid remains. The trial loads only on loopback.
@@ -24,7 +25,9 @@ or the links at the top for all municipalities. The existing agency and county f
 The colour scale counts confirmed outdated references only. The reviewed data in
 `site/data/kommuner.json` give 574 such findings and 88 misprints. Among 289 municipalities with
 source text, 84 have zero confirmed outdated references in the text examined. They can still have
-misprints. Karlstad lacks source text and has no numerical result.
+misprints. Both layouts use the agency and county treemap green (`--green-fill`) for zero on the
+map and in the key in both themes. Blue marks the selection. Hatching marks Karlstad, which
+lacks source text and has no numerical result.
 
 ## Boundary source and rebuild
 

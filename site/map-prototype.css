@@ -29,7 +29,7 @@
 .geo-tools button + button { border-top: 1px solid var(--rule); }
 .geo-tools button:disabled { color: var(--muted); opacity: .5; cursor: default; }
 .geo-tools button:enabled:hover { background: var(--tint); }
-.geo-panel [data-count="0"] { --color: #aec4cc; }
+.geo-panel [data-count="0"] { --color: var(--green-fill); }
 .geo-panel [data-count="1"] { --color: #ffcd9b; }
 .geo-panel [data-count="2"] { --color: #fa9565; }
 .geo-panel [data-count="3"] { --color: #e55136; }
