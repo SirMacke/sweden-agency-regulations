@@ -5,7 +5,7 @@ yielded publication registers and specific commencements, repeals and amendments
 No 18 c § inventory of regulations in force or equivalent current-status statement
 for the selected bases surfaced. A start date, an open-ended clause or a future
 sunset cannot rule out intervening changes. Keep these counties out of checked
-totals on this evidence. No print verification, new findings or public export.
+totals on this evidence. The [subsequent print review](county-archive-prints.md) kept all 24 leads outside the published totals.
 
 Start with [the 24 exact PDF leads](county-archive-leads.csv). Each row gives
 the designation, line in `incoming/LSTxx/candidate-links.txt`, subject, provisional

@@ -49,7 +49,9 @@ finding was published. Older date-and-number citations still need manual work.
 For the other seven counties the [archive search](county-archive-screen.md)
 covered 5,319 designations. Of those, 14 had no readable text. Reading 83
 selected texts yielded 23 preliminary candidates. These are outside the
-published totals. Each needs evidence of the applicable wording and status.
+published totals. [Direct print checks](county-archive-prints.md) verified
+24 official PDFs, including nine apparent number discrepancies in six texts.
+Each still needs evidence of the applicable wording and status.
 Municipal rules republished in a county series stay separate.
 
 We also checked the eight unresolved [Norrbotten files](norrbotten-annual.csv)
