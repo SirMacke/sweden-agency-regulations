@@ -11,7 +11,10 @@ from collections import Counter
 red = {}
 for r in csv.DictReader(open(sys.argv[2], encoding="utf-8")):
     red.setdefault(r["old_act"], r)
-rows = list(csv.DictReader(open(sys.argv[1], encoding="utf-8")))
+with open(sys.argv[1], encoding="utf-8", newline="") as src:
+    reader = csv.DictReader(src)
+    cols = (reader.fieldnames or []) + ["redirect", "occurrences"]
+    rows = list(reader)
 seen, out = Counter(), []
 for r in rows:
     if r["verdict"] in ("ok", "future") or r["context"] != "live":
@@ -25,7 +28,6 @@ for r in rows:
     out.append(r)
 for r in out:
     r["occurrences"] = seen[(r["reg"], r["cited_sfs"], r["kap"], r["par"])]
-cols = list(rows[0].keys()) + ["redirect", "occurrences"] if rows else []
 w = csv.DictWriter(sys.stdout, fieldnames=cols)
 w.writeheader()
 w.writerows(out)

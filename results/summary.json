@@ -1,5 +1,5 @@
 {
-  "candidates_not_published": 913,
+  "candidates_not_published": 914,
   "candidates_not_published_by_collection": {
     "AAFS": 2,
     "AFFS": 1,
@@ -22,7 +22,7 @@
     "KVFS": 14,
     "LIVSFS": 7,
     "LMFS": 9,
-    "LST03": 37,
+    "LST03": 38,
     "LST04": 2,
     "LST06": 46,
     "LST07": 1,
@@ -63,7 +63,7 @@
   "candidates_not_published_by_status": {
     "confirmed_not_in_findings": 4,
     "consolidation": 1,
-    "historical": 498,
+    "historical": 499,
     "misread": 32,
     "no_per_candidate_record": 6,
     "not_yet": 8,
@@ -74,7 +74,7 @@
     "unverified": 175,
     "withdrawn_after_print_check": 10
   },
-  "candidates_total": 1319,
+  "candidates_total": 1320,
   "phase1": {
     "candidates_total": 83,
     "published_by_class": {

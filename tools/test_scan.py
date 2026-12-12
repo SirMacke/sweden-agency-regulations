@@ -13,6 +13,20 @@ SCAN = Path(__file__).with_name("scan.py")
 
 
 class ScanTest(unittest.TestCase):
+    def test_candidate_header_stays_unique_even_when_first_row_is_flagged_or_missing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "redirects.csv").write_text("old_act\n")
+            fields = "reg,cited_sfs,kap,par,verdict,context"
+            for body in ("", "A,1980:100,,,actInactive,live\n"):
+                (path / "in.csv").write_text(fields + "\n" + body)
+                out = subprocess.check_output(
+                    [sys.executable, "-I", SCAN.with_name("candidates.py"),
+                     path / "in.csv", path / "redirects.csv"], text=True)
+                rows = list(csv.reader(io.StringIO(out)))
+                self.assertEqual(rows[0], fields.split(",") + ["redirect", "occurrences"])
+                self.assertEqual(len(rows), 1 + bool(body))
+
     def scan(self, text):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)

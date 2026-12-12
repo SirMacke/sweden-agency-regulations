@@ -91,3 +91,7 @@ Releases v0.2.0, v0.3.0 and v0.4.0 above were renumbered on 10 Dec to v0.1.1, v0
 ## Municipal site section
 
 GPT-6.3 Astra (high), UI trial approved by Max 11 Dec. Draft PR and composite review follow plan item 27.
+
+## County and central collection follow-up, 12 December 2026
+
+GPT-6.3 Astra (high) for source recovery, scanning and independent review. No Claude calls.

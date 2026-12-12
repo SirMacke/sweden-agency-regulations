@@ -5,8 +5,8 @@ longer in force, with every published agency finding proved in Lean 4. Built on 
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked
-(3,283 regulations, 19,764 citations). They contain
+Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked at least in part
+(3,336 regulations, 19,807 citations). They contain
 **406 references to law that is no longer in force**, in 254 regulations. **256** of them are in provisions that
 still apply; the other 150 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
@@ -16,7 +16,8 @@ version differs from the printed regulation.
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
 [RAPPORT.md](RAPPORT.md) (svenska) or [REPORT.md](REPORT.md) (English).
 
-**Status: pilot, Phase 2 complete, municipal review complete, 12 December 2026.** No lawyer has reviewed the
+**Pilot with partial coverage, 12 December 2026.** Seven county boards and six central collections are still
+outside the published counts. A red or green box can cover just part of a collection. No lawyer has reviewed the
 results, and no agency or municipality has been contacted.
 
 ## Municipalities
@@ -55,11 +56,13 @@ no Lean proofs and are excluded from agency and county totals. Coverage is parti
 
 | | Collections |
 |---|---|
-| Checked | 78, including 14 county boards (some only in part; see the "Alla samlingar" tab on the page) |
-| Skipped | AGVFS (robots.txt disallows the printed regulations, and lagar has only metadata) |
-| Waiting for a browser | SKOLFS (in-force status not established) |
-| No list online | the county boards 05, 09, 18, 19, 20, 23 and 25 (not checked) |
-| Not yet checked | FRAFS and UBMFS (no register found), DMYFS and MTTAFS (from 2027) |
+| At least partly checked | 63 central collections, the Riksdag and 14 of 21 county boards |
+| No current list located | Östergötland, Gotland, Örebro, Västmanland, Dalarna, Jämtland and Norrbotten. Their [archives](docs/collections/county-archive-screen.md) include repeals and expired rules. |
+| Missing official texts or amendment history | AGVFS and SKOLFS. [Eleven selected SKOLFS bases and 50 amendments](docs/collections/batch14-coverage.md) were checked. That selection does not establish coverage of the series. |
+| No numbered issue located | FRAFS and UBMFS. We could not verify that either series is empty. |
+| Future series | MTTAFS from 1 January 2027 and DMYFS from 2 January 2027 |
+
+See the [county breakdown](docs/collections/county-coverage.md) and [central collection checks](docs/collections/central-gaps-2026-12.md).
 
 ## What is in it
 
@@ -87,8 +90,8 @@ lake build   # check the proofs; GitHub Actions runs the same on every push
 
 Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (Phase 1) and v0.1.1–v0.1.3 are
 Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 marks the end
-of Phase 2 (all reachable agency collections), and v1.0.0 a settled method. The next milestone
-release waits until the separate municipal section is live. There is no data-only municipal release.
+of the initial agency and county review, and v1.0.0 a settled method. Coverage work continues after v0.2.0.
+The municipal section is live. There is no data-only municipal release.
 Notes are in [`docs/releases/`](docs/releases/).
 
 ## Credit

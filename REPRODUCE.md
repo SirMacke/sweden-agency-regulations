@@ -207,6 +207,10 @@ request per 1.1 s per host, User-Agent `Mozilla/5.0 (compatible; research-crawle
    python3 -I tools/archive_scan.py C
    ```
 
+   For counties with [additional texts from 12 December](docs/collections/county-coverage.md),
+   replay and verify the increment separately. A copy of the original work directory alone would
+   overwrite those additions.
+
    This copies `work/C/docs.csv`, `work/C/citations.csv` and `work/C/candidates.csv` to
    `data/citations/C-docs.csv`, `data/citations/C.csv` and `data/verified/C-candidates.csv` respectively.
 

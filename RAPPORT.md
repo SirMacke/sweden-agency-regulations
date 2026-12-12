@@ -7,7 +7,10 @@ i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
 ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstexter har inte alltid kunnat hämtas.
-Fas 2 är slutförd för de samlingar som gick att nå. Siffrorna och tabellerna i rapporten avser de publicerade fynden
+Den 12 december tillkom 53 texter från fyra län. Vi har granskat åtminstone delar av 14 av 21 länssamlingar. Sju länssamlingar och sex centrala samlingar
+står utanför totalsiffrorna. Se [täckning per län](docs/collections/county-coverage.md) och
+[underlaget för de sex centrala samlingarna](docs/collections/central-gaps-2026-12.md).
+Siffrorna och tabellerna i rapporten avser de publicerade fynden
 för myndigheter och länsstyrelser, inte den separata kommungranskningen. Kort version på engelska: [REPORT.md](REPORT.md). Så
 återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
@@ -32,7 +35,7 @@ Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
 - **48 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 37, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8, SKVFS 70. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 1, 12FS 0, 14FS 6, 03FS 38, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8, SKVFS 70. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -106,13 +109,13 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | FKFS | Försäkringskassan | 146 (föregångaren RFFS ingår inte) | lagar, avgränsning efter myndighetens regelförteckning enligt 18 c § (februari 2026) |
 | ÅFS | Åklagarmyndigheten | 22 | aklagare.se |
 | 01FS | Länsstyrelsen i Stockholms län | 32 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Ändringar 2025–2026 har sökts. | lansstyrelsen.se, tryckta författningar och regelförteckning |
-| 12FS | Länsstyrelsen i Skåne län | 15 av 59 identifierade grundförfattningar (11FS och 12FS) i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning |
+| 12FS | Länsstyrelsen i Skåne län | 59 av 59 identifierade grundförfattningar (11FS och 12FS) i regelförteckningen per den 31 december 2025. Minst två tidsbegränsade förbud hade redan löpt ut vid förteckningens datum. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | 14FS | Länsstyrelsen i Västra Götalands län | 239 grundförfattningar i regelförteckningen per den 31 december 2025 efter avdrag för senare upphävanden enligt registret; en ändringsförfattning (14FS 2005:95) kunde inte läsas. | lansstyrelsen.se, tryckta författningar och regelförteckning och senare register i XLSX-format |
-| 03FS | Länsstyrelsen i Uppsala län | 46 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 03FS | Länsstyrelsen i Uppsala län | 50 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. Två äldre kungörelser lästes med OCR. En motstridig ortsuppgift återstår att utreda. | lansstyrelsen.se, Naturvårdsverket och lagar |
 | 04FS | Länsstyrelsen i Södermanlands län | 50 av 53 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 176 naturvårdsbeslut utelämnades. Två ändringstexter saknas. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
 | 06FS | Länsstyrelsen i Jönköpings län | 51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
-| 07FS | Länsstyrelsen i Kronobergs län | 12 av 15 grundförfattningar i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
-| 08FS | Länsstyrelsen i Kalmars län | 59 av 147 grundförfattningar i regelförteckningen per den 31 december 2025, inklusive äldre beteckningar. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 07FS | Länsstyrelsen i Kronobergs län | 15 av 15 grundförfattningar i regelförteckningen per den 31 december 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
+| 08FS | Länsstyrelsen i Kalmars län | 61 av 147 grundförfattningar i regelförteckningen per den 31 december 2025, inklusive äldre beteckningar. | lansstyrelsen.se, tryckta författningar och regelförteckning; enstaka äldre texter från lagar |
 | 10FS | Länsstyrelsen i Blekinge län | 13 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; ett naturvårdsbeslut utelämnades. Vissa årsvisa regler avser 2025. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | 13FS | Länsstyrelsen i Hallands län | 68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad. | lansstyrelsen.se, tryckta författningar och regelförteckning |
 | 17FS | Länsstyrelsen i Värmlands län | 47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst. | lansstyrelsen.se, tryckta författningar och regelförteckning |
@@ -127,20 +130,21 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | SJVFS | Statens jordbruksverk | 201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår. | jordbruksverket.se och jvdoc.sharepoint.com, tryckta texter hämtade i webbläsare |
 | SKVFS | Skatteverket (inklusive RSFS) | 301 av 318 grundförfattningar i regelförteckningen per den 1 januari 2026; 18 författningar från 2026 har inte lästs. | skatteverket.se, tryckta PDF:er hämtade i webbläsare och via web.archive.org (arkiverade kopior av Skatteverkets egna PDF:er); vissa äldre texter lästes som myndighetens webbtext |
 
-Sammanlagt 3 283 föreskrifter med 19 764 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 och 1 516 i omgång 15–17 samt 1 587 i omgång 18–19) och 1 317 kandidater från skannern.
+Sammanlagt 3 336 föreskrifter med 19 807 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 och 1 516 i omgång 15–17 samt 1 587 i omgång 18–19 och 43 vid kompletteringen den 12 december) och 1 318 kandidater från skannern.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 319 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 320 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS har ännu inte granskats. Där innehåller lagar bara metadata, och robots.txt tillåter inte
 hämtning av de tryckta föreskrifterna. Jordbruksverkets tryckta föreskrifter kunde i omgång 17 hämtas via webbläsare.
-SKOLFS hoppades över eftersom det inte gick att fastställa
-vilka föreskrifter som gäller. Tio föreskrifter med möjliga fynd väntar på kontroll i webbläsare. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
+I [omgång 14](docs/collections/batch14-coverage.md) kontrollerades elva utvalda grundförfattningar i SKOLFS
+och alla 50 förtecknade ändringar. Inga fynd kvarstod. Urvalet räknas inte in i totalen eftersom återstoden av
+registret och ändringarna ännu inte har stämts av. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
 inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
 
-Texten som lästes är den gällande lydelsen: myndighetens konsoliderade version om den täcker den senaste ändringen,
+Vi läste myndighetens konsoliderade version när den täckte den senaste ändringen,
 annars grundförfattningen följd av tillgängliga ändringsförfattningar. För länssamlingarna är underlaget
 avgränsat till den senast funna regelförteckningen; dess datum och kända luckor anges i tabellen och i
 [docs/collections/](docs/collections/). Där förteckningen är äldre än ungefär två år (06FS, 13FS) publiceras
@@ -829,7 +833,7 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 78 av 91 samlingar är granskade, vissa bara delvis. AGVFS och SKOLFS har ännu inte granskats (se ovan).
+- 78 av 91 samlingar har granskats åtminstone delvis. AGVFS och det begränsade urvalet i SKOLFS ingår inte i totalen.
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och

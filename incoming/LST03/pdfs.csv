@@ -1,0 +1,5 @@
+reg,file_role,source_url,sha256,bytes
+03FS 1981:45,base,https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042986,3ce5db70923d6acd95d163dbe1f3bcfa512a04a2981167bc76fe7044830d4d28,24905
+03FS 1990:1,base,https://geodata.naturvardsverket.se/handlingar/rest/dokument/1044245,d9cf72b361c935f512bd2cb9dc3ab0a9ebc554d41ce3ec22275a52c74bb7a03e,27331
+CLK 1973 B nr. 40,base,https://geodata.naturvardsverket.se/handlingar/rest/dokument/1044257,b43b12da96b7e7f856e3210bef980f49f6096521df6a91dafb6cc299fb26bd00,1756440
+CLK 1974 B nr. 23,base,https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046179,7c6731dd917f466de38b6d27e4554aa6f9641c9d630db9a61b05be1b28f17dc6,819784

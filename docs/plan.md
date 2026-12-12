@@ -161,10 +161,18 @@ hand will cost more than the scan itself.
    municipal findings and separate totals. Send a draft PR with one captioned BEFORE/AFTER composite at desktop
    and one phone width. Number options in the composite if offered. Max reviews the draft before merge or deploy.
 
-28. **Municipal map design (Max, 12 Dec):** option 1 in draft PR #3, with the larger searchable map and the
+28. **Municipal map design (Max, 12 Dec):** option 1 in PR #3, with the larger searchable map and the
    exact red and green from the agency and county treemaps, is the selected design. Keep the three review
    states, the exact counts on selection, and hatching for missing source text. The approved comparison is
-   in [draft PR #3](https://github.com/SirMacke/sweden-agency-regulations/pull/3) at `bd5978b`.
+   in [PR #3](https://github.com/SirMacke/sweden-agency-regulations/pull/3) at `bd5978b`.
+
+   The approved map went live through PRs #3 and #2 at `57e6ab1`. The no-data-only-release decision stands.
+
+29. **Coverage follow-up (12 Dec).** The initial review left gaps in both the
+   [county lists](collections/county-coverage.md) and [central collections](collections/central-gaps-2026-12.md).
+   Track the number of texts read separately from the number of collections touched.
+   Annual publication archives alone do not establish which rules still apply.
+   The municipal figures remain separate. Max selected GPT-6.3 Astra at high effort for this thread and its delegates.
 
 ## Backlog (ideas only, not started)
 

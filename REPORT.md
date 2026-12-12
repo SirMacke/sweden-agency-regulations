@@ -5,10 +5,12 @@ finding with its note. No lawyer has reviewed the page or the data, and no agenc
 
 It covers Phase 1 (three collections, texts fetched on 9 December 2026) and Phase 2 batches 1–19 (eight
 collections each in batches 1–3, seven in batch 4, ten in batch 5, twelve in batch 6, three in batch 7, five in
-batch 8, three each in batches 9 and 10 two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, SJVFS in
+batch 8, three each in batches 9 and 10, two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, SJVFS in
 batch 17 and SKVFS in batches 18–19; batch 14, SKOLFS, gave no findings), with TSFS checked between batches 5 and 6. Batches
 7–10 are the county boards' collections, checked against dated lists of regulations in force, often with large
-gaps. Phase 2 is complete for the collections that could be reached. The figures and tables in this report
+gaps. We have checked at least part of 14 of 21 county collections. Seven county boards and six central
+collections remain outside the totals. See the [county breakdown](docs/collections/county-coverage.md)
+and [central collection checks](docs/collections/central-gaps-2026-12.md). The figures and tables in this report
 refer to the published agency and county-board results, not the separate municipal audit.
 
 ## Municipal progress (11 December 2026)
@@ -33,7 +35,7 @@ below. See [municipal audit summary](docs/municipal-summary.md).
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   published Phase 2 finding was withdrawn.
-- Candidates reviewed: 1,317 from the scanner and two found by hand (counts per collection in
+- Candidates reviewed: 1,318 from the scanner and two found by hand (counts per collection in
   [RAPPORT.md](RAPPORT.md)). Unpublished candidates include transitional provisions, provisions already amended, references
   redirected by a rule in SFS, law that enters into force after 28 October 2026 and items still awaiting
   verification.
@@ -249,13 +251,13 @@ amendment.
 | FKFS | Försäkringskassan | 146 (the older RFFS series is not included) | lagar, filtered by the agency's 18 c § register (February 2026) |
 | ÅFS | Åklagarmyndigheten | 22 | aklagare.se |
 | 01FS | Länsstyrelsen i Stockholms län (county board) | 32 of 226 01FS designations on the list as of 31 December 2024 (older designations and hard-to-read table rows not counted); amendments from 2025–2026 checked | lansstyrelsen.se, printed regulations and list |
-| 12FS | Länsstyrelsen i Skåne län | 15 of 59 base regulations (11FS and 12FS) on the list as of 31 December 2025 | lansstyrelsen.se |
+| 12FS | Länsstyrelsen i Skåne län | 59 of 59 base regulations (11FS and 12FS) on the list as of 31 December 2025. At least two listed restrictions had already expired. | lansstyrelsen.se |
 | 14FS | Länsstyrelsen i Västra Götalands län | 239 base regulations on the list as of 31 December 2025, less later repeals in the register; one amendment (14FS 2005:95) could not be read | lansstyrelsen.se, printed regulations, list and XLSX register |
-| 03FS | Länsstyrelsen i Uppsala län | 46 of 55 on the undated list posted on 6 February 2025 | lansstyrelsen.se; a few older texts from lagar |
+| 03FS | Länsstyrelsen i Uppsala län | 50 of 55 on the undated list posted on 6 February 2025 | lansstyrelsen.se, Naturvårdsverket and lagar |
 | 04FS | Länsstyrelsen i Södermanlands län | 50 of 53 selected on the list as of 31 December 2025 (176 nature-protection decisions left out); two amendment texts missing | lansstyrelsen.se; a few older texts from lagar |
 | 06FS | Länsstyrelsen i Jönköpings län | 51 of 79 on the older list as of 31 December 2019; current status not verified, so no findings published | lansstyrelsen.se |
-| 07FS | Länsstyrelsen i Kronobergs län | 12 of 15 on the list as of 31 December 2025 | lansstyrelsen.se; a few older texts from lagar |
-| 08FS | Länsstyrelsen i Kalmar län | 59 of 147 on the list as of 31 December 2025, including older designations | lansstyrelsen.se; a few older texts from lagar |
+| 07FS | Länsstyrelsen i Kronobergs län | 15 of 15 on the list as of 31 December 2025 | lansstyrelsen.se; a few older texts from lagar |
+| 08FS | Länsstyrelsen i Kalmar län | 61 of 147 on the list as of 31 December 2025, including older designations | lansstyrelsen.se; a few older texts from lagar |
 | 10FS | Länsstyrelsen i Blekinge län | 13 selected on the list as of 31 December 2025 (one nature-protection decision left out) | lansstyrelsen.se |
 | 13FS | Länsstyrelsen i Hallands län | 68 of 101 selected designations on the older list as of 31 December 2020; current status not verified | lansstyrelsen.se |
 | 17FS | Länsstyrelsen i Värmlands län | 47 of 75 selected on the list as of 1 January 2026 (12 read by machine OCR from scans fetched in a browser), less two later repeals | lansstyrelsen.se |
@@ -270,25 +272,26 @@ amendment.
 | SJVFS | Statens jordbruksverk | 201 base regulations in the register as of 30 June 2026 (ten read in part by OCR); amendments through September 2026 screened | jordbruksverket.se, printed issues fetched in a browser |
 | SKVFS | Skatteverket (with the older RSFS series) | 301 of 318 base regulations in the register as of 1 January 2026, with every listed amendment; the 18 issues from 2026 not read | 17 printed PDFs fetched in a browser; 284 from web.archive.org snapshots of Skatteverket's own PDFs |
 
-3,283 regulations in all, with 19,764 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
+3,336 regulations in all, with 19,807 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
 1,398, 1,758, 430, 485, 223, 402, 401, 251 and 81 in Phase 2 batches 1–13; 2,158 in TSFS; 64 more after the scanner
-fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; 1,516 in batch 17, SJVFS; and 1,587 in batches 18–19, SKVFS). Those fixes (context of a citation, a number that belongs to a different act than the one
-named, and bare "SFS" numbers) gave 89 more candidates, of which 7 findings and 3 misprints are published. The text read is the current wording: the agency's
-consolidated version if it covers the latest amendment, otherwise the base regulation followed by every amending
-regulation.
+fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; 1,516 in batch 17, SJVFS; and 1,587 in batches 18–19, SKVFS, plus 43 in the 12 December county follow-up). Those fixes (context of a citation, a number that belongs to a different act than the one
+named, and bare "SFS" numbers) gave 89 more candidates, of which 7 findings and 3 misprints are published.
+Where available, we read a consolidation covering the latest amendment or the base regulation with its amendments.
+Some collections lack texts or have older registers. Their results describe the material examined.
 For the county boards the scope is the latest list of regulations in force that could be found (18 c §
 förordningen (1976:725)); its date and the known gaps are in the table and in [docs/collections/](docs/collections/).
 Where the list is older than about two years (06FS, 13FS) no finding is published as current. Separate
 nature-protection registers and local traffic rules (STFS/RDT) are not covered. No list was found for 05FS, 09FS,
 18FS, 19FS, 20FS, 23FS and 25FS, and FRAFS and UBMFS have no full register to check against; these nine are not
 counted as checked.
-Texts were fetched from agency sites on 9 December 2026 (Phase 1) and 10 December 2026 (Phase 2). Batches 5 and 6 used
+The pilot began on 9 December 2026. The county follow-up on 12 December added 53 listed texts. Batches 5 and 6 used
 the lagar text collection where agency sites could not be read from the server (see Sources and credit).
 
 AGVFS is still skipped: lagar has only metadata and robots.txt disallows fetching the printed regulations.
 Jordbruksverket's printed regulations (SJVFS, batch 17) were fetched in a browser, because the PDF host's robots.txt
-disallows fetching them from the server. SKOLFS was also skipped because in-force status could not be established; 11 regulations
-with potential findings await browser checks. Skatteverket's firewall blocks automated requests, and also blocked the browser after a few dozen pages, so SKVFS
+disallows fetching them from the server. The [SKOLFS follow-up](docs/collections/batch14-coverage.md) checked
+11 selected bases and all 50 listed amendments. No candidate survived. The rest of the register still needs
+reconciliation, so this targeted check is excluded from the totals. Skatteverket's firewall blocks automated requests, and also blocked the browser after a few dozen pages, so SKVFS
 (batches 18–19) was read from 17 printed PDFs fetched in a browser and from web.archive.org copies of Skatteverket's
 own PDFs (snapshot address and date recorded for each); copies on other sites were not used as evidence. KKVFS and PTSFS (batch 12) and BOLFS (batch 13) were read from texts fetched in a
 browser, because the sites block automated requests (see
@@ -356,7 +359,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** 78 collections out of 91, some only partially. AGVFS and SKOLFS were skipped (see above), and in
+- **A pilot.** 78 collections out of 91, some only partially. AGVFS and the targeted SKOLFS sample are outside the totals. In
   the shared HSLF-FS only Socialstyrelsen's own regulations were checked. Each finding needs to be read by someone
   at the agency before it is corrected.
 - **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
@@ -381,7 +384,7 @@ is not the intended act, and a consolidation difference is about which text is r
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).
-- Phase 2 is complete for reachable collections. This report includes batches 1–19 and TSFS; the municipal
+- Coverage is partial. This report includes the initial batches 1–19 and TSFS. The municipal
   audit has its own map and second-reviewed records.
   Time and usage per phase: `docs/usage-log.md`.
 
