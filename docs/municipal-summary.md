@@ -1,6 +1,6 @@
 # Municipal audit — first-pass coverage and completed independent reviews (2026-12-11)
 
-**Internal decision basis; not a publication or a legal opinion.** All 290 municipalities have been investigated;
+**This review is not a legal opinion.** The initial batches covered all 290 municipalities and
 276 yielded at least one source document. The 782 examined files include adopted text, candidate editions held for
 currency, annexes and some HTML; they are not a count of distinct current normative instruments. All M0–M10
 candidate dispositions below come from the final independent review files, not the first-pass estimates.
@@ -20,8 +20,8 @@ candidate dispositions below come from the final independent review files, not t
 | M10 | 28 | 27 | 65 | 249 | 46 | 3 | 182 | 18 |
 | **Total** | 290 | 276 | 782 | 1751 | 539 | 84 | 895 | 233 |
 
-539 confirmed live references across 194 municipalities and 84 literal misprints are ready for the next
-publication stage; all confirmed findings are live, none legacy. Other exclusions are 225 historical/non-operative,
+The baseline includes 539 confirmed live references across 194 municipalities and 84 literal misprints.
+There are no legacy findings. Other exclusions are 225 historical/non-operative,
 six misreads or duplicates, one redirected and one superseded. A key is a municipal regulation and cited SFS
 act/section combination, not every occurrence. Separate municipal adoptions of a shared text count separately.
 
@@ -55,7 +55,7 @@ Before B4, no document obtained for: Lidingö, Trosa, Linköping, Karlskrona, St
 Other municipalities have partial coverage, unresolved dates/adoption chains or HTML-only source material. The
 per-batch coverage reports and [browser queue](browser-queue.md) identify concrete missing documents.
 
-## Before publication
+## Publication scope and remaining holds
 
 - D5 remains open: later transfers into miljöbalken under 2026:507 and the reach of 3 § 1998:811. Hold these items.
 - Reused section numbers remain outside the absent-section scope. Some future provisions are incorrectly indexed as
@@ -64,7 +64,7 @@ per-batch coverage reports and [browser queue](browser-queue.md) identify concre
   Dated Skaraborg annexes and informational guidance account for substantial first-pass reductions. A present-tense
   list of applicable law can still count, but should be flagged separately from operative requirements.
 - M10 has six corrected print locations in `data/kommun/print_corrections_M10.csv`, overriding the first-pass
-  page pointer by ID; retain original evidence and use the corrected pointer on import.
-- GPT-6.3 Astra (high) drafts the municipal site section under [plan item 27](plan.md). Max approves the
-  composite before merge and deployment. The final verdicts document partial coverage and supply the separate
-  municipal totals.
+  page pointer by ID. The site uses the corrected pointers and retains the original evidence in the repository.
+- The [municipal map](review/municipal-map.md) uses the reconciled totals. Its 574 findings and 88 misprints
+  have passed independent second review. Held and excluded records stay off the site. The municipal results
+  have no Lean proofs and do not enter agency or county totals. See the [rebuild steps](../REPRODUCE.md).

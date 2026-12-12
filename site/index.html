@@ -175,10 +175,10 @@
     #sel { margin-top: .6rem; max-width: 50rem; }
     #sel:empty { margin: 0; }   /* stays in the layout: it is a live region */
 
-    /* Each municipality has one equal cell. Zero means no confirmed finding in the available text. */
-    #kommun-karta { margin-top: 1.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+    /* Municipal overview and grid fallback when boundaries are unavailable. */
+    #kommun-karta { scroll-margin-top: .5rem; margin-top: 1.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
     .municipal-head { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; align-items: baseline; font-size: 1rem; }
-    .municipal-head h2 { font-size: 1rem; }
+    .municipal-head h2 { font-size: 1.625rem; }
     .municipal-head a:first-of-type { margin-left: auto; }
     #municipal-key { max-width: none; }
     #municipal-grid { --cols: 10; margin-top: .75rem; }
@@ -366,6 +366,7 @@
     .foot p { max-width: 50rem; }
     .foot p + p { margin-top: .75rem; }
   </style>
+  <link id="municipal-css" rel="stylesheet" href="./municipal-map.css">
 </head>
 <body>
   <!-- Every text on the page comes from I18N in the script below. The Swedish in this markup (title, heading,
@@ -374,7 +375,7 @@
     <div class="top">
       <nav data-t-label="navLabel">
         <a href="#fynd" data-t="navFindings">Fynd</a>
-        <a href="#kommuner" data-t="municipalities" hidden>Kommuner</a>
+        <a href="#kommun-karta" data-t="municipalities" hidden>Kommuner</a>
         <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md" data-t="navReproduce">Återskapa</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
@@ -502,6 +503,7 @@
         municipalTitle: "Kommunala föreskrifter",
         municipalHeading: "Kommuner ({total})",
         municipalCoverage: "Källtext finns för {covered} av {total} kommuner. För {missing} saknas källtext.",
+        municipalZero: "Noll gäller bara granskade texter.",
         municipalKey: "Varje ruta visar antalet fynd i en kommun, från A till Ö. Välj en ruta för att se resultatet.",
         municipalExpand: "Visa alla {total} kommuner",
         municipalFold: "Visa färre kommuner",
@@ -643,6 +645,7 @@
         municipalTitle: "Municipal regulations",
         municipalHeading: "Municipalities ({total})",
         municipalCoverage: "Source text is available for {covered} of {total} municipalities. No text was available for {missing}.",
+        municipalZero: "Zero applies only to the texts reviewed.",
         municipalKey: "Each box shows the finding count for one municipality in Swedish alphabetical order. Select a box to see results.",
         municipalExpand: "Show all {total} municipalities",
         municipalFold: "Show fewer municipalities",
@@ -1307,7 +1310,7 @@
     }
 
     // Municipalities have their own coverage, filters and totals. No entries in the agency treemap.
-    function setupMunicipal({municipalities, records}) {
+    function setupMunicipal({municipalities, records}, geography) {
       const places = municipalities.map(m => ({...m, live: 0, typos: 0})).sort((a, b) => a.name.localeCompare(b.name, "sv"));
       const byCode = new Map(places.map(m => [m.kommunkod, m]));
       let live = 0;
@@ -1320,8 +1323,7 @@
         a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true}));
       D.municipal = {places, records, byCode, live, typos: records.length - live};
       SECTIONS.splice(SECTIONS.indexOf("metod"), 0, "kommuner");
-      document.querySelector('nav a[href="#kommuner"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
-      const grid = $("municipal-grid"), toggle = $("municipal-toggle");
+      document.querySelector('nav a[href="#kommun-karta"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
       const select = (code, kind) => {
         $("m-place").value = code;
         $("m-kind").value = kind;
@@ -1337,6 +1339,22 @@
       });
       $("municipal-filters").addEventListener("submit", e => e.preventDefault());
       $("municipal-filters").addEventListener("input", () => { pageOf.kommuner = 1; municipalResults(); });
+      if (geography) {
+        try {
+          if (!$("municipal-css").sheet?.cssRules.length) throw Error("Missing municipal map styles");
+          const [{mount}, shapes] = geography;
+          D.municipal.relabelMap = mount({shapes, places, select, $, h, t, tipAt, municipalCounts});
+          $("municipal-grid").hidden = $("municipal-toggle").hidden = true;
+          return;
+        } catch (err) {
+          console.warn("Using municipal grid", err);
+        }
+      }
+      setupMunicipalGrid(places, select);
+    }
+
+    function setupMunicipalGrid(places, select) {
+      const grid = $("municipal-grid"), toggle = $("municipal-toggle");
       toggle.addEventListener("click", () => {
         const folded = grid.classList.toggle("folded");
         toggle.setAttribute("aria-expanded", String(!folded));
@@ -1393,14 +1411,14 @@
     const municipalCounts = m => !m.source ? t("municipalMissing") :
       t("headAll", {n: m.live}) + " · " + t("municipalTypos", {n: m.typos});
     function municipalLabels() {
-      const {places, live, typos} = D.municipal;
+      const {places, live, typos, relabelMap} = D.municipal;
       const total = places.length, missing = places.filter(m => !m.source);
       $("municipal-heading").textContent = t("municipalHeading", {total});
       $("municipal-live").textContent = t("headAll", {n: live});
       $("municipal-typos").textContent = t("municipalTypos", {n: typos});
       const coverage = t("municipalCoverage", {total, covered: total - missing.length,
         missing: missing.map(m => m.name).join(", ")});
-      $("municipal-key").textContent = coverage + " " + t("municipalKey");
+      $("municipal-key").textContent = coverage + " " + t(relabelMap ? "municipalZero" : "municipalKey");
       $("municipal-limit").textContent = coverage + " " + t("municipalLimit");
       $("municipal-toggle").textContent = t($("municipal-grid").classList.contains("folded")
         ? "municipalExpand" : "municipalFold", {total});
@@ -1410,7 +1428,7 @@
       const cells = $("municipal-grid").querySelectorAll("button");
       $("m-place").replaceChildren(new Option(t("municipalAll"), ""), ...places.map((m, i) => {
         const label = m.name + " · " + municipalCounts(m);
-        cells[i].setAttribute("aria-label", label);
+        cells[i]?.setAttribute("aria-label", label);
         return new Option(label, m.kommunkod);
       }));
       $("m-kind").replaceChildren(new Option(t("headAll", {n: live}), "live"),
@@ -1418,6 +1436,7 @@
       $("m-kind").value = kind;
       $("m-place").value = place;
       municipalResults();
+      relabelMap?.();
     }
 
     const municipalReg = r => t(r.reg.startsWith("avfall-") ? "bilaga" : r.reg);
@@ -1568,11 +1587,14 @@
     async function main() {
       controls();
       render();
-      const [collections, found, s, municipal] = await Promise.all([
+      const [collections, found, s, municipal, geography] = await Promise.all([
         load("collections"), load("findings"), load("summary"), load("kommuner").catch(err => {
           $("kommun-karta").hidden = false;
           $("kommun-karta").replaceChildren(h("p.note", t("loadError", {error: err.message})));
           console.error(err);
+        }),
+        Promise.all([import("./municipal-map.js"), load("municipal-map")]).catch(err => {
+          console.warn("Using municipal grid", err);
         })
       ]);
       D = {collections, findings: found.findings, typos: found.typos, diffs: found.consolidation_diffs, s};
@@ -1582,10 +1604,11 @@
       // A finding with no end date to state starts open: its note has to explain.
       state.open = new Set(D.findings.filter(r => !r.repealed).map(r => r.id));
       map = treemap(collections, pick);
-      if (municipal) setupMunicipal(municipal);
+      if (municipal) setupMunicipal(municipal, geography);
       render();
       const id = decodeURIComponent(location.hash.slice(1));
       if (SECTIONS.includes(id)) goTo(id);
+      if (id === "kommun-karta") $("kommun-karta").scrollIntoView();
     }
     main().catch(err => {
       state.error = err.message;

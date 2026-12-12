@@ -161,6 +161,11 @@ hand will cost more than the scan itself.
    municipal findings and separate totals. Send a draft PR with one captioned BEFORE/AFTER composite at desktop
    and one phone width. Number options in the composite if offered. Max reviews the draft before merge or deploy.
 
+28. **Municipal map design (Max, 12 Dec):** option 1 in draft PR #3, with the larger searchable map and the
+   exact red and green from the agency and county treemaps, is the selected design. Keep the three review
+   states, the exact counts on selection, and hatching for missing source text. The approved comparison is
+   in [draft PR #3](https://github.com/SirMacke/sweden-agency-regulations/pull/3) at `bd5978b`.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

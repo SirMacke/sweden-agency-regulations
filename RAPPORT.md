@@ -18,8 +18,9 @@ Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredrik
 I den separata granskningen av avfallsföreskrifter och lokala ordningsföreskrifter har vi fått fram underlag från
 **289 av 290 kommuner** (Karlstad saknas). En oberoende andra granskning har bekräftat **574 hänvisningar till lag
 som inte längre gäller i bestämmelser som fortfarande tillämpas** och **88 felskrivningar**. Ytterligare
-**1 029 kandidater** avvaktar underlag eller bedömning. Kommunfynden finns ännu inte på webbplatsen eller i de
-publicerade Lean-bevisen och ingår inte i myndigheternas eller länsstyrelsernas totalsiffror nedan.
+**1 029 kandidater** avvaktar underlag eller bedömning. [Kommunkartan](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
+visar resultaten separat. Kommunfynden saknar Lean-bevis och ingår inte i myndigheternas eller länsstyrelsernas
+totalsiffror nedan.
 Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
 
 ## Sammanfattning

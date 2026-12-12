@@ -1,9 +1,20 @@
-# Data för pilotens statiska sida
+# Data för den statiska sidan
 
-Genereras från repots data med `python3 tools/build_site_data.py`. Inga nätverksanrop, ingen Lean-körning.
+`tools/build_site_data.py` skapar `collections.json`, `findings.json` och `summary.json` för de statliga
+författningssamlingarna. De 406 fynden har Lean-bevis. Kommunernas resultat räknas separat.
+
+`tools/build_kommun_site.py` skapar `kommuner.json` med 574 fynd och 88 felskrivningar som har granskats
+två gånger. Kommunfynden saknar Lean-bevis. För Karlstad saknas källtext. `tools/build_municipal_map.py`
+skapar `municipal-map.json` med förenklade gränser från SCB. Kartan kopplar ihop filerna via kommunkod.
+
+Se [bygginstruktionerna](https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md#municipal-site).
 Öppna sidan via en lokal statisk server, t.ex. `python3 -m http.server 8000 --bind 127.0.0.1 --directory site`.
 
-## Storlek på samlingarna
+## Historiska uppgifter om piloten
+
+Följande avsnitt gäller enbart den första etappen den 9 december 2026 (`--phase1`).
+
+### Storlek på samlingarna
 
 Kartans ytor visar uppskattat antal gällande grundförfattningar, inte antalet granskade texter.
 Alla 91 samlingar från inventeringen ingår (69 centrala, 21 län och RFS).
@@ -26,7 +37,7 @@ Endast BFS, FFFS och HSLF-FS har status `findings`; övriga är ej granskade. St
 avser endast Socialstyrelsens egen del. Fynd med SOS-id (SOSFS eller HSLF-FS) knyts därför till
 inventeringens HSLF-FS, inte en separat 92:a samling.
 
-## Fynd och summering
+### Fynd och summering
 
 `findings.json` är ett objekt med arrayerna `findings`, `typos` och `consolidation_diffs`.
 Fynden är exakt de bekräftade raderna i `data/findings.csv` med en positiv tryckt-text-kontroll
