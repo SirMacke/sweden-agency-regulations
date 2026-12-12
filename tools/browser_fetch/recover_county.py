@@ -106,6 +106,32 @@ def inspect(reg, url, fetch, download):
     return info
 
 
+def stockholm_supplement(fetch, download):
+    """Replay the individually reviewed sources, including two identical prints."""
+    import pypdfium2 as pdfium
+    for row in read_csv(ROOT / "incoming/LST01/supplement.csv"):
+        stem = "01FS-" + row["issue"].replace(":", "-")
+        file = WORK / "raw" / (stem + ".pdf")
+        url = row["url"]
+        if not url.startswith("https://www.lansstyrelsen.se/download/") or file.parent != WORK / "raw":
+            raise ValueError(url)
+        if not file.exists() and download:
+            data = fetch.pdf(url)
+            if hashlib.sha256(data).hexdigest() != row["sha256"]:
+                raise ValueError(f"{stem}: changed print, needs review")
+            file.write_bytes(data)
+            file.with_suffix(".url").write_text(url)
+        if not file.exists():
+            continue
+        if (file.with_suffix(".url").read_text() != url
+                or hashlib.sha256(file.read_bytes()).hexdigest() != row["sha256"]):
+            raise ValueError(f"{stem}: cache mismatch")
+        with pdfium.PdfDocument(file) as pdf:
+            pages = [pdf[i].get_textpage().get_text_bounded() for i in range(len(pdf))]
+        assert len(pages) == int(row["pages"])
+        (WORK / "parts" / (stem + ".txt")).write_text("\n\f\n".join(pages).replace("\r", ""))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("codes", nargs="+", choices=["01", "03", "07", "08", "12"])
@@ -147,6 +173,8 @@ def main():
                              text_kind="base+amendments" if len(parts)>1 else "base-only",
                              version_note="County register follow-up, currency pending review",
                              source_url=sources[reg]["source_url"], retrieved=date.today().isoformat()))
+    if "01" in args.codes:
+        stockholm_supplement(fetch, args.download)
     for name, rows in [("sources",list(sources.values())), ("gaps",gaps), ("docs",docs)]:
         if rows:
             write_csv(WORK / (name+".csv"), list(rows[0]), rows)

@@ -18,6 +18,9 @@ DATES = {"01": "2024-12-31", "03": "undated (posted 2025-02-06)", "08": "2025-12
 SWAP = {"01FS 1978:197": "01FS 1978:566", "01FS 1978:566": "01FS 1978:197"}
 # Printed first pages checked individually where the PDF text misreads the prefix.
 CHECKED = {*SWAP, "01FS 1979:88", "01FS 1981:132", "01FS 1994:20", "08FS 1995:15", "08FS 1999:60"}
+# Three amendment rows wrap over page breaks in 01FS 2025:1.
+EXTRA = {"01FS 2001:74": ["01FS 2016:39"], "01FS 2001:138": ["01FS 2016:12", "01FS 2022:11"]}
+ADDED = {"01FS 2002:558": "-0", "01FS 2015:35": "-consolidated"}
 
 
 def read(path):
@@ -69,21 +72,29 @@ def prepare(code, out):
     prior = {r["reg"] for r in read(ROOT / f"data/citations/LST{code}-docs.csv")
              if not r["version_note"].startswith("County follow-up")}
     ocr = bulletin_text() if code == "03" else {}
-    for row in rows:
+    # Keep the first pass in its original order, then add the two resolved entries.
+    for row in sorted(rows, key=lambda r: r["reg"] in ADDED):
         reg = row["reg"]
         if reg in prior:
             continue
-        parts = [reg] + sorted(filter(None, row["amendments"].split("; ")),
-                               key=lambda r: tuple(map(int, re.findall(r"\d+", r)[-2:])))
+        amendments = [*filter(None, row["amendments"].split("; ")), *EXTRA.get(reg, [])]
+        consolidated = reg == "01FS 2015:35"
+        parts = [reg] + ([] if consolidated else sorted(amendments,
+                         key=lambda r: tuple(map(int, re.findall(r"\d+", r)[-2:]))))
         failed, texts, evidence = [], [], []
         for part in parts:
-            name = stem(SWAP.get(part, part))
+            name = stem(SWAP.get(part, part)) + ADDED.get(part, "")
             pdf = WORK / "raw" / (name + ".pdf")
             if not pdf.exists():
                 failed.append(part)
                 continue
             url = pdf.with_suffix(".url").read_text()
-            body = (WORK / "parts" / (name+".txt")).read_text()
+            body = (WORK / "parts" / (name+".txt")).read_text().replace("\x02", "")
+            if part in ("01FS 1988:24", "01FS 1990:9"):
+                # Both page 2 prints show the number unbroken.
+                body = body.replace("(1961 :568)", "(1961:568)")
+            if consolidated and "senast ändrad genom 01FS 2022:34" not in body:
+                raise ValueError(f"{reg}: verify consolidation")
             evidence.append(dict(reg=reg, file_role="base" if reg == part else part,
                                  source_url=url, sha256=hashlib.sha256(pdf.read_bytes()).hexdigest(),
                                  bytes=pdf.stat().st_size))
@@ -116,7 +127,9 @@ def prepare(code, out):
             raise ValueError(f"{reg}: check NUL characters")
         (out / file).write_text("\n".join(s.rstrip() for s in text.split("\n"))+"\n")
         note = "County follow-up, list " + DATES[code]
-        note += "; " + (row["amendments"] or "no amendments listed")
+        note += "; " + ("; ".join(amendments) or "no amendments listed")
+        if consolidated:
+            note += "; official consolidation through 01FS 2022:34"
         if reg.startswith("CLK "):
             note += "; Swedish OCR of printed bulletin"
         if reg in SWAP:
@@ -124,7 +137,7 @@ def prepare(code, out):
         title = {"CLK 1973 B nr. 40": "Skyddsområde för Olands kommuns grundvattentäkt på Fresta 4:2 i Alunda",
                  "CLK 1974 B nr. 23": "Skyddsområden för Tierps kommuns grundvattentäkter i Västlandsåsen och vid Finnerånger"}
         docs.append(dict(reg=reg, title=title.get(reg, row["title"].strip()), text_file=file,
-                         text_kind="base+amendments" if len(parts)>1 else "base-only",
+                         text_kind="consolidated" if consolidated else ("base+amendments" if len(parts)>1 else "base-only"),
                          version_note=note, source_url=evidence[0]["source_url"], retrieved="2026-12-12"))
         sources.extend(evidence)
     assert len(docs) + len(gaps) + len(prior) == len(rows)
