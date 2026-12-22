@@ -13,13 +13,14 @@ collections remain outside the totals. See the [county breakdown](docs/collectio
 and [central collection checks](docs/collections/central-gaps-2026-12.md). The figures and tables in this report
 refer to the published agency and county-board results, not the separate municipal audit.
 
-## Municipal progress (11 December 2026)
+## Municipal proofs (22 December 2026)
 
 The separate audit of local waste and public-order regulations has obtained source text from **289 of 290 municipalities**
 (Karlstad is missing). Independent second review has confirmed **574 live references** and **88 misprints**; another
 **1,029 candidates remain held**. The [municipal section](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-shows the reviewed results separately. They have no Lean proofs and are excluded from the agency and county totals
-below. See [municipal audit summary](docs/municipal-summary.md).
+shows the reviewed results separately. Lean checks 398 references to repealed acts or ordinances and 159 to missing sections.
+The [municipal register](results/municipal.csv) marks 17 as unproved because the quotation leaves the edition
+uncertain. All municipal results are excluded from the agency and county totals below. See [municipal audit summary](docs/municipal-summary.md).
 
 ## Summary
 

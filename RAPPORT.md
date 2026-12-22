@@ -16,14 +16,16 @@ för myndigheter och länsstyrelser, inte den separata kommungranskningen. Kort 
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
 
-## Kommuner – lägesbild den 11 december 2026
+## Kommuner – lägesbild den 22 december 2026
 
 I den separata granskningen av avfallsföreskrifter och lokala ordningsföreskrifter har vi fått fram underlag från
 **289 av 290 kommuner** (Karlstad saknas). En oberoende andra granskning har bekräftat **574 hänvisningar till lag
 som inte längre gäller i bestämmelser som fortfarande tillämpas** och **88 felskrivningar**. Ytterligare
 **1 029 kandidater** avvaktar underlag eller bedömning. [Kommunkartan](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-visar resultaten separat. Kommunfynden saknar Lean-bevis och ingår inte i myndigheternas eller länsstyrelsernas
-totalsiffror nedan.
+visar resultaten separat. Lean har kontrollerat 398 hänvisningar till upphävda författningar och 159 till
+paragrafer som saknas i SFS-underlaget. För 17 fynd kan citatet ensamt inte avgöra vilken författning som
+avses. Dessa står som ”unproved” i [kommunregistret](results/municipal.csv). Kommunfynden ingår inte i
+myndigheternas eller länsstyrelsernas totalsiffror nedan.
 Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
 
 ## Sammanfattning

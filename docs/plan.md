@@ -174,6 +174,11 @@ hand will cost more than the scan itself.
    Annual publication archives alone do not establish which rules still apply.
    The municipal figures remain separate. Max selected GPT-6.3 Astra at high effort for this thread and its delegates.
 
+30. **Municipal milestone (Max, 22 Dec).** Publish [v0.3.0](releases/v0.3.0.md) with the map and
+   [proof register](../results/municipal.csv). Of 574 reviewed findings, 557 have proofs and 17 remain
+   marked as unproved. Keep agency totals separate. On 4 January 2027 revisit the two new series,
+   KBVFS 2026:1 and newly available county registers.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

@@ -21,6 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check municipal records against proof IDs
+        run: python3 -I tools/test_kommun_lean.py
+
       - name: Install elan
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
@@ -33,4 +36,6 @@ jobs:
           key: lake-${{ runner.os }}-${{ hashFiles('lake-manifest.json', 'lean-toolchain') }}
 
       - name: Build and verify Lean modules
-        run: MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build
+        env:
+          LEAN_NUM_THREADS: "1"
+        run: MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build AgencyLaw

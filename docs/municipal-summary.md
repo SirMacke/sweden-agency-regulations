@@ -66,5 +66,31 @@ per-batch coverage reports and [browser queue](browser-queue.md) identify concre
 - M10 has six corrected print locations in `data/kommun/print_corrections_M10.csv`, overriding the first-pass
   page pointer by ID. The site uses the corrected pointers and retains the original evidence in the repository.
 - The [municipal map](review/municipal-map.md) uses the reconciled totals. Its 574 findings and 88 misprints
-  have passed independent second review. Held and excluded records stay off the site. The municipal results
-  have no Lean proofs and do not enter agency or county totals. See the [rebuild steps](../REPRODUCE.md).
+  have passed independent second review. Held and excluded records stay off the site. Municipal results stay separate from agency and county totals. See the [rebuild steps](../REPRODUCE.md).
+
+## Lean verification, 22 December 2026
+
+The [register](../results/municipal.csv) contains one row per confirmed municipal finding.
+It preserves reviewed status for all 574, with a separate column for proof status.
+
+| Target in the pinned SFS data | Reviewed | Lean verified | Without proof |
+|---|---:|---:|---:|
+| Repealed act or ordinance | 400 | 398 | 2 |
+| Missing section | 174 | 159 | 15 |
+| Total | 574 | 557 | 17 |
+
+The [municipal checker](../AgencyLaw/Municipal/Check.lean) reuses the agency check and Gustav Fredrikson's
+SFS evidence. It matches the literal citation to the catalogue key. For missing sections it also checks
+the printed chapter and section marker, including the range 3 a–c §§. Five printed number variants and
+two independently reviewed name mappings covering seven references are documented in the
+[quotation review](municipal-quote-review.md). The expansion of a name to an SFS number is an editorial input.
+The same applies to reading “samma förordning” as pointing to the preceding sentence.
+
+For 15 findings a different passage identifies an edition of avfallsförordningen. That alone cannot
+establish which edition the passage under review cites. In Degerfors two ordinances share the quoted title.
+In Borås the printed number contains a letter. All 17 retain a source link and are marked on the site.
+The 88 misprints and 1,029 held candidates sit outside the proof set.
+
+Lean checks the supplied excerpts and the SFS snapshot dated 28 October 2026. Reading the PDF,
+confirming adoption and applying transitional law remain review tasks. The proofs do not establish the
+legal effect of a local provision or imply that a municipality acted unlawfully.

@@ -58,7 +58,11 @@ python3 -I tools/sfs_index.py ../lean-swedish-law > build/sfs_index.json
 
 ```sh
 python3 -I tools/gen_lean.py build/sfs_index.json data/findings.csv AgencyLaw/F
-MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build
+python3 -I tools/build_kommun_site.py --laws ../sweden-law/laws.csv
+python3 -I tools/gen_kommun_lean.py --laws ../sweden-law/laws.csv
+python3 -I tools/test_kommun_lean.py
+export LEAN_NUM_THREADS=1
+MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build AgencyLaw
 python3 -I tools/report_tables.py
 python3 -I tools/build_site_data.py
 python3 -I tools/export_results.py --sweden-law ../sweden-law
@@ -129,10 +133,16 @@ It reads the registry and document inventories (including the M0b add-on and B4,
 then joins final M0–M10 and B4 verdicts to print records. It applies the six M10 page corrections before
 checking all 150 prior rows and 22 joins in `final_reconcile_B4.csv`. The 39 qualified B4 rows include five
 previously held keys. Each municipality, regulation, SFS, chapter and section combination occurs at most once.
-The site builder preserves the pilot's K IDs and assigns subsequent numbers in batch and file order without
-writing the publication registry. It includes 574 live findings, 88 misprints and source coverage for 289
-of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers. No municipal proofs or
-release files are generated. See [the review summary](docs/municipal-summary.md).
+The site builder uses the 574 stable K IDs in `data/kommun/ids.csv`. It includes 574 live findings, 88 misprints and source coverage for 289
+of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers.
+
+For the proofs run the level A commands above. `gen_kommun_lean.py` checks the site against those joins,
+reads pilot quotes from `publication_M0.csv` and other quotes from the print checks, and applies the
+[reviewed longer passages](data/kommun/proof_context.csv) by PDF hash. It checks the SFS index and the site's
+exception flags before writing [the register](results/municipal.csv), the batch modules and their import list.
+The register describes the expected proof set. Only a successful capped build verifies the claims.
+The build imports the municipal tests and all 13 batches through `AgencyLaw.Municipal`. See
+[the review summary](docs/municipal-summary.md#lean-verification-22-december-2026).
 
 The 290 simplified municipal outlines in `site/data/municipal-map.json` are already included. To rebuild
 them separately, use the [pinned SCB archive and converter](docs/review/municipal-map.md#boundary-source-and-rebuild).

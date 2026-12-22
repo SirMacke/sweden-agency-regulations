@@ -4,7 +4,7 @@
 författningssamlingarna. De 429 fynden har Lean-bevis. Kommunernas resultat räknas separat.
 
 `tools/build_kommun_site.py` skapar `kommuner.json` med 574 fynd och 88 felskrivningar som har granskats
-två gånger. Kommunfynden saknar Lean-bevis. För Karlstad saknas källtext. `tools/build_municipal_map.py`
+två gånger. Av kommunfynden har 557 Lean-bevis. De övriga 17 markeras med `unproved`. För Karlstad saknas källtext. `tools/build_municipal_map.py`
 skapar `municipal-map.json` med förenklade gränser från SCB. Kartan kopplar ihop filerna via kommunkod.
 
 Se [bygginstruktionerna](https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md#municipal-site).

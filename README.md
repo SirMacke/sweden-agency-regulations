@@ -26,8 +26,9 @@ Separately, we have investigated local waste and public-order regulations in all
 **289/290** yielded source text (Karlstad is missing), with **574 confirmed live references**, **88 misprints**
 and **1,029 candidates held** pending further evidence or interpretation. The municipal findings have passed
 independent second review. The [municipal map](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Municipal results have
-no Lean proofs and are excluded from agency and county totals. Coverage is partial. See the
+links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Lean checks **557 of 574** municipal findings. The
+[proof register](results/municipal.csv) marks the other 17 as unproved because the quotation alone cannot
+identify the edition. Municipal totals are separate from agency and county totals. Coverage is partial. See the
 [municipal audit summary](docs/municipal-summary.md) and [boundary source](docs/review/municipal-map.md).
 
 ## How a published agency finding is made
@@ -82,7 +83,8 @@ See the [county breakdown](docs/collections/county-coverage.md) and [central col
 You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`).
 
 ```sh
-lake build   # check the proofs; GitHub Actions runs the same on every push
+export LEAN_NUM_THREADS=1
+MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build AgencyLaw
 ```
 
 [REPRODUCE.md](REPRODUCE.md) has the full pipeline, from fetching to the page.
@@ -92,7 +94,7 @@ lake build   # check the proofs; GitHub Actions runs the same on every push
 Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (Phase 1) and v0.1.1–v0.1.3 are
 Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 marks the end
 of the initial agency and county review, and v1.0.0 a settled method. Coverage work continues after v0.2.0.
-The municipal section is live. There is no data-only municipal release.
+[v0.3.0](docs/releases/v0.3.0.md) adds the municipal map, reviewed records and proofs.
 Notes are in [`docs/releases/`](docs/releases/).
 
 ## Credit

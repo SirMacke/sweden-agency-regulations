@@ -16,6 +16,12 @@ BATCHES = ["M0", "M0b", *(f"M{i}" for i in range(1, 11)), "B4"]
 # Adopted lists of applicable legislation identified in the final reviews.
 LISTS = {"M5-8", "M5-15", "M5-70", "M5-71", "M5-72", "M6-5", "M6-93",
          "M7-36", "M7-56", "M7-60", "M7-112", "M8-9", "M8-21", "M10-4"}
+# Only these reviewed findings lack a self-contained citation. gen_kommun_lean.py
+# checks this display list against the evidence before emitting proofs.
+WITHOUT_PROOF = {
+    "M5-76", "M5-83", "M5-84", "M5-86", "M5-87", "M6-193", "M6-194", "M6-272", "M7-133",
+    "M7-184", "M7-212", "M8-167", "M8-210", "M8-230", "M9-86", "M9-144", "M9-174",
+}
 QUALIFIED = {"new_key_qualified", "newly_qualified", "superseded_prior_edition_newly_qualified"}
 
 
@@ -101,7 +107,7 @@ def intended(batch, p):
     return "1994:1236" if p["cited_sfs"] == "1994:208" else ver["replaced_by"]
 
 
-def build(laws_path):
+def build(laws_path, *, evidence=None):
     laws = indexed(read_csv(laws_path), "sfs")
     registry = read_csv(ROOT / "docs/collections/kommuner.csv")
     indexed(registry, "kommunkod")
@@ -153,6 +159,8 @@ def build(laws_path):
                     require("2018:14:62" in p["printed_quote"], vid)
                     row["printed"] = "2018:14:62"
             else:
+                if vid in WITHOUT_PROOF:
+                    row["unproved"] = True
                 law = laws[sfs]
                 row["title"] = law["title"]
                 if law["repealed"]:
@@ -162,6 +170,8 @@ def build(laws_path):
             k = (code, reg, sfs, chapter, section)
             require(k not in published, f"Repeated public key {k}")
             published[k] = row
+            if evidence is not None and not typo:
+                evidence[vid] = (b, v, p)
 
     rows = list(published.values())
     indexed(rows, "id")
