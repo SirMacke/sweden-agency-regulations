@@ -189,6 +189,8 @@ hand will cost more than the scan itself.
    13 EU items out of the site and release. Max reviews the desktop and phone preview before merge,
    deployment or [v0.3.1](releases/v0.3.1.md) publication. Check the live section and release before
    settling. The next research review remains **4 January 2027** as set out in item 30.
+   Max approved the site and the regrouped menu (Myndigheter, Kommuner, Så granskade vi) on 24 December; the
+   preview is [here](review/site-2026-12-24-meny.png).
 
 ## Backlog (ideas only, not started)
 
