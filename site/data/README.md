@@ -3,6 +3,9 @@
 `tools/build_site_data.py` skapar `collections.json`, `findings.json` och `summary.json` för de statliga
 författningssamlingarna. De 429 fynden har Lean-bevis. Kommunernas resultat räknas separat.
 
+`tools/build_site_data.py` skapar även `reviewed-citations.json` från [det separata registret](../../results/reviewed-citations.csv).
+Fliken Lagstöd och fiske visar 27 beslut och två fiskefall utan Lean-bevis. De påverkar inte kartorna eller övriga antal.
+
 `tools/build_kommun_site.py` skapar `kommuner.json` med 574 fynd och 88 felskrivningar som har granskats
 två gånger. Av kommunfynden har 557 Lean-bevis. De övriga 17 markeras med `unproved`. För Karlstad saknas källtext. `tools/build_municipal_map.py`
 skapar `municipal-map.json` med förenklade gränser från SCB. Kartan kopplar ihop filerna via kommunkod.

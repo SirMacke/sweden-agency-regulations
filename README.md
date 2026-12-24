@@ -22,6 +22,7 @@ results, and no agency or municipality has been contacted.
 
 ## Citation review (24 December 2026)
 
+The [new section](https://sirmacke.github.io/sweden-agency-regulations/#lagstod) lets you compare each citation with its source.
 A [separate review in Swedish](docs/hanvisningsfel.md) identifies **27 decisions** that misstated or
 incompletely cited the power to issue regulations. It also examines **two fisheries rules** where the
 EU articles changed later. One Swedish rule still quotes a daily amount in euros where the EU article
@@ -103,6 +104,7 @@ Releases mark milestones. The minor number marks a phase: v0.1.0 is the pilot (P
 Phase 2 batches 1–3 (first published as v0.2.0–v0.4.0, renumbered on 10 December 2026); v0.2.0 marks the end
 of the initial agency and county review, and v1.0.0 a settled method. Coverage work continues after v0.2.0.
 [v0.3.0](docs/releases/v0.3.0.md) adds the municipal map, reviewed records and proofs.
+[v0.3.1](docs/releases/v0.3.1.md) adds the separate review of rule-making powers and fisheries references.
 Notes are in [`docs/releases/`](docs/releases/).
 
 ## Credit

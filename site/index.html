@@ -110,6 +110,7 @@
 
     /* Opening lines, then four figures in light boxes: two by two on a phone, four across from 48rem */
     h1 { margin-top: 2rem; font-size: clamp(1.875rem, 1.1rem + 2.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+    @media (max-width: 22rem) { h1 { font-size: min(1.875rem, 8.25vw); overflow-wrap: anywhere; } }
     @media (min-width: 48rem) { h1 { margin-top: 3rem; } }
     .lede { font-size: 1.1875rem; line-height: 1.3; margin-top: .75rem; max-width: 44rem; }
     @media (min-width: 48rem) { .lede { font-size: 1.375rem; } }
@@ -242,7 +243,7 @@
     .rail button:hover > span:first-child { text-decoration-thickness: 3px; }
     .rail button[aria-selected="true"] { color: var(--ink); font-weight: 700; cursor: default; }
     .rail button[aria-selected="true"] > span:first-child { text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .32em; }
-    .rail .n { margin-left: 1rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+    .rail .n, #review-count { white-space: nowrap; margin-left: 1rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
     @media (min-width: 64rem) {
       .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
       .rail { position: sticky; top: 1.25rem; margin: 0; border-top: 0; }
@@ -349,6 +350,21 @@
     }
     @media (forced-colors: active) { .pager button[aria-current] { outline: 2px solid; outline-offset: -2px; } }
 
+    /* Separately reviewed citations use the site's section colours and type. */
+    #lagstod { max-width: 46rem; }
+    .review-types { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin: 1.35rem 0 1rem; border-bottom: 1px solid var(--rule); }
+    .review-types button { background: none; border: 0; border-radius: 0; padding: .55rem 0; color: var(--link); font: inherit; cursor: pointer; }
+    .review-types button:hover { text-decoration: underline; text-underline-offset: .17em; }
+    .review-types button[aria-pressed=true] { color: var(--ink); font-weight: bold; box-shadow: inset 0 -3px var(--mark); }
+    .review-types span { color: var(--muted); font-weight: 400; margin-left: .35rem; }
+    .review-list article { padding: 1.15rem 0; border-bottom: 1px solid var(--rule); }
+    .review-list p { margin-top: .45rem; }
+    .review-list .source { color: var(--muted); font-size: .9375rem; }
+    .review-list .quote { padding-left: .8rem; border-left: 3px solid var(--rule); }
+    .review-links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .9375rem; margin-top: .7rem; }
+    @media (max-width: 25rem) { .review-types { gap: .25rem .95rem; font-size: .9375rem; } }
+    @media (forced-colors: active) { .review-types button[aria-pressed=true] { border-bottom: 3px solid; } }
+
     /* The other sections: side notes, every collection, method */
     .items { margin-top: 1.5rem; max-width: 46rem; border-top: 1px solid var(--rule); font-size: .9375rem; }
     .items p { padding: .9rem 0; border-bottom: 1px solid var(--rule); }
@@ -376,6 +392,7 @@
       <nav data-t-label="navLabel">
         <a href="#fynd" data-t="navFindings">Fynd</a>
         <a href="#kommun-karta" data-t="municipalities" hidden>Kommuner</a>
+        <a href="#lagstod" data-t="reviewTitle"></a>
         <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md" data-t="navReproduce">Återskapa</a>
         <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
@@ -430,6 +447,7 @@
         <button type="button" role="tab" id="tab-konsolidering" aria-controls="konsolidering" aria-selected="false" tabindex="-1"><span data-t="tabConsolidation"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-samlingar" aria-controls="samlingar" aria-selected="false" tabindex="-1"><span data-t="tabCollections"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-kommuner" aria-controls="kommuner" aria-selected="false" tabindex="-1" hidden><span data-t="municipalTab"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-lagstod" aria-controls="lagstod" aria-selected="false" tabindex="-1"><span data-t="reviewTitle"></span> <span id="review-count"></span></button>
         <button type="button" role="tab" id="tab-metod" aria-controls="metod" aria-selected="false" tabindex="-1"><span data-t="tabMethod"></span></button>
       </div>
 
@@ -468,6 +486,20 @@
           </div>
           <div id="m-results"></div>
           <div id="m-pager"></div>
+        </section>
+        <section class="panel" id="lagstod" role="tabpanel" aria-labelledby="tab-lagstod" tabindex="0" hidden>
+          <h2 data-t="reviewTitle"></h2>
+          <p class="intro" data-t="reviewIntro"></p>
+          <div class="review-links">
+            <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/docs/hanvisningsfel.md" data-t="reviewReport"></a>
+            <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/results/reviewed-citations.csv" data-t="reviewRegister"></a>
+          </div>
+          <div class="review-types" id="review-types" role="group" data-t-label="reviewTitle" hidden>
+            <button type="button" data-kind="eu_artikel" aria-pressed="true" aria-controls="review-list"></button>
+            <button type="button" data-kind="bemyndigande" aria-pressed="false" aria-controls="review-list"></button>
+          </div>
+          <p id="review-note" class="note" role="status"></p>
+          <div class="review-list" id="review-list"></div>
         </section>
         <section class="panel" id="metod" role="tabpanel" aria-labelledby="tab-metod" tabindex="0" hidden></section>
       </div>
@@ -534,6 +566,22 @@
         lede: "I {checked} statliga författningssamlingar hittade vi {found} hänvisningar till författningar eller paragrafer som inte gäller.",
         numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
         navLabel: "Länkar",
+        reviewTitle: "Lagstöd och fiske",
+        reviewIntro: "Två AI-granskare har kontrollerat varje hänvisning. Fallen saknar Lean-bevis och räknas separat från övriga fynd.",
+        reviewReport: "Granskning 24 december 2026",
+        reviewRegister: "Register (CSV)",
+        eu_artikel: "Fiskeregler",
+        bemyndigande: "Bemyndiganden",
+        fishNote: "Hänvisningarna stämde när besluten fattades. EU-reglerna ändrades den 10 januari 2026.",
+        basisNote: "Ett bemyndigande ger en myndighet rätt att meddela föreskrifter. I 22 centrala beslut och fem länsstyrelsebeslut är hänvisningen felaktig eller ofullständig. Det visar i sig inte att myndigheten saknade den rätten.",
+        F01: "Spårbarhet vid direktförsäljning",
+        F02: "Indragning av fiskelicens",
+        F02Context: "Även 54 § fiskelagen hänvisar till artikel 92.3.",
+        reviewBase: "Ingressen · ändrar {base}",
+        reviewClause: "Ingressen",
+        reviewPage: "Tryckt beslut, s. {page} (PDF)",
+        reviewEU: "Ändring i EU-förordningen",
+        reviewSFS: "Jämför med författningen",
         navFindings: "Fynd",
         navReport: "Rapport",
         navReproduce: "Återskapa",
@@ -628,7 +676,7 @@
         method1: "<strong>Hänvisningar.</strong> Ett program med fasta regler, utan språkmodell, läste ut {citations} hänvisningar till lagar och förordningar ur {regs} föreskrifter i {checked} författningssamlingar.",
         method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och visar vad som gällde den 28 oktober 2026.",
         method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
-        method4: "<strong>Bevis.</strong> Varje bekräftat statligt fynd har ett bevis i Lean 4. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
+        method4: "<strong>Bevis.</strong> Varje fynd i fliken Statliga fynd har ett bevis i Lean 4. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
         method5: "<strong>Tryckt text.</strong> Varje fynd jämfördes med den tryckta författningen. {withdrawn} återkallades vid den kontrollen; {found} finns i den tryckta texten och redovisas här.",
         methodEnd: "Bevisen visar att den författning eller paragraf som föreskriften hänvisar till inte gäller enligt SFS-data. De visar inte att myndigheten har brutit mot någon lag eller att föreskriften saknar rättsverkan.",
         methodLimits: "Fynden är inte juridiskt granskade, ingen myndighet har kontaktats och {unchecked} av {collections} samlingar är inte granskade. Mer finns i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur du återskapar resultaten.",
@@ -636,7 +684,7 @@
         footIndependent: "Oberoende granskning, inte en myndighets webbplats. Ingen myndighet har kontaktats.",
         notReviewed: "Inte juridiskt granskat.",
         footCredits: "Bevisen bygger på Gustav Fredriksons ramverk <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Uppgifter ur Svensk författningssamling (SFS) kommer från Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och avser lydelsen den 28 oktober 2026. Kartidén kommer från <a href=\"{mapUrl}\">Harald Schillys karta över österrikisk lag</a>.",
-        footFetched: "Granskningen av statliga föreskrifter uppdaterades den {date}.",
+        footFetched: "Granskningen av hänvisningar till upphävd svensk lag uppdaterades den {date}.",
         footSource: "Källkod, Lean-bevis och data för den här granskningen: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       },
       en: {
@@ -677,6 +725,24 @@
         lede: "Across {checked} regulation collections from Swedish government agencies and the Riksdag, we found {found} references to acts or sections no longer in force.",
         numberWords: "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve",
         navLabel: "Links",
+        reviewTitle: "Powers and fishing",
+        reviewIntro: "Two AI reviewers checked each citation. These cases have no Lean proofs and are counted separately from other findings.",
+        reviewReport: "Review of 24 December 2026 (Swedish)",
+        reviewRegister: "Register (CSV)",
+        eu_artikel: "Fisheries",
+        bemyndigande: "Rule-making powers",
+        fishNote: "Both citations were correct when issued. The EU rules changed on 10 January 2026.",
+        basisNote: "22 central and five county decisions cited their rule-making powers incorrectly or incompletely. This alone cannot establish whether the issuer had authority. The assessments are in Swedish.",
+        F01: "Traceability in direct sales of fish",
+        F02: "Withdrawal of fishing licences",
+        F01Text: "Since 10 January 2026, Article 58(8) has set the threshold for private consumption at 10 kg per consumer per day. For salmon caught in the Baltic Sea, the limit is two salmon per consumer per day.",
+        F02Text: "The licence withdrawal rule moved to Article 92(6) on 10 January 2026. Article 92(3) may still be correct for earlier decisions.",
+        F02Context: "Section 54 of the Fisheries Act also refers to Article 92(3).",
+        reviewBase: "Preamble · amends {base}",
+        reviewClause: "Preamble",
+        reviewPage: "Printed decision, p. {page} (PDF)",
+        reviewEU: "EU amending regulation",
+        reviewSFS: "Compare with the statute",
         navFindings: "Findings",
         navReport: "Report",
         navReproduce: "Reproduce",
@@ -771,7 +837,7 @@
         method1: "<strong>Citations.</strong> A program with fixed rules, and no language model, extracted {citations} citations of acts and ordinances from {regs} regulations in {checked} regulation collections.",
         method2: "<strong>Status.</strong> Each citation was looked up in the structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from the Riksdag's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and shows what was in force on 28 October 2026.",
         method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
-        method4: "<strong>Proof.</strong> Every agency and county finding has a Lean 4 proof. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's and are used here unchanged.",
+        method4: "<strong>Proof.</strong> Every finding in the agency and county register has a Lean 4 proof. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's and are used here unchanged.",
         method5: "<strong>Printed text.</strong> Each finding was compared with the printed regulation. {withdrawn} were withdrawn at that check; {found} are in the printed text and are reported here.",
         methodEnd: "The proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect.",
         methodLimits: "The findings have not been legally reviewed, no agency has been contacted, and {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
@@ -779,7 +845,7 @@
         footIndependent: "Independent audit, not an agency website. No agency has been contacted.",
         notReviewed: "Not legally reviewed.",
         footCredits: "The proofs build on Gustav Fredrikson's framework <a href=\"{leanUrl}\">lean-swedish-law</a> (CC0). Data from the Swedish Code of Statutes (SFS) comes from Sveriges riksdag via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and reflects the text in force on 28 October 2026. The map idea comes from <a href=\"{mapUrl}\">Harald Schilly's map of Austrian law</a>.",
-        footFetched: "The national audit was updated on {date}.",
+        footFetched: "The national audit of references to repealed Swedish law was updated on {date}.",
         footSource: "Source code, Lean proofs and data for this audit: <a href=\"{repoUrl}\">SirMacke/sweden-agency-regulations</a> (MIT)."
       }
     };
@@ -797,7 +863,7 @@
     // AgencyLaw.F.BFS → …/blob/main/AgencyLaw/F/BFS.lean
     const leanUrl = module => REPO + "/blob/main/" + module.split(".").join("/") + ".lean";
     const LOCALE = {sv: "sv-SE", en: "en-GB"};
-    const SECTIONS = ["fynd", "felskrivningar", "konsolidering", "samlingar", "metod"];
+    const SECTIONS = ["fynd", "felskrivningar", "konsolidering", "samlingar", "lagstod", "metod"];
 
     const $ = id => document.getElementById(id);
     const root = document.documentElement;
@@ -1324,7 +1390,7 @@
       records.sort((a, b) => a.place.name.localeCompare(b.place.name, "sv") ||
         a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true}));
       D.municipal = {places, records, byCode, live, typos: records.length - live};
-      SECTIONS.splice(SECTIONS.indexOf("metod"), 0, "kommuner");
+      SECTIONS.splice(SECTIONS.indexOf("lagstod"), 0, "kommuner");
       document.querySelector('nav a[href="#kommun-karta"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
       const select = (code, kind) => {
         $("m-place").value = code;
@@ -1488,12 +1554,48 @@
       $("m-pager").replaceChildren(pager(p, municipalResults));
     }
 
+    // These observations stay outside the map, filters and proof registers.
+    function reviewPanel() {
+      const records = D.reviewed;
+      if (!records?.length) {
+        $("review-note").textContent = t("loadError", {error: "reviewed-citations.json"});
+        return;
+      }
+      $("review-types").hidden = false;
+      const kind = $("review-types").querySelector('[aria-pressed="true"]').dataset.kind;
+      const counts = {};
+      for (const button of $("review-types").children) {
+        const key = button.dataset.kind;
+        counts[key] = num(records.filter(r => r.category === key).length);
+        button.replaceChildren(t(key), " ", h("span", counts[key]));
+      }
+      $("review-count").textContent = counts.bemyndigande + " + " + counts.eu_artikel;
+      const fish = kind === "eu_artikel";
+      $("review-note").textContent = t(fish ? "fishNote" : "basisNote");
+      const rows = records.filter(r => r.category === kind);
+      if (!fish) rows.sort((a, b) => a.decision.localeCompare(b.decision, "sv", {numeric: true}));
+      $("review-list").replaceChildren(...rows.map(r => {
+        const source = fish ? r.decision + ", " + r.provision
+          : r.base !== r.decision ? t("reviewBase", r) : t("reviewClause");
+        return h("article", {"data-id": r.id},
+          h("h3", fish ? t(r.id) : r.decision),
+          h("p.source", source, " · ", r.id),
+          h("p.quote", {lang: "sv"}, "”" + r.excerpt_sv + "”"),
+          fish ? h("p", lang === "en" ? t(r.id + "Text") : r.observation_sv,
+            r.id === "F02" ? " " + t("F02Context") : "") : data("p", r, "observation"),
+          h("div.review-links",
+            h("a", {href: r.source_url + "#page=" + r.page}, t("reviewPage", r)),
+            h("a", {href: r.comparison_url}, t(fish ? "reviewEU" : "reviewSFS"))));
+      }));
+    }
+
     // Draw the whole page in the current language.
     function render() {
       chrome();
       picked();
       if (!D) return;
       opening();
+      reviewPanel();
       map.relabel();
       if (D.municipal) municipalLabels();
       filters();
@@ -1517,6 +1619,10 @@
       $("avsnitt").scrollIntoView({block: "start", behavior: smooth && !calm() ? "smooth" : "auto"});
     }
     function controls() {
+      for (const button of $("review-types").children) button.addEventListener("click", () => {
+        for (const other of $("review-types").children) other.setAttribute("aria-pressed", String(button === other));
+        reviewPanel();
+      });
       $("rail").addEventListener("click", e => {
         const tab = e.target.closest("[role=tab]");
         if (!tab) return;
@@ -1590,7 +1696,7 @@
     async function main() {
       controls();
       render();
-      const [collections, found, s, municipal, geography] = await Promise.all([
+      const [collections, found, s, municipal, geography, reviewed] = await Promise.all([
         load("collections"), load("findings"), load("summary"), load("kommuner").catch(err => {
           $("kommun-karta").hidden = false;
           $("kommun-karta").replaceChildren(h("p.note", t("loadError", {error: err.message})));
@@ -1598,9 +1704,10 @@
         }),
         Promise.all([import("./municipal-map.js"), load("municipal-map")]).catch(err => {
           console.warn("Using municipal grid", err);
-        })
+        }),
+        load("reviewed-citations").catch(err => console.warn("Citation register unavailable", err))
       ]);
-      D = {collections, findings: found.findings, typos: found.typos, diffs: found.consolidation_diffs, s};
+      D = {collections, reviewed, findings: found.findings, typos: found.typos, diffs: found.consolidation_diffs, s};
       LINKS.lean = s.links["lean-swedish-law"];
       LINKS.data = s.links["lexifina/sweden-law"];
       LINKS.map = s.links.harald_schilly_map;

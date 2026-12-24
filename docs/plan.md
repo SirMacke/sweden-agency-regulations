@@ -184,6 +184,12 @@ hand will cost more than the scan itself.
    clauses with SFS provisions and EU citations with Cellar metadata and EUR-Lex texts. Keep the remaining
    EU references under review. No change to Lean totals, site or release.
 
+32. **Site and v0.3.1 (Max, 24 Dec).** This updates the site and release decision in item 31.
+   Prepare a separate section for the 27 decisions and two fisheries references. Keep the remaining
+   13 EU items out of the site and release. Max reviews the desktop and phone preview before merge,
+   deployment or [v0.3.1](releases/v0.3.1.md) publication. Check the live section and release before
+   settling. The next research review remains **4 January 2027** as set out in item 30.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
