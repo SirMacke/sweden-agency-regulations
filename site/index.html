@@ -92,7 +92,9 @@
     }
     @media (min-width: 48rem) { .top { justify-content: flex-end; gap: .3rem 2rem; padding: 1.25rem 0 1rem; font-size: .9375rem; } }
     .top nav { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
-    @media (min-width: 48rem) { .top nav { gap: .2rem 1.4rem; } }
+    .top .docs { display: flex; gap: .9rem; flex-basis: 100%; }
+    @media (max-width: 47.999rem) { .top { position: relative; } .top nav { row-gap: .6rem; } .tools { position: absolute; right: 0; bottom: .45rem; } }
+    @media (min-width: 48rem) { .top nav { gap: .2rem 1.4rem; } .top .docs { gap: 1.4rem; flex-basis: auto; margin-left: 1.4rem; } }
     .top nav a, .top nav a:visited { color: var(--link); }
     .top nav a:hover { color: var(--link-hover); }
     .tools { display: flex; align-items: center; gap: .15rem; }
@@ -229,27 +231,30 @@
       #kommuner .pager button { min-width: 2.4rem; }
     }
 
-    /* Sections: an index, one line per section with its count at the right; beside the chosen section on wide
-       screens and above it on narrow ones */
-    .below { margin-top: 2.5rem; scroll-margin-top: .5rem; }
-    .rail { margin-bottom: 2.25rem; border-top: 1px solid var(--rule); }
+    /* Sections: a menu in three parts (agencies with their details indented, municipalities, method), each
+       section with its count at the right; beside the chosen section on wide screens and above it on narrow ones,
+       where the details stand two by two so that the chosen section stays in view */
+    .below { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); scroll-margin-top: .5rem; }
+    .rail { display: grid; grid-template-columns: auto auto; column-gap: .5rem; margin-bottom: 2.25rem; }
     .rail button {
-      display: flex; justify-content: space-between; align-items: baseline; width: 100%;
-      font: inherit; color: var(--link); background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
-      margin: 0; padding: .7rem 0; cursor: pointer; text-align: left;
+      grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; width: 100%; min-height: 2.75rem;
+      font: inherit; font-weight: 700; color: var(--link); background: none; border: 0; border-radius: 0;
+      margin: 0; padding: .6rem .75rem; cursor: pointer; text-align: left;
     }
-    .rail button > span:first-child { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em; }
+    .rail .sub { grid-column: auto; font-size: .9375rem; font-weight: 400; }
+    .rail .sub + button:not(.sub) { margin-top: .5rem; }
     .rail button:hover { color: var(--link-hover); }
-    .rail button:hover > span:first-child { text-decoration-thickness: 3px; }
-    .rail button[aria-selected="true"] { color: var(--ink); font-weight: 700; cursor: default; }
-    .rail button[aria-selected="true"] > span:first-child { text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .32em; }
-    .rail .n, #review-count { white-space: nowrap; margin-left: 1rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+    .rail button:hover > span:first-child { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .32em; }
+    .rail button[aria-selected="true"] { color: var(--ink); background: var(--tint); cursor: default; }
+    .rail button[aria-selected="true"] > span:first-child { text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .32em; }
+    .rail .n { white-space: nowrap; margin-left: .5rem; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+    @media (max-width: 24rem) { .rail .sub { grid-column: 1 / -1; padding: .6rem .75rem .6rem 1.75rem; } }
     @media (min-width: 64rem) {
-      .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
-      .rail { position: sticky; top: 1.25rem; margin: 0; border-top: 0; }
-      .rail button { padding: .55rem 0; }
-      .rail button:first-child { padding-top: .15rem; }
-      .rail button:last-child { border-bottom: 0; }
+      .below { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); column-gap: 3rem; align-items: start; margin-top: 3rem; padding-top: 2rem; }
+      .rail { display: block; position: sticky; top: 1.25rem; margin: 0; }
+      .rail button { min-height: 0; padding: .55rem .75rem; }
+      .rail .sub { padding: .45rem .75rem .45rem 1.75rem; font-size: 1rem; }
+      .rail .sub + button:not(.sub) { margin-top: 1rem; }
     }
     h2 { font-size: 1.625rem; }
     .intro { margin-top: .75rem; max-width: 46rem; }
@@ -390,12 +395,13 @@
   <header class="wrap">
     <div class="top">
       <nav data-t-label="navLabel">
-        <a href="#fynd" data-t="navFindings">Fynd</a>
+        <a href="#fynd" data-t="tabFindings">Myndigheter</a>
         <a href="#kommun-karta" data-t="municipalities" hidden>Kommuner</a>
-        <a href="#lagstod" data-t="reviewTitle"></a>
-        <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
-        <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/REPRODUCE.md" data-t="navReproduce">Återskapa</a>
-        <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
+        <a href="#metod" data-t="tabMethod">Så granskade vi</a>
+        <span class="docs">
+          <a id="nav-report" href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/RAPPORT.md" data-t="navReport">Rapport</a>
+          <a href="https://github.com/SirMacke/sweden-agency-regulations">GitHub</a>
+        </span>
       </nav>
       <div class="tools">
         <span role="group" data-t-label="langLabel">
@@ -443,11 +449,11 @@
     <div class="below" id="avsnitt">
       <div class="rail" id="rail" role="tablist" data-t-label="sectionsLabel">
         <button type="button" role="tab" id="tab-fynd" aria-controls="fynd" aria-selected="true"><span data-t="tabFindings"></span> <span class="n"></span></button>
-        <button type="button" role="tab" id="tab-felskrivningar" aria-controls="felskrivningar" aria-selected="false" tabindex="-1"><span data-t="tabTypos"></span> <span class="n"></span></button>
-        <button type="button" role="tab" id="tab-konsolidering" aria-controls="konsolidering" aria-selected="false" tabindex="-1"><span data-t="tabConsolidation"></span> <span class="n"></span></button>
-        <button type="button" role="tab" id="tab-samlingar" aria-controls="samlingar" aria-selected="false" tabindex="-1"><span data-t="tabCollections"></span> <span class="n"></span></button>
-        <button type="button" role="tab" id="tab-kommuner" aria-controls="kommuner" aria-selected="false" tabindex="-1" hidden><span data-t="municipalTab"></span> <span class="n"></span></button>
-        <button type="button" role="tab" id="tab-lagstod" aria-controls="lagstod" aria-selected="false" tabindex="-1"><span data-t="reviewTitle"></span> <span id="review-count"></span></button>
+        <button type="button" role="tab" class="sub" id="tab-felskrivningar" aria-controls="felskrivningar" aria-selected="false" tabindex="-1"><span data-t="tabTypos"></span> <span class="n"></span></button>
+        <button type="button" role="tab" class="sub" id="tab-konsolidering" aria-controls="konsolidering" aria-selected="false" tabindex="-1"><span data-t="tabConsolidation"></span> <span class="n"></span></button>
+        <button type="button" role="tab" class="sub" id="tab-lagstod" aria-controls="lagstod" aria-selected="false" tabindex="-1"><span data-t="reviewTitle"></span> <span class="n"></span></button>
+        <button type="button" role="tab" class="sub" id="tab-samlingar" aria-controls="samlingar" aria-selected="false" tabindex="-1"><span data-t="tabCollections"></span> <span class="n"></span></button>
+        <button type="button" role="tab" id="tab-kommuner" aria-controls="kommuner" aria-selected="false" tabindex="-1" hidden><span data-t="municipalities"></span> <span class="n"></span></button>
         <button type="button" role="tab" id="tab-metod" aria-controls="metod" aria-selected="false" tabindex="-1"><span data-t="tabMethod"></span></button>
       </div>
 
@@ -531,7 +537,6 @@
       sv: {
         municipalities: "Kommuner",
         municipality: "Kommun",
-        municipalTab: "Kommunala fynd",
         municipalTitle: "Kommunala föreskrifter",
         municipalHeading: "Kommuner ({total})",
         municipalCoverage: "Källtext finns för {covered} av {total} kommuner. För {missing} saknas källtext.",
@@ -563,7 +568,7 @@
         pageTitle: "Inaktuella hänvisningar i myndighetsföreskrifter – pilotgranskning",
         title: "Inaktuella hänvisningar i myndighetsföreskrifter",
         ledeLoading: "En pilotgranskning av svenska myndigheters författningssamlingar.",
-        lede: "I {checked} statliga författningssamlingar hittade vi {found} hänvisningar till författningar eller paragrafer som inte gäller.",
+        lede: "I {checked} statliga regelsamlingar hittade vi {found} hänvisningar till lagar, förordningar eller paragrafer som inte gäller.",
         numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
         navLabel: "Länkar",
         reviewTitle: "Lagstöd och fiske",
@@ -582,9 +587,7 @@
         reviewPage: "Tryckt beslut, s. {page} (PDF)",
         reviewEU: "Ändring i EU-förordningen",
         reviewSFS: "Jämför med författningen",
-        navFindings: "Fynd",
         navReport: "Rapport",
-        navReproduce: "Återskapa",
         langLabel: "Språk",
         themeToDark: "Byt till mörkt läge",
         themeToLight: "Byt till ljust läge",
@@ -619,11 +622,11 @@
         selWebsite: "Samlingens webbsida",
 
         sectionsLabel: "Avsnitt",
-        tabFindings: "Statliga fynd",
-        tabTypos: "Felskrivna SFS-nummer",
-        tabConsolidation: "Konsolideringsavvikelser",
+        tabFindings: "Myndigheter",
+        tabTypos: "Skrivfel",
+        tabConsolidation: "Olika versioner",
         tabCollections: "Alla samlingar",
-        tabMethod: "Metod",
+        tabMethod: "Så granskade vi",
 
         headAll: "{n} fynd",
         headIn: "{n} fynd i {coll}",
@@ -676,7 +679,7 @@
         method1: "<strong>Hänvisningar.</strong> Ett program med fasta regler, utan språkmodell, läste ut {citations} hänvisningar till lagar och förordningar ur {regs} föreskrifter i {checked} författningssamlingar.",
         method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och visar vad som gällde den 28 oktober 2026.",
         method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
-        method4: "<strong>Bevis.</strong> Varje fynd i fliken Statliga fynd har ett bevis i Lean 4. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
+        method4: "<strong>Bevis.</strong> Varje fynd i fliken Myndigheter har ett bevis i Lean 4. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
         method5: "<strong>Tryckt text.</strong> Varje fynd jämfördes med den tryckta författningen. {withdrawn} återkallades vid den kontrollen; {found} finns i den tryckta texten och redovisas här.",
         methodEnd: "Bevisen visar att den författning eller paragraf som föreskriften hänvisar till inte gäller enligt SFS-data. De visar inte att myndigheten har brutit mot någon lag eller att föreskriften saknar rättsverkan.",
         methodLimits: "Fynden är inte juridiskt granskade, ingen myndighet har kontaktats och {unchecked} av {collections} samlingar är inte granskade. Mer finns i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur du återskapar resultaten.",
@@ -690,7 +693,6 @@
       en: {
         municipalities: "Municipalities",
         municipality: "Municipality",
-        municipalTab: "Municipal findings",
         municipalTitle: "Municipal regulations",
         municipalHeading: "Municipalities ({total})",
         municipalCoverage: "Source text is available for {covered} of {total} municipalities. No text was available for {missing}.",
@@ -743,9 +745,7 @@
         reviewPage: "Printed decision, p. {page} (PDF)",
         reviewEU: "EU amending regulation",
         reviewSFS: "Compare with the statute",
-        navFindings: "Findings",
         navReport: "Report",
-        navReproduce: "Reproduce",
         langLabel: "Language",
         themeToDark: "Switch to dark mode",
         themeToLight: "Switch to light mode",
@@ -780,11 +780,11 @@
         selWebsite: "Collection website",
 
         sectionsLabel: "Sections",
-        tabFindings: "National findings",
-        tabTypos: "Misprinted SFS numbers",
-        tabConsolidation: "Consolidation differences",
+        tabFindings: "Agencies",
+        tabTypos: "Misprints",
+        tabConsolidation: "Differing versions",
         tabCollections: "All collections",
-        tabMethod: "Method",
+        tabMethod: "How we checked",
 
         headAll: "{n} findings",
         headIn: "Findings in {coll}: {n}",
@@ -863,7 +863,7 @@
     // AgencyLaw.F.BFS → …/blob/main/AgencyLaw/F/BFS.lean
     const leanUrl = module => REPO + "/blob/main/" + module.split(".").join("/") + ".lean";
     const LOCALE = {sv: "sv-SE", en: "en-GB"};
-    const SECTIONS = ["fynd", "felskrivningar", "konsolidering", "samlingar", "lagstod", "metod"];
+    const SECTIONS = ["fynd", "felskrivningar", "konsolidering", "lagstod", "samlingar", "metod"];
 
     const $ = id => document.getElementById(id);
     const root = document.documentElement;
@@ -1155,8 +1155,9 @@
         item.hidden = !n;
         item.querySelector(".ln").textContent = t("legendCount", {n: num(n)});
       }
-      const counts = [D.findings.length, D.typos.length, D.diffs.length, D.collections.length, D.municipal?.live || 0];
-      document.querySelectorAll("#rail .n").forEach((el, i) => { el.textContent = num(counts[i]); });
+      const counts = {fynd: D.findings.length, felskrivningar: D.typos.length, konsolidering: D.diffs.length,
+        samlingar: D.collections.length, kommuner: D.municipal?.live || 0};
+      for (const id in counts) $("tab-" + id).querySelector(".n").textContent = num(counts[id]);
     }
 
     // The line under the map: the collection picked there. Until the data is read the map says so.
@@ -1390,7 +1391,7 @@
       records.sort((a, b) => a.place.name.localeCompare(b.place.name, "sv") ||
         a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true}));
       D.municipal = {places, records, byCode, live, typos: records.length - live};
-      SECTIONS.splice(SECTIONS.indexOf("lagstod"), 0, "kommuner");
+      SECTIONS.splice(SECTIONS.indexOf("metod"), 0, "kommuner");
       document.querySelector('nav a[href="#kommun-karta"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
       const select = (code, kind) => {
         $("m-place").value = code;
@@ -1569,7 +1570,7 @@
         counts[key] = num(records.filter(r => r.category === key).length);
         button.replaceChildren(t(key), " ", h("span", counts[key]));
       }
-      $("review-count").textContent = counts.bemyndigande + " + " + counts.eu_artikel;
+      $("tab-lagstod").querySelector(".n").textContent = num(records.length);
       const fish = kind === "eu_artikel";
       $("review-note").textContent = t(fish ? "fishNote" : "basisNote");
       const rows = records.filter(r => r.category === kind);
