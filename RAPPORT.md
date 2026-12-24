@@ -10,11 +10,17 @@ ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstext
 Den 12 december tillkom 242 texter från fem län. Vi har granskat åtminstone delar av 14 av 21 länssamlingar. Sju länssamlingar och sex centrala samlingar
 står utanför totalsiffrorna. Se [täckning per län](docs/collections/county-coverage.md) och
 [underlaget för de sex centrala samlingarna](docs/collections/central-gaps-2026-12.md).
-Siffrorna och tabellerna i rapporten avser de publicerade fynden
-för myndigheter och länsstyrelser, inte den separata kommungranskningen. Kort version på engelska: [REPORT.md](REPORT.md). Så
+Sammanfattningen och tabellerna avser granskningen av hänvisningar till upphävd lag hos myndigheter och länsstyrelser. Kort version på engelska: [REPORT.md](REPORT.md). Så
 återskapas resultaten: [REPRODUCE.md](REPRODUCE.md).
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
+
+## Bemyndiganden och fiskeregler den 24 december 2026
+
+[Den separata granskningen](docs/hanvisningsfel.md) visar att **27 beslut** innehåller en felaktig eller
+ofullständig hänvisning till myndighetens rätt att meddela föreskrifter. I **två fiskeföreskrifter**
+stämde hänvisningarna vid beslutet, men EU-artiklarna ändrades den 10 januari 2026.
+[Observationerna](results/reviewed-citations.csv) saknar Lean-bevis och ingår inte i de 429 fynden.
 
 ## Kommuner – lägesbild den 22 december 2026
 

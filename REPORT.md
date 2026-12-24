@@ -10,8 +10,16 @@ batch 17 and SKVFS in batches 18–19; batch 14, SKOLFS, gave no findings), with
 7–10 are the county boards' collections, checked against dated lists of regulations in force, often with large
 gaps. We have checked at least part of 14 of 21 county collections. Seven county boards and six central
 collections remain outside the totals. See the [county breakdown](docs/collections/county-coverage.md)
-and [central collection checks](docs/collections/central-gaps-2026-12.md). The figures and tables in this report
-refer to the published agency and county-board results, not the separate municipal audit.
+and [central collection checks](docs/collections/central-gaps-2026-12.md). The summary and tables below
+cover the agency and county-board audit of references to repealed law. The two updates have separate totals.
+
+## Citation review (24 December 2026)
+
+[The Swedish review](docs/hanvisningsfel.md) documents incorrect or incomplete citations of rule-making
+powers in **27 decisions** (22 central and five county). A citation error alone cannot establish that the
+issuer lacked authority. **Two fisheries references** were correct when issued, but the EU articles
+changed on 10 January 2026. These [reviewed observations](results/reviewed-citations.csv) have no Lean
+proofs and are outside the 429 findings in the main register.
 
 ## Municipal proofs (22 December 2026)
 
@@ -334,13 +342,13 @@ browser, because the sites block automated requests (see
    browser; one KVFS finding was dropped because KVFS 2026:7 had reworded the provision.
 4. **Printed text.** Each finding was compared with the printed regulation: the base regulation, or the amending
    regulation that gave the provision its current wording. Only findings found in the printed text are published.
-5. **Proof.** Each published finding is written as Lean 4 code. The Lean kernel checks that the quoted words contain
+5. **Proof.** Each finding in the agency register is written as Lean 4 code. The Lean kernel checks that the quoted words contain
    the act's number, and that the act (or paragraph) is not in force according to the structure. The kernel and the
    structure are Gustav Fredrikson's, reused unchanged (pinned at commit `7f2ef8a`).
 
 ## Reliability
 
-**Proved findings and candidates are kept apart.** A published finding (`results/findings.csv`) has passed all
+**Proved findings and candidates are kept apart.** A finding in `results/findings.csv` has passed all
 three checks: confirmed on reading, found in the printed regulation, and proved in Lean. Everything else the scanner
 flagged is in `results/candidates.jsonl` with its status. Those rows are not findings, including the ones an agent
 has read and judged.

@@ -179,17 +179,15 @@ hand will cost more than the scan itself.
    marked as unproved. Keep agency totals separate. On 4 January 2027 revisit the two new series,
    KBVFS 2026:1 and newly available county registers.
 
+31. **Citation review (Max, 24 Dec).** Report [27 decisions and two fisheries cases](hanvisningsfel.md)
+   in a [separate register](../results/reviewed-citations.csv). The partial checks compared enabling
+   clauses with SFS provisions and EU citations with Cellar metadata and EUR-Lex texts. Keep the remaining
+   EU references under review. No change to Lean totals, site or release.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
 
-- **Bemyndigande check:** check each föreskrift's stated bemyndigande (legal basis) against the delegation in the
-  SFS act it names. Gustav did this for förordningar only; nobody has done it for myndighetsföreskrifter.
-- **References to repealed EU law:** check each föreskrift's references to EU directives and regulations against
-  EUR-Lex repeal/replacement metadata via the Cellar SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql).
-  Nobody else does this, and it reuses our fetched texts.
-- **Later candidates (not decided; municipalities come first, item 19):** (1) the bemyndigande check, (2) references
-  to repealed EU law.
 - **3 § 1998:811 and later moves into miljöbalken:** does the 1999 redirect cover provisions moved into MB later
   (2026:507 moved 1 kap. 5 a § and 5 kap. 18 § of 2020:614)? Three municipal items held (data/kommun/opus_check_M0.md).
 - **Municipalities (item 21):** all 290 in batches of about 30. The site section follows item 27.

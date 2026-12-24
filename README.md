@@ -1,7 +1,7 @@
 # sweden-agency-regulations
 
 Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no
-longer in force, with every published agency finding proved in Lean 4. Built on Gustav Fredrikson's
+longer in force, with all 429 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
@@ -20,6 +20,14 @@ Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regul
 outside the published counts. A red or green box can cover just part of a collection. No lawyer has reviewed the
 results, and no agency or municipality has been contacted.
 
+## Citation review (24 December 2026)
+
+A [separate review in Swedish](docs/hanvisningsfel.md) identifies **27 decisions** that misstated or
+incompletely cited the power to issue regulations. It also examines **two fisheries rules** where the
+EU articles changed later. One Swedish rule still quotes a daily amount in euros where the EU article
+now uses weight or a count of salmon. The [citation register](results/reviewed-citations.csv) links
+each observation to its printed page. These assessments have no Lean proofs and leave the totals unchanged.
+
 ## Municipalities
 
 Separately, we have investigated local waste and public-order regulations in all 290 Swedish municipalities.
@@ -31,7 +39,7 @@ links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kom
 identify the edition. Municipal totals are separate from agency and county totals. Coverage is partial. See the
 [municipal audit summary](docs/municipal-summary.md) and [boundary source](docs/review/municipal-map.md).
 
-## How a published agency finding is made
+## How an agency finding reaches the Lean register
 
 1. **Text.** The current text of each regulation in force, from the agency's site. Where the site can't be read by a
    script, the text comes from the [lagar](https://github.com/jacksonmafra-umain/lagar) corpus.
@@ -45,10 +53,10 @@ identify the edition. Municipal totals are separate from agency and county total
 
 ## Proved vs. not proved
 
-- **Published findings** ([`results/findings.csv`](results/findings.csv)). The Lean kernel proves that the quoted
+- **Lean-verified agency references** ([`results/findings.csv`](results/findings.csv)). The Lean kernel proves that the quoted
   words cite the SFS number, and that the cited act or section is not in force (or doesn't exist) in the SFS data.
   It doesn't prove that the agency acted unlawfully, or that the regulation has no legal effect.
-- **Candidates not published** ([`results/candidates.jsonl`](results/candidates.jsonl)). Misreadings, historical
+- **Outside the Lean register** ([`results/candidates.jsonl`](results/candidates.jsonl)). Misreadings, historical
   references, redirected ones and the like, each with its reason.
 - **Waiting** ([`docs/browser-queue.md`](docs/browser-queue.md)). Findings whose printed PDF the server can't fetch,
   and collections that need a browser.
