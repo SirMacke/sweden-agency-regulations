@@ -4,6 +4,7 @@ import argparse
 import sys
 import json
 import statistics
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -16,6 +17,23 @@ OUT = ROOT / "site/data"
 def write_json(name, value):
     (OUT / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n",
                             encoding="utf-8")
+
+
+def reviewed_citations():
+    """Only the separately reviewed December selection, never the scanner queues."""
+    rows = read_csv("results/reviewed-citations.csv")
+    expected = {f"B{i:02}": "bemyndigande" for i in range(1, 28)}
+    expected.update({"F01": "eu_artikel", "F02": "eu_artikel"})
+    if len(rows) != len(expected) or {r["id"]: r["category"] for r in rows} != expected:
+        raise ValueError("Unexpected reviewed citation IDs or categories")
+    for row in rows:
+        if (row["lean_proof"] != "no" or row["reviewed"] != "2026-12-24"
+                or not re.fullmatch(r"[1-9][0-9]*", row["page"])
+                or not re.fullmatch(r"[0-9a-f]{64}", row["sha256"])
+                or not all(row[k].startswith("https://") for k in ("source_url", "comparison_url"))
+                or not all(row[k].strip() for k in ("decision", "base", "provision", "excerpt_sv", "observation_sv"))):
+            raise ValueError(f"Invalid reviewed citation {row['id']}")
+    return sorted(rows, key=lambda r: r["id"])
 
 
 def main():
@@ -140,6 +158,8 @@ def main():
     write_json("collections.json", collections)
     write_json("findings.json", {"findings": public, "typos": typos, "consolidation_diffs": diffs})
     write_json("summary.json", summary)
+    if not args.phase1:
+        write_json("reviewed-citations.json", reviewed_citations())
 
 
 if __name__ == "__main__":

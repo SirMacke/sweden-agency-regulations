@@ -81,6 +81,10 @@ git status
   printed-text checks. `report_tables.py` rewrites the generated parts of `RAPPORT.md` (between `<!-- FINDINGS-SUMMARY -->`,
   `<!-- FINDINGS-TABLE -->` and the next section) from `data/findings.csv` and `data/verified/`.
 - `build_site_data.py` writes the agency files `collections.json`, `findings.json` and `summary.json` in `site/data/`.
+  It also validates the approved IDs and categories in `results/reviewed-citations.csv` and copies them
+  to `site/data/reviewed-citations.json` for the separate rule-making powers and fisheries section.
+  Run `python3 -I tools/test_reviewed_citations.py` to check the export against the register and the
+  [report](docs/hanvisningsfel.md). The Phase 1 build skips this file.
 - `export_results.py` writes:
   - `results/findings.csv`: the published findings, that is rows of `data/findings.csv` with `status=confirmed`
     **and** `found=yes` in `data/verified/print_check.csv`. These are the findings Lean proves.
