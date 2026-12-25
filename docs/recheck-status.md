@@ -108,7 +108,10 @@ readers who open the print, and a check that the regulation is still in force. T
 - **Published regulations that print their own end date:** 264 checked by pattern. No new case found. SJVFS 2000:71 and SJVFS 2015:40 have expired, and
   their findings are already on the removal list. In SJVFS 2007:42 the date concerns only the amendment SJVFS 2008:50.
 
-**Next step after 23:00 on 26 December:** two blind readers for `late_leads.csv`, with [second-reader-brief.md](second-reader-brief.md).
+**Reading:** two blind readers started at 17:20 on 25 December with slice `second_L1.csv` and stop at 18:00. They save each row as they
+go in `second_L1_a.csv` and `second_L1_b.csv`. The PDFs are in `work/dec25/L1/raw/` and in the older folders named in `local_file`.
+If rows are missing after the break (23:00 on 26 December), give only those rows to a fresh reader, then run `compare_second.py` and
+add the decisions to `settled.csv`.
 
 ## Not read
 
