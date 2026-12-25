@@ -7,6 +7,7 @@ Read [second-reader-brief.md](second-reader-brief.md) and [recheck-brief.md](rec
 load, and secrecy between readers apply. You may open `data/recheck/law.md`, but no other result in `data/recheck/`.
 
 - Input: `data/recheck/second_W.csv`, one row per document, with the saved PDF. `text_layer` = `no` means a scan: look at the page images.
+- The pages of the scans are already rendered: `/home/t3/foreskrifter/work/dec25/W/img/<nvr>-p<page>.png`. Do not render them again.
 - For each document read **all pages except maps**. Note the designation (series and number, or date and dnr), the date, and every SFS act
   cited, by number or by title and date (the old form "förordningen den 1 december 1961 (nr 568)" too).
 - For each cited act or section: is it in force today? Index: `/home/t3/foreskrifter/build/sfs_index.json`; check the act itself and the
