@@ -224,3 +224,12 @@ outdated the day it was decided.
     (8 + 3). A redirect is unlikely, but not excluded by reading.
 - **2022:913**, which took over from 6 kap. patientdatalagen: I did not open its transitional provisions.
 - **Case law on 3 § 1998:811**: open web search only, no legal database.
+
+## Added after the second readers (25 December)
+
+- **2002:925 p. 2** covers "en lag eller någon annan författning" and points references to that ordinance. It ended on 29 April 2009, and
+  2009:211 has no such clause. It concerns 1972:594 and 1972:595 (G4-041, G4-042). Same pattern as 1988:868.
+- **A redirect into an act that was later repealed** is treated as leaving the old reference outdated. The findings on 1961:568 and
+  1988:868 already rest on this, and so do G4-039, G4-041 and G4-042.
+- **5 § of 2011:927** (deponering, deponi): the definitions moved to miljöbalken 15 kap. on 1 August 2020, not to 2020:614. They belong
+  to question D5 and are held (G4-025, G4-027). Published findings that cite those definitions need the same check.
