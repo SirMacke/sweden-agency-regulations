@@ -211,3 +211,29 @@ H2:M8-123,publish,both readers agree,
 H2:M8-124,publish,both readers agree,
 H2:M8-150,publish,both readers agree,
 H2:M8-151,publish,both readers agree,
+G4:G4-054,publish,both readers agree,
+G4:G4-055,publish,both readers agree,
+G4:G4-056,publish,both readers agree,
+G4:G4-057,publish_corrected,settled by the coordinator,"No SFS number is printed, but the date and title are. Say so."
+G4:G4-058,publish,both readers agree,
+G4:G4-059,publish,both readers agree,
+G4:G4-060,publish,both readers agree,
+G4:G4-061,publish,both readers agree,
+G4:G4-062,publish_corrected,both readers agree,Decided by Kinda kommun; 05FS only printed it. Name Kinda as the issuer.
+G4:G4-063,publish_corrected,both readers agree,Decided by Kinda kommun; 05FS only printed it. Name Kinda as the issuer.
+G4:G4-064,publish,both readers agree,
+G4:G4-065,publish_corrected,settled by the coordinator,"Quote as printed, ""brand-farliga varor"", or stop at ""(nr 568)""."
+G4:G4-066,publish,both readers agree,
+G4:G4-067,publish_corrected,settled by the coordinator,"Sections 15–17 are cited in § 5, p. 2. Use that quote or leave out the section."
+G4:G4-068,publish,both readers agree,
+G4:G4-069,publish,both readers agree,
+G4:G4-070,publish,both readers agree,
+G4:G4-071,publish_corrected,settled by the coordinator,"No SFS number is printed. Quote § 5, p. 3, and say that 1961:568 is inferred from the title and sections."
+G4:G4-072,publish,both readers agree,
+G4:G4-073,publish,both readers agree,
+G4:G4-074,publish,both readers agree,
+G4:G4-075,publish,both readers agree,
+G4:G4-076,publish,both readers agree,
+G4:G4-081,misprint,both readers agree,Prints 1961:1958 for 1961:568.
+G4:G4-082,misprint,both readers agree,Prints 1961:1958 for 1961:568.
+G4:G4-083,misprint,both readers agree,"Prints 1998:8119 for 1998:811, in force."
