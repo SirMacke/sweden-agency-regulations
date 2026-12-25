@@ -100,3 +100,114 @@ G3:G3-66,publish,both readers agree,
 G3:G3-67,publish,both readers agree,
 G3:G3-69,publish,both readers agree,
 G3:G3-70,publish,both readers agree,
+H1:M0-28,publish,both readers agree,
+H1:M0-30,publish,both readers agree,
+H1:M0-31,publish,both readers agree,
+H1:M1-2,hold,settled by the coordinator,Botkyrka has a newer edition from 29 January 2026 with the same words. Confirm its adoption and use it as the source.
+H1:M1-4,drop,settled by the coordinator,"The 2027 edition no longer cites 2018:1462, so the finding would lapse on 1 January 2027."
+H1:M1-43,publish,both readers agree,
+H1:M2-10,publish_corrected,both readers agree,"Use the later joint PDF (sha256 ec4e715e...), p. 7, in force 1 May 2026."
+H1:M2-11,publish_corrected,both readers agree,"Use the later joint PDF (sha256 ec4e715e...), p. 29, in force 1 May 2026."
+H1:M3-1,publish,both readers agree,
+H1:M3-2,publish,both readers agree,
+H1:M3-3,publish,both readers agree,
+H1:M3-4,publish,both readers agree,
+H1:M3-5,publish,both readers agree,
+H1:M3-20,basis_clause,settled by the coordinator,"""Med stöd av"" clause, correct when adopted on 26 April 2018. Depends on Max's rule for such clauses."
+H1:M3-21,hold,settled by the coordinator,The readers disagree on which of two texts is Gislaved's current one. Both contain the same outdated reference.
+H1:M3-57,publish,both readers agree,
+H1:M3-88,publish,both readers agree,
+H1:M3-94,publish,both readers agree,
+H1:M3-96,misprint,both readers agree,"Prints 1994:208 for the tyre ordinance 1994:1236, which is itself repealed."
+H1:M3-97,publish,both readers agree,
+H1:M3-98,basis_clause,settled by the coordinator,"""Med stöd av"" clause, correct when adopted on 15 September 2025. Depends on Max's rule for such clauses."
+H1:M3-100,misprint,both readers agree,"Prints 1994:208 for the tyre ordinance 1994:1236, which is itself repealed."
+H1:M3-101,publish,both readers agree,
+H1:M3-102,publish,both readers agree,
+H1:M3-104,misprint,both readers agree,"Prints 1994:208 for the tyre ordinance 1994:1236, which is itself repealed."
+H1:M3-105,publish,both readers agree,
+H1:M3-110,publish,both readers agree,
+H1:M3-112,misprint,both readers agree,"Prints 1994:208 for the tyre ordinance 1994:1236, which is itself repealed."
+H1:M3-113,publish,both readers agree,
+H1:M5-78,publish,both readers agree,
+H1:M5-82,publish,both readers agree,
+H1:M5-88,publish,both readers agree,
+H1:M5-90,publish,both readers agree,
+H1:M5-92,publish,both readers agree,
+H1:M6-171,publish,both readers agree,
+H1:M6-180,publish,both readers agree,
+H1:M6-185,publish,both readers agree,
+H1:M6-267,publish_corrected,both readers agree,"Quote footnote 4 only: ""Avfallsförordningen (SFS 2020:614), 4 kap 8-9§§""."
+H4:B4-001,publish,both readers agree,
+H4:B4-002,publish,both readers agree,
+H4:B4-039,publish,both readers agree,
+H4:B4-044,publish,both readers agree,
+H4:B4-055,publish,both readers agree,
+H4:B4-059,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-062,misprint,both readers agree,"Prints 2006:913; the ordinance is 2006:813, in force."
+H4:B4-075,publish,both readers agree,
+H4:B4-109,misprint,both readers agree,Prints 2022:614; the ordinance is 2020:614.
+H4:B4-111,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-116,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-117,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-120,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-123,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H4:B4-175,misprint,both readers agree,Prints 2022:614; the ordinance is 2020:614.
+H4:B4-189,publish,both readers agree,
+H4:B4-200,publish,both readers agree,
+H4:B4-215,hold,settled by the coordinator,"Neither reader opened the official PDF, only its saved text."
+H2:M7-6,hold,settled by the coordinator,"The rules exist only as a web page, so there is no printed text to check."
+H2:M7-7,hold,settled by the coordinator,"The rules exist only as a web page, so there is no printed text to check."
+H2:M7-8,hold,settled by the coordinator,"The rules exist only as a web page, so there is no printed text to check."
+H2:M7-26,publish,both readers agree,
+H2:M7-27,publish,both readers agree,
+H2:M7-28,publish,both readers agree,
+H2:M7-35,publish,both readers agree,
+H2:M7-37,publish,both readers agree,
+H2:M7-38,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-39,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-58,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-59,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-61,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-62,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M7-113,publish,both readers agree,
+H2:M7-123,publish,both readers agree,
+H2:M7-132,publish,settled by the coordinator,One reader found no council decision. The other and the first check cite KF 16 December 2024 § 138.
+H2:M7-140,hold,settled by the coordinator,"The rules exist only as a web page, so there is no printed text to check."
+H2:M7-147,publish,both readers agree,
+H2:M7-156,publish,both readers agree,
+H2:M7-166,publish,both readers agree,
+H2:M7-191,publish,both readers agree,
+H2:M7-195,publish,both readers agree,
+H2:M7-203,publish,both readers agree,
+H2:M7-209,publish,both readers agree,
+H2:M8-6,publish,both readers agree,
+H2:M8-7,publish,both readers agree,
+H2:M8-10,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M8-11,hold,settled by the coordinator,The Sydnärke rules are titled 2021–2025 and a replacement was out for consultation. Check the current text first.
+H2:M8-13,hold,settled by the coordinator,The council decision has not been seen.
+H2:M8-14,hold,settled by the coordinator,The council decision has not been seen.
+H2:M8-18,publish,both readers agree,
+H2:M8-19,publish,both readers agree,
+H2:M8-20,publish,both readers agree,
+H2:M8-23,publish,both readers agree,
+H2:M8-24,publish,both readers agree,
+H2:M8-25,misprint,both readers agree,"Prints 2020:1274; the ordinance is 2022:1274, in force."
+H2:M8-26,publish,both readers agree,
+H2:M8-27,publish,both readers agree,
+H2:M8-29,publish,both readers agree,
+H2:M8-30,publish,both readers agree,
+H2:M8-34,publish,both readers agree,
+H2:M8-35,publish_corrected,settled by the coordinator,Add section 2 §.
+H2:M8-36,publish,both readers agree,
+H2:M8-37,publish,both readers agree,
+H2:M8-58,publish,both readers agree,
+H2:M8-59,publish,both readers agree,
+H2:M8-64,publish,both readers agree,
+H2:M8-65,publish,both readers agree,
+H2:M8-74,publish,both readers agree,
+H2:M8-75,publish,both readers agree,
+H2:M8-123,publish,both readers agree,
+H2:M8-124,publish,both readers agree,
+H2:M8-150,publish,both readers agree,
+H2:M8-151,publish,both readers agree,
