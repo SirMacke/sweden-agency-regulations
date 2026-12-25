@@ -49,6 +49,7 @@ run it again). The decision per row, with the reason, is in **`settled.csv`**. T
 | C4 | Örebro, Västmanland (G4) | 57 |
 | C5, C6 | Dalarna; Jämtland, Norrbotten (G5) | 135 |
 | L1 | Late leads from the extra searches | 57 |
+| W | Water decisions in Dalarna and Norrbotten, 57 documents | 2 |
 
 Published findings: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list.
 
@@ -58,7 +59,7 @@ Published findings: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list.
 | Ready after a correction given in `settled.csv` | 17 | 6 | 23 |
 | Misprint list | 27 | 14 | 41 |
 | Shown as a basis clause (rule 3) | 0 | 6 | 6 |
-| On hold | 18 | 24 | 42 |
+| On hold | 20 | 24 | 44 |
 | Dropped | 7 | 8 | 15 |
 
 If Max approves everything, including rule 3, the page goes from 429 to 715 agency and county findings (−15, +301) and from 574
@@ -79,6 +80,7 @@ Rows on hold, and what would release them:
 | 25FS 2026:9 (1) | It prints that it expires the day before it starts. Only the county board can settle that. |
 | SKOLFS 2024:317 (1) | The PDF. |
 | 21FS 1983:25, 21FS 1983:26, XLK 1976:33 (3) | Have the newer rules for the same place replaced them? Only the county board in Gävleborg can say. |
+| Two water court judgments from 1966, Dalarna (2) | Sunnansjö: the operative part. Nyhammar Stakheden: did 20FS 2020:5 replace it? |
 | Y LK 1974:59 and 1974:62 (2) | What 22FS 1988:16 left in force, and the amendment Y LK 1974:115. |
 
 **Lesson from Dorotea:** the council replaced its waste rules on 7 December 2026 while the website still showed the old text. Check
@@ -122,11 +124,12 @@ concern other parts.
 Limits: the date was found for only 117 of the 226, a repeal that names only the area is not caught, and regulations from after
 10 December 2026 are mostly not saved. Before publishing, look through each county's newest issues once more.
 
-## Being read: 57 water decisions
+## The 57 water decisions: nothing to publish
 
-31 from Dalarna and 26 from Norrbotten, listed in `second_W.csv`. Two blind readers started at 17:37 on 25 December with
-[water-decisions-brief.md](water-decisions-brief.md) and stop at 19:15. They save after each document in `second_W_a.csv` and `second_W_b.csv`. If
-documents are missing after the break, give only those to a fresh reader; then compare the two files and add the decisions to `settled.csv`.
+31 from Dalarna and 26 from Norrbotten, listed in `second_W.csv`. Two blind readers agree on every document: 55 have no finding, two are on hold.
+22 of the 55 (Norrbotten 1973–1982) rest on one legal reading: 2 § hälsovårdsstadgan (1958:663) was redirected to hälsoskyddslagen (1982:1080
+p. 4) and from there to miljöbalken (3 § lagen 1998:811). The clause was read in the bill (prop. 1981/82:219), not in the printed act.
+If that reading is ever rejected, those 22 need a new look. No published or new finding cites these acts.
 
 ## Not read
 
