@@ -94,17 +94,21 @@ the late-2026 council minutes for every municipality before publishing, and for 
 6. Add EIFS 2026:8 to the corpus: `tools/fetch_eifs.py` skips it.
 7. Before publishing G4-047 (19FS 1989:33), name both boards: Västmanland and Kopparberg decided it together.
 
-## Searches still to run
+## Extra searches: 57 new leads
 
-The list of law sections with no wording in force today is done: 112 sections, in `no_wording_today.csv` (law snapshot of
-28 October 2026). `build/sfs_index.json` treats them as in force. Matched against 45,744 saved citations it gave three new leads, in
-`late_leads.csv`: NFS 2020:7, Karlshamn and Sölvesborg. They need two readers before they count as findings.
+All three searches have run. Nothing is queued or running. The leads are in `late_leads.csv`. **None is a finding yet:** each needs two
+readers who open the print, and a check that the regulation is still in force. They are not in the numbers above.
 
-Two scripts wait in the ignored folder `work/dec25/` for the server's load to fall below 16. They only read local files and write
-their own result lists; no finding depends on them. If a log is empty, start the script again with `work/dec25/heavy`:
+- **Law sections with no wording in force today:** 112, in `no_wording_today.csv` (law snapshot of 28 October 2026).
+  `build/sfs_index.json` marks all of them as in force. Matched against 45,744 saved citations they gave three leads: NFS 2020:7,
+  Karlshamn and Sölvesborg.
+- **Old citation form**, "förordningen den 1 december 1961 (nr 568) om brandfarliga varor": the ordinary search does not read it.
+  `scan_old_form.py` went through 11,509 saved texts and gave 54 leads, all to 1961:568: Gävleborg 27, Stockholm 15, Västernorrland 9 and
+  Uppsala 3. The county lists they came from count them as in force, but that must be checked again.
+- **Published regulations that print their own end date:** 264 checked by pattern. No new case found. SJVFS 2000:71 and SJVFS 2015:40 have expired, and
+  their findings are already on the removal list. In SJVFS 2007:42 the date concerns only the amendment SJVFS 2008:50.
 
-- `sweep/expired.py`: regulations that print their own end date (`sweep/expired.csv`).
-- `oldform/scan.py`: law cited in the old form, "den 1 december 1961 (nr 568)" (`oldform/hits.csv`).
+**Next step after 23:00 on 26 December:** two blind readers for `late_leads.csv`, with [second-reader-brief.md](second-reader-brief.md).
 
 ## Not read
 
