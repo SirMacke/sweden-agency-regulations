@@ -52,3 +52,5 @@ annexes only, without the decision page.
 - 2013:215 and 1986:1276 are not in Riksdagen's database of acts (404). I did not find out what those numbers are.
 - SFS 2020:601 itself was not opened. The move of the definitions rests on prop. 2025/26:108, which cites
   prop. 2019/20:156 p. 93.
+- A search of all saved 18FS and 19FS texts for later repeals of these regulations did not run: the machine queue was
+  full. Current status therefore rests on NVR and the county lists.

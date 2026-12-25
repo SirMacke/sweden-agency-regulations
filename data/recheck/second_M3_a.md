@@ -47,7 +47,8 @@ already classed that way, read `fix` as `right` for them.
 
 ## Gaps
 
-- **A link on the municipal site does not prove that a text is in force**, as Dorotea shows. I read 2026 council minutes
-  for Dorotea and Storuman (all listed), and one for Norsjö. For the others I relied on the municipal page and a search.
-- Överkalix (H3:M10-63, -64, -240): the 2018 text is linked today. A search of the council minutes from 2019 on for a replacement was still running when this was written.
+- **A link on the municipal site does not prove that a text is in force**, as Dorotea shows. I keyword-searched 2026 council minutes
+  for Dorotea and Storuman (all listed), one for Norsjö, and Överkalix as below. For the others I relied on the municipal page and a search.
+- Överkalix (H3:M10-63, -64, -240): I searched the 39 listed council minutes from 2020 to December 2026 and found no
+  new waste rules (one is a scan, where I read only the agenda). I did not search 2018 and 2019.
 - I did not see the closing provisions of 2006:1273 (repeals 1997:185). It only concerns Dorotea rows that fall anyway.
