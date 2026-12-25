@@ -59,3 +59,7 @@ could not check.
 - No Lean builds. No subagents. Keep memory use low: other projects share the machine.
 - Write your CSV as you go, so that an interruption loses little.
 - Final message: at most 12 lines with the counts, each `remove`/`reclass`/`doubt` group, and gaps.
+
+**Network note, 25 December.** From about 14:34 the server intermittently refused or timed out new connections to all
+sites, because many projects started at once. A timeout or "could not connect" from that period says nothing about the
+site or the document. Try again later at the same gentle pace before writing that a source is missing.
