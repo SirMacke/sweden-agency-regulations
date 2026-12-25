@@ -38,7 +38,7 @@ Two fresh readers per slice, blind to all verdicts: [second-reader-brief.md](sec
 `second_<SLICE>.csv`, results in `second_<SLICE>_<a|b>.csv`. `compare_second.py` joins them in `second_result.csv` (not committed;
 run it again). The decision per row, with the reason, is in **`settled.csv`**. The 13 EU items are kept in a private folder.
 
-**All slices are read and settled.** (State at 16:59 on 25 December 2026.)
+**All slices are read and settled.** (State at 17:30 on 25 December 2026.)
 
 | Slice | Content | Rows |
 |---|---|---:|
@@ -48,20 +48,21 @@ run it again). The decision per row, with the reason, is in **`settled.csv`**. T
 | C2, C3 | Östergötland, Gotland (G3) | 71 |
 | C4 | Örebro, Västmanland (G4) | 57 |
 | C5, C6 | Dalarna; Jämtland, Norrbotten (G5) | 135 |
+| L1 | Late leads from the extra searches | 57 |
 
 Published findings: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list.
 
 | New rows | Agency and county | Municipal | Total |
 |---|---:|---:|---:|
-| Ready to publish | 241 | 93 | 334 |
-| Ready after a correction given in `settled.csv` | 15 | 6 | 21 |
+| Ready to publish | 284 | 95 | 379 |
+| Ready after a correction given in `settled.csv` | 17 | 6 | 23 |
 | Misprint list | 27 | 14 | 41 |
 | Shown as a basis clause (rule 3) | 0 | 6 | 6 |
-| On hold | 13 | 24 | 37 |
-| Dropped | 2 | 8 | 10 |
+| On hold | 18 | 24 | 42 |
+| Dropped | 7 | 8 | 15 |
 
-If Max approves everything, including rule 3, the page goes from 429 to 670 agency and county findings (−15, +256) and from 574
-to 649 municipal findings (−9, −15 moved to basis clauses, +99). Misprints go from 50 to 77 and from 88 to 103.
+If Max approves everything, including rule 3, the page goes from 429 to 715 agency and county findings (−15, +301) and from 574
+to 651 municipal findings (−9, −15 moved to basis clauses, +101). Misprints go from 50 to 77 and from 88 to 103.
 
 Rows on hold, and what would release them:
 
@@ -77,6 +78,8 @@ Rows on hold, and what would release them:
 | 18FS 2011:19 and 2015:12 (2) | Rule 2 (D5) above: held by choice. |
 | 25FS 2026:9 (1) | It prints that it expires the day before it starts. Only the county board can settle that. |
 | SKOLFS 2024:317 (1) | The PDF. |
+| 21FS 1983:25, 21FS 1983:26, XLK 1976:33 (3) | Have the newer rules for the same place replaced them? Only the county board in Gävleborg can say. |
+| Y LK 1974:59 and 1974:62 (2) | What 22FS 1988:16 left in force, and the amendment Y LK 1974:115. |
 
 **Lesson from Dorotea:** the council replaced its waste rules on 7 December 2026 while the website still showed the old text. Check
 the late-2026 council minutes for every municipality before publishing, and for the published municipal findings in January.
@@ -94,10 +97,10 @@ the late-2026 council minutes for every municipality before publishing, and for 
 6. Add EIFS 2026:8 to the corpus: `tools/fetch_eifs.py` skips it.
 7. Before publishing G4-047 (19FS 1989:33), name both boards: Västmanland and Kopparberg decided it together.
 
-## Extra searches: 57 new leads
+## Extra searches: 57 leads, all read
 
-All three searches have run. Nothing is queued or running. The leads are in `late_leads.csv`. **None is a finding yet:** each needs two
-readers who open the print, and a check that the regulation is still in force. They are not in the numbers above.
+All three searches have run. Nothing is queued or running. The leads are in `late_leads.csv`. Two blind readers
+have read all 57 (slice L1): 47 are ready, 5 on hold, 5 dropped. They are in the numbers above.
 
 - **Law sections with no wording in force today:** 112, in `no_wording_today.csv` (law snapshot of 28 October 2026).
   `build/sfs_index.json` marks all of them as in force. Matched against 45,744 saved citations they gave three leads: NFS 2020:7,
@@ -107,11 +110,6 @@ readers who open the print, and a check that the regulation is still in force. T
   Uppsala 3. The county lists they came from count them as in force, but that must be checked again.
 - **Published regulations that print their own end date:** 264 checked by pattern. No new case found. SJVFS 2000:71 and SJVFS 2015:40 have expired, and
   their findings are already on the removal list. In SJVFS 2007:42 the date concerns only the amendment SJVFS 2008:50.
-
-**Reading:** two blind readers started at 17:20 on 25 December with slice `second_L1.csv` and stop at 18:00. They save each row as they
-go in `second_L1_a.csv` and `second_L1_b.csv`. The PDFs are in `work/dec25/L1/raw/` and in the older folders named in `local_file`.
-If rows are missing after the break (23:00 on 26 December), give only those rows to a fresh reader, then run `compare_second.py` and
-add the decisions to `settled.csv`.
 
 ## Are the county rules still in force?
 
