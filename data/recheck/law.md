@@ -82,7 +82,10 @@ cites the power to grant new ones, and that power ended on 1 October 2025. The f
 
 ### Reused numbers
 
-- **3 and 4 kap.** (2025:820, 1 October 2025): numbers such as 3:1, 3:3, 3:4, 3:5, 4:8 and 4:9 exist but carry other
+- **3:15, 4:5 and 4:8 are different** (corrected after the second readers): 2025:820 p. 1 starts the new 3:15 and 4:8 on 1 January
+  2028 and the new 4:5 on 1 January 2027. Until then these numbers have no wording in force, so a reference to the old
+  section is out of date, not a reused number.
+- **3 and 4 kap.** (2025:820, 1 October 2025): numbers such as 3:1, 3:3, 3:4, 3:5 and 4:9 exist but carry other
   content.
 - **1 kap.** (2026:678, 1 July 2026): old 5–14 a §§ ended and old 15–20 §§ became 5–10 §§. So 1:5 is no longer the
   definition of bio-waste, and 1:10 is no longer about waste paper.
