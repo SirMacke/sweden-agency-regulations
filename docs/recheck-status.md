@@ -22,7 +22,15 @@ scheduled, and no crawl runs without an agent.
    Effect on the 17 municipal documents with repeated acts: K-2584-3, K-2584-4 and K-1382-3 go (already proposed), and
    K-0160-2 (Täby) and the four Båstad rows K-1278-3 to -6 need a look at which provision each belongs to. The others stay.
 2. **D5** (does 3 § lagen (1998:811) reach law moved into miljöbalken after 1999?): keep these rows held. See `law.md`.
-3. **"Med stöd av".** A clause that names the basis for the decision was right when adopted. Treat it as historical.
+3. **"Med stöd av".** A clause that only names the basis of the regulation is shown separately, as in the agency register, unless the
+   law was clearly gone when the regulation was adopted (K-1060-6 Olofström: 2011:927, re-adopted in 2025). For 3 kap. 1 e §
+   avfallsförordningen even a decision after 1 October 2025 may be correct, since SFS 2025:820 point 3 keeps the old chapter for
+   "ärenden som har inletts före ikraftträdandet". Effect on published findings:
+   - 15 move: K-0684-1, K-0685-2, K-0760-1, K-0880-2, K-0885-2, K-1060-3, K-1261-1, K-1262-1, K-1263-1, K-1264-1, K-1265-1, K-1293-1,
+     K-1315-1, K-1383-1, K-1487-1.
+   - 9 stay with another quote, given in `B2.csv` and `B3.csv`: K-0140-1, K-0617-4, K-0665-1, K-0683-2, K-0860-1, K-0861-1, K-0884-1,
+     K-1382-2, K-2584-1.
+   - New candidates of this kind are marked `basis_clause` in `settled.csv`.
 
 ## Second readers
 
