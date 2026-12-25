@@ -85,7 +85,7 @@ the late-2026 council minutes for every municipality before publishing, and for 
 
 1. Max decides on the rules and on the additions and removals. Then clear the rows on hold where that is possible.
 2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § and 3 kap. 15 § have no wording in force until 1 January 2028, and 4 kap. 5 §
-   none until 1 January 2027.
+   none until 1 January 2027. The full list of 112 such sections is in `no_wording_today.csv`.
 3. Prove the accepted findings in Lean, one build at a time.
 4. Max approves the changes to the page and the release.
 5. New Year, from `jan2027.md`: P2-STAFS-S1 and P2-SISFS-1 fall away on 1 January 2027. P2-MCFFS-3, BFS-1, BFS-2, P2-EIFS-1 and
@@ -96,12 +96,15 @@ the late-2026 council minutes for every municipality before publishing, and for 
 
 ## Searches still to run
 
-Three scripts wait in the ignored folder `work/dec25/` for the server's load to fall below 16. They only read local files and write
+The list of law sections with no wording in force today is done: 112 sections, in `no_wording_today.csv` (law snapshot of
+28 October 2026). `build/sfs_index.json` treats them as in force. Matched against 45,744 saved citations it gave three new leads, in
+`late_leads.csv`: NFS 2020:7, Karlshamn and Sölvesborg. They need two readers before they count as findings.
+
+Two scripts wait in the ignored folder `work/dec25/` for the server's load to fall below 16. They only read local files and write
 their own result lists; no finding depends on them. If a log is empty, start the script again with `work/dec25/heavy`:
 
 - `sweep/expired.py`: regulations that print their own end date (`sweep/expired.csv`).
 - `oldform/scan.py`: law cited in the old form, "den 1 december 1961 (nr 568)" (`oldform/hits.csv`).
-- `future/run.sh`: law sections that have only future wording (`future/log`). Needed for the index correction in step 2.
 
 ## Not read
 
