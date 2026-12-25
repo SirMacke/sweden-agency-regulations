@@ -1,0 +1,39 @@
+# Recheck of 25 December 2026: status and next step
+
+Everything here is on the branch `audit/dec25-recheck`. The public page, the releases and `main` are unchanged. Nothing is
+scheduled, and no crawl runs without an agent.
+
+## Finished
+
+| Part | Result | Files in `data/recheck/` |
+|---|---|---|
+| First fresh check of the 1,003 published findings | 56 proposed changes | `A1`–`A4`, `B1`–`B3`, `proposals.csv` |
+| Review of the 54 most cited old acts | no clause points the references to law in force | `law.csv`, `law.md` |
+| Held municipal candidates, 688 of 1,049 rows | 99 likely findings, 12 misprints | `H1`, `H2`, `H4` |
+| Unread county texts, nine counties and Kalmar | 61 likely findings, 12 misprints | `G1`, `G2`, `G3` |
+| Agency texts that exist only as images | 5 likely findings, 1 misprint | `G6` |
+| SKOLFS | one text ready for a print check; the collection stays "not audited" | `S1` |
+
+## Rules proposed for Max
+
+1. **Counting.** One finding per provision and cited act, as in the agency register. The same act in the main text and in an
+   annex gives two findings, because both places need correcting. The same act twice in one provision gives one.
+   Effect on the 17 municipal documents with repeated acts: K-2584-3, K-2584-4 and K-1382-3 go (already proposed), and
+   K-0160-2 (Täby) and the four Båstad rows K-1278-3 to -6 need a look at which provision each belongs to. The others stay.
+2. **D5** (does 3 § lagen (1998:811) reach law moved into miljöbalken after 1999?): keep these rows held. See `law.md`.
+3. **"Med stöd av".** A clause that names the basis for the decision was right when adopted. Treat it as historical.
+
+## Second readers
+
+Two fresh readers per slice, blind to all verdicts: [second-reader-brief.md](second-reader-brief.md). Slices are in
+`second_<SLICE>.csv`: PA (21 published agency findings), PK (35 published municipal findings), M1 (H1 and H4, 56), M2 (H2, 55),
+C1 (G2, G6 and one SKOLFS text, 35), C2 (G3, 45). Output: `second_<SLICE>_<a|b>.csv`. The 13 EU items get two readers in the
+private folder, never here. A disagreement is settled from the source, not by majority.
+
+## To do before anything can be published
+
+1. Finish the second readers, then settle disagreements.
+2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § has no wording in force until 1 January 2028.
+3. Prove the accepted findings in Lean, one build at a time.
+4. Max approves the changes to the page and the release.
+5. New Year: P2-STAFS-S1 is withdrawn on 1 January 2027 and P2-MCFFS-3 moves to MCFFS 2026:16. SOS-18 lapses on 1 March 2027.
