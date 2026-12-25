@@ -113,6 +113,17 @@ go in `second_L1_a.csv` and `second_L1_b.csv`. The PDFs are in `work/dec25/L1/ra
 If rows are missing after the break (23:00 on 26 December), give only those rows to a fresh reader, then run `compare_second.py` and
 add the decisions to `settled.csv`.
 
+## Are the county rules still in force?
+
+The late leads showed that **neither the county list nor the national register is reliable alone**: both still list 21FS 1979:25 and
+1979:28, repealed in 2022. So the 226 county regulations behind the published findings that stay and the new ones that are ready were searched
+for in 7,282 saved texts, by number (`check_county_repeals.py`) and by decision date (`check_county_repeals_by_date.py`). No later
+regulation repeals the part we cite. 04FS 1989:22 has lost points 2, 3 and 4, and 18FS 1982:21 has lost Fanthyttan and Mårdshyttan; the findings
+concern other parts.
+
+Limits: the date was found for only 117 of the 226, a repeal that names only the area is not caught, and regulations from after
+10 December 2026 are mostly not saved. Before publishing, look through each county's newest issues once more.
+
 ## Not read
 
 57 water decisions already downloaded (31 Dalarna, 26 Norrbotten), 28 older texts in Östergötland, Gotland and Kalmar and 11 in
