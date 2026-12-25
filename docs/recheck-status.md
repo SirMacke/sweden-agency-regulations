@@ -53,15 +53,15 @@ Published findings: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list.
 
 | New rows | Agency and county | Municipal | Total |
 |---|---:|---:|---:|
-| Ready to publish | 242 | 93 | 335 |
-| Ready after a correction given in `settled.csv` | 21 | 6 | 27 |
-| Misprint list | 20 | 14 | 34 |
+| Ready to publish | 241 | 93 | 334 |
+| Ready after a correction given in `settled.csv` | 15 | 6 | 21 |
+| Misprint list | 27 | 14 | 41 |
 | Shown as a basis clause (rule 3) | 0 | 6 | 6 |
 | On hold | 13 | 24 | 37 |
 | Dropped | 2 | 8 | 10 |
 
-If Max approves everything, including rule 3, the page goes from 429 to 677 agency and county findings (−15, +263) and from 574
-to 649 municipal findings (−9, −15 moved to basis clauses, +99). Misprints go from 50 to 70 and from 88 to 103.
+If Max approves everything, including rule 3, the page goes from 429 to 670 agency and county findings (−15, +256) and from 574
+to 649 municipal findings (−9, −15 moved to basis clauses, +99). Misprints go from 50 to 77 and from 88 to 103.
 
 Rows on hold, and what would release them:
 

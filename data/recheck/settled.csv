@@ -284,27 +284,27 @@ G2:G2-4,publish,both readers agree,
 G2:G2-5,publish,both readers agree,
 G2:G2-6,publish,both readers agree,
 G2:G2-7,publish,both readers agree,
-G2:G2-8,publish,both readers agree,
-G2:G2-9,misprint,both readers agree,Prints 1985:486 for 1985:426.
+G2:G2-8,publish_corrected,both readers agree,The regulation is numbered 16FS 1996:70; 2470-2161-95 is the case number. P. 2 confirmed.
+G2:G2-9,misprint,both readers agree,"Prints 1985:486 for 1985:426, p. 2. The regulation is numbered 16FS 1996:70."
 G2:G2-10,publish,both readers agree,
 G2:G2-12,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-13,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-14,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
-G2:G2-15,hold,settled by the coordinator,The original transitional provisions of the repealing ordinance have not been read.
+G2:G2-15,hold,settled by the coordinator,The original transitional provisions of SFS 1998:1388 have not been read.
 G2:G2-16,publish,settled from the source by the coordinator,"Settled from the saved official print of the repealing ordinance: it has commencement and repeal only, no clause on references."
-G2:G2-17,hold,settled by the coordinator,The original transitional provisions of the repealing ordinance have not been read.
+G2:G2-17,hold,settled by the coordinator,The original transitional provisions of SFS 1998:947 have not been read.
 G2:G2-18,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-19,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-27,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-28,publish,both readers agree,In a list or note that informs readers. Mark it as information text.
 G2:G2-59,publish,both readers agree,
-G2:G2-63,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-64,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-65,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-66,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-67,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-68,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
-G2:G2-69,publish_corrected,both readers agree,"2000:338 is repealed, but the title printed belongs to 1998:947, also repealed. Say so in the note."
+G2:G2-63,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-64,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-65,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-66,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-67,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-68,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
+G2:G2-69,misprint,settled from the source by the coordinator,"P. 4. Title and number do not match: the title belongs to 1998:947, the printed number 2000:338 was the ordinance on biocidprodukter. Both are repealed. Say so in the note."
 G6:G6-001,publish,both readers agree,
 G6:G6-002,publish,both readers agree,
 G6:G6-003,hold,settled by the coordinator,The original transitional provisions of SFS 2002:472 have not been read. Legacy class; one finding together with G6-004.
