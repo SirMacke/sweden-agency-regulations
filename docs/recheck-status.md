@@ -110,6 +110,7 @@ have read all 57 (slice L1): 47 are ready, 5 on hold, 5 dropped. They are in the
 - **Old citation form**, "förordningen den 1 december 1961 (nr 568) om brandfarliga varor": the ordinary search does not read it.
   `scan_old_form.py` went through 11,509 saved texts and gave 54 leads, all to 1961:568: Gävleborg 27, Stockholm 15, Västernorrland 9 and
   Uppsala 3. The county lists they came from count them as in force, but that must be checked again.
+  The 872 municipal texts were searched the same way: no hits (Klippan and Lund cite ordningslagen correctly).
 - **Published regulations that print their own end date:** 264 checked by pattern. No new case found. SJVFS 2000:71 and SJVFS 2015:40 have expired, and
   their findings are already on the removal list. In SJVFS 2007:42 the date concerns only the amendment SJVFS 2008:50.
 
