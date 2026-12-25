@@ -38,23 +38,52 @@ Two fresh readers per slice, blind to all verdicts: [second-reader-brief.md](sec
 `second_<SLICE>.csv`, results in `second_<SLICE>_<a|b>.csv`. `compare_second.py` joins them in `second_result.csv` (not committed;
 run it again). The decision per row, with the reason, is in **`settled.csv`**. The 13 EU items are kept in a private folder.
 
-| Slice | Content | Rows | State at 16:50 |
-|---|---|---:|---|
-| PA, PK | Published findings with a proposed change | 56 | settled: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list |
-| M1, M2, M3 | New municipal (H1–H4) | 151 | settled |
-| C2, C3 | New county (G3, Östergötland, Gotland) | 71 | settled |
-| C4 | Örebro, Västmanland | 57 | one reader left |
-| C1 | Jönköping, Halland, image-only agency texts, SKOLFS | 35 | both reading |
-| C5, C6 | Dalarna; Jämtland, Norrbotten (G5) | 135 | both reading; G5 quotes are standard wordings and must be replaced by the printed words |
+**All slices are read and settled.** (State at 16:59 on 25 December 2026.)
 
-Settled so far among new rows: 160 to publish (13 of them after a correction), 20 misprints, 28 on hold, 6 `basis_clause`, 8 dropped.
+| Slice | Content | Rows |
+|---|---|---:|
+| PA, PK | Published findings with a proposed change | 56 |
+| M1, M2, M3 | New municipal (H1–H4) | 151 |
+| C1 | Jönköping, Halland, image-only agency texts, SKOLFS | 35 |
+| C2, C3 | Östergötland, Gotland (G3) | 71 |
+| C4 | Örebro, Västmanland (G4) | 57 |
+| C5, C6 | Dalarna; Jämtland, Norrbotten (G5) | 135 |
+
+Published findings: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list.
+
+| New rows | Agency and county | Municipal | Total |
+|---|---:|---:|---:|
+| Ready to publish | 242 | 93 | 335 |
+| Ready after a correction given in `settled.csv` | 21 | 6 | 27 |
+| Misprint list | 20 | 14 | 34 |
+| Shown as a basis clause (rule 3) | 0 | 6 | 6 |
+| On hold | 13 | 24 | 37 |
+| Dropped | 2 | 8 | 10 |
+
+If Max approves everything, including rule 3, the page goes from 429 to 677 agency and county findings (−15, +263) and from 574
+to 649 municipal findings (−9, −15 moved to basis clauses, +99). Misprints go from 50 to 70 and from 88 to 103.
+
+Rows on hold, and what would release them:
+
+| Rows | What is missing |
+|---|---|
+| Sydnärke: Hallsberg, Laxå, Lekeberg, Askersund (8) | Were the rules replaced on 1 January 2027? Look in January. |
+| Sollefteå (5), Linköping (2), Trosa (1) | Someone must open the PDF in a browser. robots.txt or redirects stop this server. |
+| Arvika (4) | The rules exist only as a web page. |
+| Fagersta (2), Botkyrka (1), Gislaved (1) | The council decision, or which text is the current one. |
+| 1985:836 in Jönköping and Jämtland (4) | The printed closing clauses of SFS 1998:947. |
+| 1983:788 in Jönköping (1); LMVFS 1994:4 (2) | The printed closing clauses of SFS 1998:1388 and SFS 2002:472. |
+| 22FS 1982:10 (2) | Amendment 22FS 1983:4. |
+| 18FS 2011:19 and 2015:12 (2) | Rule 2 (D5) above: held by choice. |
+| 25FS 2026:9 (1) | It prints that it expires the day before it starts. Only the county board can settle that. |
+| SKOLFS 2024:317 (1) | The PDF. |
 
 **Lesson from Dorotea:** the council replaced its waste rules on 7 December 2026 while the website still showed the old text. Check
 the late-2026 council minutes for every municipality before publishing, and for the published municipal findings in January.
 
 ## To do before anything can be published
 
-1. Finish the open slices above, settle disagreements, and clear the rows on hold.
+1. Max decides on the rules and on the additions and removals. Then clear the rows on hold where that is possible.
 2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § and 3 kap. 15 § have no wording in force until 1 January 2028, and 4 kap. 5 §
    none until 1 January 2027.
 3. Prove the accepted findings in Lean, one build at a time.
@@ -63,9 +92,26 @@ the late-2026 council minutes for every municipality before publishing, and for 
    P2-SvKFS-1 need new sources or notes. P2-SJVFS-129 and -131 are unknown. SOS-18 lapses on 1 March 2027. KBVFS 2026:1 23 § can
    become a finding on 1 January. The leads must be read again after New Year, because an agency can amend its rules before then.
 6. Add EIFS 2026:8 to the corpus: `tools/fetch_eifs.py` skips it.
+7. Before publishing G4-047 (19FS 1989:33), name both boards: Västmanland and Kopparberg decided it together.
+
+## Searches still to run
+
+Three scripts wait in the ignored folder `work/dec25/` for the server's load to fall below 16. They only read local files and write
+their own result lists; no finding depends on them. If a log is empty, start the script again with `work/dec25/heavy`:
+
+- `sweep/expired.py`: regulations that print their own end date (`sweep/expired.csv`).
+- `oldform/scan.py`: law cited in the old form, "den 1 december 1961 (nr 568)" (`oldform/hits.csv`).
+- `future/run.sh`: law sections that have only future wording (`future/log`). Needed for the index correction in step 2.
+
+## Not read
+
+57 water decisions already downloaded (31 Dalarna, 26 Norrbotten), 28 older texts in Östergötland, Gotland and Kalmar and 11 in
+Jönköping and Halland that mostly exist only at the county boards, Kalmar's 85 boat-traffic rules, 18 SKVFS issues from 2026,
+59 amending acts, and SKOLFS.
 
 ## Facts settled today
 
 - SFS 2012:232 and SFS 2006:813 were read in saved copies of the print. 2012:232 only repeals 1990:1183. 2006:813 ends with "Genom
   förordningen upphävs livsmedelsförordningen (1971:807)". Neither has a transitional clause that redirects references.
-- Still not opened: SFS 2015:1051 and 2002:472. rkrattsdb.gov.se did not answer from this server on 25 December.
+- SFS 2006:311 and SFS 1998:941 were read in saved official prints: commencement and repeal only, no clause on references.
+- Still not opened: SFS 2015:1051, 2002:472, 1998:947 and 1998:1388. rkrattsdb.gov.se did not answer from this server on 25 December.
