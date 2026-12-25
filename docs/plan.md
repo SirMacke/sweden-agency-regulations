@@ -192,6 +192,17 @@ hand will cost more than the scan itself.
    Max approved the site and the regrouped menu (Myndigheter, Kommuner, Så granskade vi) on 24 December; the
    preview is [here](review/site-2026-12-24-meny.png).
 
+33. **Fresh check of the published findings (25 Dec, relayed by the planning thread).** Up to eight parallel
+   workers until 26 December 23:00 CET, Opus 5.6 at high effort. Gemini 4 Neon gives a second opinion on
+   judgement calls. All work stays on `audit/dec25-recheck`: no deploy, release or merge without Max.
+   Method: [recheck brief](recheck-brief.md); results in `data/recheck/`.
+   - First round: slices A1–A4 (429 agency and county findings), B1–B2 (362 municipal findings from M4–M10 and
+     B4, where one model family did both earlier reviews), shared legal questions including D5 (`law`), and
+     law changes around 1 January 2027 (`jan2027`).
+   - Queue: B3 (212 municipal findings, M0–M3); a decision on the held-back EU references, kept in the local
+     audit material and not on this public branch; the 1,049 held municipal candidates; remaining county and SKOLFS gaps.
+   - Every `remove`, `reclass` and `doubt` gets a second reader before it reaches Max.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
