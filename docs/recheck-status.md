@@ -122,9 +122,15 @@ concern other parts.
 Limits: the date was found for only 117 of the 226, a repeal that names only the area is not caught, and regulations from after
 10 December 2026 are mostly not saved. Before publishing, look through each county's newest issues once more.
 
+## Being read: 57 water decisions
+
+31 from Dalarna and 26 from Norrbotten, listed in `second_W.csv`. Two blind readers started at 17:37 on 25 December with
+[water-decisions-brief.md](water-decisions-brief.md) and stop at 19:15. They save after each document in `second_W_a.csv` and `second_W_b.csv`. If
+documents are missing after the break, give only those to a fresh reader; then compare the two files and add the decisions to `settled.csv`.
+
 ## Not read
 
-57 water decisions already downloaded (31 Dalarna, 26 Norrbotten), 28 older texts in Östergötland, Gotland and Kalmar and 11 in
+28 older texts in Östergötland, Gotland and Kalmar and 11 in
 Jönköping and Halland that mostly exist only at the county boards, Kalmar's 85 boat-traffic rules, 18 SKVFS issues from 2026,
 59 amending acts, and SKOLFS.
 
