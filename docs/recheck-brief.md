@@ -63,3 +63,9 @@ could not check.
 **Network note, 25 December.** From about 14:34 the server intermittently refused or timed out new connections to all
 sites, because many projects started at once. A timeout or "could not connect" from that period says nothing about the
 site or the document. Try again later at the same gentle pace before writing that a source is missing.
+
+**Machine limit, 25 December, until withdrawn.** The server is overloaded and shared with live services. Start every
+script that parses, extracts, scans, OCRs or computes through `/home/t3/foreskrifter/work/dec25/heavy <command>`. It
+allows **one** such script at a time across all agents, at `nice -n 19`, and starts it only when the load is under 16.
+A crawl that mostly waits on the network may run outside it, with `nice -n 19`. No parallel jobs or background loops.
+Waiting can take long, so queue the job as a background command and read or write in the meantime.

@@ -203,7 +203,9 @@ hand will cost more than the scan itself.
    - Second round, started the same day: B3 (212 municipal findings, M0–M3); held municipal candidates H1–H4
      (1,049 rows); unread texts G1–G6 (counties and image-only agency texts) and S1 (SKOLFS), by the
      [gap brief](gap-brief.md). The held-back EU references are decided in local material, not on this public branch.
-   - The Gemini check of A1–A4 and B1–B3 follows the [second model brief](second-model-brief.md) in `*-gemini.csv`.
+   - Changed the same afternoon: the Gemini allowance ran out, so all reviews are by fresh Opus 5.6 agents, two
+     separate ones for anything that would go live. The server was overloaded, so no new workers start for now
+     and only one heavy script runs at a time across all of them.
    - Every `remove`, `reclass` and `doubt` gets a second reader before it reaches Max.
 
 ## Backlog (ideas only, not started)
