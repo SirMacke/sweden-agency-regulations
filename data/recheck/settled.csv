@@ -20,3 +20,38 @@ P2-RFS-3,remove,both readers agree,
 P2-STEMFS-3,remove,both readers agree,
 P2-STAFS-S1,keep,both readers agree,
 SOS-18,keep,both readers agree,
+K-0885-2,keep,both readers agree,
+K-1060-3,keep,both readers agree,
+K-1278-4,keep,both readers agree,
+K-1278-6,keep,both readers agree,
+K-1293-1,keep,both readers agree,
+K-1315-1,keep,both readers agree,
+K-1383-1,keep,both readers agree,
+K-1487-1,keep,both readers agree,
+K-1862-1,remove,settled from the source by the coordinator,"The text prints no SFS number, and the ordinance in force has the same title. That 2014:1075 is meant can only be inferred."
+K-2584-1,keep,both readers agree,
+K-2584-3,remove,settled from the source by the coordinator,Repeats a reference in the same provision that is already listed as K-2584-1.
+K-2584-4,remove,settled from the source by the coordinator,Repeats a reference in the same provision that is already listed as K-2584-1.
+K-1382-2,keep,both readers agree,
+K-1382-3,remove,settled from the source by the coordinator,Repeats a reference in the same provision that is already listed as K-1382-2.
+K-1498-1,remove,settled from the source by the coordinator,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-1498-2,remove,settled from the source by the coordinator,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-1498-3,remove,settled from the source by the coordinator,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-0488-3,keep,both readers agree,
+K-2506-1,remove,both readers in doubt,"The start date is printed ""xxxx-xx-xx"" and no adoption is shown. Can return if the council decision is found."
+K-0140-1,keep,both readers agree,
+K-0617-4,keep,both readers agree,
+K-0860-1,keep,both readers agree,
+K-0861-1,keep,both readers agree,
+K-0665-1,keep,both readers agree,
+K-0884-1,keep,both readers agree,
+K-0683-2,keep,both readers agree,
+K-0880-2,keep,both readers agree,
+K-0684-1,keep,both readers agree,
+K-0760-1,keep,both readers agree,
+K-0685-2,keep,both readers agree,
+K-2480-1,to_misprint,both readers agree,2 kap. 41 § never existed; the same sentence cites 3 kap. 41 §.
+K-0139-3,fix_quote,both readers agree,"The reference is outdated, but the quote must be corrected to match the print."
+K-0139-4,fix_quote,both readers agree,"The reference is outdated, but the quote must be corrected to match the print."
+K-0563-1,fix_quote,both readers agree,"The reference is outdated, but the quote must be corrected to match the print."
+K-1466-2,fix_quote,both readers agree,"The reference is outdated, but the quote must be corrected to match the print."
