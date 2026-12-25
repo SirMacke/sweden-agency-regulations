@@ -6,7 +6,7 @@ first={r['id']:r['first_verdict'] for r in R('proposals.csv')}
 for n in('H1','H2','H3','H4'): first.update({f"{n}:{r['id']}":r['verdict'] for r in R(n+'.csv')})
 for n in('G2','G3','G4','G5','G6','S1'): first.update({f"{n}:{r['id']}":r['status'] for r in R(n+'-candidates.csv')})
 out=[]
-for s in('PA','PK','M1','M2','M3','C1','C2','C3','C4','C5'):
+for s in('PA','PK','M1','M2','M3','C1','C2','C3','C4','C5','C6'):
     base=R(f'second_{s}.csv'); v={x:{r['slice_id']:r for r in R(f'second_{s}_{x}.csv')} for x in 'ab'}
     c=collections.Counter()
     for r in base:

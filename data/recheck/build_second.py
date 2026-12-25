@@ -31,3 +31,6 @@ put('C1',C_('G2')+C_('G6')+s1); put('C2',C_('G3'))
 put('M3',H_('H3'))
 g4=C_('G4')
 put('C3',[r for r in g4 if r['holder'] in('LST05','LST09')]); put('C4',[r for r in g4 if r['holder'] not in('LST05','LST09')])
+g5=C_('G5')
+for r in g5: r['quote']='[standard wording, may differ from the page; write the exact words in reason] '+r['quote']
+put('C5',[r for r in g5 if r['holder']=='LST20']); put('C6',[r for r in g5 if r['holder']!='LST20'])
