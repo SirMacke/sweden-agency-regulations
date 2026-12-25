@@ -29,3 +29,5 @@ put('M2',H_('H2',{'M8-32','M8-33'}))
 s1=[dict(r) for r in C_('S1') if r['regulation']=='SKOLFS 2024:317']
 put('C1',C_('G2')+C_('G6')+s1); put('C2',C_('G3'))
 put('M3',H_('H3'))
+g4=C_('G4')
+put('C3',[r for r in g4 if r['holder'] in('LST05','LST09')]); put('C4',[r for r in g4 if r['holder'] not in('LST05','LST09')])
