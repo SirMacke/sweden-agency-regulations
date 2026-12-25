@@ -9,7 +9,8 @@ scheduled, and no crawl runs without an agent.
 |---|---|---|
 | First fresh check of the 1,003 published findings | 56 proposed changes | `A1`–`A4`, `B1`–`B3`, `proposals.csv` |
 | Review of the 54 most cited old acts | no clause points the references to law in force | `law.csv`, `law.md` |
-| Held municipal candidates, 688 of 1,049 rows | 99 likely findings, 12 misprints | `H1`, `H2`, `H4` |
+| Held municipal candidates, 1,049 rows | 130 likely findings, 21 misprints | `H1`–`H4` |
+| Law changes around 1 January 2027 | 48 regulations go out of date unless amended first; seven rows for published findings to update | `jan2027.md`, `jan2027_*.csv` |
 | Unread county texts, nine counties and Kalmar | 61 likely findings, 12 misprints | `G1`, `G2`, `G3` |
 | Agency texts that exist only as images | 5 likely findings, 1 misprint | `G6` |
 | SKOLFS | one text ready for a print check; the collection stays "not audited" | `S1` |
@@ -26,7 +27,7 @@ scheduled, and no crawl runs without an agent.
 ## Second readers
 
 Two fresh readers per slice, blind to all verdicts: [second-reader-brief.md](second-reader-brief.md). Slices are in
-`second_<SLICE>.csv`: PA (21 published agency findings), PK (35 published municipal findings), M1 (H1 and H4, 56), M2 (H2, 55),
+`second_<SLICE>.csv`: PA (21 published agency findings), PK (35 published municipal findings), M1 (H1 and H4, 56), M2 (H2, 55), M3 (H3, 40),
 C1 (G2, G6 and one SKOLFS text, 35), C2 (G3, 45). Output: `second_<SLICE>_<a|b>.csv`. The 13 EU items get two readers in the
 private folder, never here. A disagreement is settled from the source, not by majority.
 
@@ -36,4 +37,13 @@ private folder, never here. A disagreement is settled from the source, not by ma
 2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § has no wording in force until 1 January 2028.
 3. Prove the accepted findings in Lean, one build at a time.
 4. Max approves the changes to the page and the release.
-5. New Year: P2-STAFS-S1 is withdrawn on 1 January 2027 and P2-MCFFS-3 moves to MCFFS 2026:16. SOS-18 lapses on 1 March 2027.
+5. New Year, from `jan2027.md`: P2-STAFS-S1 and P2-SISFS-1 fall away on 1 January 2027. P2-MCFFS-3, BFS-1, BFS-2, P2-EIFS-1 and
+   P2-SvKFS-1 need new sources or notes. P2-SJVFS-129 and -131 are unknown. SOS-18 lapses on 1 March 2027. KBVFS 2026:1 23 § can
+   become a finding on 1 January. The leads must be read again after New Year, because an agency can amend its rules before then.
+6. Add EIFS 2026:8 to the corpus: `tools/fetch_eifs.py` skips it.
+
+## Facts settled today
+
+- SFS 2012:232 and SFS 2006:813 were read in saved copies of the print. 2012:232 only repeals 1990:1183. 2006:813 ends with "Genom
+  förordningen upphävs livsmedelsförordningen (1971:807)". Neither has a transitional clause that redirects references.
+- Still not opened: SFS 2015:1051 and 2002:472. rkrattsdb.gov.se did not answer from this server on 25 December.
