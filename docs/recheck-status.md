@@ -35,14 +35,28 @@ scheduled, and no crawl runs without an agent.
 ## Second readers
 
 Two fresh readers per slice, blind to all verdicts: [second-reader-brief.md](second-reader-brief.md). Slices are in
-`second_<SLICE>.csv`: PA (21 published agency findings), PK (35 published municipal findings), M1 (H1 and H4, 56), M2 (H2, 55), M3 (H3, 40),
-C1 (G2, G6 and one SKOLFS text, 35), C2 (G3, 45). Output: `second_<SLICE>_<a|b>.csv`. The 13 EU items get two readers in the
-private folder, never here. A disagreement is settled from the source, not by majority.
+`second_<SLICE>.csv`, results in `second_<SLICE>_<a|b>.csv`. `compare_second.py` joins them in `second_result.csv` (not committed;
+run it again). The decision per row, with the reason, is in **`settled.csv`**. The 13 EU items are kept in a private folder.
+
+| Slice | Content | Rows | State at 16:50 |
+|---|---|---:|---|
+| PA, PK | Published findings with a proposed change | 56 | settled: 28 stay, 23 go, 4 quotes to fix, 1 to the misprint list |
+| M1, M2, M3 | New municipal (H1–H4) | 151 | settled |
+| C2, C3 | New county (G3, Östergötland, Gotland) | 71 | settled |
+| C4 | Örebro, Västmanland | 57 | one reader left |
+| C1 | Jönköping, Halland, image-only agency texts, SKOLFS | 35 | both reading |
+| C5, C6 | Dalarna; Jämtland, Norrbotten (G5) | 135 | both reading; G5 quotes are standard wordings and must be replaced by the printed words |
+
+Settled so far among new rows: 160 to publish (13 of them after a correction), 20 misprints, 28 on hold, 6 `basis_clause`, 8 dropped.
+
+**Lesson from Dorotea:** the council replaced its waste rules on 7 December 2026 while the website still showed the old text. Check
+the late-2026 council minutes for every municipality before publishing, and for the published municipal findings in January.
 
 ## To do before anything can be published
 
-1. Finish the second readers, then settle disagreements.
-2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § has no wording in force until 1 January 2028.
+1. Finish the open slices above, settle disagreements, and clear the rows on hold.
+2. Correct `build/sfs_index.json`: 2020:614 4 kap. 8 § and 3 kap. 15 § have no wording in force until 1 January 2028, and 4 kap. 5 §
+   none until 1 January 2027.
 3. Prove the accepted findings in Lean, one build at a time.
 4. Max approves the changes to the page and the release.
 5. New Year, from `jan2027.md`: P2-STAFS-S1 and P2-SISFS-1 fall away on 1 January 2027. P2-MCFFS-3, BFS-1, BFS-2, P2-EIFS-1 and
