@@ -192,15 +192,18 @@ hand will cost more than the scan itself.
    Max approved the site and the regrouped menu (Myndigheter, Kommuner, Så granskade vi) on 24 December; the
    preview is [here](review/site-2026-12-24-meny.png).
 
-33. **Fresh check of the published findings (25 Dec, relayed by the planning thread).** Up to eight parallel
-   workers until 26 December 23:00 CET, Opus 5.6 at high effort. Gemini 4 Neon gives a second opinion on
-   judgement calls. All work stays on `audit/dec25-recheck`: no deploy, release or merge without Max.
+33. **Fresh check of the published findings (25 Dec, relayed by the planning thread).** Up to 20 parallel
+   Opus 5.6 workers at high effort until 26 December 23:00 CET, while at least 8 GB memory and 20 GB disk are
+   free. Every finding gets two independent checks, one by Opus 5.6 and one by Gemini 4 Neon (included
+   allowance only), both from the official text. Disagreements are settled from the source, not by majority. All work stays on `audit/dec25-recheck`: no deploy, release or merge without Max.
    Method: [recheck brief](recheck-brief.md); results in `data/recheck/`.
    - First round: slices A1–A4 (429 agency and county findings), B1–B2 (362 municipal findings from M4–M10 and
      B4, where one model family did both earlier reviews), shared legal questions including D5 (`law`), and
      law changes around 1 January 2027 (`jan2027`).
-   - Queue: B3 (212 municipal findings, M0–M3); a decision on the held-back EU references, kept in the local
-     audit material and not on this public branch; the 1,049 held municipal candidates; remaining county and SKOLFS gaps.
+   - Second round, started the same day: B3 (212 municipal findings, M0–M3); held municipal candidates H1–H4
+     (1,049 rows); unread texts G1–G6 (counties and image-only agency texts) and S1 (SKOLFS), by the
+     [gap brief](gap-brief.md). The held-back EU references are decided in local material, not on this public branch.
+   - The Gemini check of A1–A4 and B1–B3 follows the [second model brief](second-model-brief.md) in `*-gemini.csv`.
    - Every `remove`, `reclass` and `doubt` gets a second reader before it reaches Max.
 
 ## Backlog (ideas only, not started)
