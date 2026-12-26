@@ -9,7 +9,7 @@ import SweLaw.S.y1989
 namespace AgencyLaw.F.LST22
 open SweLaw AgencyLaw
 
-noncomputable def findings : List Finding := [
+private noncomputable def batch1 : List Finding := [
   ⟨"P2-LST22-1", .refToInactive,
    ⟨"LST22", "22FS 1980:27", "3 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14c49/1755852069699/22fs1980-027-Skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20enligt%202%20kap%2064%20%C2%A7%20vattenlagen%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheterna%20Dal%201:2,%201:3,%202:2%20och%202:3,%20N%C3%A4tra%20socken,%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"⟩,
    "förordningen (1961:568)", "1961:568",
@@ -57,7 +57,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-14", .refToInactive,
    ⟨"LST22", "22FS 1988:12", "3 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1499c/1755850865294/22fs1988-012-Skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Turingen%204:10,%20%C3%85nge%20kommun.pdf"⟩,
    "SFS 1961:568", "1961:568",
-   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩,
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
+]
+private theorem batch1_ok : batch1.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch2 : List Finding := [
   ⟨"P2-LST22-15", .refToInactive,
    ⟨"LST22", "22FS 1988:12", "6 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1499c/1755850865294/22fs1988-012-Skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Turingen%204:10,%20%C3%85nge%20kommun.pdf"⟩,
    "SFS 1981:574", "1981:574",
@@ -105,7 +109,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-29", .refToInactive,
    ⟨"LST22", "22FS 1990:6", "6 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14867/1755850447000/22fs1990-006-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20L%C3%A5ngvattnet%201:56,%20Junsele%20socken%20i%20Soll.pdf"⟩,
    "miljöskyddsförordningen (1989:364)", "1989:364",
-   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩,
+   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
+]
+private theorem batch2_ok : batch2.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch3 : List Finding := [
   ⟨"P2-LST22-31", .refToInactive,
    ⟨"LST22", "22FS 1990:4", "6 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14865/1755850446972/22fs1990-004-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20R%C3%A5dom%204:1,%20Helgums%20socken%20i%20Sollefte%C3%A5%20kommun%20.pdf"⟩,
    "miljöskyddsförordningen (1989:364)", "1989:364",
@@ -153,7 +161,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-46", .refToInactive,
    ⟨"LST22", "22FS 1991:7", "6 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14760/1755850067267/22fs1991-007-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Sel%201:19,%20Ramsele%20i%20Sollefte%C3%A5%20kommun.pdf"⟩,
    "miljöskyddsförordningen (1989:364)", "1989:364",
-   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩,
+   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
+]
+private theorem batch3_ok : batch3.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch4 : List Finding := [
   ⟨"P2-LST22-49", .refToInactive,
    ⟨"LST22", "22FS 1994:21", "2 §", "listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14744/1755849946484/22fs1994-021-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Lidens%20Byn%201:76,%20Sundsvalls%20kommun.pdf"⟩,
    "2 § lagen (1982:821)", "1982:821",
@@ -201,7 +213,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-7051", .refToInactive,
    ⟨"LST22", "Y LK 1971:129", "3 §", "Eftergranskning 2026-12-25. Y LK 1971:129, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1506b/1755853864444/22fs1971-129-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Sand%202:33%20i%20Sollefte%C3%A5%20kommun.pdf"⟩,
    "kommerskollegiets kungörelse med tillämpningsbestämmelser till förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
-   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩,
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩
+]
+private theorem batch4_ok : batch4.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch5 : List Finding := [
   ⟨"P2-LST22-7052", .refToInactive,
    ⟨"LST22", "Y LK 1971:158", "3 §", "Eftergranskning 2026-12-25. Y LK 1971:158, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1506c/1755853864457/22fs1971-158-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Kl%C3%B6stre%204:79%20i%20%C3%85nge%20kommun%20.pdf"⟩,
    "Kommerskollegiets tillämpningsbestämmelser till Kungl förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
@@ -219,9 +235,14 @@ noncomputable def findings : List Finding := [
    "kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568)om brandfarliga varor", "1961 (SFS nr 568)",
    .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩
 ]
+private theorem batch5_ok : batch5.all Finding.ok = true := by decide +kernel
+
+noncomputable def findings : List Finding := batch1 ++ batch2 ++ batch3 ++ batch4 ++ batch5
 
 /-- Every finding in LST22 holds: the words cite the act, and the SFS structure proves the fault. -/
-theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
+theorem findings_ok : findings.all Finding.ok = true := by
+  simp only [findings, List.all_append, batch1_ok, batch2_ok, batch3_ok, batch4_ok, batch5_ok]
+  <;> rfl
 
 theorem count : findings.length = 52 := by decide +kernel
 

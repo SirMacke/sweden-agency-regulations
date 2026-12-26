@@ -25,7 +25,7 @@ import SweLaw.S.y2018
 namespace AgencyLaw.F.SJVFS
 open SweLaw AgencyLaw
 
-noncomputable def findings : List Finding := [
+private noncomputable def batch1 : List Finding := [
   ⟨"P2-SJVFS-28", .refToInactive,
    ⟨"SJVFS", "SJVFS 1991:5", "22 c §", "printed SJVFS 2000:89", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EVQ8TKbtaUtElawzxruo1osBa2zf7AbZ-8NagcOcrjX6Xw?download=1"⟩,
    "förordningen (1994:1715)", "1994:1715",
@@ -73,7 +73,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-SJVFS-58", .refToInactive,
    ⟨"SJVFS", "SJVFS 1996:149", "1 §", "printed SJVFS 1996:149", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EZIIGuKsj4RNsYhbrJ3c3UcBHSFP6IanTm3iIEzK3Qy4IA?download=1"⟩,
    "förordningen (1994:1715)", "1994:1715",
-   .actInactive SweLaw.S.y1994.cat 271 "sfs-1994-1715", "I 1 § hänvisas till Förordning (1994:1715) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2000-01-01 genom 1999:1148. Äldre kalvslaktbidrag enligt den dåvarande EG-marknadsordningen."⟩,
+   .actInactive SweLaw.S.y1994.cat 271 "sfs-1994-1715", "I 1 § hänvisas till Förordning (1994:1715) om EG:s förordningar om jordbruksprodukter, som upphörde att gälla 2000-01-01 genom 1999:1148. Äldre kalvslaktbidrag enligt den dåvarande EG-marknadsordningen."⟩
+]
+private theorem batch1_ok : batch1.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch2 : List Finding := [
   ⟨"P2-SJVFS-62", .refToInactive,
    ⟨"SJVFS", "SJVFS 1997:21", "1 §", "printed SJVFS 1999:13", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EcKOiPdOrg9AhG6PMLyH5EoB2Kvm9-vXtbwxDeT7r7J2oQ?download=1"⟩,
    "förordningen (1997:22)", "1997:22",
@@ -121,7 +125,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-SJVFS-78", .refToInactive,
    ⟨"SJVFS", "SJVFS 2002:30", "1 §", "printed SJVFS 2002:30", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/ETbo0cmWQ8xPgJ2qO04i-SABIN2dGeL_tvXbqcYYdGhW1A?download=1"⟩,
    "förordningen (1999:1424)", "1999:1424",
-   .actInactive SweLaw.S.y1999.cat 171 "sfs-1999-1424", "I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram enligt 1999:1424."⟩,
+   .actInactive SweLaw.S.y1999.cat 171 "sfs-1999-1424", "I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram enligt 1999:1424."⟩
+]
+private theorem batch2_ok : batch2.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch3 : List Finding := [
   ⟨"P2-SJVFS-80", .refToInactive,
    ⟨"SJVFS", "SJVFS 2002:49", "1 §", "printed SJVFS 2020:17", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/Ebp3pO3gYslFo8np6J25-D4BiVhHEhXxnsY0BZUyslxVWQ?download=1"⟩,
    "artskyddsförordningen (1998:179)", "1998:179",
@@ -169,7 +177,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-SJVFS-104", .refToInactive,
    ⟨"SJVFS", "SJVFS 2007:42", "1 kap. 21 §", "printed SJVFS 2015:48", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/Ec-un7zh_M9IlvgrQR_9ti4BJ9AsfZ0g7_H0g4PtuK_k8A?download=1"⟩,
    "förordning (2007:481)", "2007:481",
-   .actInactive SweLaw.S.y2007.cat 57 "sfs-2007-481", "I 1 kap. 21 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan."⟩,
+   .actInactive SweLaw.S.y2007.cat 57 "sfs-2007-481", "I 1 kap. 21 § hänvisas till Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder, som upphörde att gälla 2015-07-15 genom 2015:406. Äldre landsbygdsprogram enligt 2007:481, inte nuvarande strategiska GJP-plan."⟩
+]
+private theorem batch3_ok : batch3.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch4 : List Finding := [
   ⟨"P2-SJVFS-107", .refToInactive,
    ⟨"SJVFS", "SJVFS 2007:42", "6 kap. 76 §", "printed SJVFS 2015:48", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/Ec-un7zh_M9IlvgrQR_9ti4BJ9AsfZ0g7_H0g4PtuK_k8A?download=1"⟩,
    "förordning (2004:760)", "2004:760",
@@ -217,7 +229,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-SJVFS-122", .refToInactive,
    ⟨"SJVFS", "SJVFS 2013:14", "8 §", "printed SJVFS 2021:5", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EZRj9VD3YgVBs4cX3H-CF24BFChkeT_7YspcDPNTKCrpoA?download=1"⟩,
    "socialtjänstlagen (2001:453)", "2001:453",
-   .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "I 8 § hänvisas till Socialtjänstlag (2001:453), som upphörde att gälla 2025-07-01 genom 2025:400. Fortsatta generella hygienföreskrifter; hänvisningen gäller dagverksamhet enligt socialtjänstlagen."⟩,
+   .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "I 8 § hänvisas till Socialtjänstlag (2001:453), som upphörde att gälla 2025-07-01 genom 2025:400. Fortsatta generella hygienföreskrifter; hänvisningen gäller dagverksamhet enligt socialtjänstlagen."⟩
+]
+private theorem batch4_ok : batch4.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch5 : List Finding := [
   ⟨"P2-SJVFS-125", .refToInactive,
    ⟨"SJVFS", "SJVFS 2016:23", "18 §", "printed SJVFS 2020:34", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/ESi8K5Oy9Z5IpQxVtfLCCYEBc5jtcF3w7tss9iJr7TJEQg?download=1"⟩,
    "förordningen (1987:1179)", "1987:1179",
@@ -247,9 +263,14 @@ noncomputable def findings : List Finding := [
    "mervärdesskattelagen (1994:200)", "1994:200",
    .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "I 1 kap. 3 § hänvisas till Mervärdesskattelag (1994:200), som upphörde att gälla 2023-07-01 genom 2023:200. Avgifter på utsädesområdet; senaste omtryck 2026."⟩
 ]
+private theorem batch5_ok : batch5.all Finding.ok = true := by decide +kernel
+
+noncomputable def findings : List Finding := batch1 ++ batch2 ++ batch3 ++ batch4 ++ batch5
 
 /-- Every finding in SJVFS holds: the words cite the act, and the SFS structure proves the fault. -/
-theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
+theorem findings_ok : findings.all Finding.ok = true := by
+  simp only [findings, List.all_append, batch1_ok, batch2_ok, batch3_ok, batch4_ok, batch5_ok]
+  <;> rfl
 
 theorem count : findings.length = 55 := by decide +kernel
 

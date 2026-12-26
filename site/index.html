@@ -500,8 +500,7 @@
             <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/results/reviewed-citations.csv" data-t="reviewRegister"></a>
           </div>
           <div class="review-types" id="review-types" role="group" data-t-label="reviewTitle" hidden>
-            <button type="button" data-kind="eu_upphavd" aria-pressed="true" aria-controls="review-list"></button>
-            <button type="button" data-kind="eu_artikel" aria-pressed="false" aria-controls="review-list"></button>
+            <button type="button" data-kind="eu" aria-pressed="true" aria-controls="review-list"></button>
             <button type="button" data-kind="bemyndigande" aria-pressed="false" aria-controls="review-list"></button>
           </div>
           <p id="review-note" class="note" role="status"></p>
@@ -575,14 +574,12 @@
         reviewIntro: "Separat granskning av två AI-granskare, utan Lean-bevis.",
         reviewReport: "Granskning",
         reviewRegister: "Register (CSV)",
-        eu_artikel: "Fiske",
         bemyndigande: "Lagstöd",
-        eu_upphavd: "EU-regler",
-        euNote: "Hänvisningarna går till upphävda EU-regler. Kraven kan fortfarande gälla.",
+        eu: "EU-regler",
+        euNote: "EU-reglerna har ändrats eller upphävts. Kraven kan fortfarande gälla.",
         municipalBasis: "Lagstöd ({n})",
         municipalBasisNote: "Kommunens lagstöd vid beslutet. Räknas inte som fel.",
         municipalFuture: "Gäller från {date}",
-        fishNote: "Hänvisningarna stämde när besluten fattades. EU-reglerna ändrades den 10 januari 2026.",
         basisNote: "Besluten anger fel eller ofullständigt lagstöd. Myndigheten kan ändå ha haft rätt att besluta.",
         F01: "Spårbarhet vid direktförsäljning",
         F02: "Indragning av fiskelicens",
@@ -736,14 +733,12 @@
         reviewIntro: "Checked separately by two AI reviewers, without Lean proofs.",
         reviewReport: "Review (Swedish)",
         reviewRegister: "Register (CSV)",
-        eu_artikel: "Fisheries",
         bemyndigande: "Legal basis",
-        eu_upphavd: "EU rules",
-        euNote: "These citations point to repealed EU rules. The requirements may still apply.",
+        eu: "EU rules",
+        euNote: "The EU rules have changed or been repealed. The requirements may still apply.",
         municipalBasis: "Legal basis ({n})",
         municipalBasisNote: "The legal basis cited when the rule was adopted. Excluded from error counts.",
         municipalFuture: "Applies from {date}",
-        fishNote: "Both citations were correct when issued. The EU rules changed on 10 January 2026.",
         basisNote: "These decisions cite the wrong or incomplete legal basis. The agency may still have had the authority.",
         F01: "Traceability in direct sales of fish",
         F02: "Withdrawal of fishing licences",
@@ -1580,19 +1575,21 @@
       }
       $("review-types").hidden = false;
       const kind = $("review-types").querySelector('[aria-pressed="true"]').dataset.kind;
-      const counts = {};
+      const groups = {
+        eu: records.filter(r => r.category === "eu_artikel" || r.category === "eu_upphavd"),
+        bemyndigande: records.filter(r => r.category === "bemyndigande")
+      };
       for (const button of $("review-types").children) {
         const key = button.dataset.kind;
-        counts[key] = num(records.filter(r => r.category === key).length);
-        button.replaceChildren(t(key), " ", h("span", counts[key]));
+        button.replaceChildren(t(key), " ", h("span", num(groups[key].length)));
       }
       $("tab-lagstod").querySelector(".n").textContent = num(records.length);
-      const fish = kind === "eu_artikel", eu = kind === "eu_upphavd";
-      $("review-note").textContent = t(eu ? "euNote" : fish ? "fishNote" : "basisNote");
-      const rows = records.filter(r => r.category === kind);
-      if (!fish) rows.sort((a, b) => a.decision.localeCompare(b.decision, "sv", {numeric: true}));
+      const eu = kind === "eu";
+      $("review-note").textContent = t(eu ? "euNote" : "basisNote");
+      const rows = groups[kind].sort((a, b) => a.decision.localeCompare(b.decision, "sv", {numeric: true}));
       $("review-list").replaceChildren(...rows.map(r => {
-        const source = eu ? r.provision + (r.base === r.decision ? "" : " · " + r.decision) : fish ? r.decision + ", " + r.provision
+        const fish = r.category === "eu_artikel";
+        const source = fish ? r.decision + ", " + r.provision : eu ? r.provision + (r.base === r.decision ? "" : " · " + r.decision)
           : r.base !== r.decision ? t("reviewBase", r) : t("reviewClause");
         return h("article", {"data-id": r.id},
           h("h3", fish ? t(r.id) : eu ? r.base : r.decision),
@@ -1602,7 +1599,7 @@
             r.id === "F02" ? " " + t("F02Context") : "") : data("p", r, "observation"),
           h("div.review-links",
             h("a", {href: r.source_url + "#page=" + r.page}, t("reviewPage", r)),
-            h("a", {href: r.comparison_url}, t(fish || eu ? "reviewEU" : "reviewSFS"))));
+            h("a", {href: r.comparison_url}, t(eu ? "reviewEU" : "reviewSFS"))));
       }));
     }
 

@@ -75,7 +75,8 @@ git status
 ```
 
 - `gen_lean.py` writes one `AgencyLaw/F/<COLL>.lean` per collection with findings and `AgencyLaw.lean` from the rows of `data/findings.csv`
-  with `status=confirmed`. Each finding's evidence is rebuilt from the index.
+  with `status=confirmed`. Each finding's evidence is rebuilt from the index. For collections with more than
+  50 findings, Lean checks batches of up to 12 and combines their proofs in the original order to limit memory use.
 - `lake build` fetches SweLaw into `.lake/packages`, then checks every proof: in each collection's module,
   `findings_ok` (every finding holds) and `count`, plus the negative tests in `AgencyLaw/Test.lean` on a small stub
   catalogue. The first run also compiles the SweLaw modules the findings import. Run one build at a time, always with

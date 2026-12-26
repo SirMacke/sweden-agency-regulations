@@ -1,8 +1,5 @@
 # sweden-agency-regulations
 
-**Local draft.** Lean ran out of memory checking Jämtland (LST23) under the 16 GB limit.
-The new proof totals are provisional. Keep this draft offline until verification and visual review.
-
 Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no
 longer in force, with all 711 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book

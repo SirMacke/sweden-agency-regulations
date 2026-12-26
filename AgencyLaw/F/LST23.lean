@@ -13,7 +13,7 @@ import SweLaw.S.y2007
 namespace AgencyLaw.F.LST23
 open SweLaw AgencyLaw
 
-noncomputable def findings : List Finding := [
+private noncomputable def batch1 : List Finding := [
   ⟨"P2-LST23-5001", .refToInactive,
    ⟨"LST23", "23FS 2003:32", "Definitioner", "Eftergranskning 2026-12-25. 23FS 2003:32, PDF s. 1", "https://www.lansstyrelsen.se/download/18.4771ab7716298ed82baa36d2/1526069048774/2003-032.pdf"⟩,
    "Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om trasport av farligt gods", "1982:821",
@@ -61,7 +61,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST23-5012", .refToInactive,
    ⟨"LST23", "23FS 2006:48", "3 §, Generella bestämmelser", "Eftergranskning 2026-12-25. 23FS 2006:48, PDF s. 3", "https://www.lansstyrelsen.se/download/18.710ed317161746d80529427/1526069111679/23FS%202006-48%20Kung%C3%B6relse%20om%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20kommunal%20vattent%C3%A4kt%20i%20%C3%85re%20kommun.pdf"⟩,
    "förordningen om bekämpningsmedel (1998:947)", "1998:947",
-   .actInactive SweLaw.S.y1998.cat 132 "sfs-1998-947", "PDF s. 3."⟩,
+   .actInactive SweLaw.S.y1998.cat 132 "sfs-1998-947", "PDF s. 3."⟩
+]
+private theorem batch1_ok : batch1.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch2 : List Finding := [
   ⟨"P2-LST23-5013", .refToInactive,
    ⟨"LST23", "23FS 2006:48", "3 §, Generella bestämmelser", "Eftergranskning 2026-12-25. 23FS 2006:48, PDF s. 3", "https://www.lansstyrelsen.se/download/18.710ed317161746d80529427/1526069111679/23FS%202006-48%20Kung%C3%B6relse%20om%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20kommunal%20vattent%C3%A4kt%20i%20%C3%85re%20kommun.pdf"⟩,
    "förordningen om biocidprodukter (2000:338)", "2000:338",
@@ -109,7 +113,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST23-5024", .refToInactive,
    ⟨"LST23", "23FS 2017:3", "Bilaga 3, Transport", "Eftergranskning 2026-12-25. 23FS 2017:3, PDF s. 9", "https://www.lansstyrelsen.se/download/18.4771ab7716298ed82baa0192/1526069010879/23FS%202017-03%20Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20i%20Storhogna,%20Kl%C3%B6vsj%C3%B6%201-83.pdf"⟩,
    "Vid transport av farligt gods gäller Lag (1982:821) om transport av farligt gods.", "1982:821",
-   .actInactive SweLaw.S.y1982.cat 130 "sfs-1982-821", "PDF s. 9."⟩,
+   .actInactive SweLaw.S.y1982.cat 130 "sfs-1982-821", "PDF s. 9."⟩
+]
+private theorem batch2_ok : batch2.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch3 : List Finding := [
   ⟨"P2-LST23-5025", .refToInactive,
    ⟨"LST23", "23FS 2017:3", "Bilaga 3, Transport", "Eftergranskning 2026-12-25. 23FS 2017:3, PDF s. 9", "https://www.lansstyrelsen.se/download/18.4771ab7716298ed82baa0192/1526069010879/23FS%202017-03%20Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20i%20Storhogna,%20Kl%C3%B6vsj%C3%B6%201-83.pdf"⟩,
    "Enligt förordning (1982:923) om transport av farligt gods ska transportmedel, enhetslastanordningar", "1982:923",
@@ -157,7 +165,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST23-5063", .refToInactive,
    ⟨"LST23", "23FS 1997:24", "22 §", "Eftergranskning 2026-12-25. 23FS 1997:24, PDF s. 3", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042664"⟩,
    "lagen (1982:821)", "1982:821",
-   .actInactive SweLaw.S.y1982.cat 130 "sfs-1982-821", "PDF s. 3."⟩,
+   .actInactive SweLaw.S.y1982.cat 130 "sfs-1982-821", "PDF s. 3."⟩
+]
+private theorem batch3_ok : batch3.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch4 : List Finding := [
   ⟨"P2-LST23-5064", .refToInactive,
    ⟨"LST23", "23FS 1997:24", "22 §", "Eftergranskning 2026-12-25. 23FS 1997:24, PDF s. 3", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042664"⟩,
    "förordningen (1982:923) om transport av farligt gods", "1982:923",
@@ -205,7 +217,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST23-5077", .refToInactive,
    ⟨"LST23", "23FS 1981:53", "2 §", "Eftergranskning 2026-12-25. 23FS 1981:53, PDF s. 1", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042678"⟩,
    "kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1).", "1961:568",
-   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩,
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩
+]
+private theorem batch4_ok : batch4.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch5 : List Finding := [
   ⟨"P2-LST23-5078", .refToInactive,
    ⟨"LST23", "23FS 1981:53", "5 §", "Eftergranskning 2026-12-25. 23FS 1981:53, PDF s. 2", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042678"⟩,
    "såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger.", "1981:574",
@@ -253,7 +269,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST23-5090", .refToInactive,
    ⟨"LST23", "23FS 1981:55", "5 §", "Eftergranskning 2026-12-25. 23FS 1981:55, PDF s. 2", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042673"⟩,
    "såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (SFS 1981:574) föreligger.", "1981:574",
-   .actInactive SweLaw.S.y1981.cat 70 "sfs-1981-574", "PDF s. 2."⟩,
+   .actInactive SweLaw.S.y1981.cat 70 "sfs-1981-574", "PDF s. 2."⟩
+]
+private theorem batch5_ok : batch5.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch6 : List Finding := [
   ⟨"P2-LST23-5091", .refToInactive,
    ⟨"LST23", "23FS 1982:35", "2 §", "Eftergranskning 2026-12-25. 23FS 1982:35, PDF s. 1", "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1042731"⟩,
    "industriverkets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor.", "1961:568",
@@ -291,9 +311,14 @@ noncomputable def findings : List Finding := [
    "kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1).", "1961:568",
    .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩
 ]
+private theorem batch6_ok : batch6.all Finding.ok = true := by decide +kernel
+
+noncomputable def findings : List Finding := batch1 ++ batch2 ++ batch3 ++ batch4 ++ batch5 ++ batch6
 
 /-- Every finding in LST23 holds: the words cite the act, and the SFS structure proves the fault. -/
-theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
+theorem findings_ok : findings.all Finding.ok = true := by
+  simp only [findings, List.all_append, batch1_ok, batch2_ok, batch3_ok, batch4_ok, batch5_ok, batch6_ok]
+  <;> rfl
 
 theorem count : findings.length = 69 := by decide +kernel
 

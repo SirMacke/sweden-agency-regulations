@@ -4,7 +4,9 @@
 författningssamlingarna. De 711 fynden har Lean-bevis. Kommunernas resultat räknas separat.
 
 `tools/build_site_data.py` skapar även `reviewed-citations.json` från [det separata registret](../../results/reviewed-citations.csv).
-Fliken Lagstöd och EU visar 27 beslut, två fiskefall och elva hänvisningar till upphävda EU-regler utan Lean-bevis. De påverkar inte kartorna eller övriga antal.
+Fliken Lagstöd och EU visar 27 beslut under Lagstöd och 13 hänvisningar under EU-regler.
+Två gäller ändrade artiklar om fiske och elva gäller upphävda EU-regler.
+De 40 granskningarna saknar Lean-bevis och påverkar inte kartorna eller övriga antal.
 
 `tools/build_kommun_site.py` skapar `kommuner.json` med 614 fynd och 97 felskrivningar som har granskats
 två gånger. Av kommunfynden har 599 Lean-bevis. De övriga 15 markeras med `unproved`. De 17 uppgifterna om lagstöd ligger separat i `basis`. För Karlstad saknas källtext. `tools/build_municipal_map.py`
