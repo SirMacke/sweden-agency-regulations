@@ -181,12 +181,48 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST22-44", .refToInactive,
    ⟨"LST22", "22FS 1991:5", "6 §", "lagar 17d82d3, collected 2026-10-29/30; text fallback: 22FS 1991:5; listed as at 2024-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1475e/1755850067234/22fs1991-005-Fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20och%20skyddsf%C3%B6reskrifter%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Forsmo%201:37%20i%20Sollefte%C3%A5%20kommun.pdf"⟩,
    "miljöskyddsförordningen (1989:364)", "1989:364",
-   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩
+   .actInactive SweLaw.S.y1989.cat 72 "sfs-1989-364", "6 § hänvisar till prövningsskyldighet enligt miljöskyddsförordningen (1989:364), upphävd 1999-01-01 genom 1998:899. De konkreta kraven på tillstånd har ersatts av förordningar (1998:899 och 2013:251), inte av bestämmelser i miljöbalken eller införandelagen; 3 § lagen (1998:811) styr därför inte om hänvisningen. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts."⟩,
+  ⟨"P2-LST22-3056", .refToInactive,
+   ⟨"LST22", "22FS 1982:27", "3 §", "Eftergranskning 2026-12-25. 22FS 1982:27, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14b16/1755851587673/22fs1982-027-Kung%C3%B6relse%20om%20fastst%C3%A4llelse%20av%20skyddsomr%C3%A5de%20f%C3%B6r%20grundvattent%C3%A4kter%20p%C3%A5%20fastigheterna%20B%C3%B6nhamn%2011,%20Mj%C3%B6sj%C3%B6%2013%20och%20134,%20Kramfors%20kommun.pdf"⟩,
+   "förordningen (SFS 1961:568) den 1 december 1961 om brandfarliga varor", "1961:568",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩,
+  ⟨"P2-LST22-3057", .refToInactive,
+   ⟨"LST22", "dnr 11.184-4518-75", "3 §", "Eftergranskning 2026-12-25. dnr 11.184-4518-75, PDF s. 2", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14df2/1755852839315/22fs1978-Skyddsomr%C3%A5de%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheterna%20Bred%C3%A5nger%205:1%20och%201:2,%20N%C3%A4tra%20socken%20i%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568 ändrad 1977:423) om brandfarliga varor", "1961:568",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 2."⟩,
+  ⟨"P2-LST22-3059", .refToInactive,
+   ⟨"LST22", "Y LK 1969:178", "3 § (i lydelse enligt Y LK 1975:15)", "Eftergranskning 2026-12-25. Y LK 1975:15, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1533a/1755855170718/Bilaga%20till%2022fs1969-178%20-%20Revidering%20av%20skyddsomr%C3%A5de%20f%C3%B6r%20grundvattent%C3%A4kt%20i%20Nordingr%C3%A5vallen,%20Kramfors%20kommun%201975-02-05.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568) om brandfarliga varor", "1961 (SFS nr 568)",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩,
+  ⟨"P2-LST22-7050", .refToInactive,
+   ⟨"LST22", "Y LK 1971:109", "3 §", "Eftergranskning 2026-12-25. Y LK 1971:109, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1506a/1755853864429/22fs1971-109-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Hj%C3%A4ltan%205:2%20i%20%C3%85nge%20kommun.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till Kungl förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩,
+  ⟨"P2-LST22-7051", .refToInactive,
+   ⟨"LST22", "Y LK 1971:129", "3 §", "Eftergranskning 2026-12-25. Y LK 1971:129, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1506b/1755853864444/22fs1971-129-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Sand%202:33%20i%20Sollefte%C3%A5%20kommun.pdf"⟩,
+   "kommerskollegiets kungörelse med tillämpningsbestämmelser till förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩,
+  ⟨"P2-LST22-7052", .refToInactive,
+   ⟨"LST22", "Y LK 1971:158", "3 §", "Eftergranskning 2026-12-25. Y LK 1971:158, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b1506c/1755853864457/22fs1971-158-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Kl%C3%B6stre%204:79%20i%20%C3%85nge%20kommun%20.pdf"⟩,
+   "Kommerskollegiets tillämpningsbestämmelser till Kungl förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩,
+  ⟨"P2-LST22-7053", .refToInactive,
+   ⟨"LST22", "Y LK 1973:140", "3 §", "Eftergranskning 2026-12-25. Y LK 1973:140, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14fd4/1755853762771/22fs1973-140-Skyddsomr%C3%A5de%20f%C3%B6r%20vattent%C3%A4kt%20p%C3%A5%20fastigheten%20Mo%205:38,%20Mo%20socken,%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till Kungl. förordningen 1.12.1961 om brandfarliga varor", "förordningen 1.12.1961 om brandfarliga varor",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet."⟩,
+  ⟨"P2-LST22-7054", .refToInactive,
+   ⟨"LST22", "Y LK 1973:191", "2 §", "Eftergranskning 2026-12-25. Y LK 1973:191, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14fd5/1755853762787/22fs1973-191-Skyddsomr%C3%A5de%20vattent%C3%A4kt%20p%C3%A5%20fastigheterna%20Nordantj%C3%A4l%204:15%20och%204:33%20i%20Ramsele%20kommun,%20Sollefte%C3%A5%20kommun.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568) om brandfarliga varor", "1961 (SFS nr 568)",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩,
+  ⟨"P2-LST22-7057", .refToInactive,
+   ⟨"LST22", "Y LK 1976:30", "3 §", "Eftergranskning 2026-12-25. Y LK 1976:30, PDF s. 1", "https://www.lansstyrelsen.se/download/18.40f94737198c5d23b8b14e59/1755852954735/22fs1976-030-Skyddsomr%C3%A5de%20f%C3%B6r%20grundvattent%C3%A4kt%20p%C3%A5%20fastigheten%20Ede%202:118,%20St%C3%B6de%20socken,%20Sundsvalls%20kommun.pdf"⟩,
+   "kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568)om brandfarliga varor", "1961 (SFS nr 568)",
+   .actInactive SweLaw.S.d1960.cat 77 "sfs-1961-568", "PDF s. 1."⟩
 ]
 
 /-- Every finding in LST22 holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 43 := by decide +kernel
+theorem count : findings.length = 52 := by decide +kernel
 
 end AgencyLaw.F.LST22

@@ -1,6 +1,6 @@
-# Hänvisningsfel i 27 myndighetsbeslut och två ändrade EU-regler om fiske
+# Lagstöd och EU-regler
 
-**Granskat den 24 december 2026** · [Hämta registret med citat och källor (CSV)](../results/reviewed-citations.csv)
+**Granskat den 24–25 december 2026** · [Hämta registret med citat och källor (CSV)](../results/reviewed-citations.csv)
 
 I **27 beslut** hänvisar myndigheter felaktigt eller ofullständigt till det stöd de har för att meddela föreskrifter.
 Ett sådant stöd kallas *bemyndigande*. Exempelvis hänvisar Naturvårdsverket till 33 § i förordningen (1998:1252),
@@ -9,6 +9,28 @@ Ett hänvisningsfel räcker inte för att avgöra om myndigheten hade rätt att 
 
 I **två fiskeföreskrifter** stämde hänvisningarna när besluten fattades. Sedan ändrades de artiklar
 som föreskrifterna hänvisar till. EU-förordningen gäller fortfarande.
+
+## Elva hänvisningar till upphävda EU-regler
+
+Vi räknar en hänvisning per svensk föreskrift och EU-rättsakt. Samma formulering om sprej finns i två föreskrifter.
+I TSFS 2018:98 gäller tre hänvisningar samma paragraf. Tabellen länkar till en trycksida per fall.
+
+| ID | Tryck | Bestämmelse | Bedömning |
+|---|---|---|---|
+| EU-01 | [FFFS 2025:1, s. 113](https://www.fi.se/contentassets/f186eff010e84954929b27e42057161a/fs2501.pdf#page=113) | FFFS 2019:22, bilaga 2, 4 och 6 | EU 2023/894 ersatte rapporteringsreglerna den 31 december 2023. De äldre kodlistorna går fortfarande att läsa. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32023R0894) |
+| EU-02 | [PMFS 2017:9, s. 39](https://polisen.se/f0b4b71cfc3934b9f6b1f6ea35eb9893/siteassets/forfattningssamling/fap-nummer/fap694-01-pmfs2017-09/#page=39) | bilaga 9, 1.1 | Direktivet upphävdes den 1 juni 2015. Polisen kan ha avsett den gamla faroklassningen som fast måttstock. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32008R1272) |
+| EU-03 | [PMFS 2017:10, s. 97](https://polisen.se/51c6d188c6f3e356864df71f694502a6/siteassets/forfattningssamling/fap-nummer/fap573-01-pmfs2017-10/#page=97) | bilaga 14, 1.1 | Direktivet upphävdes den 1 juni 2015. Polisen kan ha avsett den gamla faroklassningen som fast måttstock. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32008R1272) |
+| EU-04 | [TSFS 2015:51, s. 5](https://www.transportstyrelsen.se/TSFS/TSFS%202015_51.pdf#page=5) | 1 kap. 2 och 3 §§ | EU 2017/373 upphävde förordningen den 2 januari 2020. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32017R0373) |
+| EU-05 | [TSFS 2018:98, s. 1](https://www.transportstyrelsen.se/TSFS/TSFS%202018_98.pdf#page=1) | 1 § 6 | EU 2017/373 upphävde förordningen den 2 januari 2020. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32017R0373) |
+| EU-06 | [TSFS 2020:88, s. 5](https://www.transportstyrelsen.se/TSFS/TSFS%202020_88.pdf#page=5) | 2 § | EU 2020/469 upphävde förordningen den 27 januari 2022. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32020R0469) |
+| EU-07 | [TSFS 2018:98, s. 1](https://www.transportstyrelsen.se/TSFS/TSFS%202018_98.pdf#page=1) | 1 § 4 | EU 2017/373 upphävde förordningen den 2 januari 2020. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32017R0373) |
+| EU-08 | [TSFS 2018:98, s. 1](https://www.transportstyrelsen.se/TSFS/TSFS%202018_98.pdf#page=1) | 1 § 5 | EU 2020/469 upphävde förordningen den 27 januari 2022. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32020R0469) |
+| EU-09 | [TSFS 2009:95, s. 11](https://www.transportstyrelsen.se/TSFS/TSFS_2009_95.pdf#page=11) | 1 kap. 13 § | Artikel 166.3 i EU 404/2011 ledde hänvisningen vidare fram till den 10 januari 2026. Då upphävdes större delen av den förordningen. Kravet på positionsrapportering finns kvar. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32025R2196) |
+| EU-10 | [TSFS 2021:39, s. 4](https://www.transportstyrelsen.se/TSFS/TSFS%202021_39.pdf#page=4) | TSFS 2017:77, 5 kap. 5 § andra stycket | EU 2019/2144 upphävde förordningen den 6 juli 2022. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32019R2144) |
+| EU-13 | [TSFS 2018:40, s. 4](https://www.transportstyrelsen.se/TSFS/TSFS%202018_40.pdf#page=4) | 13 och 14 §§ | Förordningen upphävdes den 6 juli 2022. EU 2021/535 behåller samma gränsvärden. [EU-text](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32019R2144) |
+
+EU-09 gäller spårningsutrustning. [Artikel 166.3 i 404/2011](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32011R0404)
+styrde om hänvisningar till 2244/2003. För EU-13 finns gränsvärdena i [2021/535](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32021R0535).
 
 ## Två hänvisningar till ändrade EU-regler om fiske
 
@@ -102,4 +124,4 @@ i beslutet och vilket nummer spelförordningen har.
   paragrafens lydelse. Vi saknade originaltrycket av SFS 2013:946.
 - **Granskning.** Två AI-granskare har läst varje fall. Minst en har kontrollerat den tryckta sidan
   som bild. Ingen jurist har granskat bedömningarna. De saknar formella bevis i Lean och redovisas
-  separat från [pilotens 414 hänvisningar till upphävd lag](../RAPPORT.md) och kommunresultaten.
+  separat från [pilotens 711 hänvisningar till upphävd lag](../RAPPORT.md) och kommunresultaten.

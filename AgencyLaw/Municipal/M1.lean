@@ -72,10 +72,6 @@ noncomputable def findings : List Claim := [
     ⟨"0188", "Norrtälje / avfall", "PDF 7", "SHA256 4a85004f30c6fbee0dfae3adbef1c34a63b29f9ebaa2df982a6b16138b52e498", "https://www.nvaa.se/app/uploads/2025/07/avfallsforeskrifter-fran-2025-07-20.pdf"⟩,
     "3 kap. 11 a § avfallsförordningen (2020:614)", "2020:614",
     .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:11a", "M1-25"⟩, "3 kap. 11 a §"⟩,
-  ⟨⟨"K-0140-1", .refToInactive,
-    ⟨"0140", "Nykvarn / avfall", "PDF 4", "SHA256 a3f633850f1adf68e2bff03c64c1e7241d64ded22c6467d6b8d05297ce090ab7", "https://nykvarn.se/download/18.1d8ef3371869770dc86463f5/1678271069126/Avfallsf%C3%B6reskrifter%2C%20fastst%C3%A4lld%20KF%202022-12-15.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M1-27"⟩, ""⟩,
   ⟨⟨"K-0140-2", .refToInactive,
     ⟨"0140", "Nykvarn / avfall", "PDF 4", "SHA256 a3f633850f1adf68e2bff03c64c1e7241d64ded22c6467d6b8d05297ce090ab7", "https://nykvarn.se/download/18.1d8ef3371869770dc86463f5/1678271069126/Avfallsf%C3%B6reskrifter%2C%20fastst%C3%A4lld%20KF%202022-12-15.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -219,6 +215,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 51 := by decide +kernel
+theorem count : findings.length = 50 := by decide +kernel
 
 end AgencyLaw.Municipal.M1

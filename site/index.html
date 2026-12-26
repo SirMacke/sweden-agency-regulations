@@ -480,7 +480,6 @@
         <section class="panel" id="kommuner" role="tabpanel" aria-labelledby="tab-kommuner" hidden>
           <h2 id="h-kommuner" tabindex="-1" data-t="municipalTitle"></h2>
           <p class="intro" id="municipal-intro"></p>
-          <p class="note" id="municipal-limit"></p>
           <form class="filters" id="municipal-filters" role="search" data-t-label="municipalTitle">
             <div><label for="m-query" data-t="searchField"></label><input type="search" id="m-query" autocomplete="off" spellcheck="false"></div>
             <div class="pick"><label for="m-place" data-t="municipality"></label><select id="m-place"></select></div>
@@ -501,7 +500,8 @@
             <a href="https://github.com/SirMacke/sweden-agency-regulations/blob/main/results/reviewed-citations.csv" data-t="reviewRegister"></a>
           </div>
           <div class="review-types" id="review-types" role="group" data-t-label="reviewTitle" hidden>
-            <button type="button" data-kind="eu_artikel" aria-pressed="true" aria-controls="review-list"></button>
+            <button type="button" data-kind="eu_upphavd" aria-pressed="true" aria-controls="review-list"></button>
+            <button type="button" data-kind="eu_artikel" aria-pressed="false" aria-controls="review-list"></button>
             <button type="button" data-kind="bemyndigande" aria-pressed="false" aria-controls="review-list"></button>
           </div>
           <p id="review-note" class="note" role="status"></p>
@@ -537,7 +537,7 @@
       sv: {
         municipalities: "Kommuner",
         municipality: "Kommun",
-        municipalTitle: "Kommunala föreskrifter",
+        municipalTitle: "Kommunernas regler",
         municipalHeading: "Kommuner ({total})",
         municipalCoverage: "Källtext finns för {covered} av {total} kommuner. För {missing} saknas källtext.",
         municipalZero: "Noll gäller bara granskade texter.",
@@ -545,8 +545,8 @@
         municipalExpand: "Visa alla {total} kommuner",
         municipalFold: "Visa färre kommuner",
         municipalMissing: "Källtext saknas",
-        municipalIntro: "I avfalls- och ordningsföreskrifterna hittade vi {live} inaktuella hänvisningar och {typos} felskrivna SFS-nummer. Resultaten har granskats två gånger och räknas separat från de statliga fynden.",
-        municipalLimit: "Noll gäller granskade texter. {proved} av {total} fynd har Lean-bevis.",
+        municipalIntro: "{live} inaktuella hänvisningar och {typos} skrivfel i granskade avfalls- och ordningsregler.",
+        municipalLimit: "Lean har kontrollerat {proved} av {total} kommunala fynd.",
         municipalKind: "Visa",
         municipalAll: "Alla kommuner",
         municipalSearch: "Kommun, län eller SFS-nummer",
@@ -571,21 +571,26 @@
         lede: "I {checked} statliga regelsamlingar hittade vi {found} hänvisningar till lagar, förordningar eller paragrafer som inte gäller.",
         numberWords: "noll|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio|elva|tolv",
         navLabel: "Länkar",
-        reviewTitle: "Lagstöd och fiske",
-        reviewIntro: "Två AI-granskare har kontrollerat varje hänvisning. Fallen saknar Lean-bevis och räknas separat från övriga fynd.",
-        reviewReport: "Granskning 24 december 2026",
+        reviewTitle: "Lagstöd och EU",
+        reviewIntro: "Separat granskning av två AI-granskare, utan Lean-bevis.",
+        reviewReport: "Granskning",
         reviewRegister: "Register (CSV)",
-        eu_artikel: "Fiskeregler",
-        bemyndigande: "Bemyndiganden",
+        eu_artikel: "Fiske",
+        bemyndigande: "Lagstöd",
+        eu_upphavd: "EU-regler",
+        euNote: "Hänvisningarna går till upphävda EU-regler. Kraven kan fortfarande gälla.",
+        municipalBasis: "Lagstöd ({n})",
+        municipalBasisNote: "Kommunens lagstöd vid beslutet. Räknas inte som fel.",
+        municipalFuture: "Gäller från {date}",
         fishNote: "Hänvisningarna stämde när besluten fattades. EU-reglerna ändrades den 10 januari 2026.",
-        basisNote: "Ett bemyndigande ger en myndighet rätt att meddela föreskrifter. I 22 centrala beslut och fem länsstyrelsebeslut är hänvisningen felaktig eller ofullständig. Det visar i sig inte att myndigheten saknade den rätten.",
+        basisNote: "Besluten anger fel eller ofullständigt lagstöd. Myndigheten kan ändå ha haft rätt att besluta.",
         F01: "Spårbarhet vid direktförsäljning",
         F02: "Indragning av fiskelicens",
         F02Context: "Även 54 § fiskelagen hänvisar till artikel 92.3.",
         reviewBase: "Ingressen · ändrar {base}",
         reviewClause: "Ingressen",
         reviewPage: "Tryckt beslut, s. {page} (PDF)",
-        reviewEU: "Ändring i EU-förordningen",
+        reviewEU: "EU-förordning",
         reviewSFS: "Jämför med författningen",
         navReport: "Rapport",
         langLabel: "Språk",
@@ -676,10 +681,10 @@
         exactMethod: "Exakt antal.",
 
         methodHeading: "Metod för statliga föreskrifter",
-        method1: "<strong>Hänvisningar.</strong> Ett program med fasta regler, utan språkmodell, läste ut {citations} hänvisningar till lagar och förordningar ur {regs} föreskrifter i {checked} författningssamlingar.",
+        method1: "<strong>Hänvisningar.</strong> Vi samlade {citations} hänvisningar ur {regs} föreskrifter i {checked} statliga regelsamlingar.",
         method2: "<strong>Status.</strong> Varje hänvisning slogs upp i strukturen från <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). Den bygger på riksdagens öppna data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> och visar vad som gällde den 28 oktober 2026.",
-        method3: "<strong>Granskning.</strong> {candidates} kandidater lästes i sitt sammanhang. Övergångsbestämmelser, avsiktliga hänvisningar till äldre lag, bestämmelser som redan ändrats och lagar som träder i kraft efter 28 oktober 2026 sorterades bort.",
-        method4: "<strong>Bevis.</strong> Varje fynd i fliken Myndigheter har ett bevis i Lean 4. Lean-kärnan kontrollerar att de citerade orden innehåller lagens nummer och att lagen eller paragrafen inte gäller enligt strukturen. Kärnan och strukturen är Gustav Fredriksons och används här oförändrade.",
+        method3: "<strong>Granskning.</strong> Vi läste {candidates} möjliga fel i sitt sammanhang och sållade bland annat bort avsiktliga hänvisningar till äldre lag.",
+        method4: "<strong>Bevis.</strong> Lean 4 kontrollerar att citatet innehåller numret eller namnet och att målet är inaktuellt enligt SFS. Granskarna knyter namnet till rätt författning.",
         method5: "<strong>Tryckt text.</strong> Varje fynd jämfördes med den tryckta författningen. {withdrawn} återkallades vid den kontrollen; {found} finns i den tryckta texten och redovisas här.",
         methodEnd: "Bevisen visar att den författning eller paragraf som föreskriften hänvisar till inte gäller enligt SFS-data. De visar inte att myndigheten har brutit mot någon lag eller att föreskriften saknar rättsverkan.",
         methodLimits: "Fynden är inte juridiskt granskade, ingen myndighet har kontaktats och {unchecked} av {collections} samlingar är inte granskade. Mer finns i <a href=\"{reportUrl}\">rapporten</a>, och <a href=\"{reproduceUrl}\">REPRODUCE.md</a> visar hur du återskapar resultaten.",
@@ -693,7 +698,7 @@
       en: {
         municipalities: "Municipalities",
         municipality: "Municipality",
-        municipalTitle: "Municipal regulations",
+        municipalTitle: "Local rules",
         municipalHeading: "Municipalities ({total})",
         municipalCoverage: "Source text is available for {covered} of {total} municipalities. No text was available for {missing}.",
         municipalZero: "Zero applies only to the texts reviewed.",
@@ -701,8 +706,8 @@
         municipalExpand: "Show all {total} municipalities",
         municipalFold: "Show fewer municipalities",
         municipalMissing: "No source text",
-        municipalIntro: "A review of waste and local public order regulations found {live} outdated references and {typos} misprinted SFS numbers. These results passed a second review and are counted separately from agency findings.",
-        municipalLimit: "Zero covers only the texts reviewed. Lean verified {proved} of {total} findings.",
+        municipalIntro: "{live} outdated references and {typos} misprints in the local waste and public order rules reviewed.",
+        municipalLimit: "Lean verified {proved} of {total} municipal findings.",
         municipalKind: "Show",
         municipalAll: "All municipalities",
         municipalSearch: "Municipality, county or SFS number",
@@ -727,14 +732,19 @@
         lede: "Across {checked} regulation collections from Swedish government agencies and the Riksdag, we found {found} references to acts or sections no longer in force.",
         numberWords: "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve",
         navLabel: "Links",
-        reviewTitle: "Powers and fishing",
-        reviewIntro: "Two AI reviewers checked each citation. These cases have no Lean proofs and are counted separately from other findings.",
-        reviewReport: "Review of 24 December 2026 (Swedish)",
+        reviewTitle: "Legal basis and EU",
+        reviewIntro: "Checked separately by two AI reviewers, without Lean proofs.",
+        reviewReport: "Review (Swedish)",
         reviewRegister: "Register (CSV)",
         eu_artikel: "Fisheries",
-        bemyndigande: "Rule-making powers",
+        bemyndigande: "Legal basis",
+        eu_upphavd: "EU rules",
+        euNote: "These citations point to repealed EU rules. The requirements may still apply.",
+        municipalBasis: "Legal basis ({n})",
+        municipalBasisNote: "The legal basis cited when the rule was adopted. Excluded from error counts.",
+        municipalFuture: "Applies from {date}",
         fishNote: "Both citations were correct when issued. The EU rules changed on 10 January 2026.",
-        basisNote: "22 central and five county decisions cited their rule-making powers incorrectly or incompletely. This alone cannot establish whether the issuer had authority. The assessments are in Swedish.",
+        basisNote: "These decisions cite the wrong or incomplete legal basis. The agency may still have had the authority.",
         F01: "Traceability in direct sales of fish",
         F02: "Withdrawal of fishing licences",
         F01Text: "Since 10 January 2026, Article 58(8) has set the threshold for private consumption at 10 kg per consumer per day. For salmon caught in the Baltic Sea, the limit is two salmon per consumer per day.",
@@ -743,7 +753,7 @@
         reviewBase: "Preamble · amends {base}",
         reviewClause: "Preamble",
         reviewPage: "Printed decision, p. {page} (PDF)",
-        reviewEU: "EU amending regulation",
+        reviewEU: "EU regulation",
         reviewSFS: "Compare with the statute",
         navReport: "Report",
         langLabel: "Language",
@@ -834,10 +844,10 @@
         exactMethod: "Exact count.",
 
         methodHeading: "Method for national regulations",
-        method1: "<strong>Citations.</strong> A program with fixed rules, and no language model, extracted {citations} citations of acts and ordinances from {regs} regulations in {checked} regulation collections.",
+        method1: "<strong>Citations.</strong> We collected {citations} citations from {regs} regulations across {checked} collections.",
         method2: "<strong>Status.</strong> Each citation was looked up in the structure from <a href=\"{leanUrl}\">lean-swedish-law</a> (Gustav Fredrikson, CC0). It is built from the Riksdag's open data via <a href=\"{dataUrl}\">lexifina/sweden-law</a> and shows what was in force on 28 October 2026.",
-        method3: "<strong>Review.</strong> {candidates} candidates were read in context. Transitional provisions, deliberate references to earlier law, provisions already amended and law that enters into force after 28 October 2026 were set aside.",
-        method4: "<strong>Proof.</strong> Every finding in the agency and county register has a Lean 4 proof. The Lean kernel checks that the quoted words contain the act's number and that the act or section is not in force according to the structure. The kernel and the structure are Gustav Fredrikson's and are used here unchanged.",
+        method3: "<strong>Review.</strong> We checked {candidates} possible errors in context and excluded deliberate references to older law.",
+        method4: "<strong>Proof.</strong> Lean 4 checks the number or name in the quote and the inactive target in the catalogue. Reviewers match names to acts.",
         method5: "<strong>Printed text.</strong> Each finding was compared with the printed regulation. {withdrawn} were withdrawn at that check; {found} are in the printed text and are reported here.",
         methodEnd: "The proofs show that the act or section the regulation refers to is not in force according to the SFS data. They don't show that the agency has broken any law or that the regulation has no legal effect.",
         methodLimits: "The findings have not been legally reviewed, no agency has been contacted, and {unchecked} of {collections} collections have not been audited. More in the <a href=\"{reportUrl}\">report</a>; <a href=\"{reproduceUrl}\">REPRODUCE.md</a> shows how to reproduce the results.",
@@ -1375,11 +1385,13 @@
           step("method3", {candidates: num(s.candidates)}),
           step("method4"),
           step("method5", {withdrawn: num(s.withdrawn_after_print_check), found: num(found)})),
-        h("div.prose", end, limits));
+        h("div.prose", end, D.municipal ? h("p", t("municipalLimit", {
+          proved: D.municipal.live - D.municipal.records.filter(r => r.unproved).length,
+          total: D.municipal.live})) : "", limits));
     }
 
     // Municipalities have their own coverage, filters and totals. No entries in the agency treemap.
-    function setupMunicipal({municipalities, records}, geography) {
+    function setupMunicipal({municipalities, records, basis = []}, geography) {
       const places = municipalities.map(m => ({...m, live: 0, typos: 0})).sort((a, b) => a.name.localeCompare(b.name, "sv"));
       const byCode = new Map(places.map(m => [m.kommunkod, m]));
       let live = 0;
@@ -1388,9 +1400,12 @@
         r.place[r.intended ? "typos" : "live"]++;
         if (!r.intended) live++;
       }
-      records.sort((a, b) => a.place.name.localeCompare(b.place.name, "sv") ||
-        a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true}));
-      D.municipal = {places, records, byCode, live, typos: records.length - live};
+      for (const r of basis) r.place = byCode.get(r.kommunkod);
+      const order = (a, b) => a.place.name.localeCompare(b.place.name, "sv") ||
+        a.reg.localeCompare(b.reg) || a.cited_sfs.localeCompare(b.cited_sfs, "sv", {numeric: true});
+      records.sort(order);
+      basis.sort(order);
+      D.municipal = {places, records, basis, byCode, live, typos: records.length - live};
       SECTIONS.splice(SECTIONS.indexOf("metod"), 0, "kommuner");
       document.querySelector('nav a[href="#kommun-karta"]').hidden = $("tab-kommuner").hidden = $("kommun-karta").hidden = false;
       const select = (code, kind) => {
@@ -1488,8 +1503,6 @@
       const coverage = t("municipalCoverage", {total, covered: total - missing.length,
         missing: missing.map(m => m.name).join(", ")});
       $("municipal-key").textContent = coverage + " " + t(relabelMap ? "municipalZero" : "municipalKey");
-      $("municipal-limit").textContent = coverage + " " + t("municipalLimit", {
-        proved: live - D.municipal.records.filter(r => r.unproved).length, total: live});
       $("municipal-toggle").textContent = t($("municipal-grid").classList.contains("folded")
         ? "municipalExpand" : "municipalFold", {total});
       $("municipal-intro").textContent = t("municipalIntro", {live, typos});
@@ -1502,7 +1515,8 @@
         return new Option(label, m.kommunkod);
       }));
       $("m-kind").replaceChildren(new Option(t("headAll", {n: live}), "live"),
-        new Option(t("municipalTypos", {n: typos}), "typos"));
+        new Option(t("municipalTypos", {n: typos}), "typos"),
+        new Option(t("municipalBasis", {n: D.municipal.basis.length}), "basis"));
       $("m-kind").value = kind;
       $("m-place").value = place;
       municipalResults();
@@ -1510,15 +1524,16 @@
     }
 
     const municipalReg = r => t(r.reg.startsWith("avfall-") ? "bilaga" : r.reg);
-    function municipalRow(r) {
+    function municipalRow(r, isBasis) {
       const ref = (r.chapter ? r.chapter + " kap. " : "") +
         (r.section ? r.section.replace(/(\d)([a-z])/, "$1 $2") + " § " : "");
-      const act = r.intended
+      const act = isBasis ? h("p.act", {lang:"sv"}, "”" + r.quote + "”") : r.intended
         ? h("p.act", h("s", "SFS " + (r.printed || r.cited_sfs)), h("span.when", t("municipalCorrection", {sfs: r.intended})))
         : h("p.act", r.repealed ? h("s", {lang: "sv"}, ref + r.title)
           : h("span", {lang: "sv"}, h("s", ref.trim()), " " + r.title),
-          h("span.when", r.repealed ? t("repealedOn", {date: day(r.repealed)}) : t("municipalSection")));
-      return h("li.cite", act, h("div", h("b", municipalReg(r)),
+          h("span.when", r.repealed ? t("repealedOn", {date: day(r.repealed)}) : r.future_from
+            ? t("municipalFuture", {date: day(r.future_from)}) : t("municipalSection")));
+      return h("li.cite", act, h("div", h("b", municipalReg(r), r.provision ? " · " + r.provision : ""),
         r.list_only ? h("p.scope", t("municipalList")) : "",
         h("p.src", ...r.pages.map(n => h("a", {href: r.url + "#page=" + n,
           "aria-label": r.place.name + " · " + municipalReg(r) + " · " + t("municipalPage", {n})}, t("municipalPage", {n}))),
@@ -1529,24 +1544,24 @@
 
     function municipalResults() {
       const {records, places, byCode} = D.municipal, place = byCode.get($("m-place").value);
-      const typo = $("m-kind").value === "typos";
+      const typo = $("m-kind").value === "typos", isBasis = $("m-kind").value === "basis";
       const terms = $("m-query").value.toLocaleLowerCase("sv").split(/\s+/).filter(Boolean);
-      const rows = records.filter(r => {
+      const rows = (isBasis ? D.municipal.basis : records).filter(r => {
         if (!!r.intended !== typo || (place && r.place !== place)) return false;
         const text = [r.place.name, r.place.county, r.kommunkod, r.id, r.title, r.cited_sfs, r.printed,
-          r.intended, r.chapter, r.section, municipalReg(r)].join(" ").toLocaleLowerCase("sv");
+          r.intended, r.chapter, r.section, r.provision, r.quote, municipalReg(r)].join(" ").toLocaleLowerCase("sv");
         return terms.every(term => text.includes(term));
       });
       const p = paginate("kommuner", rows);
-      const count = p.range || t(typo ? "municipalTypos" : "headAll", {n: rows.length});
+      const count = p.range || t(isBasis ? "municipalBasis" : typo ? "municipalTypos" : "headAll", {n: rows.length});
       const exact = place || places.find(m => m.name.toLocaleLowerCase("sv") === terms.join(" "));
-      $("m-count").textContent = exact && (place || !rows.length)
+      $("m-count").textContent = isBasis && rows.length ? t("municipalBasisNote") : exact && (place || !rows.length)
         ? exact.name + " · " + municipalCounts(exact) + (place && place.source && terms.length ? " · " + count : "") : count;
       $("m-reset").hidden = !place && !terms.length;
       const groups = new Map();
       for (const r of p.rows) {
         if (!groups.has(r.place)) groups.set(r.place, []);
-        groups.get(r.place).push(municipalRow(r));
+        groups.get(r.place).push(municipalRow(r, isBasis));
       }
       $("m-results").replaceChildren(
         typo && rows.length ? h("p.scope", t("municipalTypoNote")) : "",
@@ -1572,22 +1587,22 @@
         button.replaceChildren(t(key), " ", h("span", counts[key]));
       }
       $("tab-lagstod").querySelector(".n").textContent = num(records.length);
-      const fish = kind === "eu_artikel";
-      $("review-note").textContent = t(fish ? "fishNote" : "basisNote");
+      const fish = kind === "eu_artikel", eu = kind === "eu_upphavd";
+      $("review-note").textContent = t(eu ? "euNote" : fish ? "fishNote" : "basisNote");
       const rows = records.filter(r => r.category === kind);
       if (!fish) rows.sort((a, b) => a.decision.localeCompare(b.decision, "sv", {numeric: true}));
       $("review-list").replaceChildren(...rows.map(r => {
-        const source = fish ? r.decision + ", " + r.provision
+        const source = eu ? r.provision + (r.base === r.decision ? "" : " · " + r.decision) : fish ? r.decision + ", " + r.provision
           : r.base !== r.decision ? t("reviewBase", r) : t("reviewClause");
         return h("article", {"data-id": r.id},
-          h("h3", fish ? t(r.id) : r.decision),
+          h("h3", fish ? t(r.id) : eu ? r.base : r.decision),
           h("p.source", source, " · ", r.id),
           h("p.quote", {lang: "sv"}, "”" + r.excerpt_sv + "”"),
           fish ? h("p", lang === "en" ? t(r.id + "Text") : r.observation_sv,
             r.id === "F02" ? " " + t("F02Context") : "") : data("p", r, "observation"),
           h("div.review-links",
             h("a", {href: r.source_url + "#page=" + r.page}, t("reviewPage", r)),
-            h("a", {href: r.comparison_url}, t(fish ? "reviewEU" : "reviewSFS"))));
+            h("a", {href: r.comparison_url}, t(fish || eu ? "reviewEU" : "reviewSFS"))));
       }));
     }
 

@@ -22,6 +22,10 @@ class ReviewedCitations(unittest.TestCase):
         self.assertEqual(len({r["base"] for r in decisions}), 26)
         self.assertEqual([(r["id"], r["decision"]) for r in data if r["category"] == "eu_artikel"],
                          [("F01", "HVMFS 2017:14"), ("F02", "HVMFS 2014:19")])
+        eu = {r["id"]: r for r in data if r["category"] == "eu_upphavd"}
+        self.assertEqual(set(eu), {f"EU-{n:02}" for n in range(1, 11)} | {"EU-13"})
+        self.assertIn("166.3", eu["EU-09"]["observation_sv"])
+        self.assertIn("10 januari 2026", eu["EU-09"]["observation_sv"])
         report = (site.ROOT / "docs/hanvisningsfel.md").read_text(encoding="utf-8")
         for r in data:
             self.assertIn(f"{r['source_url']}#page={r['page']}", report)

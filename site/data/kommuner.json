@@ -2329,13 +2329,14 @@
       "reg": "avfall",
       "cited_sfs": "2011:927",
       "chapter": "",
-      "section": "74",
+      "section": "",
       "url": "https://nykvarn.se/download/18.1d8ef3371869770dc86463f5/1678271069126/Avfallsf%C3%B6reskrifter%2C%20fastst%C3%A4lld%20KF%202022-12-15.pdf",
       "pages": [
         4
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "2 §"
     },
     {
       "id": "K-0140-2",
@@ -2365,7 +2366,8 @@
         16
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "Bilaga 1"
     },
     {
       "id": "K-0192-1",
@@ -3220,13 +3222,14 @@
       "reg": "avfall",
       "cited_sfs": "2011:927",
       "chapter": "",
-      "section": "74",
+      "section": "",
       "url": "https://www.gnosjo.se/download/18.62fbdffe185a6f6efc35b90/1676305717388/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering.pdf",
       "pages": [
         1
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "2 §"
     },
     {
       "id": "K-0617-5",
@@ -4388,7 +4391,6 @@
       "section": "",
       "url": "https://www.hultsfred.se/files/2014/12/F%C3%B6reskrifter-om-avfallshantering-f%C3%B6r-Hultsfreds-kommun.pdf",
       "pages": [
-        2,
         15
       ],
       "title": "Avfallsförordning (2011:927)",
@@ -4602,13 +4604,14 @@
       "reg": "avfall",
       "cited_sfs": "2011:927",
       "chapter": "",
-      "section": "74",
+      "section": "",
       "url": "https://www.monsteras.se/app/uploads/2025/08/Avfallsforeskrifter-inkl-bilagor.pdf",
       "pages": [
         1
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "2 §"
     },
     {
       "id": "K-0861-2",
@@ -4838,13 +4841,14 @@
       "reg": "avfall",
       "cited_sfs": "2011:927",
       "chapter": "",
-      "section": "74",
+      "section": "",
       "url": "https://samiljo.se/download/18.566ae8061a01f6a9cf1ad2c4/1787752226009/F%C3%B6reskrifter%20avfallshantering.pdf",
       "pages": [
         1
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "2 §"
     },
     {
       "id": "K-0665-2",
@@ -5075,7 +5079,6 @@
       "section": "",
       "url": "https://www.vimmerby.se/download/18.5fc07afd1885167231521e90/1615293839719/Avfallsf%C3%B6reskrifter%20inkl%20bilagor.pdf",
       "pages": [
-        2,
         15
       ],
       "title": "Avfallsförordning (2011:927)",
@@ -5163,13 +5166,14 @@
       "reg": "avfall",
       "cited_sfs": "2011:927",
       "chapter": "",
-      "section": "74",
+      "section": "",
       "url": "https://evodokweb2.varnamo.se/api/download/ecbaef22-77bb-4d99-8ef1-1e41a1eaf982/e464ba79-096a-4616-bb05-7860bfd4fad3",
       "pages": [
         1
       ],
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "2 §"
     },
     {
       "id": "K-0884-3",
@@ -5259,20 +5263,6 @@
       "repealed": "2012-10-01"
     },
     {
-      "id": "K-0880-2",
-      "verdict_id": "M3-90",
-      "kommunkod": "0880",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
       "id": "M3-92",
       "verdict_id": "M3-92",
       "kommunkod": "0880",
@@ -5300,20 +5290,6 @@
       ],
       "title": "Förordning (2007:185) om producentansvar för bilar",
       "repealed": "2023-05-01"
-    },
-    {
-      "id": "K-0684-1",
-      "verdict_id": "M3-106",
-      "kommunkod": "0684",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2020:614)"
     },
     {
       "id": "M3-108",
@@ -5345,20 +5321,6 @@
       "repealed": "2023-05-01"
     },
     {
-      "id": "K-0760-1",
-      "verdict_id": "M3-114",
-      "kommunkod": "0760",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
       "id": "M3-116",
       "verdict_id": "M3-116",
       "kommunkod": "0760",
@@ -5386,20 +5348,6 @@
       ],
       "title": "Förordning (2007:185) om producentansvar för bilar",
       "repealed": "2023-05-01"
-    },
-    {
-      "id": "K-0685-2",
-      "verdict_id": "M3-118",
-      "kommunkod": "0685",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2020:614)"
     },
     {
       "id": "M3-120",
@@ -6156,20 +6104,6 @@
       "repealed": "2012-10-01"
     },
     {
-      "id": "K-0885-2",
-      "verdict_id": "M4-59",
-      "kommunkod": "0885",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.borgholm.se/wp-content/uploads/2025/11/Foreskrifter-om-avfallshantering-for-Borgholms-kommun-Antaget-KF-2025-09-15-111-1.pdf",
-      "pages": [
-        3
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
       "id": "K-0885-3",
       "verdict_id": "M4-60",
       "kommunkod": "0885",
@@ -6180,48 +6114,6 @@
       "url": "https://www.borgholm.se/wp-content/uploads/2025/11/Foreskrifter-om-avfallshantering-for-Borgholms-kommun-Antaget-KF-2025-09-15-111-1.pdf",
       "pages": [
         26
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1261-1",
-      "verdict_id": "M4-61",
-      "kommunkod": "1261",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.kavlinge.se/download/18.58bea5691a217d7dc204088/1796045439684/Avfallsf%C3%B6reskrifter.pdf",
-      "pages": [
-        12
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1262-1",
-      "verdict_id": "M4-63",
-      "kommunkod": "1262",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.sysav.se/media/dk4byri1/avfallsf%C3%B6reskrifter-lomma-2026-03-01-1.pdf",
-      "pages": [
-        10
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1060-3",
-      "verdict_id": "M4-65",
-      "kommunkod": "1060",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf",
-      "pages": [
-        9
       ],
       "title": "Avfallsförordning (2020:614)"
     },
@@ -6254,48 +6146,6 @@
       ],
       "title": "Förordning (2014:1074) om producentansvar för returpapper",
       "repealed": "2019-01-01"
-    },
-    {
-      "id": "K-1265-1",
-      "verdict_id": "M4-68",
-      "kommunkod": "1265",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.sjobo.se/download/18.500c9bec19b2bf8b4c982895/1768566538299/F%C3%B6reskrifter%20f%C3%B6r%20avfallshanteringen%20inklusive%20bilagor.pdf",
-      "pages": [
-        9
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1264-1",
-      "verdict_id": "M4-69",
-      "kommunkod": "1264",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.skurup.se/download/18.279e701a1919736c6694f5bb/1776146675017/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering%20antagen%202024-04-29.pdf",
-      "pages": [
-        9
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1263-1",
-      "verdict_id": "M4-70",
-      "kommunkod": "1263",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.sysav.se/media/xvfj2wty/avfallsf%C3%B6reskrifter-svedala-1-april-2026.pdf",
-      "pages": [
-        10
-      ],
-      "title": "Avfallsförordning (2020:614)"
     },
     {
       "id": "M4-72",
@@ -6655,20 +6505,6 @@
       "repealed": "2012-10-01"
     },
     {
-      "id": "K-1293-1",
-      "verdict_id": "M5-17",
-      "kommunkod": "1293",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://www.hassleholm.se/download/18.1e8ad32019a05229a848e0e7/1763637004774/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
       "id": "K-1293-2",
       "verdict_id": "M5-19",
       "kommunkod": "1293",
@@ -6785,21 +6621,6 @@
       ],
       "title": "Lag (1990:1183) om tillfällig försäljning",
       "repealed": "2012-10-01"
-    },
-    {
-      "id": "K-1315-1",
-      "verdict_id": "M5-27",
-      "kommunkod": "1315",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "",
-      "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc93/1683033170622/F%C3%B6reskrifter%20om%20avfallshantering%20-%20Renh%C3%A5llningsordning%20f%C3%B6r%20Hylte%20kommun.pdf",
-      "pages": [
-        4
-      ],
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
     },
     {
       "id": "K-1290-1",
@@ -7225,21 +7046,6 @@
       ],
       "title": "Livsmedelsförordning (1971:807)",
       "repealed": "2006-07-01"
-    },
-    {
-      "id": "K-1383-1",
-      "verdict_id": "M5-67",
-      "kommunkod": "1383",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "74",
-      "url": "https://varberg.se/download/18.2b514d9b18a92e6fafc4cc6b/1553782913984/Avfallsf%C3%B6reskrifter%20Varbergs%20kommun.pdf",
-      "pages": [
-        3
-      ],
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
     },
     {
       "id": "K-1383-2",
@@ -8196,21 +8002,6 @@
       "pages": [
         8
       ],
-      "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1487-1",
-      "verdict_id": "M6-193",
-      "kommunkod": "1487",
-      "reg": "avfall",
-      "cited_sfs": "2020:614",
-      "chapter": "3",
-      "section": "1e",
-      "url": "https://vanersborg.se/download/18.7b165ece1981980c43bdde6c/1753686229598/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
-      "pages": [
-        11
-      ],
-      "unproved": true,
       "title": "Avfallsförordning (2020:614)"
     },
     {
@@ -10484,7 +10275,7 @@
       "section": "",
       "url": "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf",
       "pages": [
-        3
+        5
       ],
       "title": "Avfallsförordning (2011:927)",
       "repealed": "2020-08-01"
@@ -10854,11 +10645,11 @@
       "section": "74",
       "url": "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun",
       "pages": [
-        3
+        10
       ],
-      "text_layer": true,
       "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
+      "repealed": "2020-08-01",
+      "provision": "26 § första stycket"
     },
     {
       "id": "K-1382-4",
@@ -11388,6 +11179,1338 @@
       ],
       "text_layer": true,
       "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-0381-1",
+      "verdict_id": "M2-10",
+      "kommunkod": "0381",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://kungsor.se/download/18.6440460b19f715e0895d0db5/1784707966624/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-0381-2",
+      "verdict_id": "M2-11",
+      "kommunkod": "0381",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://kungsor.se/download/18.6440460b19f715e0895d0db5/1784707966624/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-0765-1",
+      "verdict_id": "M3-1",
+      "kommunkod": "0765",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.ssam.se/download/18.662e217d19ea57e366c9e4/1780901609727/Avfallsf%C3%B6reskrifter%20%C3%84lmhults%20kommun%202026.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-0765-2",
+      "verdict_id": "M3-2",
+      "kommunkod": "0765",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://www.ssam.se/download/18.662e217d19ea57e366c9e4/1780901609727/Avfallsf%C3%B6reskrifter%20%C3%84lmhults%20kommun%202026.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-0765-3",
+      "verdict_id": "M3-3",
+      "kommunkod": "0765",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.ssam.se/download/18.662e217d19ea57e366c9e4/1780901609727/Avfallsf%C3%B6reskrifter%20%C3%84lmhults%20kommun%202026.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-0765-4",
+      "verdict_id": "M3-4",
+      "kommunkod": "0765",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "3a",
+      "url": "https://www.ssam.se/download/18.662e217d19ea57e366c9e4/1780901609727/Avfallsf%C3%B6reskrifter%20%C3%84lmhults%20kommun%202026.pdf",
+      "pages": [
+        8
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-0765-5",
+      "verdict_id": "M3-5",
+      "kommunkod": "0765",
+      "reg": "avfall",
+      "cited_sfs": "1994:1236",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.ssam.se/download/18.662e217d19ea57e366c9e4/1780901609727/Avfallsf%C3%B6reskrifter%20%C3%84lmhults%20kommun%202026.pdf",
+      "pages": [
+        33
+      ],
+      "title": "Förordning (1994:1236) om producentansvar för däck",
+      "repealed": "2024-01-01"
+    },
+    {
+      "id": "K-0687-2",
+      "verdict_id": "M3-57",
+      "kommunkod": "0687",
+      "reg": "torg",
+      "cited_sfs": "1971:511",
+      "chapter": "",
+      "section": "",
+      "url": "https://tranas.se/wp-content/dokument/5898f25410384fb3/torg-och-allmanna-platser/Bestammelser_Lokala-ordningsforeskrifter-for-torghandeln-i-Tranas-kommun.pdf",
+      "pages": [
+        2
+      ],
+      "title": "Livsmedelslag (1971:511)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-0882-4",
+      "verdict_id": "M3-88",
+      "kommunkod": "0882",
+      "reg": "ordning",
+      "cited_sfs": "1979:596",
+      "chapter": "",
+      "section": "24",
+      "url": "https://www.oskarshamn.se/globalassets/mer-om-kommunen/dokument/forfattningssamling/lokala-ordningsforeskrifter.pdf",
+      "pages": [
+        8
+      ],
+      "title": "Renhållningslag (1979:596)",
+      "repealed": "1999-01-01"
+    },
+    {
+      "id": "M3-104",
+      "verdict_id": "M3-104",
+      "kommunkod": "0882",
+      "reg": "avfall",
+      "cited_sfs": "1994:208",
+      "chapter": "",
+      "section": "",
+      "url": "https://kretsloppsydost.se/wp-content/uploads/2026/03/avfallsforeskrift-2026.pdf",
+      "pages": [
+        37
+      ],
+      "intended": "1994:1236"
+    },
+    {
+      "id": "K-0882-6",
+      "verdict_id": "M3-105",
+      "kommunkod": "0882",
+      "reg": "avfall",
+      "cited_sfs": "2007:185",
+      "chapter": "",
+      "section": "",
+      "url": "https://kretsloppsydost.se/wp-content/uploads/2026/03/avfallsforeskrift-2026.pdf",
+      "pages": [
+        37
+      ],
+      "title": "Förordning (2007:185) om producentansvar för bilar",
+      "repealed": "2023-05-01"
+    },
+    {
+      "id": "K-1380-4",
+      "verdict_id": "M5-78",
+      "kommunkod": "1380",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.halmstad.se/download/18.129249ca19be4f0999f813aa/1769415445772/Riktlinje-avfallshantering-avfallsforeskrifter-KF.pdf",
+      "pages": [
+        11
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1384-5",
+      "verdict_id": "M5-82",
+      "kommunkod": "1384",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://kungsbacka.se/download/18.58e850c319b35598f86330/1773061142901/Lokala%20avfallsf%C3%B6reskrifter.pdf",
+      "pages": [
+        19
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1427-4",
+      "verdict_id": "M5-88",
+      "kommunkod": "1427",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.sotenas.se/download/18.48383f7519a4bcf9fde834d9/1763026042838/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20Soten%C3%A4s%20kommun%20med%20bilagor%202025.pdf",
+      "pages": [
+        17
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1419-1",
+      "verdict_id": "M5-92",
+      "kommunkod": "1419",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.tjorn.se/download/18.2490395f193deb41d7064702/1762239689984/Avfallsf%C3%B6reskrifter.pdf",
+      "pages": [
+        19
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1489-5",
+      "verdict_id": "M6-171",
+      "kommunkod": "1489",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://municipio.alingsas.se/wp-content/uploads/networks/1/sites/2/2024/11/avfallsforeskrifter-alingsas-kommun-antagen-version-2.pdf",
+      "pages": [
+        14
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1482-8",
+      "verdict_id": "M6-180",
+      "kommunkod": "1482",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/renhallning-och-vatten/avfallsforeskrifter-kungalvs-kommun2.pdf",
+      "pages": [
+        21
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1462-5",
+      "verdict_id": "M6-185",
+      "kommunkod": "1462",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://lillaedet.se/download/18.2348be5518fa4004c5d3552/1716802811956/Lokala%20f%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        10
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1382-5",
+      "verdict_id": "B4-001",
+      "kommunkod": "1382",
+      "reg": "avfall",
+      "cited_sfs": "2011:927",
+      "chapter": "",
+      "section": "12",
+      "url": "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun",
+      "pages": [
+        3
+      ],
+      "provision": "2 § 1 d",
+      "title": "Avfallsförordning (2011:927)",
+      "repealed": "2020-08-01"
+    },
+    {
+      "id": "K-1382-6",
+      "verdict_id": "B4-002",
+      "kommunkod": "1382",
+      "reg": "avfall",
+      "cited_sfs": "2011:927",
+      "chapter": "",
+      "section": "24",
+      "url": "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun",
+      "pages": [
+        10
+      ],
+      "provision": "26 § andra stycket",
+      "title": "Avfallsförordning (2011:927)",
+      "repealed": "2020-08-01"
+    },
+    {
+      "id": "K-1960-1",
+      "verdict_id": "B4-039",
+      "kommunkod": "1960",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://kungsor.se/download/18.6440460b19f715e0895d0db5/1784707966624/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1960-2",
+      "verdict_id": "B4-044",
+      "kommunkod": "1960",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://kungsor.se/download/18.6440460b19f715e0895d0db5/1784707966624/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "B4-109",
+      "verdict_id": "B4-109",
+      "kommunkod": "1291",
+      "reg": "avfall",
+      "cited_sfs": "2022:614",
+      "chapter": "1",
+      "section": "5",
+      "url": "https://www.okrab.se/fileadmin/user_upload/Renhaallningsfoereskrift_Simrishamn___Tomelilla_2026.pdf",
+      "pages": [
+        36
+      ],
+      "intended": "2020:614"
+    },
+    {
+      "id": "B4-175",
+      "verdict_id": "B4-175",
+      "kommunkod": "1270",
+      "reg": "avfall",
+      "cited_sfs": "2022:614",
+      "chapter": "1",
+      "section": "5",
+      "url": "https://www.okrab.se/fileadmin/user_upload/Renhaallningsfoereskrift_Simrishamn___Tomelilla_2026.pdf",
+      "pages": [
+        36
+      ],
+      "intended": "2020:614"
+    },
+    {
+      "id": "K-1488-1",
+      "verdict_id": "B4-200",
+      "kommunkod": "1488",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.trollhattan.se/File/Download?contentRef=204707",
+      "pages": [
+        5
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1499-1",
+      "verdict_id": "M7-26",
+      "kommunkod": "1499",
+      "reg": "torg",
+      "cited_sfs": "1990:1183",
+      "chapter": "",
+      "section": "2",
+      "url": "https://www.falkoping.se/download/18.5f7d535517115b399404ae2/1587130551926/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandeln%20i%20Falk%C3%B6pings%20kommun.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Lag (1990:1183) om tillfällig försäljning",
+      "repealed": "2012-10-01"
+    },
+    {
+      "id": "K-1499-2",
+      "verdict_id": "M7-27",
+      "kommunkod": "1499",
+      "reg": "torg",
+      "cited_sfs": "1971:511",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.falkoping.se/download/18.5f7d535517115b399404ae2/1587130551926/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandeln%20i%20Falk%C3%B6pings%20kommun.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelslag (1971:511)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-1499-3",
+      "verdict_id": "M7-28",
+      "kommunkod": "1499",
+      "reg": "torg",
+      "cited_sfs": "1971:807",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.falkoping.se/download/18.5f7d535517115b399404ae2/1587130551926/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandeln%20i%20Falk%C3%B6pings%20kommun.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelsförordning (1971:807)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-1783-1",
+      "verdict_id": "M7-35",
+      "kommunkod": "1783",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://torsby.se/download/18.77155bcb187eac4a9851ab68/1683876528571/Renh%C3%A5llningsordning%20f%C3%B6r%20SuToHaMu.pdf",
+      "pages": [
+        12
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1861-2",
+      "verdict_id": "M7-37",
+      "kommunkod": "1861",
+      "reg": "torg",
+      "cited_sfs": "1990:1183",
+      "chapter": "",
+      "section": "2",
+      "url": "https://www.hallsberg.se/download/18.448d2df3160e422a573b83a9/1750842538343/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Lag (1990:1183) om tillfällig försäljning",
+      "repealed": "2012-10-01"
+    },
+    {
+      "id": "K-1783-2",
+      "verdict_id": "M7-113",
+      "kommunkod": "1783",
+      "reg": "avfall",
+      "cited_sfs": "2018:1462",
+      "chapter": "",
+      "section": "7",
+      "url": "https://torsby.se/download/18.77155bcb187eac4a9851ab68/1683876528571/Renh%C3%A5llningsordning%20f%C3%B6r%20SuToHaMu.pdf",
+      "pages": [
+        28
+      ],
+      "title": "Förordning (2018:1462) om producentansvar för förpackningar",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1730-4",
+      "verdict_id": "M7-156",
+      "kommunkod": "1730",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.eda.se/Userfiles/Filarkiv/1299/Dokument/Renhallningsforeskrifter_KF_2024-04-17.pdf",
+      "pages": [
+        16
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1783-3",
+      "verdict_id": "M7-166",
+      "kommunkod": "1783",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://torsby.se/download/18.77155bcb187eac4a9851ab68/1683876528571/Renh%C3%A5llningsordning%20f%C3%B6r%20SuToHaMu.pdf",
+      "pages": [
+        20
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1762-4",
+      "verdict_id": "M7-191",
+      "kommunkod": "1762",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://www.munkfors.se/wp-content/uploads/2024/12/renhallningsordning-for-sutohamu-2022.pdf",
+      "pages": [
+        20
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1785-3",
+      "verdict_id": "M7-195",
+      "kommunkod": "1785",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "4",
+      "section": "8",
+      "url": "https://saffle.se/download/18.6e48fdcb19afce121fa2abb5/1765526035706/Avfallsf%C3%B6reskrift%20f%C3%B6r%20S%C3%A4ffle%20kommun%202022.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "future_from": "2028-01-01"
+    },
+    {
+      "id": "K-1984-2",
+      "verdict_id": "M8-6",
+      "kommunkod": "1984",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1984-3",
+      "verdict_id": "M8-7",
+      "kommunkod": "1984",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1983-1",
+      "verdict_id": "M8-23",
+      "kommunkod": "1983",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.ullvi.koping.se/download/18.7ed3ab5119ed43d88f6e0b56/1784703409714/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1983-2",
+      "verdict_id": "M8-24",
+      "kommunkod": "1983",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.ullvi.koping.se/download/18.7ed3ab5119ed43d88f6e0b56/1784703409714/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1885-1",
+      "verdict_id": "M8-34",
+      "kommunkod": "1885",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.lindesberg.se/download/18.26d2d71919b2bcf42882fec2/1767088315397/F%C3%B6reskrifter%20om%20avfallshantering%202026%20H%C3%A4llefors%20Lindesbergs%20Ljusnarsbergs%20och%20Nora%20kommuner.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1885-2",
+      "verdict_id": "M8-35",
+      "kommunkod": "1885",
+      "reg": "torg",
+      "cited_sfs": "1990:1183",
+      "chapter": "",
+      "section": "2",
+      "url": "https://www.lindesberg.se/download/18.3d2cea192b79dfdec1c60c/1730280118568/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%202011-05-16.pdf",
+      "pages": [
+        2
+      ],
+      "title": "Lag (1990:1183) om tillfällig försäljning",
+      "repealed": "2012-10-01"
+    },
+    {
+      "id": "K-1885-3",
+      "verdict_id": "M8-36",
+      "kommunkod": "1885",
+      "reg": "torg",
+      "cited_sfs": "1971:511",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.lindesberg.se/download/18.3d2cea192b79dfdec1c60c/1730280118568/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%202011-05-16.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelslag (1971:511)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-1885-4",
+      "verdict_id": "M8-37",
+      "kommunkod": "1885",
+      "reg": "torg",
+      "cited_sfs": "1971:807",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.lindesberg.se/download/18.3d2cea192b79dfdec1c60c/1730280118568/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%202011-05-16.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelsförordning (1971:807)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-1904-4",
+      "verdict_id": "M8-58",
+      "kommunkod": "1904",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.skinnskatteberg.se/app/uploads/2018/12/avfallsforeskrifter-2026.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1904-5",
+      "verdict_id": "M8-59",
+      "kommunkod": "1904",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.skinnskatteberg.se/app/uploads/2018/12/avfallsforeskrifter-2026.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1907-5",
+      "verdict_id": "M8-64",
+      "kommunkod": "1907",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1907-6",
+      "verdict_id": "M8-65",
+      "kommunkod": "1907",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1980-5",
+      "verdict_id": "M8-74",
+      "kommunkod": "1980",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-1980-6",
+      "verdict_id": "M8-75",
+      "kommunkod": "1980",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://surahammar.se/download/18.a398d7019ed44aa21d2a800/1784727616916/Avfallsf%C3%B6reskrifter%20Vafabmilj%C3%B6%20kommunalf%C3%B6rbund%20fr%20o%20m%202026-04-01.pdf",
+      "pages": [
+        29
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1885-5",
+      "verdict_id": "M8-150",
+      "kommunkod": "1885",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://www.lindesberg.se/download/18.26d2d71919b2bcf42882fec2/1767088315397/F%C3%B6reskrifter%20om%20avfallshantering%202026%20H%C3%A4llefors%20Lindesbergs%20Ljusnarsbergs%20och%20Nora%20kommuner.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-1885-6",
+      "verdict_id": "M8-151",
+      "kommunkod": "1885",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.lindesberg.se/download/18.26d2d71919b2bcf42882fec2/1767088315397/F%C3%B6reskrifter%20om%20avfallshantering%202026%20H%C3%A4llefors%20Lindesbergs%20Ljusnarsbergs%20och%20Nora%20kommuner.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2305-1",
+      "verdict_id": "M9-10",
+      "kommunkod": "2305",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d7043964f/1764664219660/Avfallsf%C3%B6reskrifter.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2305-2",
+      "verdict_id": "M9-11",
+      "kommunkod": "2305",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d7043964f/1764664219660/Avfallsf%C3%B6reskrifter.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2280-2",
+      "verdict_id": "M9-13",
+      "kommunkod": "2280",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://harnosand.se/download/18.64c9177f19053071dcbb8c4/1719394947626/F%C3%B6reskrifter%20om%20avfallshantering%20f%C3%B6r%20H%C3%A4rn%C3%B6sands%20kommun.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-2280-3",
+      "verdict_id": "M9-14",
+      "kommunkod": "2280",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://harnosand.se/download/18.64c9177f19053071dcbb8c4/1719394947626/F%C3%B6reskrifter%20om%20avfallshantering%20f%C3%B6r%20H%C3%A4rn%C3%B6sands%20kommun.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2280-4",
+      "verdict_id": "M9-15",
+      "kommunkod": "2280",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://harnosand.se/download/18.64c9177f19053071dcbb8c4/1719394947626/F%C3%B6reskrifter%20om%20avfallshantering%20f%C3%B6r%20H%C3%A4rn%C3%B6sands%20kommun.pdf",
+      "pages": [
+        7
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2425-2",
+      "verdict_id": "M10-23",
+      "kommunkod": "2425",
+      "reg": "ordning",
+      "cited_sfs": "1987:10",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Plan- och bygglag (1987:10)",
+      "repealed": "2011-05-02"
+    },
+    {
+      "id": "K-2361-1",
+      "verdict_id": "M10-31",
+      "kommunkod": "2361",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://www.herjedalen.se/download/18.30c6c28518c8adb1e6ed9126/1704726865820/Avfallsf%C3%B6reskrifter%202024-01-01.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2361-2",
+      "verdict_id": "M10-32",
+      "kommunkod": "2361",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://www.herjedalen.se/download/18.30c6c28518c8adb1e6ed9126/1704726865820/Avfallsf%C3%B6reskrifter%202024-01-01.pdf",
+      "pages": [
+        6
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "M10-51",
+      "verdict_id": "M10-51",
+      "kommunkod": "2401",
+      "reg": "avfall",
+      "cited_sfs": "2022:614",
+      "chapter": "1",
+      "section": "4",
+      "url": "https://www.nordmaling.se/download/18.654a9b331a0a3fa3549140/1789648570677/Avfallsf%C3%B6reskrifter%20Nordmalings%20kommun%202026%20med%20nya%20MB.pdf",
+      "pages": [
+        4
+      ],
+      "intended": "2020:614"
+    },
+    {
+      "id": "K-2417-1",
+      "verdict_id": "M10-54",
+      "kommunkod": "2417",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://norsjo.se/wp-content/uploads/2023/04/avfallsforeskrifter-norsjo-kommun-till-kf-2023-12-11.pdf",
+      "pages": [
+        5
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "M10-55",
+      "verdict_id": "M10-55",
+      "kommunkod": "2417",
+      "reg": "avfall",
+      "cited_sfs": "1998:880",
+      "chapter": "27",
+      "section": "4",
+      "url": "https://norsjo.se/wp-content/uploads/2023/04/avfallsforeskrifter-norsjo-kommun-till-kf-2023-12-11.pdf",
+      "pages": [
+        7
+      ],
+      "intended": "1998:808"
+    },
+    {
+      "id": "K-2417-2",
+      "verdict_id": "M10-56",
+      "kommunkod": "2417",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "4a",
+      "url": "https://norsjo.se/wp-content/uploads/2023/04/avfallsforeskrifter-norsjo-kommun-till-kf-2023-12-11.pdf",
+      "pages": [
+        8
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "K-2417-3",
+      "verdict_id": "M10-57",
+      "kommunkod": "2417",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "11a",
+      "url": "https://norsjo.se/wp-content/uploads/2023/04/avfallsforeskrifter-norsjo-kommun-till-kf-2023-12-11.pdf",
+      "pages": [
+        8
+      ],
+      "title": "Avfallsförordning (2020:614)"
+    },
+    {
+      "id": "M10-58",
+      "verdict_id": "M10-58",
+      "kommunkod": "2417",
+      "reg": "avfall",
+      "cited_sfs": "1999:808",
+      "chapter": "",
+      "section": "",
+      "url": "https://norsjo.se/wp-content/uploads/2023/04/avfallsforeskrifter-norsjo-kommun-till-kf-2023-12-11.pdf",
+      "pages": [
+        20
+      ],
+      "intended": "1998:808"
+    },
+    {
+      "id": "K-2513-2",
+      "verdict_id": "M10-64",
+      "kommunkod": "2513",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.overkalix.se/media/tf1dp5xs/foreskrifter-om-avfallshantering.pdf",
+      "pages": [
+        2
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "K-2422-1",
+      "verdict_id": "M10-82",
+      "kommunkod": "2422",
+      "reg": "avfall",
+      "cited_sfs": "2014:1075",
+      "chapter": "",
+      "section": "13",
+      "url": "https://www.sorsele.se/media/fq1byyyn/foereskrifter-om-avfallshantering-gaeller-fraan-2026-08-01.pdf",
+      "pages": [
+        5
+      ],
+      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
+      "repealed": "2023-01-01"
+    },
+    {
+      "id": "M10-85",
+      "verdict_id": "M10-85",
+      "kommunkod": "2421",
+      "reg": "avfall",
+      "cited_sfs": "1999:808",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.storuman.se/globalassets/kommun-och-politik/forfattningssamling/foreskrifter-om-avfallshantering-for-storumans-kommun--antagna-kf-2021-11-23--139.pdf",
+      "pages": [
+        14
+      ],
+      "intended": "1998:808"
+    },
+    {
+      "id": "K-2361-3",
+      "verdict_id": "M10-97",
+      "kommunkod": "2361",
+      "reg": "torg",
+      "cited_sfs": "1990:1183",
+      "chapter": "",
+      "section": "2",
+      "url": "https://www.herjedalen.se/download/18.6df072c0184b920f7cd6a910/1670573047863/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Lag (1990:1183) om tillfällig försäljning",
+      "repealed": "2012-10-01"
+    },
+    {
+      "id": "K-2361-4",
+      "verdict_id": "M10-98",
+      "kommunkod": "2361",
+      "reg": "torg",
+      "cited_sfs": "1971:511",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.herjedalen.se/download/18.6df072c0184b920f7cd6a910/1670573047863/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelslag (1971:511)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "K-2361-5",
+      "verdict_id": "M10-99",
+      "kommunkod": "2361",
+      "reg": "torg",
+      "cited_sfs": "1971:807",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.herjedalen.se/download/18.6df072c0184b920f7cd6a910/1670573047863/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Livsmedelsförordning (1971:807)",
+      "repealed": "2006-07-01"
+    },
+    {
+      "id": "M10-245",
+      "verdict_id": "M10-245",
+      "kommunkod": "2421",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "",
+      "section": "74",
+      "url": "https://www.storuman.se/globalassets/kommun-och-politik/forfattningssamling/foreskrifter-om-avfallshantering-for-storumans-kommun--antagna-kf-2021-11-23--139.pdf",
+      "pages": [
+        3
+      ],
+      "intended": "2011:927, 74–75 §§",
+      "printed": "2020:614, 74–75 §§"
+    }
+  ],
+  "basis": [
+    {
+      "id": "K-0880-2",
+      "verdict_id": "M3-90",
+      "kommunkod": "0880",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)",
+      "sha256": "43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302"
+    },
+    {
+      "id": "K-0684-1",
+      "verdict_id": "M3-106",
+      "kommunkod": "0684",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)",
+      "sha256": "43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302"
+    },
+    {
+      "id": "K-0760-1",
+      "verdict_id": "M3-114",
+      "kommunkod": "0760",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)",
+      "sha256": "43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302"
+    },
+    {
+      "id": "K-0685-2",
+      "verdict_id": "M3-118",
+      "kommunkod": "0685",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://kalmar.se/download/18.72c7321c19b2bd189686b9f0/1767883621517/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)",
+      "sha256": "43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302"
+    },
+    {
+      "id": "K-0885-2",
+      "verdict_id": "M4-59",
+      "kommunkod": "0885",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.borgholm.se/wp-content/uploads/2025/11/Foreskrifter-om-avfallshantering-for-Borgholms-kommun-Antaget-KF-2025-09-15-111-1.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1 e § och 9 kap. 1–2 §§, avfallsförordningen (2020:614)",
+      "sha256": "d6475f7f8c13a2780f4182a45cdb8dcaa4c9842614338c76708cf0e76fa02190"
+    },
+    {
+      "id": "K-1261-1",
+      "verdict_id": "M4-61",
+      "kommunkod": "1261",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.kavlinge.se/download/18.58bea5691a217d7dc204088/1796045439684/Avfallsf%C3%B6reskrifter.pdf",
+      "pages": [
+        12
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1e § avfallsförordningen (2020:614)",
+      "sha256": "c038710dfe1f0f21056084b6ceaeed4f88cc38a5f90f0b92a5cfd31036efb4ae"
+    },
+    {
+      "id": "K-1262-1",
+      "verdict_id": "M4-63",
+      "kommunkod": "1262",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.sysav.se/media/dk4byri1/avfallsf%C3%B6reskrifter-lomma-2026-03-01-1.pdf",
+      "pages": [
+        10
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1e § avfallsförordningen (2020:614)",
+      "sha256": "41bb2579339b882309f1be316c8ab3705a22842707491e2e222d19f576d95246"
+    },
+    {
+      "id": "K-1060-3",
+      "verdict_id": "M4-65",
+      "kommunkod": "1060",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1 e § avfallsförordning (2020:614)",
+      "sha256": "5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0"
+    },
+    {
+      "id": "K-1265-1",
+      "verdict_id": "M4-68",
+      "kommunkod": "1265",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.sjobo.se/download/18.500c9bec19b2bf8b4c982895/1768566538299/F%C3%B6reskrifter%20f%C3%B6r%20avfallshanteringen%20inklusive%20bilagor.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1e § avfallsförordningen (2020:614)",
+      "sha256": "1c9276946b2eafabb8dcf385a60c1ae893ef7889f2dacd5350a90d0fb1dbd05b"
+    },
+    {
+      "id": "K-1264-1",
+      "verdict_id": "M4-69",
+      "kommunkod": "1264",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.skurup.se/download/18.279e701a1919736c6694f5bb/1776146675017/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering%20antagen%202024-04-29.pdf",
+      "pages": [
+        9
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1 e § avfallsförordningen (2020:614)",
+      "sha256": "a4920d19e96528d4daee358742144adcf607302e64031f8bb94358ec457320fb"
+    },
+    {
+      "id": "K-1263-1",
+      "verdict_id": "M4-70",
+      "kommunkod": "1263",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.sysav.se/media/xvfj2wty/avfallsf%C3%B6reskrifter-svedala-1-april-2026.pdf",
+      "pages": [
+        10
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap 1e § avfallsförordningen (2020:614)",
+      "sha256": "5e57bc19cc7fe214434e2d669a0be150b2ffb5e6f5b573f792f6e66ff155cdec"
+    },
+    {
+      "id": "K-1293-1",
+      "verdict_id": "M5-17",
+      "kommunkod": "1293",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://www.hassleholm.se/download/18.1e8ad32019a05229a848e0e7/1763637004774/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1 e § avfallsförordningen (2020:614)",
+      "sha256": "d7ba6a8fbf034198cb032d93ef5bb8eac22884cbd46dcef4c29b5199c8e8ad8a"
+    },
+    {
+      "id": "K-1315-1",
+      "verdict_id": "M5-27",
+      "kommunkod": "1315",
+      "reg": "avfall",
+      "cited_sfs": "2011:927",
+      "chapter": "",
+      "section": "",
+      "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc93/1683033170622/F%C3%B6reskrifter%20om%20avfallshantering%20-%20Renh%C3%A5llningsordning%20f%C3%B6r%20Hylte%20kommun.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2011:927)",
+      "repealed": "2020-08-01",
+      "quote": "74–75 §§ avfallsförordningen (2011:927)",
+      "sha256": "6c427594edd8a1530841f1cbbcfb2ab70b0d980722c3440e837204a9d341acfe"
+    },
+    {
+      "id": "K-1383-1",
+      "verdict_id": "M5-67",
+      "kommunkod": "1383",
+      "reg": "avfall",
+      "cited_sfs": "2011:927",
+      "chapter": "",
+      "section": "74",
+      "url": "https://varberg.se/download/18.2b514d9b18a92e6fafc4cc6b/1553782913984/Avfallsf%C3%B6reskrifter%20Varbergs%20kommun.pdf",
+      "pages": [
+        3
+      ],
+      "title": "Avfallsförordning (2011:927)",
+      "repealed": "2020-08-01",
+      "quote": "74-75 §§ avfallsförordningen (2011:927)",
+      "sha256": "926f841360d61fbcb1b68815f358e181759d55e0749d7aa8dea0450bacde2d56"
+    },
+    {
+      "id": "K-1487-1",
+      "verdict_id": "M6-193",
+      "kommunkod": "1487",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://vanersborg.se/download/18.7b165ece1981980c43bdde6c/1753686229598/F%C3%B6reskrifter%20om%20avfallshantering.pdf",
+      "pages": [
+        11
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "Med stöd av 3 kap 1 e§ avfallsförordningen gäller följande förbud eller begränsningar av eldning av trädgårds och parkavfall",
+      "sha256": "19a9f9c28e3c62026c2a22fe28acb888d9798b72e3dba47431426bf0aa2dc82a"
+    },
+    {
+      "id": "K-0882-5",
+      "verdict_id": "M3-102",
+      "kommunkod": "0882",
+      "reg": "avfall",
+      "cited_sfs": "2020:614",
+      "chapter": "3",
+      "section": "1e",
+      "url": "https://kretsloppsydost.se/wp-content/uploads/2026/03/avfallsforeskrift-2026.pdf",
+      "pages": [
+        4
+      ],
+      "title": "Avfallsförordning (2020:614)",
+      "quote": "3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)",
+      "sha256": "fade4266e564a0c7b2a65dfead1c09f5970e366b845f0eecf3853374172d52a6"
+    },
+    {
+      "id": "K-2513-1",
+      "verdict_id": "M10-63",
+      "kommunkod": "2513",
+      "reg": "avfall",
+      "cited_sfs": "2011:927",
+      "chapter": "",
+      "section": "74",
+      "url": "https://www.overkalix.se/media/tf1dp5xs/foreskrifter-om-avfallshantering.pdf",
+      "pages": [
+        2
+      ],
+      "title": "Avfallsförordning (2011:927)",
+      "repealed": "2020-08-01",
+      "quote": "74-75 §§ avfallsförordningen (2011:927)",
+      "sha256": "5c902f628df6c33a46700ef9bd60e048309f1379fd2d3f090a2922b64f446fc5"
     }
   ]
 }

@@ -1,4 +1,6 @@
 import AgencyLaw.Kernel
+import SweLaw.S.y1988
+import SweLaw.S.y1996
 import SweLaw.S.y1998
 import SweLaw.S.y2001
 import SweLaw.S.y2008
@@ -51,12 +53,20 @@ noncomputable def findings : List Finding := [
   ⟨"P2-NFS-10", .danglingRef,
    ⟨"NFS", "NFS 2023:11", "4 §", "lagar 17d82d3, collected 2026-10-30; base-only", "https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-11.pdf"⟩,
    "3 kap. 1 a § avfallsförordningen (2020:614)", "2020:614",
-   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1a", "Hänvisningen avser 3 kap. 1 a § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas."⟩
+   .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1a", "Hänvisningen avser 3 kap. 1 a § avfallsförordningen (2020:614). Genom SFS 2025:820 ersattes 3 kap. den 1 oktober 2025; den angivna paragrafen finns inte längre i gällande lydelse. Föreskrifterna meddelades med stöd av det upphävda 3 kap. 13 §; enligt Naturvårdsverket upphörde bemyndigandet den 1 oktober 2025 och föreskriften kommer att upphävas."⟩,
+  ⟨"P2-NFS-6001", .refToInactive,
+   ⟨"NFS", "NFS 2018:3", "14 §", "Eftergranskning 2026-12-25. NFS 2018:3, PDF s. 3", "https://www.naturvardsverket.se/4ac515/globalassets/nfs/2018/nfs-2018-3.pdf"⟩,
+   "finns bestämmelser om avlivning i 30 § djurskyddslagen (1988:534)", "1988:534",
+   .actInactive SweLaw.S.y1988.cat 134 "sfs-1988-534", "PDF s. 3."⟩,
+  ⟨"P2-NFS-6002", .refToInactive,
+   ⟨"NFS", "NFS 2023:8", "1 kap. 4 §", "Eftergranskning 2026-12-25. NFS 2023:8, PDF s. 1", "https://www.naturvardsverket.se/4917bb/globalassets/nfs/2023/nfs-2023-8.pdf"⟩,
+   "samma betydelse som i vapenlagen (1996:67)", "1996:67",
+   .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "PDF s. 1."⟩
 ]
 
 /-- Every finding in NFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 10 := by decide +kernel
+theorem count : findings.length = 12 := by decide +kernel
 
 end AgencyLaw.F.NFS

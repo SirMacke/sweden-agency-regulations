@@ -133,6 +133,77 @@ def apply_corrections(rows, evidence):
     return kept
 
 
+def december_review(rows, evidence, places, laws):
+    """Use only the publication list. Removing a withheld row never renumbers other IDs."""
+    edits = indexed(read_csv(DATA / "reanchors_20261225.csv"), "id")
+    additions = read_csv(DATA / "publication_20261225.csv")
+    indexed(additions, "slice_id")
+    records, basis = [], []
+    for row in rows:
+        if row["id"] == "K-0140-3":
+            row["provision"] = "Bilaga 1"  # Separate from the 2 § definition in K-0140-1.
+        edit = edits.pop(row["id"], None)
+        if edit:
+            vid = row["verdict_id"]
+            batch, v, p = evidence[vid]
+            require(vid == edit["verdict_id"] and p["sha256"] == edit["sha256"] and edit["quote"], vid)
+            row["pages"] = [int(edit["page"])]
+            if edit["status"] == "basis_clause":
+                del evidence[vid]
+                row.pop("unproved", None)
+                basis.append(dict(row, quote=edit["quote"], sha256=p["sha256"]))
+                continue
+            require(edit["status"] == "reanchor" and row["cited_sfs"] == "2011:927", vid)
+            row.pop("text_layer", None)  # The recheck had the original PDF, including Falkenberg.
+            if edit["provision"]:
+                row["provision"] = edit["provision"]
+            if edit["provision"] == "2 §":
+                row["section"] = ""  # Annex 4 in the definition, not the authority in 74 §.
+            evidence[vid] = batch, v, dict(p, corrected_quote=edit["quote"])
+        records.append(row)
+    require(not edits and len(basis) == 15, "Incomplete basis review")
+    for add in additions:
+        vid, sfs, fid = add["verdict_id"], add["cited_sfs"], add["id"]
+        m = places[add["municipality"]]
+        code = m["kommunkod"]
+        url = urlsplit(add["url"])
+        require(m["source"] and vid == add["slice_id"].split(":")[-1] and vid not in evidence
+                and url.scheme in ("https", "http") and url.hostname and not url.fragment
+                and re.fullmatch(r"[a-f0-9]{64}", add["sha256"]) and add["quote"]
+                and re.fullmatch(r"[1-9]\d*(;[1-9]\d*)*", add["page"]), vid)
+        row = dict(id=fid, verdict_id=vid, kommunkod=code, reg=add["reg"], cited_sfs=sfs,
+                   chapter=add["chapter"], section=add["section"], url=add["url"],
+                   pages=list(map(int, add["page"].split(";"))))
+        if add["provision"]:
+            row["provision"] = add["provision"]
+        if add["status"] == "misprint":
+            require(fid == vid and sfs in add["quote"] and add["intended"] in laws, vid)
+            row["intended"] = add["intended"]
+            if vid == "M10-245":
+                row.update(printed="2020:614, 74–75 §§", intended="2011:927, 74–75 §§")
+        else:
+            require(re.fullmatch(f"K-{code}-[1-9][0-9]*", fid) and not add["intended"], fid)
+            row["title"] = laws[sfs]["title"]
+            if laws[sfs]["repealed"]:
+                row["repealed"] = laws[sfs]["repealed"]
+            elif (sfs, row["chapter"], row["section"]) == ("2020:614", "4", "8"):
+                row["future_from"] = "2028-01-01"
+            else:
+                require(sfs == "2020:614" and row["chapter"] == "3" and row["section"], vid)
+            if add["status"] == "basis_clause":
+                basis.append(dict(row, quote=add["quote"], sha256=add["sha256"]))
+                continue
+            require(add["status"] == "publish", vid)
+            evidence[vid] = ("Dec25", {"coll": m["name"]}, add)
+        records.append(row)
+    indexed(records + basis, "id")
+    indexed(records + basis, "verdict_id")
+    keys = [(r["kommunkod"], r["reg"], r["cited_sfs"], r["chapter"], r["section"],
+             r.get("provision", "")) for r in records]
+    require(len(keys) == len(set(keys)), "Duplicate municipal reference")
+    return records, basis
+
+
 def build(laws_path, *, evidence=None):
     if evidence is None:
         evidence = {}
@@ -207,7 +278,8 @@ def build(laws_path, *, evidence=None):
     require(len(rows) == 662 and sum("intended" in r for r in rows) == 88, "Expected 574 findings and 88 typos")
     rows = apply_corrections(rows, evidence)
     require(len(rows) == 654 and len(evidence) == 565, "December correction counts differ")
-    return {"municipalities": list(places.values()), "records": rows}
+    rows, basis = december_review(rows, evidence, places, laws)
+    return {"municipalities": list(places.values()), "records": rows, "basis": basis}
 
 
 if __name__ == "__main__":

@@ -44,7 +44,10 @@ sweden-law `773972bb09`.
 ## The SFS index
 
 `tools/sfs_index.py` reads lean-swedish-law's generated Lean files (`SweLaw/S`) and writes the structure the scanner
-and the Lean generator share: every act with its catalogue position and status, and every paragraph with its status.
+and the Lean generator share. The scanner also flags 112 sections with only future wording in the 28 October
+snapshot. [Section starts](data/section_starts.csv) are transcribed from the commencement markers in the
+corresponding paths in the pinned sweden-law tree. The index adds `future_from` without changing the catalogue
+status or proof offsets. A `futureWording` flag needs a date check and never proves a missing section.
 
 ```sh
 mkdir -p build
@@ -61,6 +64,8 @@ python3 -I tools/gen_lean.py build/sfs_index.json data/findings.csv AgencyLaw/F
 python3 -I tools/build_kommun_site.py --laws ../sweden-law/laws.csv
 python3 -I tools/gen_kommun_lean.py --laws ../sweden-law/laws.csv
 python3 -I tools/test_kommun_lean.py
+python3 -I tools/test_agency_recheck.py
+python3 -I tools/test_reviewed_citations.py
 export LEAN_NUM_THREADS=1
 MALLOC_ARENA_MAX=2 timeout 30m prlimit --as=16000000000 lake build AgencyLaw
 python3 -I tools/report_tables.py
@@ -82,7 +87,7 @@ git status
   `<!-- FINDINGS-TABLE -->` and the next section) from `data/findings.csv` and `data/verified/`.
 - `build_site_data.py` writes the agency files `collections.json`, `findings.json` and `summary.json` in `site/data/`.
   It also validates the approved IDs and categories in `results/reviewed-citations.csv` and copies them
-  to `site/data/reviewed-citations.json` for the separate rule-making powers and fisheries section.
+  to `site/data/reviewed-citations.json` for the separate review of rule-making powers and EU references.
   Run `python3 -I tools/test_reviewed_citations.py` to check the export against the register and the
   [report](docs/hanvisningsfel.md). The Phase 1 build skips this file.
 - `export_results.py` writes:
@@ -136,16 +141,17 @@ for the records. The builder writes only `site/data/kommuner.json`.
 It reads the registry and document inventories (including the M0b add-on and B4, excluding support PDFs),
 then joins final M0–M10 and B4 verdicts to print records. It applies the six M10 page corrections before
 checking all 150 prior rows and 22 joins in `final_reconcile_B4.csv`. The 39 qualified B4 rows include five
-previously held keys. Each municipality, regulation, SFS, chapter and section combination occurs at most once.
-The site builder applies [the December corrections](data/kommun/corrections_20261225.csv) to the original stable IDs in `data/kommun/ids.csv`. It includes 565 live findings, 89 misprints and source coverage for 289
-of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers.
+previously held keys. Separate source provisions can cite the same law.
+The site builder applies [the December corrections](data/kommun/corrections_20261225.csv) to the original stable IDs in `data/kommun/ids.csv`. It then applies the [reviewed additions and relocations](data/kommun/review_20261225.md).
+There are 614 findings, 97 misprints and 17 separate statements of legal basis. Source coverage is 289 of 290
+municipalities (Karlstad missing). Some M0b and B4 checks use recorded PDF text layers.
 
 For the proofs run the level A commands above. `gen_kommun_lean.py` checks the site against those joins,
 reads pilot quotes from `publication_M0.csv` and other quotes from the print checks, and applies the
 [reviewed longer passages](data/kommun/proof_context.csv) by PDF hash. It checks the SFS index and the site's
 exception flags before writing [the register](results/municipal.csv), the batch modules and their import list.
 The register describes the expected proof set. Only a successful capped build verifies the claims.
-The build imports the municipal tests and all 13 batches through `AgencyLaw.Municipal`. See
+The build imports the municipal tests and the original batches and December supplements through `AgencyLaw.Municipal`. See
 [the review summary](docs/municipal-summary.md#lean-verification-22-december-2026).
 
 The 290 simplified municipal outlines in `site/data/municipal-map.json` are already included. To rebuild

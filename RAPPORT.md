@@ -1,4 +1,4 @@
-# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 78 författningssamlingar
+# Hänvisningar till upphävd lag i myndighetsföreskrifter: pilotgranskning av 85 författningssamlingar
 
 Utkast, december 2026. Ingen jurist har granskat webbplatsen eller underlaget, och ingen myndighet har kontaktats.
 
@@ -7,7 +7,7 @@ i fas 2 (åtta samlingar vardera i omgång 1–3, sju i omgång 4, tio i omgång
 tre i omgång 7, fem i omgång 8, tre vardera i omgång 9–10, två vardera i omgång 11–12 och en i omgång 13). TSFS granskades mellan
 omgång 5 och 6. Länsstyrelsernas samlingar i omgång 7–10 har granskats utifrån daterade regelförteckningar,
 ofta med betydande luckor; en aktuell regelförteckning eller alla ändringstexter har inte alltid kunnat hämtas.
-Den 12 december tillkom 242 texter från fem län. Vi har granskat åtminstone delar av 14 av 21 länssamlingar. Sju länssamlingar och sex centrala samlingar
+Den 12 december tillkom 242 texter från fem län. [Kompletteringen den 25 december](data/recheck/README.md) ger delvis täckning i alla 21 län. Sex centrala samlingar
 står utanför totalsiffrorna. Se [täckning per län](docs/collections/county-coverage.md) och
 [underlaget för de sex centrala samlingarna](docs/collections/central-gaps-2026-12.md).
 Sammanfattningen och tabellerna avser granskningen av hänvisningar till upphävd lag hos myndigheter och länsstyrelser. Kort version på engelska: [REPORT.md](REPORT.md). Så
@@ -15,21 +15,20 @@ Sammanfattningen och tabellerna avser granskningen av hänvisningar till upphäv
 Maskinläsbara resultat: [results/](results/). Arbetet bygger på Gustav Fredriksons
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law).
 
-## Bemyndiganden och fiskeregler den 24 december 2026
+## Lagstöd och EU-regler den 24–25 december 2026
 
 [Den separata granskningen](docs/hanvisningsfel.md) visar att **27 beslut** innehåller en felaktig eller
 ofullständig hänvisning till myndighetens rätt att meddela föreskrifter. I **två fiskeföreskrifter**
-stämde hänvisningarna vid beslutet, men EU-artiklarna ändrades den 10 januari 2026.
-[Observationerna](results/reviewed-citations.csv) saknar Lean-bevis och ingår inte i de 414 fynden.
+stämde hänvisningarna vid beslutet, men EU-artiklarna ändrades den 10 januari 2026. Ytterligare 11 hänvisningar gäller upphävda EU-regler.
+[Observationerna](results/reviewed-citations.csv) saknar Lean-bevis och ingår inte i de 711 fynden.
 
-## Kommuner – lägesbild den 22 december 2026
+## Kommuner
 
 I den separata granskningen av avfallsföreskrifter och lokala ordningsföreskrifter har vi fått fram underlag från
-**289 av 290 kommuner** (Karlstad saknas). En oberoende andra granskning har bekräftat **565 hänvisningar till lag
-som inte längre gäller i bestämmelser som fortfarande tillämpas** och **89 felskrivningar**. Ytterligare
-**1 029 kandidater** avvaktar underlag eller bedömning. [Kommunkartan](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-visar resultaten separat. Lean har kontrollerat 391 hänvisningar till upphävda författningar och 158 till
-paragrafer som saknas i SFS-underlaget. För 16 fynd kan citatet ensamt inte avgöra vilken författning som
+**289 av 290 kommuner** (Karlstad saknas). En oberoende andra granskning har bekräftat **614 hänvisningar till lag
+som inte längre gäller i bestämmelser som fortfarande tillämpas** och **97 felskrivningar**. Vi visar **17 hänvisningar till lagstöd** separat. [Kommunkartan](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
+visar resultaten separat. Lean har kontrollerat 422 hänvisningar till upphävda författningar, 166 till
+paragrafer som saknas och 11 till en paragraf med senare ikraftträdande. För 15 fynd kan citatet ensamt inte avgöra vilken författning som
 avses. Dessa står som ”unproved” i [kommunregistret](results/municipal.csv). Kommunfynden ingår inte i
 myndigheternas eller länsstyrelsernas totalsiffror nedan.
 Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
@@ -37,13 +36,13 @@ Se [sammanställningen av kommungranskningen](docs/municipal-summary.md).
 ## Sammanfattning
 
 <!-- FINDINGS-SUMMARY -->
-- **414 hänvisningar till lag som inte längre gäller**, i 258 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
-  - **270 i bestämmelser som fortfarande tillämpas** (177 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
+- **711 hänvisningar till lag som inte längre gäller**, i 484 föreskrifter. Alla har kontrollerats mot den gällande texten och bevisats i Lean.
+  - **567 i bestämmelser som fortfarande tillämpas** (403 föreskrifter). Det här är redaktionella fel som kan rättas vid nästa ändring.
   - **144 i föreskrifter som hör till en ordning som har upphört** (81 föreskrifter). Här är frågan snarare om föreskriften behövs.
-- **50 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
+- **77 felskrivna SFS-nummer** (t.ex. "inkassolagen (1974:82)" för 1974:182). De kan inte bevisas i Lean och redovisas separat.
 - **5 ställen där myndighetens konsoliderade version avviker från den tryckta texten**: den konsoliderade versionen har kvar en hänvisning som en ändringsförfattning redan har tagit bort.
 - Alla fynd har också jämförts med den tryckta författningen. Tio tidigare kandidater återkallades vid den kontrollen.
-- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 15, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 71, 12FS 0, 14FS 6, 03FS 38, 04FS 4, 06FS 46, 07FS 2, 08FS 16, 10FS 0, 13FS 23, 17FS 0, 21FS 31, 22FS 94, 24FS 3, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8, SKVFS 70. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
+- Granskade kandidater: BFS 20, FFFS 34, Socialstyrelsen 29, AFS 1, MCFFS 111, SSMFS 5, KIFS 1, SKSFS 2, HVMFS 9, EIFS 8, KFMFS 0, ELSÄK-FS 0, NFS 18, LMFS 10, KAMFS 1, PFS 13, SCB-FS 0, CSNFS 58, STEMFS 9, MIGRFS 6, PMFS 137, SIFS 1, TRVFS 3, IAFFS 0, IMYFS 0, KFS 3, RIFS 0, RGKFS 3, SGU-FS 0, SiSFS 1, UHRFS 0, AFFS 2, SvKFS 2, FFS 30, MEMYFS 1, MDFFS 2, MTFS 0, SJVFS 137, KRFS 4, TVFS 17, TPPVFS 1, UFS 0, KVFS 15, KBVFS 5, KOVFS 2, TSFS 43, VALFS 0, VRFS 1, RA-FS 17, SJÖFS 42, STFS 2, MYHFS 1, LIVSFS 13, TFS 16, PRVFS 3, DVFS 10, FKFS 40, ÅFS 12, 01FS 86, 12FS 0, 14FS 6, 03FS 42, 04FS 4, 06FS 56, 07FS 2, 08FS 16, 10FS 0, 13FS 29, 17FS 34, 21FS 52, 22FS 103, 24FS 4, RFS 70, STAFS 7, KKVFS 0, PTSFS 1, BOLFS 8, SKVFS 70, 05FS 18, 09FS 8, 18FS 41, 19FS 13, 20FS 46, 23FS 73, 25FS 11. Övriga sorterades bort som övergångsbestämmelser, redan ändrade bestämmelser eller lag som träder i kraft efter 28 oktober 2026.
 
 ## Varför
 
@@ -55,7 +54,7 @@ att hitta sådana hänvisningar systematiskt, med varje fynd kontrollerat mot te
 
 Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan rätta, ofta i samband med nästa ändring.
 
-## Vad som granskades
+## Ursprungligt urval före [kompletteringen den 25 december](data/recheck/README.md)
 
 | Samling | Myndighet | Granskade grundförfattningar med text | Varifrån |
 |---|---|---|---|
@@ -138,10 +137,10 @@ Syftet är att hjälpa. Alla fynd nedan är sådant som myndigheten själv kan r
 | SJVFS | Statens jordbruksverk | 201 av 201 grundförfattningar i det avgränsade urvalet från regelförteckningen per den 30 juni 2026 och webbplatsens sökning; tio helt eller delvis lästa med maskinell OCR utan bildkontroll. Ändringsregistret januari–september 2026 har också lästs; frågor om senare publiceringar och urvalets fullständighet kvarstår. | jordbruksverket.se och jvdoc.sharepoint.com, tryckta texter hämtade i webbläsare |
 | SKVFS | Skatteverket (inklusive RSFS) | 301 av 318 grundförfattningar i regelförteckningen per den 1 januari 2026; 18 författningar från 2026 har inte lästs. | skatteverket.se, tryckta PDF:er hämtade i webbläsare och via web.archive.org (arkiverade kopior av Skatteverkets egna PDF:er); vissa äldre texter lästes som myndighetens webbtext |
 
-Sammanlagt 3 525 föreskrifter med 20 175 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
-1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 och 1 516 i omgång 15–17 samt 1 587 i omgång 18–19 och 411 vid kompletteringen den 12 december) och 1 388 kandidater från skannern.
+Sammanlagt 3 720 föreskrifter med 20 488 lagrumshänvisningar (3 538 i fas 1; 1 767, 2 502, 352, 361, 1 398,
+1 758, 430, 485, 223, 402, 401, 251 och 81 i omgång 1–13 av fas 2; samt 2 158 i TSFS; ytterligare 64 efter skannerrättningar och 327, 163 och 1 516 i omgång 15–17 samt 1 587 i omgång 18–19 och 411 vid kompletteringen den 12 december samt 313 tillägg den 25 december) och 1 701 kandidater i hänvisningstabellerna.
 Skannerrättningarna den 10 december gav 89 ytterligare kandidater, varav sju fynd och tre felskrivna SFS-nummer redovisas.
-Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 390 kandidater i resultatfilerna). I omgångarna 5–6
+Dessutom granskades en manuellt identifierad kandidat vardera i 04FS och BOLFS (1 703 kandidater i resultatfilerna). I omgångarna 5–6
 och i vissa länssamlingar samt RFS användes textsamlingen lagar när läsbar myndighetstext saknades (se Källor och tack).
 
 AGVFS har ännu inte granskats. Där innehåller lagar bara metadata, och robots.txt tillåter inte
@@ -150,12 +149,12 @@ I [omgång 14](docs/collections/batch14-coverage.md) kontrollerades elva utvalda
 och alla 50 förtecknade ändringar. Inga fynd kvarstod. Urvalet räknas inte in i totalen eftersom återstoden av
 registret och ändringarna ännu inte har stämts av. SKVFS har delvis granskats (se [docs/collections/batch19-coverage.md](docs/collections/batch19-coverage.md)); 17 grundförfattningar och texterna till de 18 utgivna SKVFS-författningarna från 2026 saknas ännu.
 För 05FS, 09FS, 18FS, 19FS, 20FS, 23FS och 25FS hittades ingen regelförteckning; FRAFS och UBMFS kunde
-inte verifieras genom ett fullständigt register. Dessa nio samlingar räknas inte som granskade.
+inte verifieras genom ett fullständigt register. Den 25 december tillkom ett urval ur de sju länen.
 
 Vi läste myndighetens konsoliderade version när den täckte den senaste ändringen,
-annars grundförfattningen följd av tillgängliga ändringsförfattningar. För länssamlingarna är underlaget
+annars grundförfattningen följd av tillgängliga ändringsförfattningar. För länssamlingarna var det ursprungliga underlaget
 avgränsat till den senast funna regelförteckningen; dess datum och kända luckor anges i tabellen och i
-[docs/collections/](docs/collections/). Där förteckningen är äldre än ungefär två år (06FS, 13FS) publiceras
+[docs/collections/](docs/collections/). Där förteckningen är äldre än ungefär två år (06FS, 13FS) publicerades i första omgången
 inga fynd som gällande. Särskilda naturvårdsregister och lokala trafikföreskrifter i STFS/RDT har inte granskats.
 
 ## Metod
@@ -297,7 +296,7 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | Energimarknadsinspektionen (EIFS) | 1 | 1 |
 | Kronofogdemyndigheten (KFMFS) | 0 | 0 |
 | Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
-| Naturvårdsverket (NFS) | 8 | 2 |
+| Naturvårdsverket (NFS) | 10 | 2 |
 | Lantmäteriet (LMFS) | 1 | 0 |
 | Kammarkollegiet (KAMFS) | 0 | 0 |
 | Pensionsmyndigheten (PFS) | 3 | 0 |
@@ -343,26 +342,33 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | Domstolsverket (DVFS) | 1 | 0 |
 | Försäkringskassan (FKFS) | 0 | 0 |
 | Åklagarmyndigheten (ÅFS) | 10 | 0 |
-| Länsstyrelsen i Stockholms län (01FS) | 24 | 0 |
+| Länsstyrelsen i Stockholms län (01FS) | 39 | 0 |
 | Länsstyrelsen i Skåne län (12FS) | 0 | 0 |
 | Länsstyrelsen i Västra Götalands län (14FS) | 2 | 2 |
-| Länsstyrelsen i Uppsala län (03FS) | 0 | 0 |
-| Länsstyrelsen i Södermanlands län (04FS) | 2 | 1 |
-| Länsstyrelsen i Jönköpings län (06FS) | 0 | 0 |
+| Länsstyrelsen i Uppsala län (03FS) | 4 | 0 |
+| Länsstyrelsen i Södermanlands län (04FS) | 3 | 1 |
+| Länsstyrelsen i Jönköpings län (06FS) | 17 | 0 |
 | Länsstyrelsen i Kronobergs län (07FS) | 0 | 1 |
 | Länsstyrelsen i Kalmars län (08FS) | 7 | 0 |
 | Länsstyrelsen i Blekinge län (10FS) | 0 | 0 |
-| Länsstyrelsen i Hallands län (13FS) | 0 | 0 |
-| Länsstyrelsen i Värmlands län (17FS) | 0 | 0 |
-| Länsstyrelsen i Gävleborgs län (21FS) | 11 | 0 |
-| Länsstyrelsen i Västernorrlands län (22FS) | 43 | 0 |
-| Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
+| Länsstyrelsen i Hallands län (13FS) | 1 | 0 |
+| Länsstyrelsen i Värmlands län (17FS) | 31 | 0 |
+| Länsstyrelsen i Gävleborgs län (21FS) | 32 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 52 | 0 |
+| Länsstyrelsen i Västerbottens län (24FS) | 2 | 0 |
 | Riksdagsförvaltningen (RFS) | 3 | 0 |
 | Swedac (STAFS) | 1 | 0 |
 | Konkurrensverket (KKVFS) | 0 | 0 |
 | Post- och telestyrelsen (PTSFS) | 0 | 0 |
 | Bolagsverket (BOLFS) | 4 | 0 |
 | Skatteverket (SKVFS, RSFS) | 2 | 16 |
+| Länsstyrelsen i Östergötlands län (05FS) | 15 | 0 |
+| Länsstyrelsen i Gotlands län (09FS) | 8 | 0 |
+| Länsstyrelsen i Örebro län (18FS) | 38 | 0 |
+| Länsstyrelsen i Västmanlands län (19FS) | 12 | 0 |
+| Länsstyrelsen i Dalarnas län (20FS) | 46 | 0 |
+| Länsstyrelsen i Jämtlands län (23FS) | 69 | 0 |
+| Länsstyrelsen i Norrbottens län (25FS) | 7 | 0 |
 
 ### Fel i bestämmelser som tillämpas
 
@@ -638,6 +644,303 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | P2-LST01-12 | 01FS 2008:235 | Andra stycket om ansvar efter 2 § | luftfartslagen (1957:297) | 2010-09-01 | SFS 2010:500 | Texten om straffansvar enligt annan lag hänvisar till luftfartslagen (1957:297). Lagen upphävdes den 1 september 2010 genom luftfartslagen (2010:500). Enligt länsstyrelsens regelförteckning per den 31 december 2024. Årslistorna för 2025 och 2026 har kontrollerats. Granskningen avser ordalydelsen. Frågan om straffansvar har inte prövats. |
 | P2-LST01-13 | 01FS 2008:235 | Andra stycket om ansvar efter 2 § | lagen (1990:217) | 2010-07-01 | SFS 2010:305 | Texten om straffansvar enligt annan lag hänvisar till lagen (1990:217) om skydd för samhällsviktiga anläggningar m.m. Lagen upphävdes den 1 juli 2010 genom skyddslagen (2010:305). Enligt länsstyrelsens regelförteckning per den 31 december 2024. Årslistorna för 2025 och 2026 har kontrollerats. Granskningen avser ordalydelsen. Frågan om straffansvar har inte prövats. |
 | P2-LST01-14 | 01FS 2019:52 | 11 § | vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | 11 § i ordningsföreskrifterna för Stockholm Arlanda Airport hänvisar till vapenlagen (1996:67), som upphävdes den 1 juni 2026 genom vapenlagen (2026:408). Enligt länsstyrelsens regelförteckning per den 31 december 2024. Årslistorna för 2025 och 2026 har kontrollerats. |
+| P2-NFS-6001 | NFS 2018:3 | 14 § | finns bestämmelser om avlivning i 30 § djurskyddslagen (1988:534) | 2019-04-01 | SFS 2018:1192 | PDF s. 3. |
+| P2-NFS-6002 | NFS 2023:8 | 1 kap. 4 § | samma betydelse som i vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | PDF s. 1. |
+| P2-LST01-3066 | 01FS 1975:21 | 3 § | av kommerskollegium meddelade tillämpningsföreskrifter till förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 2. Kontrollerat mot länets avskrift. |
+| P2-LST01-3067 | 01FS 1976:25 | 3 § | gäller bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor (SFS 1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 2. Kontrollerat mot länets avskrift. |
+| P2-LST01-7004 | 01FS 1978:197 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7005 | 01FS 1979:14 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7006 | 01FS 1979:21 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7008 | 01FS 1981:118 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7009 | 01FS 1981:119 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7010 | 01FS 1981:132 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST01-7011 | 01FS 1981:78 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7013 | 01FS 1982:8 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7014 | 01FS 1982:91 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7015 | 01FS 1982:92 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST01-7016 | 01FS 1982:93 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr. 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7017 | 01FS 1983:123 | § 2 a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST01-7018 | 01FS 1983:4 | 2 § a | skall ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST03-3069 | CLK 1974 B nr. 80 | 7 § mom. 1 och 14 § | gäller bestämmelserna i förordningen (1961:568) om brandfarliga varor jämte de tillämpningsföreskrifter till förordningen som kommerskollegium utfärdat | 1989-07-01 | SFS 1988:1145 | PDF s. 2, 3. |
+| P2-LST03-7019 | 03FS 1981:45 | § 3 a | ska ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST03-7020 | 03FS 1983:26 | § 3 a | ska ske enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST03-7046 | CLK 1974 B nr. 23 | § 7 mom. 1 | gäller bestämmelserna i förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST04-3 | 04FS 1989:22 | straffbestämmelsen | överträdelse av förbud inom minerat område straffas enligt lagen (1940:358) med vissa bestämmelser till skydd för försvaret | 1991-04-01 | SFS 1990:217 | PDF s. 28. Gäller punkt 60. Enligt länets förteckning upphävdes punkterna 71 och 72. De två ändringstrycken saknas. |
+| P2-LST06-2001 | F LK 1968:28 | 1 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till Kungl. Kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2002 | F LK 1974:78 | 1 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till av Kungl Kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2003 | F LK 1974:105 | 2 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till av Kungl Kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2004 | F LK 1974:106 | 2 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till av Kungl Kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2005 | F LK 1975:8 | 2 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till av kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2006 | F LK 1975:9 | 2 § a | a) Beträffande förvaring, hantering och transport av petroleumprodukter och andra brandfarliga varor hänvisas till av kommerskollegium utfärdade tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST06-2007 | 06FS 2026:2 | avsnitt VI, Hela länet, Rekommenderade vägar för transporter av farligt gods | Rekommendationen avseende vägar och korttidsparkering avser fordon vilka är märkespliktiga (orangefärgad skylt) enligt föreskrifter utfärdade med stöd av 9 § lagen (1982:821) om transporter av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 65. |
+| P2-LST06-2008 | 16FS 1996:70 | § 3 a | lagen om brandfarliga och explosiva varor (1988:868) | 2010-09-01 | SFS 2010:1011 | PDF s. 2. Beslut från dåvarande Skaraborgs län, här redovisat under Jönköpings län. |
+| P2-LST06-2010 | 2475-1675-92 (R-län) | § 3 a | lagen om brandfarliga och explosiva varor (1988:868) | 2010-09-01 | SFS 2010:1011 | PDF s. 6. Beslut från dåvarande Skaraborgs län, här redovisat under Jönköpings län. |
+| P2-LST06-2012 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Naturvårdsförordningen (1976:484) | 1999-01-01 | SFS 1998:1252 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2013 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Lag om transport av farligt gods (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2014 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Hälsoskyddsförordningen (1983:616) | 1999-01-01 | SFS 1998:899 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2016 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Förordning om kemiska produkter (1985:835) | 1999-01-01 | SFS 1998:941 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2018 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Räddningstjänstlagen (1986:1102) | 2004-01-01 | SFS 2003:778 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2019 | 06FS 1994:22 | § 1, förteckning över lagar m.m. | Plan och bygglagen (1987:10) | 2011-05-02 | SFS 2010:900 | PDF s. 2. Hänvisningen står i en upplysning. |
+| P2-LST06-2027 | 06FS 2007:23 | 3 §, anmärkning | Anm: Bestämmelser om spridning och annan hantering av kemiska och biologiska bekämpningsmedel finns i miljöbalken, förordningen om växtskyddsmedel (2006:1010) samt Naturvårdsverkets föreskrifter (SNFS 1997:2) | 2016-07-01 | SFS 2016:402 | PDF s. 3. Hänvisningen står i en upplysning. |
+| P2-LST06-2028 | 06FS 2007:24 | 3 §, anmärkning | Anm: Bestämmelser om spridning och annan hantering av kemiska och biologiska bekämpningsmedel finns i miljöbalken, förordningen om växtskyddsmedel (2006:1010) samt Naturvårdsverkets föreskrifter (SNFS 1997:2) | 2016-07-01 | SFS 2016:402 | PDF s. 3. Hänvisningen står i en upplysning. |
+| P2-LST13-2059 | 13FS 1977:18 | § 2, inre zonen e och yttre zonen f | Av Kommerskollegium utfärdade tillämpningsbestämmelser (Kommerskollegii författningssamling ser B 1970 nr 1 och 1972 nr 2) till kungl förordningen den 1 december 1961 (nr 568) om brandfarliga varor skall därvid iakttagas. | 1989-07-01 | SFS 1988:1145 | PDF s. 1, 3. |
+| P2-LST17-3001 | 17FS 1974:49 | 3 § b | gäller förutom nedan angivna bestämmelser Kungl Maj:ts förordning 1961-12-01 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3002 | 17FS 1979:22 | 3 § a | tillämpningsföreskrifter till Kungl Maj:ts förordning den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3003 | 17FS 1983:32 | 3 § a | tillämpningsföreskrifter till Kungl Maj:ts förordning den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3004 | 17FS 1986:18 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3006 | 17FS 1986:35 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3008 | 17FS 1988:3 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3010 | 17FS 1988:4 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3012 | 17FS 1990:28 | 2 § a | skall utföras och kontrolleras enligt lagen (1988:868) om brandfarliga och explosiva varor | 2010-09-01 | SFS 2010:1011 | PDF s. 1. |
+| P2-LST17-3013 | 17FS 1990:28 | 2 § a | Vidare skall lagen om transport av farligt gods (1982:821) beaktas | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3016 | 17FS 1991:2 | 2 § a | skall utföras och kontrolleras enligt lagen (1988:868) om brandfarliga och explosiva varor | 2010-09-01 | SFS 2010:1011 | PDF s. 1. |
+| P2-LST17-3017 | 17FS 1991:2 | 2 § a | Vidare skall lagen om transport av farligt gods (1982:821) beaktas | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3020 | 17FS 1992:15 | 2 § a | skall ske enligt lagen om brandfarliga och explosiva varor (1988:868) | 2010-09-01 | SFS 2010:1011 | PDF s. 1. |
+| P2-LST17-3021 | 17FS 1992:15 | 2 § a | Vidare skall lagen om transport av farligt gods (1982:821) beaktas | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3023 | 17FS 1993:17 | 3 § a | lagen om brandfarliga och explosiva varor (1988:868) | 2010-09-01 | SFS 2010:1011 | PDF s. 1. |
+| P2-LST17-3026 | 17FS 2003:41 | Definitioner, farligt gods | farligt gods: gods som omfattas av bestämmelserna i lagen (1982:821) om transport av farligt gods med tillhörande följdlagstiftning | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3027 | 17FS 2003:41 | Definitioner, farligt avfall | farligt avfall: avfall som omfattas av bestämmelserna i förordningen (1996:971) om farligt avfall | 2002-01-01 | SFS 2001:1063 | PDF s. 1. |
+| P2-LST17-3029 | 17FS 1988:2 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3033 | 17FS 2003:39 | Definitioner, farligt gods | farligt gods: gods som omfattas av bestämmelserna i lagen (1982:821) om transport av farligt gods med tillhörande följdlagstiftning | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST17-3034 | 17FS 2003:39 | Definitioner, farligt avfall | farligt avfall: avfall som omfattas av bestämmelserna i förordningen (1996:971) om farligt avfall | 2002-01-01 | SFS 2001:1063 | PDF s. 2. |
+| P2-LST17-3036 | 17FS 2003:40 | Definitioner, farligt gods | farligt gods: gods som omfattas av bestämmelserna i lagen (1982:821) om transport av farligt gods med tillhörande följdlagstiftning | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3037 | 17FS 2003:40 | Definitioner, farligt avfall | farligt avfall: avfall som omfattas av bestämmelserna i förordningen (1996:971) om farligt avfall | 2002-01-01 | SFS 2001:1063 | PDF s. 2. |
+| P2-LST17-3039 | 17FS 2006:19 | Definitioner, farligt gods | farligt gods: gods som omfattas av bestämmelserna i lagen (1982:821) om transport av farligt gods med tillhörande följdlagstiftning | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3040 | 17FS 2006:19 | Definitioner, farligt avfall | farligt avfall: avfall som omfattas av bestämmelserna i förordningen (2001:1063) om farligt avfall | 2011-08-09 | SFS 2011:927 | PDF s. 1. |
+| P2-LST17-3043 | 17FS 1997:6 | Övriga upplysningar | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 6. Hänvisningen står i en upplysning. |
+| P2-LST17-3044 | 17FS 1997:6 | Övriga upplysningar | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 6. Hänvisningen står i en upplysning. |
+| P2-LST17-3045 | 17FS 1997:6 | Övriga upplysningar | förordningen (1961:568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 6. Hänvisningen står i en upplysning. |
+| P2-LST17-3046 | 17FS 1997:6 | Övriga upplysningar | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 6. Hänvisningen står i en upplysning. |
+| P2-LST17-3050 | 17FS 2000:150 | Definitioner, farligt gods | farligt gods: gods som omfattas av bestämmelserna i lagen (1982:821) om transport av farligt gods med tillhörande följdlagstiftning | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST17-3051 | 17FS 2000:150 | Definitioner, farligt avfall | farligt avfall: avfall som omfattas av bestämmelserna i förordningen (1996:971) om farligt avfall | 2002-01-01 | SFS 2001:1063 | PDF s. 1. |
+| P2-LST17-3053 | 17FS 1989:4 | 2 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST17-3055 | 17FS 2012:19 | Kompletterande upplysningar, Tillsynsmyndighet | Det framgår av miljöbalken (1998:808) och förordning (1998:900) om tillsyn enligt miljöbalken | 2011-03-01 | SFS 2011:13 | PDF s. 9. Hänvisningen står i en upplysning. |
+| P2-LST21-7021 | 21FS 1977:150 | § 1 | i överensstämmelse med Kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7022 | 21FS 1977:94 | § 1 | i överensstämmelse med Kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7024 | 21FS 1979:27 | § 1 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7026 | 21FS 1980:22 | § 1 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7027 | 21FS 1981:15 | § 1 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor, senaste lydelse enligt SFS 1977:423 | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7028 | 21FS 1981:16 | § 1 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor, senaste lydelse enligt SFS 1977:423 | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7029 | 21FS 1981:17 | § 1 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor, senaste lydelse enligt SFS 1977:423 | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7030 | 21FS 1981:26 | § 2 | i överensstämmelse med Kommerskollegii och Statens industriverks tilllämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7031 | 21FS 1982:30 | § 1 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7032 | 21FS 1982:9 | § 1 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7035 | 21FS 1983:27 | § 2 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7036 | 21FS 1983:28 | § 2 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7037 | 21FS 1984:10 | § 1 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den I december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7038 | 21FS 1984:18 | § 1 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7039 | 21FS 1984:26 | § 1 | i överensstämmelse med tillämpningsföreskrifterna till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7040 | 21FS 1985:2 | § 2 | i överensstämmelse med Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7042 | 21FS 1986:29 | § 2 | i överensstämmelse med kommerskollegii och statens industriverks tillämpningsföreskrifter till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7043 | 21FS 1986:30 | § 2 | i överensstämmelse med kommerskollegii och statens industriverks tilllämpningsföreskrifter till förordningen den i december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7044 | 21FS 1987:16 | § 2 | i överensstämmelse med Kommerskollegii och Statens industriverks tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7047 | XLK 1973:2 | § 1 | i överensstämmelse med Kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST21-7049 | XLK 1976:72 | § 1 | i överensstämmelse med Kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST22-3056 | 22FS 1982:27 | 3 § | förordningen (SFS 1961:568) den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST22-3057 | dnr 11.184-4518-75 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568 ändrad 1977:423) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST22-3059 | Y LK 1969:178 | 3 § (i lydelse enligt Y LK 1975:15) | kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST22-7050 | Y LK 1971:109 | 3 § | kommerskollegiets tillämpningsbestämmelser till Kungl förordningen 1.12.1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST22-7051 | Y LK 1971:129 | 3 § | kommerskollegiets kungörelse med tillämpningsbestämmelser till förordningen 1.12.1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST22-7052 | Y LK 1971:158 | 3 § | Kommerskollegiets tillämpningsbestämmelser till Kungl förordningen 1.12.1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST22-7053 | Y LK 1973:140 | 3 § | kommerskollegiets tillämpningsbestämmelser till Kungl. förordningen 1.12.1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST22-7054 | Y LK 1973:191 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST22-7057 | Y LK 1976:30 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen den 1 december 1961 (SFS nr 568)om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST24-3065 | 24FS 1985:18 | 5 § (i lydelse enligt 24FS 1994:6) | Beträffande Fatmomakkestyrelsen skall i övrigt bestämmelserna om kyrkoråd i 17 kap kyrkolagen (1992:300) gälla i tillämpliga delar | 2000-01-01 | SFS 1998:1592 | PDF s. 3. |
+| P2-LST05-4062 | 05FS 2014:8 | 20 § | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken | 2011-03-01 | SFS 2011:13 | PDF s. 8. Beslut av Kinda kommun, publicerat i 05FS. |
+| P2-LST05-4063 | 05FS 2014:9 | 20 § | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken | 2011-03-01 | SFS 2011:13 | PDF s. 8. Beslut av Kinda kommun, publicerat i 05FS. |
+| P2-LST05-4064 | Beslut 1988-05-09 dnr 2470-4689-88 | 5 § | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4065 | Beslut 1976-06-08 dnr 11.184-3396-74 | 2 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brand-farliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST05-4066 | Beslut 1989-09-11 dnr 2470-4013-88 | § 6 | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4067 | Beslut 1980-07-04 dnr 11.184-1215-77 | 5 § | i 15, 16 och 17 §§ förordningen om brandfarliga varor (SFS 1961:568, nytryck SFS 1977:423) | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST05-4068 | Beslut 1987-09-11 dnr 11.184-146-87 | 5 § | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4069 | Beslut 1984-09-20 dnr 11.184-902-83 | § 5 | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4070 | Beslut 1984-09-20 dnr 11.184-885-83 | § 5 | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4071 | Beslut 1983-05-05 dnr 11.184-2932-81 | 5 § | i 15, 16 och 17 §§ förordning om ändring i förordning om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 3. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST05-4072 | Beslut 1987-09-11 dnr 11.184-147-87 | 5 § | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4073 | Beslut 1983-06-21 dnr 11.184-671-82 | § 3 a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST05-4074 | Beslut 1981-11-30 dnr 11.184-2174-76 | 3 § a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST05-4075 | Beslut 1984-09-20 dnr 11.184-886-83 | § 5 | i 15, 16 och 17 §§ förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 3. |
+| P2-LST05-4076 | Beslut 1983-06-28 dnr 11.184-673-82 | § 3 a | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4054 | 09FS 2026:2 | 11 § | vissa föremål som jämställs med skjutvapen enligt vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | PDF s. 2. |
+| P2-LST09-4055 | 09FS 1981:2 | 2 § a | skall ske enligt förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4056 | 09FS 1980:14 | 3 § a | enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4057 | Gotlands läns allmänna kungörelser B 27/1973 | 3 § a | som gäller jämlikt förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST09-4058 | Gotlands läns allmänna kungörelser B 22/1974 | 3 § a | jämlikt förordningen den 1 december 1961 om brandfarliga varor (SFS 1961 nr 568) | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4059 | 09FS 1984:6 | 3 § a | skall ske enligt förordningen om brandfarliga varor (1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4060 | 09FS 1979:15 | 2 § a | enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST09-4061 | 09FS 1979:9 | 2 § a | enligt förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4001 | 18FS 1997:67 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 5. |
+| P2-LST18-4002 | 18FS 1997:67 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4003 | 18FS 1997:68 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4004 | 18FS 1997:68 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4005 | 18FS 1997:70 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4006 | 18FS 1997:70 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4007 | 18FS 1997:77 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4008 | 18FS 1997:77 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4009 | 18FS 1997:78 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4010 | 18FS 1997:78 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4011 | 18FS 1997:79 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4012 | 18FS 1997:79 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4013 | 18FS 1997:80 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4014 | 18FS 1997:80 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4015 | 18FS 1997:81 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4016 | 18FS 1997:81 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4017 | 18FS 1997:82 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4018 | 18FS 1997:82 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4019 | 18FS 1997:83 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4020 | 18FS 1997:83 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4021 | 18FS 1997:84 | Definitioner | definieras enligt Lag (SFS 1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 6. |
+| P2-LST18-4022 | 18FS 1997:84 | Definitioner | Farligt avfall definieras enligt Förordning om farligt avfall (SFS 1996:971) | 2002-01-01 | SFS 2001:1063 | PDF s. 6. |
+| P2-LST18-4023 | 18FS 2005:44 | 1 § | transport av farligt gods i enlighet med definition i 1 och 2 §§ lag (1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST18-4024 | 18FS 2011:19 | 1 §, Avfall | Definieras enligt 15 kap 1-2 §§ miljöbalken (1998:808) och avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST18-4026 | 18FS 2015:12 | 1 §, Avfall | Definieras enligt 15 kap 1-2 §§ miljöbalken (1998:808) och avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST18-4028 | 18FS 1978:141 | 3 § a | förordning av den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4029 | 18FS 1980:28 | 3 § b | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4030 | 18FS 1982:12 | 3 § b | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4031 | 18FS 1982:13 | 3 § b | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4032 | 18FS 1982:21 | bilaga 1, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4033 | 18FS 1982:21 | bilaga 3, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4034 | 18FS 1982:21 | bilaga 5, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4035 | 18FS 1982:21 | bilaga 6, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4036 | 18FS 1982:21 | bilaga 7, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4037 | 18FS 1982:21 | bilaga 8, 3.2 | förordning av den 1 december 1961 (SFS nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Avser en annan del av beslutet än de upphävda reglerna för Fanthyttan och Mårdshyttan. |
+| P2-LST18-4038 | 18FS 1983:8 | 3.2 | förordning (SFS 1961:568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST18-4039 | 18FS 1988:17 | 3.2 | lagen om explosiva och brandfarliga varor | 1989-07-01 | SFS 1988:868 | PDF s. 2. Titeln i beslutet från augusti 1988 avser 1975:69. Inget nummer står i texten. Den senare hänvisningsregeln i 1988:868 har i sin tur upphävts. |
+| P2-LST18-4040 | 18FS 1988:17 | 5.1 | 15, 16 och 17 §§ förordningen om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 5. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST19-4041 | 19FS 2015:2 | villkor 5 | fordonskungörelsen (1972:595) | 2003-05-01 | SFS 2002:574 | PDF s. 1. |
+| P2-LST19-4042 | 19FS 2015:2 | villkor 5 | terrängtrafikkungörelsen (1972:594) | 2003-05-01 | SFS 2002:574 | PDF s. 1. |
+| P2-LST19-4043 | 19FS 2015:6 | 8 §, rubrik | Bekämpningsmedel (SFS 2006:1010, SNFS 1997:2) | 2016-07-01 | SFS 2016:402 | PDF s. 3. |
+| P2-LST19-4044 | 19FS 2015:6 | 16 §, rubrik | Järnvägar (SFS 2004:519) | 2022-06-01 | SFS 2022:381 | PDF s. 5. |
+| P2-LST19-4046 | 19FS 2020:3 | 1 §, Farligt avfall | Vad som är ett farligt avfall regleras i bilaga 4 till Avfallsförordningen (2011:927) | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST19-4047 | 19FS 1989:33 | 1.1 | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. Gemensamt beslut av länsstyrelserna i Västmanlands och Kopparbergs län, räknat en gång. |
+| P2-LST19-4048 | 19FS 1989:32 | 1.2 | tillämplighetsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST19-4049 | 19FS 1989:31 | 1.2 | tillämpningsföreskrifter till förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST19-4050 | 19FS 1978:108 | 3 § e | till Kungl förordningen den 1 december 1961 (nr 568) om brandfarliga varor skall därvid iakttas | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST19-4051 | 19FS 1982:37 | 3 a | Kungl Maj:ts förordning av den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST19-4052 | Örebro läns allmänna kungörelser B 28/1972 | 3 § a | tillämpningsföreskrifter serie B, 1970 Nr 1, till förordningen 1.12.1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST19-4053 | 19FS 1997:14 | 4 § | med undantag av anläggningar enligt koncessionsnämndslistan i bilaga A miljöskyddsförordningen (1989:364) | 1999-01-01 | SFS 1998:899 | PDF s. 5. |
+| P2-LST20-5027 | 20FS 2025:16 | Information, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsföreskrifterna för Dådran vattentäkt enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken tills något annat beslutas. | 2011-03-01 | SFS 2011:13 | PDF s. 8. Hänvisningen står i en upplysning. |
+| P2-LST20-5028 | 20FS 2026:11 | Information, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsföreskrifterna för Bäsna vattentäkt enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken tills något annat beslutas. | 2011-03-01 | SFS 2011:13 | PDF s. 8. Hänvisningen står i en upplysning. |
+| P2-LST20-5029 | 20FS 1996:116 | 2 § | Med farligt gods avses sådant gods som anges i 2 §, lagen om transport av farligt gods (SFS 1982:821). | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST20-5102 | decision 1994-11-24, dnr 2470-1063-94 | 2 § | Med farligt gods avses sådant gods som anges i § 2, Lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST20-5104 | 20FS 1995:4 | 11 § | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5105 | 20FS 1995:4 | 11 § | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 2. |
+| P2-LST20-5106 | 20FS 1995:4 | 11 § | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 2. |
+| P2-LST20-5107 | 20FS 1994:27 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5108 | 20FS 1994:24 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5109 | 20FS 1994:28 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5110 | 20FS 1994:25 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5111 | 20FS 1994:29 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5112 | 20FS 1995:111 | 2 § | Med farligt gods avses sådant gods som anges i § 2 lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5113 | 20FS 1995:110 | 2 § | Med farligt gods avses sådant gods som anges i § 2, lagen (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5114 | 20FS 1995:3 | 11 § | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 2. |
+| P2-LST20-5115 | 20FS 1995:3 | 11 § | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 2. |
+| P2-LST20-5116 | 20FS 1995:3 | 11 § | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 2. |
+| P2-LST20-5117 | 20FS 1978:18 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5118 | Kopparbergs läns allmänna kungörelser 1975:91 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5119 | Kopparbergs läns allmänna kungörelser 1975:92 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5120 | 20FS 1982:31 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5121 | 20FS 1989:53 | 3 § a | vad som gäller enligt förordningen om brandfarliga varor den 1 december 1961 (SFS 1961:568) | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST20-5122 | 20FS 1978:107 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5123 | Kopparbergs läns allmänna kungörelser 1975:40 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5124 | Kopparbergs läns allmänna kungörelser 1975:36 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5125 | Kopparbergs läns allmänna kungörelser 1975:39 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5126 | Kopparbergs läns allmänna kungörelser 1975:87 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5127 | 20FS 1977:174 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5128 | 20FS 1977:176 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5129 | 20FS 1977:177 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5130 | Kopparbergs läns allmänna kungörelser 1976:38 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5131 | Kopparbergs läns allmänna kungörelser 1971:35 | 13 § | tillämpningsbestämmelser till förordningen om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 2. I 2 § på s. 1 står felaktigt nr 588. I 13 § anges titeln utan nummer. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5132 | 20FS 1977:53 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5133 | 20FS 1981:23 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5134 | 20FS 1977:10 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5135 | 20FS 1977:21 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5136 | 20FS 1977:82 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5137 | 20FS 1989:12 | 11 § | För hantering och transport av brandfarliga varor gäller vad som föreskrivs i förordningen om brandfarliga varor (SFS 1961:568) och gällande tillämpningsföreskrifter till förordningen (SIND-FS 1981:2 och 3) | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST20-5138 | 20FS 1989:12 | 11 § | För hantering av övriga för grundvattnet skadliga ämnen gäller lag och förordning om kemiska produkter (SFS 1985:426 och SFS 1985:835) | 1999-01-01 | SFS 1998:941 | PDF s. 2. |
+| P2-LST20-5140 | 20FS 1988:34 | 11 § | För hantering och transport av brandfarliga varor gäller vad som föreskrivs i förordningen om brandfarliga varor (SFS 1961:568) och gällande tillämpningsföreskrifter till förordningen (SIND-FS 1981:2 och 3) | 1989-07-01 | SFS 1988:1145 | PDF s. 2. |
+| P2-LST20-5141 | 20FS 1988:34 | 11 § | För hantering av övriga för grundvattnet skadliga ämnen gäller lag och förordning om kemiska produkter (SFS 1985:426 och SFS 1985:835) | 1999-01-01 | SFS 1998:941 | PDF s. 2. |
+| P2-LST20-5143 | 20FS 1981:37 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5144 | 20FS 1978:172 | 3 § a | i överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST20-5153 | Kopparbergs läns allmänna kungörelser 1974:48 | 2 § | tillämpningsbestämmelser till förordningen 1.12.1961, (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST20-5155 | 20FS 2018:19 | 16 § | Farligt avfall: Definieras enligt 3 § Avfallsförordning (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 4. |
+| P2-LST20-5156 | 20FS 2020:5 | 16 § | Farligt avfall: Definieras enligt 3 § Avfallsförordning (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 5. |
+| P2-LST23-5001 | 23FS 2003:32 | Definitioner | Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om trasport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST23-5002 | 23FS 2004:19 | Definitioner | Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om trasport av farligt gods (bilaga 3) | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST23-5003 | 23FS 2004:48 | Definitioner | Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om transport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST23-5004 | 23FS 2004:49 | Definitioner | Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om trasport av farligt gods | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST23-5005 | 23FS 2004:50 | Definitioner | Transport av farligt gods i enlighet med definition i 1 och 2 §§ Lag (1982:821) om transport av farligt gods (bilaga 4) | 2006-07-01 | SFS 2006:263 | PDF s. 1. |
+| P2-LST23-5006 | 23FS 2004:19 | Allmänna upplysningar, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 5. Hänvisningen står i en upplysning. |
+| P2-LST23-5007 | 23FS 2004:48 | Allmänna upplysningar, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 5. Hänvisningen står i en upplysning. |
+| P2-LST23-5008 | 23FS 2004:49 | Allmänna upplysningar, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 4. Hänvisningen står i en upplysning. |
+| P2-LST23-5009 | 23FS 2004:50 | Allmänna upplysningar, Tillsyn | Länsstyrelsen är tillsynsmyndighet för vattenskyddsområdet enligt miljöbalken och förordningen (1998:900) om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 5. Hänvisningen står i en upplysning. |
+| P2-LST23-5010 | 23FS 2006:60 | Definitioner, Tillsynsmyndighet | Länsstyrelsen i Jämtlands län är tillsynsmyndighet enligt miljöbalken och förordningen 1998:900 om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 2. |
+| P2-LST23-5011 | 23FS 2009:10 | Tillsyn | enligt miljöbalken (1998:808) och förordning (1998:900) om tillsyn enligt miljöbalken. | 2011-03-01 | SFS 2011:13 | PDF s. 6. |
+| P2-LST23-5012 | 23FS 2006:48 | 3 §, Generella bestämmelser | förordningen om bekämpningsmedel (1998:947) | 2006-10-01 | SFS 2006:1010 | PDF s. 3. |
+| P2-LST23-5013 | 23FS 2006:48 | 3 §, Generella bestämmelser | förordningen om biocidprodukter (2000:338) | 2016-07-01 | SFS 2016:402 | PDF s. 3. |
+| P2-LST23-5014 | 23FS 2013:8 | Bilaga 3, Energianläggningar | Förordning (2007:846) om fluorerade växthusgaser och ozonnedbrytande ämnen. | 2017-01-01 | SFS 2016:1128 | PDF s. 16–17. |
+| P2-LST23-5015 | 23FS 2013:8 | Bilaga 3, Transport | Vid transport av farligt gods gäller Lag (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 17. |
+| P2-LST23-5016 | 23FS 2013:8 | Bilaga 3, Transport | Enligt förordning (1982:923) om transport av farligt gods ska transportmedel, enhetslastanordningar | 2006-07-01 | SFS 2006:311 | PDF s. 17. |
+| P2-LST23-5017 | 23FS 2013:9 | Bilaga 3, Energianläggningar | Förordning (2007:846) om fluorerade växthusgaser och ozonnedbrytande ämnen. | 2017-01-01 | SFS 2016:1128 | PDF s. 14. |
+| P2-LST23-5018 | 23FS 2013:9 | Bilaga 3, Transport | Vid transport av farligt gods gäller Lag (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 14. |
+| P2-LST23-5019 | 23FS 2013:9 | Bilaga 3, Transport | Enligt förordning (1982:923) om transport av farligt gods ska transportmedel, enhetslastanordningar | 2006-07-01 | SFS 2006:311 | PDF s. 14. |
+| P2-LST23-5020 | 23FS 2015:29 | Bilaga 3, Energianläggningar | Förordning (2007:846) om fluorerade växthusgaser och ozonnedbrytande ämnen. | 2017-01-01 | SFS 2016:1128 | PDF s. 13. |
+| P2-LST23-5021 | 23FS 2015:29 | Bilaga 3, Transport | Vid transport av farligt gods gäller Lag (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 14. |
+| P2-LST23-5022 | 23FS 2015:29 | Bilaga 3, Transport | Enligt förordning (1982:923) om transport av farligt gods ska transportmedel, enhetslastanordningar | 2006-07-01 | SFS 2006:311 | PDF s. 14. |
+| P2-LST23-5023 | 23FS 2017:3 | Bilaga 3, Energianläggningar | (2007:846) om fluorerade växthusgaser och ozonnedbrytande ämnen. | 2017-01-01 | SFS 2016:1128 | PDF s. 9. |
+| P2-LST23-5024 | 23FS 2017:3 | Bilaga 3, Transport | Vid transport av farligt gods gäller Lag (1982:821) om transport av farligt gods. | 2006-07-01 | SFS 2006:263 | PDF s. 9. |
+| P2-LST23-5025 | 23FS 2017:3 | Bilaga 3, Transport | Enligt förordning (1982:923) om transport av farligt gods ska transportmedel, enhetslastanordningar | 2006-07-01 | SFS 2006:311 | PDF s. 9. |
+| P2-LST23-5026 | 23FS 2026:5 | 11 § | vissa föremål som jämställs med skjutvapen enligt vapenlagen (1996:67) | 2026-06-01 | SFS 2026:408 | PDF s. 2. |
+| P2-LST23-5053 | 23FS 1983:6 | 2 § | industriverkets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5054 | 23FS 1983:6 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5055 | 23FS 1977:53 | 2 § | kommerskollegii tillämpningsföreskrifter till förordningen den 1 dec 1961 om brandfarliga varor (givna i Stockholm den 30 juni 1970). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5056 | 23FS 1977:52 | 2 § | kommerskollegii tillämpningsföreskrifter till förordningen den 1 dec 1961 om brandfarliga varor (givna i Stockholm den 30 juni 1970). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5057 | 23FS 1997:23 | 18 § | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 3. |
+| P2-LST23-5058 | 23FS 1997:23 | 18 § | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 3. |
+| P2-LST23-5059 | 23FS 1997:23 | 18 § | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 3. |
+| P2-LST23-5061 | AKJ 136:1966 | 2 § | kommerskollegii tillämpningsföreskrifter till Kungl. förordningen den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5062 | AKJ 19:1973 | 1 § | kommerskollegii tillämpningsföreskrifter till Kungl förordningen den 1 december 1961 om brandfarliga varor (given i Stockholm den 30 juni 1970). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5063 | 23FS 1997:24 | 22 § | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 3. |
+| P2-LST23-5064 | 23FS 1997:24 | 22 § | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 3. |
+| P2-LST23-5065 | 23FS 1997:24 | 22 § | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 3. |
+| P2-LST23-5067 | 23FS 1996:27 | 18 § | lagen (1982:821) | 2006-07-01 | SFS 2006:263 | PDF s. 3. |
+| P2-LST23-5068 | 23FS 1996:27 | 18 § | förordningen (1982:923) om transport av farligt gods | 2006-07-01 | SFS 2006:311 | PDF s. 3. |
+| P2-LST23-5069 | 23FS 1996:27 | 18 § | förordningen (1985:835) om kemiska produkter | 1999-01-01 | SFS 1998:941 | PDF s. 3. |
+| P2-LST23-5071 | 23FS 1977:105 | 2 § | kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 om brandfarliga varor (givna i Stockholm den 30 juni 1970). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5072 | 23FS 1977:61 | 2 § | kommerskollegii tillämpningsföreskrifter till förordningen den 1 december 1961 om brandfarliga varor (givna i Stockholm den 30 juni 1970). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5073 | 23FS 1982:11 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5074 | 23FS 1982:11 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5075 | 23FS 1981:56 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5076 | 23FS 1981:56 | 6 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5077 | 23FS 1981:53 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5078 | 23FS 1981:53 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5079 | 23FS 1981:41 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5080 | 23FS 1981:41 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574), föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5081 | 23FS 1982:39 | 2 § | statens industriverks tillämpningsföreskrifter till förordningen (1961:568) om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5082 | 23FS 1982:39 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (SFS 1981: 574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5083 | 23FS 1981:10 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5085 | 23FS 1982:10 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5086 | 23FS 1982:10 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5087 | 23FS 1982:37 | 2 § | industriverkets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5088 | 23FS 1982:37 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5089 | 23FS 1981:55 | 2 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5090 | 23FS 1981:55 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (SFS 1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5091 | 23FS 1982:35 | 2 § | industriverkets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5092 | 23FS 1982:35 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5093 | AKJ 52:1969 | 2 § | kommerskollegii tillämpningsföreskrifter till Kungl. förordningen den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5094 | 23FS 1982:34 | 2 § | industriverkets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5095 | 23FS 1982:34 | 5 § | såvida ej prövningsskyldighet som avses i miljöskyddsförordningen (1981:574) föreligger. | 1989-07-01 | SFS 1989:364 | PDF s. 2. |
+| P2-LST23-5096 | 23FS 1980:48 | 3 § a | i övrigt överensstämmelse med bestämmelserna i förordningen den 1 december 1961 om brandfarliga varor samt kommerskollegiets gällande tillämpningsföreskrifter till förordningen. | 1989-07-01 | SFS 1988:1145 | PDF s. 1. SFS-numret 1961:568 är identifierat genom titeln och står inte i citatet. |
+| P2-LST23-5097 | 23FS 1981:11 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5099 | 23FS 1979:50 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST23-5100 | 23FS 1981:27 | 3 § | kommerskollegiets tillämpningsbestämmelser till förordningen (1961:568) den 1 december 1961 om brandfarliga varor (kommerskollegiets författningssamling Ser B 1970 nr 1). | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
+| P2-LST25-5031 | 25FS 2015:15 | Definitioner | Farligt avfall: Sådant avfall som avses i 3 § avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST25-5032 | 25FS 2017:19 | Definitioner | Farligt avfall: Sådant avfall som avses i 3 § avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST25-5033 | 25FS 2017:20 | Definitioner | Farligt avfall: Sådant avfall som avses i 3 § avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST25-5034 | 25FS 2017:21 | Definitioner | Farligt avfall: Sådant avfall som avses i 3 § avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST25-5035 | 25FS 2019:24 | Definitioner | Farligt avfall: det avfall som definieras som farligt avfall i 3§ avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 7. |
+| P2-LST25-5036 | 25FS 2022:3 | Definitioner | Farligt avfall: Sådant avfall som avses i 3 § avfallsförordningen (2011:927). | 2020-08-01 | SFS 2020:614 | PDF s. 2. |
+| P2-LST25-5154 | Norrbottens läns allmänna kungörelser 1970:140 | 1 § | som avses i förordningen den 1 december 1961 (nr 568) om brandfarliga varor | 1989-07-01 | SFS 1988:1145 | PDF s. 1. |
 
 ### Föreskrifter som hör till en ordning som har upphört
 
@@ -799,6 +1102,7 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | FFFS | FFFS 2024:21 | ingressen | Ingressen anger bemyndigande i 5 kap. 2 § 5 "förordningen (2024:329) om bank- och finansieringsrörelse"; förordningen om bank- och finansieringsrörelse har nummer 2004:329. |
 | FFFS | FFFS 2025:2 | 6 kap. 1 § | 6 kap. 1 § hänvisar till "7 § inkassolagen (1974:82)" i den tryckta författningen. Inkassolagen har nummer 1974:182, vilket anges korrekt på övriga ställen i föreskrifterna. |
 | HVMFS | HVMFS 2019:25 | 4 kap. 8 § | 4 kap. 8 § hänvisar till 25 och 26 §§ förordningen (1988:1388) om vattenverksamheter. Förordningen om vattenverksamheter har nummer 1998:1388. |
+| NFS | NFS 2013:10 | 2 § 6 | PDF s. 1. I trycket står 2001:444. Rätt nummer är 1991:45. |
 | LMFS | LMFS 2022:5 | 14 § | 14 § hänvisar till 2 kap. 6 § fastighetsbildningslagen (1979:988). Fastighetsbildningslagen har SFS-nummer 1970:988; 1979:988 är numret på förordningen om svensk normaltid. |
 | CSNFS | CSNFS 2006:7 | 8 § | 8 §, i lydelse enligt CSNFS 2019:5, hänvisar till 3 a kap. 4 § utlänningslagen (2005:715). Utlänningslagen har SFS-nummer 2005:716. |
 | MIGRFS | MIGRFS 2026:11 | ingressen | Ingressen anger bemyndigande i 5 a kap. 5 § utlänningsförordningen (2006:716). Utlänningsförordningen har SFS-nummer 2006:97. |
@@ -828,6 +1132,17 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | LST03 | 03FS 2001:10 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
 | LST03 | 03FS 2001:11 | definitioner (Täktverksamhet) | Definitionen av täktverksamhet anger 18 § naturvårdslagen (1964:622); rätt SFS-nummer är 1964:822. Hänvisningen till naturvårdslagen styrs om till miljöbalken genom 3 § lagen (1998:811) om införande av miljöbalken; felet är SFS-numret. Enligt länsstyrelsens odaterade regelförteckning publicerad den 6 februari 2025. |
 | LST04 | 04FS 2020:2 | ingressen | Ingressen i 04FS 2020:2 och 04FS 2022:4 anger 47 § jaktförordningen (1987:90). Rätt nummer är 1987:905; 1987:90 är en ändringslag till lagen om allemanssparande. Enligt länsstyrelsens regelförteckning per den 31 december 2025. |
+| LST06 | 16FS 1996:70 | § 3 a | PDF s. 2. Beslut från dåvarande Skaraborgs län, här redovisat under Jönköpings län. I trycket står 1985:486. Rätt nummer är 1985:426. |
+| LST13 | 13FS 2005:71 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:85 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:67 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:68 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:69 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:70 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST13 | 13FS 2005:72 | § 2, Information om andra bestämmelser | PDF s. 4. Hänvisningen står i en upplysning. Titeln avser 1998:947 men numret 2000:338 avser förordningen om biocidprodukter. Båda har upphävts. |
+| LST17 | 17FS 2003:41 | ingress | PDF s. 1. I trycket står 1983:294. Rätt nummer är 1983:291. |
+| LST17 | 17FS 2003:39 | ingress | PDF s. 1. I trycket står 1983:294. Rätt nummer är 1983:291. |
+| LST17 | 17FS 2003:40 | ingress | PDF s. 1. I trycket står 1983:294. Rätt nummer är 1983:291. |
 | LST21 | 21FS 2003:127 | not 3 till 15 § | Not 3 till 15 § anger förordningen om transport av farligt gods som (1982:293); rätt nummer är 1982:923. Enligt länsstyrelsens regelförteckning per den 1 januari 2026; inga ändringar angivna. |
 | LST21 | 21FS 1986:12 | ingressen | I ingressen anges väglagen som (1971:94); rätt nummer är 1971:948. Enligt länsstyrelsens regelförteckning per den 1 januari 2026; inga ändringar angivna. |
 | LST22 | 22FS 2000:150 | ingressen | Tryckt ingress anger terrängkörningslagen (1978:1313); rätt nummer är 1975:1313. Det angivna numret är inte en basförfattning i SFS-indexet. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts. |
@@ -842,6 +1157,21 @@ Tre felskrivna SFS-nummer redovisas separat. Urval och kvarstående luckor beskr
 | SKVFS | SKVFS 2016:14 | 5 § | I trycket står 1994:1229; rätt nummer är 1999:1229. |
 | SKVFS | SKVFS 2021:12 | 21 § | I trycket står 1993:119; rätt nummer är 1993:1199. |
 | SKVFS | SKVFS 2024:11 | 21 § | I trycket står 1993:119; rätt nummer är 1993:1199. |
+| LST05 | Beslut 1983-06-21 dnr 11.184-671-82 | § 5 | PDF s. 3. I trycket står 1961:1958. Rätt nummer är 1961:568. |
+| LST05 | Beslut 1983-06-28 dnr 11.184-673-82 | § 5 | PDF s. 3. I trycket står 1961:1958. Rätt nummer är 1961:568. |
+| LST05 | 05FS 2007:13 | Beslut (bemyndigande) | PDF s. 1. I trycket står 1998:8119. Rätt nummer är 1998:811. |
+| LST18 | 18FS 2024:13 | 11 § | PDF s. 5. I trycket står 2013:215. Rätt nummer är 2013:251. |
+| LST18 | 18FS 2025:2 | 4 § | PDF s. 3. I trycket står 2013:215. Rätt nummer är 2013:251. |
+| LST18 | 18FS 2014:3 | 5 § | PDF s. 1. I trycket står 1986:1276. Rätt nummer är 1998:1276. |
+| LST19 | 19FS 2020:3 | 13 § | PDF s. 5. I trycket står 2013:215. Rätt nummer är 2013:251. |
+| LST23 | 23FS 2024:3 | Definitioner, Befintlig avloppsanläggning | PDF s. 8–9. I trycket står 1198:899. Rätt nummer är 1998:899. |
+| LST23 | 23FS 2024:4 | Definitioner, Befintlig avloppsanläggning | PDF s. 8–9. I trycket står 1198:899. Rätt nummer är 1998:899. |
+| LST23 | 23FS 2024:8 | Definitioner, Befintlig avloppsanläggning | PDF s. 7. I trycket står 1198:899. Rätt nummer är 1998:899. |
+| LST23 | 23FS 2017:7 | 6 § och 13 § | PDF s. 2, 3. I trycket står 1988:808. Rätt nummer är 1998:808. |
+| LST25 | 25FS 2025:11 | Primär skyddszon, e (vägar, väghållning) | PDF s. 5. I trycket står 1975:131. Rätt nummer är 1975:1313. |
+| LST25 | 25FS 2025:12 | Primär skyddszon, e (vägar, väghållning) | PDF s. 5. I trycket står 1975:131. Rätt nummer är 1975:1313. |
+| LST25 | 25FS 2025:14 | Primär skyddszon, e (vägar, väghållning) | PDF s. 5. I trycket står 1975:131. Rätt nummer är 1975:1313. |
+| LST25 | 25FS 2025:15 | Primär skyddszon, e (vägar, väghållning) | PDF s. 5. I trycket står 1975:131. Rätt nummer är 1975:1313. |
 
 ### Konsoliderad version avviker från tryckt text (inte bevisade i Lean)
 
@@ -857,7 +1187,7 @@ Bevisen finns i `AgencyLaw/F/*.lean` (ett bevis per samling: `findings_ok`), med
 
 ## Begränsningar
 
-- 78 av 91 samlingar har granskats åtminstone delvis. AGVFS och det begränsade urvalet i SKOLFS ingår inte i totalen.
+- 85 av 91 samlingar har granskats åtminstone delvis. AGVFS och det begränsade urvalet i SKOLFS ingår inte i totalen.
   I den gemensamma samlingen HSLF-FS granskades bara Socialstyrelsens egna föreskrifter.
 - Några föreskrifter kunde inte läsas: LMVFS 1994:4 och RPSFS 2009:22 finns bara som bild, KAMFS 2000:1 och 2001:10
   saknar länkad PDF, och för STEMFS 2018:5 och 2019:1 kunde ändringshistoriken inte hämtas. I KFS 1991:10 och

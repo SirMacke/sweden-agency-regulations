@@ -7,7 +7,7 @@ Python intermediates) keeps the proofs and the scanner on exactly the same data.
 
 Usage: python3 -I tools/sfs_index.py ../lean-swedish-law > build/sfs_index.json
 """
-import json, re, sys
+import csv, json, re, sys
 from pathlib import Path
 
 root = Path(sys.argv[1]) / "SweLaw" / "S"
@@ -37,5 +37,17 @@ for mod, ids in cats.items():
         out[aid] = dict(module=mod, ci=ci, status=a["status"], year=a["year"],
                         arts=[dict(ai=j, **arts[(aid, int(n))]) for j, n in enumerate(a["art_refs"])
                               if (aid, int(n)) in arts])
+# SweLaw includes some sections whose only wording starts after the snapshot.
+# Keep the original status and catalogue position for the proof generator.
+with (Path(__file__).resolve().parents[1] / "data/section_starts.csv").open(encoding="utf-8") as f:
+    for row in csv.DictReader(f):
+        year, number, *parts = row["section"].split("/")
+        designation = ":".join(parts).removeprefix("kap-")
+        act = out[f"sfs-{year}-{number}"]
+        art, = (a for a in act["arts"] if a["id"] == designation)
+        if art["status"] != "inForce" or row["effective"] <= "2026-10-28" or "future_from" in art:
+            raise ValueError(f"Stale section start: {row}")
+        art["future_from"] = row["effective"]
+
 json.dump(out, sys.stdout, ensure_ascii=False)
 print(f"{len(out)} acts, {sum(len(v['arts']) for v in out.values())} paragraphs", file=sys.stderr)

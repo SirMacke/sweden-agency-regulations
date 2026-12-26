@@ -1,4 +1,5 @@
 import AgencyLaw.Kernel
+import SweLaw.S.d1940
 import SweLaw.S.d1960
 import SweLaw.S.y1994
 
@@ -19,12 +20,16 @@ noncomputable def findings : List Finding := [
   ⟨"P2-LST04-4", .refToInactive,
    ⟨"LST04", "04FS 1994:19", "ingressen/områdesbestämmelserna", "listed as at 2025-12-31; no amendments listed", "https://www.lansstyrelsen.se/download/18.52ea1660172a20ba65c2d30a/1599136291934/04FS%201994-19%20L%C3%A4nsstyrelsens%20f%C3%B6reskrifter%20om%20omr%C3%A5den%20i%20l%C3%A4net%20inom%20vilka%20landsbygdsst%C3%B6d%20och%20st%C3%B6d%20till%20kommersiell%20service%20kan%20l%C3%A4mnas..pdf"⟩,
    "SFS 1994:577", "1994:577",
-   .actInactive SweLaw.S.y1994.cat 84 "sfs-1994-577", "Föreskriften avgränsar områden för landsbygdsstöd enligt förordningen (1994:577), upphävd 1 juni 2000. Äldre stödordning har ersatts; föreskriften upptagen i förteckningen per 2025-12-31. Enligt länsstyrelsens regelförteckning per den 31 december 2025."⟩
+   .actInactive SweLaw.S.y1994.cat 84 "sfs-1994-577", "Föreskriften avgränsar områden för landsbygdsstöd enligt förordningen (1994:577), upphävd 1 juni 2000. Äldre stödordning har ersatts; föreskriften upptagen i förteckningen per 2025-12-31. Enligt länsstyrelsens regelförteckning per den 31 december 2025."⟩,
+  ⟨"P2-LST04-3", .refToInactive,
+   ⟨"LST04", "04FS 1989:22", "straffbestämmelsen", "Eftergranskning 2026-12-25. 04FS 1989:22, PDF s. 28", "https://www.lansstyrelsen.se/download/18.52ea1660172a20ba65c2d2da/1599135961450/04FS%201989-22%20Fartbegr%C3%A4nsningar%20i%20%C3%96stersj%C3%B6n,%20M%C3%A4laren%20och%20Hj%C3%A4lmaren.%20I%20%C3%B6vriga%20insj%C3%B6ar%20F%C3%B6rbud%20mot%20viss%20sj%C3%B6trafik%20m.m.%20Ankringsf%C3%B6rbud%20Ansvarsbest%C3%A4mmelse%20Utm%C3%A4rkning%20med%20sj%C3%B6v%C3%A4gm%C3%A4rken.pdf"⟩,
+   "överträdelse av förbud inom minerat område straffas enligt lagen (1940:358) med vissa bestämmelser till skydd för försvaret", "1940:358",
+   .actInactive SweLaw.S.d1940.cat 7 "sfs-1940-358", "PDF s. 28. Gäller punkt 60. Enligt länets förteckning upphävdes punkterna 71 och 72. De två ändringstrycken saknas."⟩
 ]
 
 /-- Every finding in LST04 holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 3 := by decide +kernel
+theorem count : findings.length = 4 := by decide +kernel
 
 end AgencyLaw.F.LST04

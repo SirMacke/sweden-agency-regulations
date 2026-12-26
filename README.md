@@ -1,42 +1,45 @@
 # sweden-agency-regulations
 
+**Local draft.** Lean ran out of memory checking Jämtland (LST23) under the 16 GB limit.
+The new proof totals are provisional. Keep this draft offline until verification and visual review.
+
 Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no
-longer in force, with all 414 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
+longer in force, with all 711 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
-Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked at least in part
-(3,525 regulations, 20,175 citations). They contain
-**414 references to law that is no longer in force**, in 258 regulations. **270** of them are in provisions that
+Across central agencies, the Riksdag and county boards, 85 of the 91 regulation collections have been checked at least in part
+(3,720 regulations, 20,488 citations). They contain
+**711 references to law that is no longer in force**, in 484 regulations. **567** of them are in provisions that
 still apply; the other 144 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
-repealed in 2018. The check also found 50 misprinted SFS numbers and 5 places where an agency's consolidated
+repealed in 2018. The check also found 77 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
 
 Browse the findings on the [page](https://sirmacke.github.io/sweden-agency-regulations/), or read the report:
 [RAPPORT.md](RAPPORT.md) (svenska) or [REPORT.md](REPORT.md) (English).
 
-**Pilot with partial coverage, 12 December 2026.** Seven county boards and six central collections are still
+**Pilot with partial coverage, 25 December 2026.** All 21 county boards are represented. Six central collections are still
 outside the published counts. A red or green box can cover just part of a collection. No lawyer has reviewed the
 results, and no agency or municipality has been contacted.
 
-## Citation review (24 December 2026)
+## Citation review (24–25 December 2026)
 
 The [new section](https://sirmacke.github.io/sweden-agency-regulations/#lagstod) lets you compare each citation with its source.
 A [separate review in Swedish](docs/hanvisningsfel.md) identifies **27 decisions** that misstated or
 incompletely cited the power to issue regulations. It also examines **two fisheries rules** where the
 EU articles changed later. One Swedish rule still quotes a daily amount in euros where the EU article
 now uses weight or a count of salmon. The [citation register](results/reviewed-citations.csv) links
-each observation to its printed page. These assessments have no Lean proofs and leave the totals unchanged.
+each observation to its printed page. It also covers **11 citations of repealed EU rules**. These assessments have no Lean proofs and leave the totals unchanged.
 
 ## Municipalities
 
 Separately, we have investigated local waste and public-order regulations in all 290 Swedish municipalities.
-**289/290** yielded source text (Karlstad is missing), with **565 confirmed live references**, **89 misprints**
-and **1,029 candidates held** pending further evidence or interpretation. The municipal findings have passed
+**289/290** yielded source text (Karlstad is missing), with **614 confirmed live references**, **97 misprints**
+and **17 separate statements of legal basis**. The municipal findings have passed
 independent second review. The [municipal map](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Lean checks **549 of 565** municipal findings. The
-[proof register](results/municipal.csv) marks the other 16 as unproved because the quotation alone cannot
+links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Lean checks **599 of 614** municipal findings. The
+[proof register](results/municipal.csv) marks the other 15 as unproved because the quotation alone cannot
 identify the edition. Municipal totals are separate from agency and county totals. Coverage is partial. See the
 [municipal audit summary](docs/municipal-summary.md) and [boundary source](docs/review/municipal-map.md).
 
@@ -55,8 +58,8 @@ identify the edition. Municipal totals are separate from agency and county total
 ## Proved vs. not proved
 
 - **Lean-verified agency references** ([`results/findings.csv`](results/findings.csv)). The Lean kernel proves that the quoted
-  words cite the SFS number, and that the cited act or section is not in force (or doesn't exist) in the SFS data.
-  It doesn't prove that the agency acted unlawfully, or that the regulation has no legal effect.
+  words contain a number or title and that the cited act or section is not in force (or doesn't exist) in the SFS data.
+  Reviewers identify the act behind a title. These checks do not establish that a rule is invalid.
 - **Outside the Lean register** ([`results/candidates.jsonl`](results/candidates.jsonl)). Misreadings, historical
   references, redirected ones and the like, each with its reason.
 - **Waiting** ([`docs/browser-queue.md`](docs/browser-queue.md)). Findings whose printed PDF the server can't fetch,
@@ -66,13 +69,13 @@ identify the edition. Municipal totals are separate from agency and county total
 
 | | Collections |
 |---|---|
-| At least partly checked | 63 central collections, the Riksdag and 14 of 21 county boards |
+| At least partly checked | 63 central collections, the Riksdag and all 21 county boards |
 | No current list located | Östergötland, Gotland, Örebro, Västmanland, Dalarna, Jämtland and Norrbotten. Their [archives](docs/collections/county-archive-screen.md) include repeals and expired rules. |
 | Missing official texts or amendment history | AGVFS and SKOLFS. [Eleven selected SKOLFS bases and 50 amendments](docs/collections/batch14-coverage.md) were checked. That selection does not establish coverage of the series. |
 | No numbered issue located | FRAFS and UBMFS. We could not verify that either series is empty. |
 | Future series | MTTAFS from 1 January 2027 and DMYFS from 2 January 2027 |
 
-We read 1,145 of 1,343 selected entries on the 14 county lists we located. The other seven counties have no verified count.
+We read 1,145 of 1,343 selected entries on the 14 county lists we located. For the other seven, [selected archive texts](data/recheck/README.md) establish only partial coverage.
 See the [county breakdown](docs/collections/county-coverage.md) and [central collection checks](docs/collections/central-gaps-2026-12.md).
 
 ## What is in it

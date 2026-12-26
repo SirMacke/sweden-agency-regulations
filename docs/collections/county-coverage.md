@@ -1,5 +1,7 @@
 # County coverage on 12 December 2026
 
+The [25 December supplement](../../data/recheck/README.md) includes selected texts from all seven previously grey counties. The figures below describe the earlier audit.
+
 **14 of 21 county boards have a dated or identifiable list in the audit.** Of
 1,343 selected entries on those lists we have read 1,145, up from 903. The
 remaining 198 are gaps in that selection. Another seven counties have no

@@ -100,7 +100,7 @@ noncomputable def findings : List Claim := [
     "3 kap. 11 a § avfallsförordningen (2020:614)", "2020:614",
     .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:11a", "M10-38"⟩, "3 kap. 11 a §"⟩,
   ⟨⟨"K-2584-1", .refToInactive,
-    ⟨"2584", "Kiruna / avfall", "PDF 3", "SHA256 d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef", "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf"⟩,
+    ⟨"2584", "Kiruna / avfall", "PDF 5", "SHA256 d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef", "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf"⟩,
     "avfallsförordningen (2011:927)", "2011:927",
     .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M10-40"⟩, ""⟩,
   ⟨⟨"K-2584-2", .refToInactive,
