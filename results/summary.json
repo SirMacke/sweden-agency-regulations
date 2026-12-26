@@ -1,5 +1,5 @@
 {
-  "candidates_not_published": 961,
+  "candidates_not_published": 976,
   "candidates_not_published_by_collection": {
     "AAFS": 2,
     "AFFS": 1,
@@ -19,7 +19,7 @@
     "KFS": 2,
     "KOVFS": 2,
     "KRFS": 4,
-    "KVFS": 14,
+    "KVFS": 15,
     "LIVSFS": 7,
     "LMFS": 9,
     "LST01": 47,
@@ -31,7 +31,7 @@
     "LST13": 23,
     "LST14": 2,
     "LST21": 20,
-    "LST22": 45,
+    "LST22": 51,
     "LST24": 2,
     "MCFFS": 80,
     "MDFFS": 2,
@@ -43,16 +43,16 @@
     "PRVFS": 1,
     "PTSFS": 1,
     "RAFS": 16,
-    "RFS": 66,
+    "RFS": 67,
     "RGKFS": 3,
     "SIFS": 1,
     "SJOFS": 41,
-    "SJVFS": 76,
+    "SJVFS": 82,
     "SKSFS": 1,
     "SKVFS": 52,
     "SSMFS": 3,
     "STAFS": 6,
-    "STEMFS": 6,
+    "STEMFS": 7,
     "STFS": 2,
     "SvKFS": 1,
     "TFS": 9,
@@ -73,7 +73,8 @@
     "typo": 50,
     "typo_consolidated_only": 1,
     "unverified": 178,
-    "withdrawn_after_print_check": 10
+    "withdrawn_after_print_check": 10,
+    "withdrawn_after_review": 15
   },
   "candidates_total": 1390,
   "phase1": {
@@ -85,8 +86,8 @@
     "published_findings": 33
   },
   "published_by_class": {
-    "legacy": 150,
-    "live": 279
+    "legacy": 144,
+    "live": 270
   },
   "published_by_collection": {
     "AAFS": 10,
@@ -102,7 +103,6 @@
     "HVMFS": 5,
     "KFS": 1,
     "KIFS": 1,
-    "KVFS": 1,
     "LIVSFS": 6,
     "LMFS": 1,
     "LST01": 24,
@@ -111,7 +111,7 @@
     "LST08": 7,
     "LST14": 4,
     "LST21": 11,
-    "LST22": 49,
+    "LST22": 43,
     "LST24": 1,
     "MCFFS": 31,
     "MIGRFS": 1,
@@ -121,20 +121,20 @@
     "PMFS": 75,
     "PRVFS": 2,
     "RAFS": 1,
-    "RFS": 4,
+    "RFS": 3,
     "SISFS": 1,
     "SJOFS": 1,
-    "SJVFS": 61,
+    "SJVFS": 55,
     "SKSFS": 1,
     "SKVFS": 18,
     "SSMFS": 2,
     "STAFS": 1,
-    "STEMFS": 3,
+    "STEMFS": 2,
     "SvKFS": 1,
     "TFS": 7,
     "TPPVFS": 1,
     "TSFS": 19,
     "TVFS": 4
   },
-  "published_findings": 429
+  "published_findings": 414
 }

@@ -1,14 +1,14 @@
 # sweden-agency-regulations
 
 Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no
-longer in force, with all 429 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
+longer in force, with all 414 references in the [agency register](results/findings.csv) proved in Lean 4. Built on Gustav Fredrikson's
 [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), which does the same for the statute book
 itself.
 
 Across central agencies, the Riksdag and county boards, 78 of the 91 regulation collections have been checked at least in part
 (3,525 regulations, 20,175 citations). They contain
-**429 references to law that is no longer in force**, in 264 regulations. **279** of them are in provisions that
-still apply; the other 150 are in regulations for schemes that have ended. One example: Finansinspektionen's
+**414 references to law that is no longer in force**, in 258 regulations. **270** of them are in provisions that
+still apply; the other 144 are in regulations for schemes that have ended. One example: Finansinspektionen's
 FFFS 2007:17 says an exchange's disciplinary board votes "according to 18 § förvaltningslagen (1986:223)", an act
 repealed in 2018. The check also found 50 misprinted SFS numbers and 5 places where an agency's consolidated
 version differs from the printed regulation.
@@ -32,11 +32,11 @@ each observation to its printed page. These assessments have no Lean proofs and 
 ## Municipalities
 
 Separately, we have investigated local waste and public-order regulations in all 290 Swedish municipalities.
-**289/290** yielded source text (Karlstad is missing), with **574 confirmed live references**, **88 misprints**
+**289/290** yielded source text (Karlstad is missing), with **565 confirmed live references**, **89 misprints**
 and **1,029 candidates held** pending further evidence or interpretation. The municipal findings have passed
 independent second review. The [municipal map](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Lean checks **557 of 574** municipal findings. The
-[proof register](results/municipal.csv) marks the other 17 as unproved because the quotation alone cannot
+links to the [records](https://sirmacke.github.io/sweden-agency-regulations/#kommuner). Lean checks **549 of 565** municipal findings. The
+[proof register](results/municipal.csv) marks the other 16 as unproved because the quotation alone cannot
 identify the edition. Municipal totals are separate from agency and county totals. Coverage is partial. See the
 [municipal audit summary](docs/municipal-summary.md) and [boundary source](docs/review/municipal-map.md).
 

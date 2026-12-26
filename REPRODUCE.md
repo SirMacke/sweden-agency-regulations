@@ -137,7 +137,7 @@ It reads the registry and document inventories (including the M0b add-on and B4,
 then joins final M0–M10 and B4 verdicts to print records. It applies the six M10 page corrections before
 checking all 150 prior rows and 22 joins in `final_reconcile_B4.csv`. The 39 qualified B4 rows include five
 previously held keys. Each municipality, regulation, SFS, chapter and section combination occurs at most once.
-The site builder uses the 574 stable K IDs in `data/kommun/ids.csv`. It includes 574 live findings, 88 misprints and source coverage for 289
+The site builder applies [the December corrections](data/kommun/corrections_20261225.csv) to the original stable IDs in `data/kommun/ids.csv`. It includes 565 live findings, 89 misprints and source coverage for 289
 of 290 municipalities (Karlstad missing). M0b and B4 use recorded PDF text layers.
 
 For the proofs run the level A commands above. `gen_kommun_lean.py` checks the site against those joins,

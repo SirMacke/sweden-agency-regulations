@@ -1231,21 +1231,6 @@
       "note_en": "3 § also refers to säkerhetsskyddsförordningen (1996:633). That ordinance was repealed on 1 April 2019 and replaced by säkerhetsskyddsförordningen (2018:658), which in turn was replaced on 1 December 2021 by säkerhetsskyddsförordningen (2021:955)."
     },
     {
-      "id": "P2-STEMFS-3",
-      "collection": "STEMFS",
-      "reg": "STEMFS 2017:2",
-      "provision": "16 §",
-      "words": "5 kap. 1 § lagen (2004:1199)",
-      "cited_act": "Lag (2004:1199) om handel med utsläppsrätter",
-      "repealed": "2021-01-01",
-      "repealed_by": "SFS 2020:1173",
-      "class": "live",
-      "note_sv": "16 § hänvisar till en rapport som upprättats och verifierats enligt 5 kap. 1 § lagen (2004:1199) om handel med utsläppsrätter. Den lagen upphävdes den 1 januari 2021 och ersattes av lagen (2020:1173) om vissa utsläpp av växthusgaser; den upphävda lagen gäller bara för utsläpp före utgången av 2020.",
-      "printed_doc": "STEMFS 2017:2",
-      "lean_module": "AgencyLaw.F.STEMFS",
-      "note_en": "16 § refers to a report prepared and verified under 5 kap. 1 § lagen (2004:1199) om handel med utsläppsrätter. That act was repealed on 1 January 2021 and replaced by lagen (2020:1173) om vissa utsläpp av växthusgaser; the repealed act still applies only to emissions before the end of 2020."
-    },
-    {
       "id": "P2-MIGRFS-1",
       "collection": "MIGRFS",
       "reg": "MIGRFS 2026:13",
@@ -4021,21 +4006,6 @@
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1981:574), repealed on 1 July 1989 by 1989:364. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
-      "id": "P2-LST22-24",
-      "collection": "22FS",
-      "reg": "22FS 1990:10",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:10",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
       "id": "P2-LST22-25",
       "collection": "22FS",
       "reg": "22FS 1990:10",
@@ -4049,21 +4019,6 @@
       "printed_doc": "22FS 1990:10",
       "lean_module": "AgencyLaw.F.LST22",
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1989:364), repealed on 1 January 1999 by 1998:899. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
-      "id": "P2-LST22-26",
-      "collection": "22FS",
-      "reg": "22FS 1990:5",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:5",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
       "id": "P2-LST22-27",
@@ -4081,21 +4036,6 @@
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1989:364), repealed on 1 January 1999 by 1998:899. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
-      "id": "P2-LST22-28",
-      "collection": "22FS",
-      "reg": "22FS 1990:6",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:6",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
       "id": "P2-LST22-29",
       "collection": "22FS",
       "reg": "22FS 1990:6",
@@ -4109,21 +4049,6 @@
       "printed_doc": "22FS 1990:6",
       "lean_module": "AgencyLaw.F.LST22",
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1989:364), repealed on 1 January 1999 by 1998:899. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
-      "id": "P2-LST22-30",
-      "collection": "22FS",
-      "reg": "22FS 1990:4",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:4",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
       "id": "P2-LST22-31",
@@ -4141,21 +4066,6 @@
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1989:364), repealed on 1 January 1999 by 1998:899. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
-      "id": "P2-LST22-32",
-      "collection": "22FS",
-      "reg": "22FS 1990:3",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:3",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
       "id": "P2-LST22-33",
       "collection": "22FS",
       "reg": "22FS 1990:3",
@@ -4169,21 +4079,6 @@
       "printed_doc": "22FS 1990:3",
       "lean_module": "AgencyLaw.F.LST22",
       "note_en": "6 § refers to the permit requirement under miljöskyddsförordningen (1989:364), repealed on 1 January 1999 by 1998:899. The specific permit requirements were replaced by ordinances (1998:899 and 2013:251), not provisions in miljöbalken or its introduction act; 3 § of 1998:811 therefore does not redirect the reference. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
-    },
-    {
-      "id": "P2-LST22-34",
-      "collection": "22FS",
-      "reg": "22FS 1990:7",
-      "provision": "3 §",
-      "words": "SFS 1961:568",
-      "cited_act": "Förordning (1961:568) om brandfarliga varor",
-      "repealed": "1989-07-01",
-      "repealed_by": "SFS 1988:1145",
-      "class": "live",
-      "note_sv": "3 § hänvisar till den upphävda förordningen om brandfarliga varor (1961:568) genom krav på att följa dess tillämpningsföreskrifter. Övergångsregeln i 1988:1145 omfattar bara andra förordningar. Enligt länsstyrelsens regelförteckning per den 31 december 2024; ändringar 2025–2026 har sökts.",
-      "printed_doc": "22FS 1990:7",
-      "lean_module": "AgencyLaw.F.LST22",
-      "note_en": "3 § requires compliance with implementing provisions under förordningen (1961:568) om brandfarliga varor, repealed on 1 July 1989 by 1988:1145. The latter’s redirect rule applies only to other government ordinances, not county regulations. Per the county’s list of regulations in force as of 31 December 2024; amendments from 2025–2026 were checked."
     },
     {
       "id": "P2-LST22-35",
@@ -4456,21 +4351,6 @@
       "note_en": "10 kap. 1 § makes förordningen (2006:1097) om statliga myndigheters betalningar och medelsförvaltning applicable where relevant. It was repealed on 31 March 2017 by förordningen (2017:170). The paragraph number captured by the scanner is the RFS provision itself; the reference is to the entire repealed ordinance."
     },
     {
-      "id": "P2-RFS-3",
-      "collection": "RFS",
-      "reg": "RFS 2016:6",
-      "provision": "2 kap. 21 §",
-      "words": "lagen (2006:128)",
-      "cited_act": "Lag (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter",
-      "repealed": "2019-04-01",
-      "repealed_by": "SFS 2019:109",
-      "class": "live",
-      "note_sv": "Bestämmelsen hänvisar till lagen (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter, som upphävdes den 1 april 2019 genom lagen (2019:109) med samma titel.",
-      "printed_doc": "RFS 2016:6",
-      "lean_module": "AgencyLaw.F.RFS",
-      "note_en": "2 kap. 21 § cites lagen (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter, repealed on 1 April 2019 by lagen (2019:109) of the same title."
-    },
-    {
       "id": "P2-RFS-4",
       "collection": "RFS",
       "reg": "RFS 2019:1",
@@ -4484,21 +4364,6 @@
       "printed_doc": "RFS 2022:2",
       "lean_module": "AgencyLaw.F.RFS",
       "note_en": "4 kap. 9 §, as amended by RFS 2022:2, cites förordningen (2007:1266) med instruktion för Försvarsmakten, repealed on 1 January 2025 and replaced by förordningen (2024:1333)."
-    },
-    {
-      "id": "P2-KVFS-2",
-      "collection": "KVFS",
-      "reg": "KVFS 2020:2",
-      "provision": "18 §",
-      "words": "40 a § lagen (1972:260)",
-      "cited_act": "Lag (1972:260) om internationellt samarbete rörande verkställighet av brottmålsdom",
-      "repealed": "2025-07-01",
-      "repealed_by": "SFS 2025:520",
-      "class": "live",
-      "note_sv": "18 § i lydelse enligt KVFS 2026:7 hänvisar alltjämt till 40 a § lagen (1972:260). Lagen upphävdes den 1 juli 2025; äldre bestämmelser kan fortfarande gälla enligt övergångsregler.",
-      "printed_doc": "KVFS 2026:7",
-      "lean_module": "AgencyLaw.F.KVFS",
-      "note_en": "18 §, as amended by KVFS 2026:7, still cites 40 a § lagen (1972:260) om internationellt samarbete rörande verkställighet av brottmålsdom. The act was repealed on 1 July 2025; older provisions may still apply under transitional rules."
     },
     {
       "id": "P2-FFS-12",
@@ -5056,21 +4921,6 @@
       "note_en": "1 § cites SFS 2006:817, repealed on 1 July 2022 by SFS 2022:795. Seed potato certification is a continuing activity. The repealing instrument contains no general redirect."
     },
     {
-      "id": "P2-SJVFS-57",
-      "collection": "SJVFS",
-      "reg": "SJVFS 1996:128",
-      "provision": "1 §",
-      "words": "förordningen (1991:914)",
-      "cited_act": "Förordning (1991:914) om avgifter på vissa jordbruksprodukter m.m.",
-      "repealed": "1995-01-01",
-      "repealed_by": "SFS 1994:1715",
-      "class": "legacy",
-      "note_sv": "I 1 § hänvisas till Förordning (1991:914) om avgifter på vissa jordbruksprodukter m.m., som upphörde att gälla 1995-01-01 genom 1994:1715. Äldre avgifts- och återbäringsordning enligt 1991:914.",
-      "printed_doc": "SJVFS 1996:128",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "1 § cites SFS 1991:914, repealed on 1 January 1995 by SFS 1994:1715. The rule belongs to the former agricultural levy and refund scheme."
-    },
-    {
       "id": "P2-SJVFS-58",
       "collection": "SJVFS",
       "reg": "SJVFS 1996:149",
@@ -5191,51 +5041,6 @@
       "note_en": "21 § cites SFS 1974:270, repealed on 1 January 1995 by SFS 1994:1717. Carcass classification is a continuing activity, but this reference is to an obsolete import control scheme."
     },
     {
-      "id": "P2-SJVFS-70",
-      "collection": "SJVFS",
-      "reg": "SJVFS 2000:71",
-      "provision": "1 §",
-      "words": "förordningen (1998:579)",
-      "cited_act": "Förordning (1998:579) om vissa stöd från EG:s strukturfonder",
-      "repealed": "2000-01-01",
-      "repealed_by": "SFS 1999:1424",
-      "class": "legacy",
-      "note_sv": "I 1 § hänvisas till Förordning (1998:579) om vissa stöd från EG:s strukturfonder, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet.",
-      "printed_doc": "SJVFS 2000:71",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "1 § cites SFS 1998:579, repealed on 1 January 2000 by SFS 1999:1424. The rule concerns an old EC structural-fund programme."
-    },
-    {
-      "id": "P2-SJVFS-71",
-      "collection": "SJVFS",
-      "reg": "SJVFS 2000:71",
-      "provision": "1 §",
-      "words": "förordningen (1995:1325)",
-      "cited_act": "Förordning (1995:1325) med instruktion för beslutsgrupper",
-      "repealed": "2000-01-01",
-      "repealed_by": "SFS 1999:1424",
-      "class": "legacy",
-      "note_sv": "I 1 § hänvisas till Förordning (1995:1325) med instruktion för beslutsgrupper, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet.",
-      "printed_doc": "SJVFS 2000:71",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "1 § cites SFS 1995:1325, repealed on 1 January 2000 by SFS 1999:1424. The rule concerns an old EC structural-fund programme."
-    },
-    {
-      "id": "P2-SJVFS-73",
-      "collection": "SJVFS",
-      "reg": "SJVFS 2000:71",
-      "provision": "1 §",
-      "words": "förordningen (1999:1424)",
-      "cited_act": "Förordning (1999:1424) om förvaltning av EG:s strukturfonder",
-      "repealed": "2007-03-01",
-      "repealed_by": "SFS 2007:14",
-      "class": "legacy",
-      "note_sv": "I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet.",
-      "printed_doc": "SJVFS 2000:71",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "1 § cites SFS 1999:1424, repealed on 1 March 2007 by SFS 2007:14. The rule concerns an old EC structural-fund programme."
-    },
-    {
       "id": "P2-SJVFS-74",
       "collection": "SJVFS",
       "reg": "SJVFS 2000:102",
@@ -5339,21 +5144,6 @@
       "printed_doc": "SJVFS 2020:17",
       "lean_module": "AgencyLaw.F.SJVFS",
       "note_en": "4 § cites SFS 1972:318, repealed on 1 July 2022 by SFS 2022:725. Seed marketing is a continuing activity."
-    },
-    {
-      "id": "P2-SJVFS-83",
-      "collection": "SJVFS",
-      "reg": "SJVFS 2002:92",
-      "provision": "2 §",
-      "words": "förordningen (1997:1336)",
-      "cited_act": "Förordning (1997:1336) om miljöstöd",
-      "repealed": "2000-07-01",
-      "repealed_by": "SFS 2000:577",
-      "class": "legacy",
-      "note_sv": "I 2 § hänvisas till Förordning (1997:1336) om miljöstöd, som upphörde att gälla 2000-07-01 genom 2000:577. Miljöstöd enligt den äldre stödordningen 1997:1336.",
-      "printed_doc": "SJVFS 2002:92",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "2 § cites SFS 1997:1336, repealed on 1 July 2000 by SFS 2000:577. The rule concerns an old environmental aid scheme."
     },
     {
       "id": "P2-SJVFS-84",
@@ -5684,21 +5474,6 @@
       "printed_doc": "SJVFS 2021:5",
       "lean_module": "AgencyLaw.F.SJVFS",
       "note_en": "8 § cites SFS 2001:453, repealed on 1 July 2025 by SFS 2025:400. The definition of day activity is in a continuing hygiene regulation."
-    },
-    {
-      "id": "P2-SJVFS-124",
-      "collection": "SJVFS",
-      "reg": "SJVFS 2015:40",
-      "provision": "1 §",
-      "words": "förordningen (2015:610)",
-      "cited_act": "Förordning (2015:610) om en särskild åtgärd för att stödja jordbrukare inom sektorn för animalieproduktion",
-      "repealed": "",
-      "repealed_by": "",
-      "class": "legacy",
-      "note_sv": "I 1 § hänvisas till Förordning (2015:610) om en särskild åtgärd för att stödja jordbrukare inom sektorn för animalieproduktion, som upphörde att gälla 2017-01-01. SJVFS 2016:10 återger hela lydelsen; tidsbegränsad stödordning för utbetalningar 2015 och 2016. Lean-katalogens time_limits.csv anger upphörande 2017-01-01, men avslutsklausulen saknas i lokala lagtexten.",
-      "printed_doc": "SJVFS 2016:10",
-      "lean_module": "AgencyLaw.F.SJVFS",
-      "note_en": "1 § cites SFS 2015:610. The ordinance expired on 1 January 2017. The rule concerns temporary support for payments made in 2015 and 2016. SJVFS 2016:10 reprinted the regulation."
     },
     {
       "id": "P2-SJVFS-125",

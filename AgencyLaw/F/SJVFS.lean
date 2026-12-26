@@ -5,7 +5,6 @@ import SweLaw.S.y1976
 import SweLaw.S.y1984
 import SweLaw.S.y1987
 import SweLaw.S.y1988
-import SweLaw.S.y1991
 import SweLaw.S.y1994
 import SweLaw.S.y1995
 import SweLaw.S.y1996
@@ -71,10 +70,6 @@ noncomputable def findings : List Finding := [
    ⟨"SJVFS", "SJVFS 1995:90", "1 §", "printed SJVFS 2020:9", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EVZYNSzY3SFBg667lPz9LGQBRS1M6JIm-juQhK3XhwdXAg?download=1"⟩,
    "förordningen (2006:817)", "2006:817",
    .actInactive SweLaw.S.y2006.cat 93 "sfs-2006-817", "I 1 § hänvisas till Förordning (2006:817) om växtskydd m.m., som upphörde att gälla 2022-07-01 genom 2022:795. Certifiering av utsädespotatis är en fortsatt reglerad verksamhet, omtryckt 2020."⟩,
-  ⟨"P2-SJVFS-57", .refToInactive,
-   ⟨"SJVFS", "SJVFS 1996:128", "1 §", "printed SJVFS 1996:128", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EQxD9ZPoratMplwx7_iefj8BI3pRDpN3AYO6RyIBRduoog?download=1"⟩,
-   "förordningen (1991:914)", "1991:914",
-   .actInactive SweLaw.S.y1991.cat 103 "sfs-1991-914", "I 1 § hänvisas till Förordning (1991:914) om avgifter på vissa jordbruksprodukter m.m., som upphörde att gälla 1995-01-01 genom 1994:1715. Äldre avgifts- och återbäringsordning enligt 1991:914."⟩,
   ⟨"P2-SJVFS-58", .refToInactive,
    ⟨"SJVFS", "SJVFS 1996:149", "1 §", "printed SJVFS 1996:149", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EZIIGuKsj4RNsYhbrJ3c3UcBHSFP6IanTm3iIEzK3Qy4IA?download=1"⟩,
    "förordningen (1994:1715)", "1994:1715",
@@ -107,18 +102,6 @@ noncomputable def findings : List Finding := [
    ⟨"SJVFS", "SJVFS 1998:127", "21 §", "printed SJVFS 2004:88", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EZvpRyn_CeFGskFkf7npFHwBNypbbZ7XNtwYKuJzVAGDLw?download=1"⟩,
    "kungörelsen (1974:270)", "1974:270",
    .actInactive SweLaw.S.y1974.cat 36 "sfs-1974-270", "I 21 § hänvisas till Kungörelse (1974:270) om kontroll vid införsel av livsmedel, som upphörde att gälla 1995-01-01 genom 1994:1717. Klassificering av slaktkroppar är en fortsatt reglerad verksamhet; den särskilda importkontrollhänvisningen är från en äldre ordning."⟩,
-  ⟨"P2-SJVFS-70", .refToInactive,
-   ⟨"SJVFS", "SJVFS 2000:71", "1 §", "printed SJVFS 2000:71", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EQkNp7jBRnVNkcJwhTgBZ8cB953IOiO06G66bGe3Hl-SfQ?download=1"⟩,
-   "förordningen (1998:579)", "1998:579",
-   .actInactive SweLaw.S.y1998.cat 78 "sfs-1998-579", "I 1 § hänvisas till Förordning (1998:579) om vissa stöd från EG:s strukturfonder, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet."⟩,
-  ⟨"P2-SJVFS-71", .refToInactive,
-   ⟨"SJVFS", "SJVFS 2000:71", "1 §", "printed SJVFS 2000:71", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EQkNp7jBRnVNkcJwhTgBZ8cB953IOiO06G66bGe3Hl-SfQ?download=1"⟩,
-   "förordningen (1995:1325)", "1995:1325",
-   .actInactive SweLaw.S.y1995.cat 167 "sfs-1995-1325", "I 1 § hänvisas till Förordning (1995:1325) med instruktion för beslutsgrupper, som upphörde att gälla 2000-01-01 genom 1999:1424. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet."⟩,
-  ⟨"P2-SJVFS-73", .refToInactive,
-   ⟨"SJVFS", "SJVFS 2000:71", "1 §", "printed SJVFS 2000:71", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EQkNp7jBRnVNkcJwhTgBZ8cB953IOiO06G66bGe3Hl-SfQ?download=1"⟩,
-   "förordningen (1999:1424)", "1999:1424",
-   .actInactive SweLaw.S.y1999.cat 171 "sfs-1999-1424", "I 1 § hänvisas till Förordning (1999:1424) om förvaltning av EG:s strukturfonder, som upphörde att gälla 2007-03-01 genom 2007:14. Äldre EG-strukturfondsprogram; bl.a. beslut och programdokument från 1990-talet."⟩,
   ⟨"P2-SJVFS-74", .refToInactive,
    ⟨"SJVFS", "SJVFS 2000:102", "1 §", "printed SJVFS 2002:13", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/Eb9zDkkFx4BIsKw04b34gzEBuTxrt2PysYPuXSNZgb09BQ?download=1"⟩,
    "förordningen (1999:1148)", "1999:1148",
@@ -147,10 +130,6 @@ noncomputable def findings : List Finding := [
    ⟨"SJVFS", "SJVFS 2002:49", "4 §", "printed SJVFS 2020:17", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/Ebp3pO3gYslFo8np6J25-D4BiVhHEhXxnsY0BZUyslxVWQ?download=1"⟩,
    "växtskyddslagen (1972:318)", "1972:318",
    .actInactive SweLaw.S.y1972.cat 27 "sfs-1972-318", "I 4 § hänvisas till Växtskyddslag (1972:318), som upphörde att gälla 2022-07-01 genom 2022:725. Saluföring av utsäde är en fortsatt reglerad verksamhet, omtryckt 2020."⟩,
-  ⟨"P2-SJVFS-83", .refToInactive,
-   ⟨"SJVFS", "SJVFS 2002:92", "2 §", "printed SJVFS 2002:92", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/ET3hhRg_rPhEmqkCc-ihHMwBoPAsYk6gOLI3seWAomCyxw?download=1"⟩,
-   "förordningen (1997:1336)", "1997:1336",
-   .actInactive SweLaw.S.y1997.cat 168 "sfs-1997-1336", "I 2 § hänvisas till Förordning (1997:1336) om miljöstöd, som upphörde att gälla 2000-07-01 genom 2000:577. Miljöstöd enligt den äldre stödordningen 1997:1336."⟩,
   ⟨"P2-SJVFS-84", .refToInactive,
    ⟨"SJVFS", "SJVFS 2002:92", "4 §", "printed SJVFS 2002:92", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/ET3hhRg_rPhEmqkCc-ihHMwBoPAsYk6gOLI3seWAomCyxw?download=1"⟩,
    "förordning (1995:702)", "1995:702",
@@ -239,10 +218,6 @@ noncomputable def findings : List Finding := [
    ⟨"SJVFS", "SJVFS 2013:14", "8 §", "printed SJVFS 2021:5", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EZRj9VD3YgVBs4cX3H-CF24BFChkeT_7YspcDPNTKCrpoA?download=1"⟩,
    "socialtjänstlagen (2001:453)", "2001:453",
    .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "I 8 § hänvisas till Socialtjänstlag (2001:453), som upphörde att gälla 2025-07-01 genom 2025:400. Fortsatta generella hygienföreskrifter; hänvisningen gäller dagverksamhet enligt socialtjänstlagen."⟩,
-  ⟨"P2-SJVFS-124", .refToInactive,
-   ⟨"SJVFS", "SJVFS 2015:40", "1 §", "printed SJVFS 2015:40; followed by SJVFS 2016:10", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/EUnfyZLSOnpCtKeJuU3jg34BCA2975QFmAkdczk3foppdg?download=1"⟩,
-   "förordningen (2015:610)", "2015:610",
-   .actInactive SweLaw.S.y2015.cat 93 "sfs-2015-610", "I 1 § hänvisas till Förordning (2015:610) om en särskild åtgärd för att stödja jordbrukare inom sektorn för animalieproduktion, som upphörde att gälla 2017-01-01. SJVFS 2016:10 återger hela lydelsen; tidsbegränsad stödordning för utbetalningar 2015 och 2016. Lean-katalogens time_limits.csv anger upphörande 2017-01-01, men avslutsklausulen saknas i lokala lagtexten."⟩,
   ⟨"P2-SJVFS-125", .refToInactive,
    ⟨"SJVFS", "SJVFS 2016:23", "18 §", "printed SJVFS 2020:34", "https://jvdoc.sharepoint.com/:b:/s/sjvfs/ESi8K5Oy9Z5IpQxVtfLCCYEBc5jtcF3w7tss9iJr7TJEQg?download=1"⟩,
    "förordningen (1987:1179)", "1987:1179",
@@ -276,6 +251,6 @@ noncomputable def findings : List Finding := [
 /-- Every finding in SJVFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 61 := by decide +kernel
+theorem count : findings.length = 55 := by decide +kernel
 
 end AgencyLaw.F.SJVFS

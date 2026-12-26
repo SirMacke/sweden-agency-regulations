@@ -17,10 +17,6 @@ noncomputable def findings : List Finding := [
    ⟨"RFS", "RFS 2016:4", "10 kap. 1 §", "printed base; listed amendments none", "https://data.riksdagen.se/fil/7ACE003E-6E18-4FE1-941C-5D629D2CAF62"⟩,
    "1 § Förordningen (2006:1097)", "2006:1097",
    .actInactive SweLaw.S.y2006.cat 135 "sfs-2006-1097", "Bestämmelsen anger att förordningen (2006:1097) om statliga myndigheters betalningar och medelsförvaltning ska gälla i tillämpliga delar. Den förordningen upphävdes den 31 mars 2017 genom förordningen (2017:170). Paragrafnumret i scannerträffen avser föreskriftens egen paragraf; hänvisningen gäller hela den upphävda förordningen."⟩,
-  ⟨"P2-RFS-3", .refToInactive,
-   ⟨"RFS", "RFS 2016:6", "2 kap. 21 §", "printed base; listed amendments none", "https://data.riksdagen.se/fil/6E2D9488-4511-4AA3-A312-2A1FAB5C118F"⟩,
-   "lagen (2006:128)", "2006:128",
-   .actInactive SweLaw.S.y2006.cat 16 "sfs-2006-128", "Bestämmelsen hänvisar till lagen (2006:128) om säkerhetsskydd i riksdagen och dess myndigheter, som upphävdes den 1 april 2019 genom lagen (2019:109) med samma titel."⟩,
   ⟨"P2-RFS-4", .refToInactive,
    ⟨"RFS", "RFS 2019:1", "4 kap. 9 §", "printed base; listed amendments 2021:6, 2022:2, 2024:3, 2026:6", "https://data.riksdagen.se/fil/A583A229-D8AA-4FF3-A776-A375D1BDD79B"⟩,
    "förordningen (2007:1266)", "2007:1266",
@@ -30,6 +26,6 @@ noncomputable def findings : List Finding := [
 /-- Every finding in RFS holds: the words cite the act, and the SFS structure proves the fault. -/
 theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
 
-theorem count : findings.length = 4 := by decide +kernel
+theorem count : findings.length = 3 := by decide +kernel
 
 end AgencyLaw.F.RFS

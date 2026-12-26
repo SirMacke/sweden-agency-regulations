@@ -192,6 +192,11 @@ hand will cost more than the scan itself.
    Max approved the site and the regrouped menu (Myndigheter, Kommuner, Så granskade vi) on 24 December; the
    preview is [here](review/site-2026-12-24-meny.png).
 
+33. **Correction, 26 December.** Rechecking the original wording, later amendments, time limits and duplicate
+    citations removed 15 agency and county entries and eight municipal entries. One more municipal entry
+    is a misprint. Four quotations changed. See `withdrawn_after_review` in the candidate export and the
+    [municipal correction log](../data/kommun/corrections_20261225.csv). Retired IDs stay reserved.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

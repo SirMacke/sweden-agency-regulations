@@ -200,7 +200,8 @@ def main():
                 "verification_status": status,
                 "verification_class": (v or {}).get("class", "") or (f or {}).get("class", ""),
                 "verification_provision": (v or {}).get("prov", "") or (f or {}).get("prov", ""),
-                "verification_note": (v or {}).get("note", "") or (f or {}).get("note", ""),
+                "verification_note": (f["note"] if status == "withdrawn_after_review" else
+                                      (v or {}).get("note", "") or (f or {}).get("note", "")),
                 "finding_id": f["id"] if f else "",
                 "print_check_id": pc["id"] if pc else "",
                 "print_check_found": pc["found"] if pc else "",

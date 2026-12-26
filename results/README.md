@@ -21,11 +21,11 @@ separate question of whether an operative provision refers to repealed law.
 
 ## Municipalities
 
-[municipal.csv](municipal.csv) lists 574 reviewed references by stable site ID. Filter `proof` for the
-557 proved or 17 unproved records. The `module` column identifies the Lean file, for example
+[municipal.csv](municipal.csv) lists 565 reviewed references by stable site ID. Filter `proof` for the
+549 proved or 16 unproved records. The `module` column identifies the Lean file, for example
 `AgencyLaw.Municipal.M1` is [M1.lean](../AgencyLaw/Municipal/M1.lean). The file includes the source URL,
 PDF hash, reviewed quote and physical page. For Trosa B4-212, `page` is the numbered occurrence on page 3
-and `site_pages` preserves the original reference on page 11. The 88 misprints remain separate.
+and `site_pages` preserves the original reference on page 11. The 89 misprints remain separate.
 
 See [the review](../docs/municipal-summary.md) and [build instructions](../REPRODUCE.md#municipal-site).
 

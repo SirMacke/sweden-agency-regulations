@@ -546,7 +546,7 @@
         municipalFold: "Visa färre kommuner",
         municipalMissing: "Källtext saknas",
         municipalIntro: "I avfalls- och ordningsföreskrifterna hittade vi {live} inaktuella hänvisningar och {typos} felskrivna SFS-nummer. Resultaten har granskats två gånger och räknas separat från de statliga fynden.",
-        municipalLimit: "Noll fynd gäller bara granskade texter. Lean har verifierat 557 av 574 fynd. De 17 som saknar bevis är markerade.",
+        municipalLimit: "Noll gäller granskade texter. {proved} av {total} fynd har Lean-bevis.",
         municipalKind: "Visa",
         municipalAll: "Alla kommuner",
         municipalSearch: "Kommun, län eller SFS-nummer",
@@ -702,7 +702,7 @@
         municipalFold: "Show fewer municipalities",
         municipalMissing: "No source text",
         municipalIntro: "A review of waste and local public order regulations found {live} outdated references and {typos} misprinted SFS numbers. These results passed a second review and are counted separately from agency findings.",
-        municipalLimit: "A count of zero applies only to the material reviewed. Lean verified 557 of 574 findings. The 17 without proofs are marked.",
+        municipalLimit: "Zero covers only the texts reviewed. Lean verified {proved} of {total} findings.",
         municipalKind: "Show",
         municipalAll: "All municipalities",
         municipalSearch: "Municipality, county or SFS number",
@@ -1488,7 +1488,8 @@
       const coverage = t("municipalCoverage", {total, covered: total - missing.length,
         missing: missing.map(m => m.name).join(", ")});
       $("municipal-key").textContent = coverage + " " + t(relabelMap ? "municipalZero" : "municipalKey");
-      $("municipal-limit").textContent = coverage + " " + t("municipalLimit");
+      $("municipal-limit").textContent = coverage + " " + t("municipalLimit", {
+        proved: live - D.municipal.records.filter(r => r.unproved).length, total: live});
       $("municipal-toggle").textContent = t($("municipal-grid").classList.contains("folded")
         ? "municipalExpand" : "municipalFold", {total});
       $("municipal-intro").textContent = t("municipalIntro", {live, typos});

@@ -102,4 +102,4 @@ i beslutet och vilket nummer spelförordningen har.
   paragrafens lydelse. Vi saknade originaltrycket av SFS 2013:946.
 - **Granskning.** Två AI-granskare har läst varje fall. Minst en har kontrollerat den tryckta sidan
   som bild. Ingen jurist har granskat bedömningarna. De saknar formella bevis i Lean och redovisas
-  separat från [pilotens 429 hänvisningar till upphävd lag](../RAPPORT.md) och kommunresultaten.
+  separat från [pilotens 414 hänvisningar till upphävd lag](../RAPPORT.md) och kommunresultaten.

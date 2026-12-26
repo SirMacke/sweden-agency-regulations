@@ -19,24 +19,24 @@ cover the agency and county-board audit of references to repealed law. The two u
 powers in **27 decisions** (22 central and five county). A citation error alone cannot establish that the
 issuer lacked authority. **Two fisheries references** were correct when issued, but the EU articles
 changed on 10 January 2026. These [reviewed observations](results/reviewed-citations.csv) have no Lean
-proofs and are outside the 429 findings in the main register.
+proofs and are outside the 414 findings in the main register.
 
 ## Municipal proofs (22 December 2026)
 
 The separate audit of local waste and public-order regulations has obtained source text from **289 of 290 municipalities**
-(Karlstad is missing). Independent second review has confirmed **574 live references** and **88 misprints**; another
+(Karlstad is missing). Independent second review has confirmed **565 live references** and **89 misprints**; another
 **1,029 candidates remain held**. The [municipal section](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-shows the reviewed results separately. Lean checks 398 references to repealed acts or ordinances and 159 to missing sections.
-The [municipal register](results/municipal.csv) marks 17 as unproved because the quotation leaves the edition
+shows the reviewed results separately. Lean checks 391 references to repealed acts or ordinances and 158 to missing sections.
+The [municipal register](results/municipal.csv) marks 16 as unproved because the quotation leaves the edition
 uncertain. All municipal results are excluded from the agency and county totals below. See [municipal audit summary](docs/municipal-summary.md).
 
 ## Summary
 
-- **429 references to SFS law that is no longer in force**, in 264 regulations. Each was checked against the current
+- **414 references to SFS law that is no longer in force**, in 258 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **279 are in provisions that still apply** (180 regulations). These are editorial errors that the agency can fix
+  - **270 are in provisions that still apply** (177 regulations). These are editorial errors that the agency can fix
     at its next amendment.
-  - **150 are in regulations that serve a scheme or act that has ended** (84 regulations). Here the question is
+  - **144 are in regulations that serve a scheme or act that has ended** (81 regulations). Here the question is
     rather whether the regulation is still needed.
 - **50 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
@@ -359,8 +359,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 429 published findings were therefore checked against the printed PDF. No published Phase 2 finding was
-withdrawn. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
+All 414 published findings were therefore checked against the printed PDF. The initial print check withdrew no Phase 2 findings. A later review withdrew 15 on other grounds. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
   cited acts appeared in quoted statute text or explanatory information, not in the agency's own rules.
@@ -394,7 +393,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (429 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (414 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

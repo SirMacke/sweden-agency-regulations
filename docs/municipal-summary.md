@@ -1,5 +1,7 @@
 # Municipal audit — first-pass coverage and completed independent reviews (2026-12-11)
 
+This is the original batch report. For corrected counts and proof status see the [current register](../results/README.md).
+
 **This review is not a legal opinion.** The initial batches covered all 290 municipalities and
 276 yielded at least one source document. The 782 examined files include adopted text, candidate editions held for
 currency, annexes and some HTML; they are not a count of distinct current normative instruments. All M0–M10
