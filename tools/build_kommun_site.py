@@ -20,7 +20,7 @@ LISTS = {"M5-8", "M5-15", "M5-70", "M5-71", "M5-72", "M6-5", "M6-93",
 # checks this display list against the evidence before emitting proofs.
 WITHOUT_PROOF = {
     "M5-76", "M5-83", "M5-84", "M5-86", "M5-87", "M6-193", "M6-194", "M6-272", "M7-133",
-    "M7-184", "M7-212", "M8-167", "M8-210", "M8-230", "M9-86", "M9-144", "M9-174",
+    "M7-184", "M8-167", "M8-210", "M8-230", "M9-86", "M9-144", "M9-174",
 }
 QUALIFIED = {"new_key_qualified", "newly_qualified", "superseded_prior_edition_newly_qualified"}
 
@@ -107,7 +107,35 @@ def intended(batch, p):
     return "1994:1236" if p["cited_sfs"] == "1994:208" else ver["replaced_by"]
 
 
+def apply_corrections(rows, evidence):
+    """Apply the December recheck after assigning IDs, preserving the original numbering."""
+    edits = indexed(read_csv(DATA / "corrections_20261225.csv"), "id")
+    kept = []
+    for row in rows:
+        edit = edits.pop(row["id"], None)
+        if edit:
+            vid = row["verdict_id"]
+            batch, v, p = evidence[vid]
+            require(vid == edit["verdict_id"] and p["sha256"] == edit["sha256"]
+                    and p["page"] == edit["page"], row["id"])
+            if edit["settled"] == "fix_quote":
+                require(edit["quote"] and row["cited_sfs"] in edit["quote"], vid)
+                evidence[vid] = batch, v, dict(p, corrected_quote=edit["quote"])
+            else:
+                del evidence[vid]
+                if edit["settled"] == "remove":
+                    continue
+                require(edit["settled"] == "to_misprint" and row["id"] == "K-2480-1", vid)
+                row.pop("title")
+                row.update(printed="2020:614, 2 kap. 41 §", intended="2020:614, 3 kap. 41 §")
+        kept.append(row)
+    require(not edits, "Unmatched December corrections")
+    return kept
+
+
 def build(laws_path, *, evidence=None):
+    if evidence is None:
+        evidence = {}
     laws = indexed(read_csv(laws_path), "sfs")
     registry = read_csv(ROOT / "docs/collections/kommuner.csv")
     indexed(registry, "kommunkod")
@@ -170,13 +198,15 @@ def build(laws_path, *, evidence=None):
             k = (code, reg, sfs, chapter, section)
             require(k not in published, f"Repeated public key {k}")
             published[k] = row
-            if evidence is not None and not typo:
+            if not typo:
                 evidence[vid] = (b, v, p)
 
     rows = list(published.values())
     indexed(rows, "id")
     indexed(rows, "verdict_id")
     require(len(rows) == 662 and sum("intended" in r for r in rows) == 88, "Expected 574 findings and 88 typos")
+    rows = apply_corrections(rows, evidence)
+    require(len(rows) == 654 and len(evidence) == 565, "December correction counts differ")
     return {"municipalities": list(places.values()), "records": rows}
 
 

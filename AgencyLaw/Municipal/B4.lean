@@ -1,8 +1,6 @@
 import AgencyLaw.Municipal.Check
 import SweLaw.S.y1971
 import SweLaw.S.y1990
-import SweLaw.S.y1994
-import SweLaw.S.y2007
 import SweLaw.S.y2011
 import SweLaw.S.y2014
 import SweLaw.S.y2018
@@ -17,10 +15,6 @@ noncomputable def findings : List Claim := [
     ⟨"1382", "Falkenberg / avfall", "PDF 3", "SHA256 9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937", "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun"⟩,
     "avfallsförordningen (2011:927)", "2011:927",
     .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "B4-003"⟩, ""⟩,
-  ⟨⟨"K-1382-3", .refToInactive,
-    ⟨"1382", "Falkenberg / avfall", "PDF 3", "SHA256 9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937", "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "B4-004"⟩, ""⟩,
   ⟨⟨"K-1382-4", .refToInactive,
     ⟨"1382", "Falkenberg / avfall", "PDF 3", "SHA256 9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937", "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -31,7 +25,7 @@ noncomputable def findings : List Claim := [
     .actInactive SweLaw.S.y2014.cat 111 "sfs-2014-1075", "B4-011"⟩, ""⟩,
   ⟨⟨"K-1466-2", .refToInactive,
     ⟨"1466", "Herrljunga / avfall", "PDF 18", "SHA256 81d1e2ea60611538415b1e41a093f931574e54ab0a87d731fd965263a4a92068", "https://herrljunga.se/download/18.1293553a19030ad84521268/1741081022475/F%C3%B6reskrift%20f%C3%B6r%20renh%C3%A5llning.pdf"⟩,
-    "2018:1462)", "2018:1462",
+    "förordningen (2018:1462)", "2018:1462",
     .actInactive SweLaw.S.y2018.cat 129 "sfs-2018-1462", "B4-012"⟩, ""⟩,
   ⟨⟨"K-1267-1", .refToInactive,
     ⟨"1267", "Höör / avfall", "PDF 3", "SHA256 3238cd201734f986b6917e6c959b2a5227a2284fe99997173750d3ecd16265bd", "https://www.hoor.se/app/uploads/avfallsforeskrifter-for-eslov-hoor-och-horby-kommuner-ink-bilagor-2.pdf"⟩,
@@ -117,18 +111,6 @@ noncomputable def findings : List Claim := [
     ⟨"1435", "Tanum / avfall", "PDF 7", "SHA256 c79da65b0d9d1191002d5a772bda796518760da7aa81fd0cd2e24df62f73e943", "https://www.rambo.se/wp-content/uploads/2023/04/Avfallsforeskrifter-for-Tanums-kommun.pdf"⟩,
     "3 kap. 4 a § avfallsförordningen (2020:614)", "2020:614",
     .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:4a", "B4-145"⟩, "3 kap. 4 a §"⟩,
-  ⟨⟨"K-1498-1", .refToInactive,
-    ⟨"1498", "Tidaholm / avfall", "PDF 22", "SHA256 a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421", "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf"⟩,
-    "förordning (1994:1236)", "1994:1236",
-    .actInactive SweLaw.S.y1994.cat 188 "sfs-1994-1236", "B4-148"⟩, ""⟩,
-  ⟨⟨"K-1498-2", .refToInactive,
-    ⟨"1498", "Tidaholm / avfall", "PDF 22", "SHA256 a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421", "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf"⟩,
-    "förordningen (2007:185)", "2007:185",
-    .actInactive SweLaw.S.y2007.cat 30 "sfs-2007-185", "B4-153"⟩, ""⟩,
-  ⟨⟨"K-1498-3", .refToInactive,
-    ⟨"1498", "Tidaholm / avfall", "PDF 13", "SHA256 a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421", "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf"⟩,
-    "förordningen (2014:1075)", "2014:1075",
-    .actInactive SweLaw.S.y2014.cat 111 "sfs-2014-1075", "B4-154"⟩, ""⟩,
   ⟨⟨"K-1498-4", .danglingRef,
     ⟨"1498", "Tidaholm / avfall", "PDF 4", "SHA256 a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421", "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf"⟩,
     "3 kap. 11 a § avfallsförordningen (2020:614)", "2020:614",
@@ -156,6 +138,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 35 := by decide +kernel
+theorem count : findings.length = 31 := by decide +kernel
 
 end AgencyLaw.Municipal.B4

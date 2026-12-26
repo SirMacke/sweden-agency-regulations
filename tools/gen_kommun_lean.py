@@ -140,7 +140,7 @@ def generate(laws, index):
             other = evidence["M6-14"][2]
             require((other["sha256"], other["page"]) == (digest, p["page"]), vid)
             printed = other["printed_quote"]
-        printed = printed.replace("\ufffe", "")
+        printed = p.get("corrected_quote", printed).replace("\ufffe", "")
         context = contexts.get(digest)
         require(not context or context["municipality"] == p["municipality"], vid)
         words, pages, token, basis = citation(r, printed, context)
@@ -160,7 +160,7 @@ def generate(laws, index):
                          module=f"AgencyLaw.Municipal.{batch}" if token else "", basis=basis,
                          token=token, section_marker=marker, quote=words, page=pages,
                          site_pages=";".join(map(str, r["pages"])), url=r["url"], sha256=digest))
-    require(len(rows) == len(evidence) == 574, "Unexpected review size")
+    require(len(rows) == len(evidence) == 565, "Unexpected review size")
     for batch, claims in groups.items():
         (OUT / f"{batch}.lean").write_text(module(batch, claims, modules[batch]), encoding="utf-8")
     imports = ["Test", *groups]

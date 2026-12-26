@@ -2029,7 +2029,8 @@
       "pages": [
         15
       ],
-      "title": "Avfallsförordning (2020:614)"
+      "printed": "2020:614, 2 kap. 41 §",
+      "intended": "2020:614, 3 kap. 41 §"
     },
     {
       "id": "M0-22",
@@ -2087,22 +2088,6 @@
       ],
       "title": "Förordning (2014:1075) om producentansvar för elutrustning",
       "repealed": "2023-01-01"
-    },
-    {
-      "id": "K-2506-1",
-      "verdict_id": "M0-32",
-      "kommunkod": "2506",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "",
-      "url": "https://arjeplog.se/wp-content/uploads/se/2024/11/renhallningsforeskrifter-arjeplog-2016-med-bilagor.pdf",
-      "pages": [
-        2
-      ],
-      "text_layer": true,
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
     },
     {
       "id": "K-0162-1",
@@ -8868,22 +8853,6 @@
       "title": "Avfallsförordning (2020:614)"
     },
     {
-      "id": "K-1862-1",
-      "verdict_id": "M7-212",
-      "kommunkod": "1862",
-      "reg": "avfall",
-      "cited_sfs": "2014:1075",
-      "chapter": "",
-      "section": "13",
-      "url": "https://degerfors.se/download/18.7c242fc01882e12134adf8/1687421622842/F%C3%B6reskrifter%20om%20avfallshantering%202023-07-01.pdf",
-      "pages": [
-        3
-      ],
-      "unproved": true,
-      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
-      "repealed": "2023-01-01"
-    },
-    {
       "id": "K-1781-1",
       "verdict_id": "M7-213",
       "kommunkod": "1781",
@@ -10876,36 +10845,6 @@
       "intended": "1990:1183"
     },
     {
-      "id": "K-2584-3",
-      "verdict_id": "M10-246",
-      "kommunkod": "2584",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "74",
-      "url": "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf",
-      "pages": [
-        3
-      ],
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
-    },
-    {
-      "id": "K-2584-4",
-      "verdict_id": "M10-248",
-      "kommunkod": "2584",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "75",
-      "url": "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf",
-      "pages": [
-        3
-      ],
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
-    },
-    {
       "id": "K-1382-2",
       "verdict_id": "B4-003",
       "kommunkod": "1382",
@@ -10913,22 +10852,6 @@
       "cited_sfs": "2011:927",
       "chapter": "",
       "section": "74",
-      "url": "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun",
-      "pages": [
-        3
-      ],
-      "text_layer": true,
-      "title": "Avfallsförordning (2011:927)",
-      "repealed": "2020-08-01"
-    },
-    {
-      "id": "K-1382-3",
-      "verdict_id": "B4-004",
-      "kommunkod": "1382",
-      "reg": "avfall",
-      "cited_sfs": "2011:927",
-      "chapter": "",
-      "section": "75",
       "url": "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun",
       "pages": [
         3
@@ -11344,54 +11267,6 @@
       ],
       "text_layer": true,
       "title": "Avfallsförordning (2020:614)"
-    },
-    {
-      "id": "K-1498-1",
-      "verdict_id": "B4-148",
-      "kommunkod": "1498",
-      "reg": "avfall",
-      "cited_sfs": "1994:1236",
-      "chapter": "",
-      "section": "",
-      "url": "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf",
-      "pages": [
-        22
-      ],
-      "text_layer": true,
-      "title": "Förordning (1994:1236) om producentansvar för däck",
-      "repealed": "2024-01-01"
-    },
-    {
-      "id": "K-1498-2",
-      "verdict_id": "B4-153",
-      "kommunkod": "1498",
-      "reg": "avfall",
-      "cited_sfs": "2007:185",
-      "chapter": "",
-      "section": "",
-      "url": "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf",
-      "pages": [
-        22
-      ],
-      "text_layer": true,
-      "title": "Förordning (2007:185) om producentansvar för bilar",
-      "repealed": "2023-05-01"
-    },
-    {
-      "id": "K-1498-3",
-      "verdict_id": "B4-154",
-      "kommunkod": "1498",
-      "reg": "avfall",
-      "cited_sfs": "2014:1075",
-      "chapter": "",
-      "section": "13",
-      "url": "https://www.tidaholm.se/download/18.62781dad19ed4661eae7c82/1781733870942/Avfallsf%C3%B6reskrifter.pdf",
-      "pages": [
-        13
-      ],
-      "text_layer": true,
-      "title": "Förordning (2014:1075) om producentansvar för elutrustning",
-      "repealed": "2023-01-01"
     },
     {
       "id": "B4-155",

@@ -74,10 +74,6 @@ noncomputable def findings : List Claim := [
     ⟨"0180", "Stockholm / avfall", "PDF 2", "SHA256 ef42afdbc8402891d15dc8eb9516e608584442d73ce347494b6accfad9d42aa0", "https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/styrdokument/kommunal-forfattningssamling/kfs-2026-12-foreskrifter-for-avfallshantering-for-stockholms-stad.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
     .actInactive SweLaw.S.y2014.cat 111 "sfs-2014-1075", "M0-19"⟩, ""⟩,
-  ⟨⟨"K-2480-1", .danglingRef,
-    ⟨"2480", "Umeå / avfall", "PDF 15", "SHA256 40f79af16ca0b9a2a7d8d5bf5e3a4828589cd7427310fb9b5ccd7c4297a99792", "https://www.umea.se/download/18.4d7873bf1a17610f88d46833/1793796617955/Beslutade%20avfallsf%C3%B6reskrifter.pdf"⟩,
-    "2 kap. 41 § Avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "2:41", "M0-21"⟩, "2 kap. 41 §"⟩,
   ⟨⟨"K-0512-1", .danglingRef,
     ⟨"0512", "Ydre / avfall", "PDF 5", "SHA256 4f8ad4ffbb21b019269dd8aa59b07a85de99a884c9f4f68a1bbe2bd1b6afeaaf", "https://www.ydre.se/download/18.29a12e5819ed466c2af9880/1782736532980/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20Ydre%20kommun%20fastst%C3%A4llda%202026-06-15.pdf"⟩,
     "3 kap. 4 a § avfallsförordningen (2020:614)", "2020:614",
@@ -93,6 +89,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 19 := by decide +kernel
+theorem count : findings.length = 18 := by decide +kernel
 
 end AgencyLaw.Municipal.M0

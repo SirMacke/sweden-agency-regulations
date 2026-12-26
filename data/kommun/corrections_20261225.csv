@@ -1,0 +1,14 @@
+id,verdict_id,settled,sha256,page,quote,reason
+K-1862-1,M7-212,remove,87641191fa63f7e362cc365a8afc99123dfe6fbaee090503a802442ab42f9005,3,,"The text prints no SFS number, and the ordinance in force has the same title. That 2014:1075 is meant can only be inferred."
+K-2584-3,M10-246,remove,d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef,3,,Repeats a reference in the same provision that is already listed as K-2584-1.
+K-2584-4,M10-248,remove,d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef,3,,Repeats a reference in the same provision that is already listed as K-2584-1.
+K-1382-3,B4-004,remove,9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937,3,,Repeats a reference in the same provision that is already listed as K-1382-2.
+K-1498-1,B4-148,remove,a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421,22,,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-1498-2,B4-153,remove,a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421,22,,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-1498-3,B4-154,remove,a090d24798c78f84eae1a4cc82faabd87e320c8c3d4ee1973196ede456129421,13,,"2 § gives terms the meaning of ""de vid var tid gällande definitioner"". The rules may themselves point to the current law, so the finding is not certain."
+K-2506-1,M0-32,remove,11c459a718616ead74e74a9bf2c6a0aa3eaf86cc9f7372de5c6dc402c82ddbc2,2,,"The start date is printed ""xxxx-xx-xx"" and no adoption is shown. Can return if the council decision is found."
+K-2480-1,M0-21,to_misprint,40f79af16ca0b9a2a7d8d5bf5e3a4828589cd7427310fb9b5ccd7c4297a99792,15,,2 kap. 41 § never existed; the same sentence cites 3 kap. 41 §.
+K-0139-3,M1-65,fix_quote,237e88e52235e161930e2ff7a241c5428305baaa8589357066546c11dd8645c6,3,bestämmelserna i livsmedelslagen (1971:511),"The reference is outdated, but the quote must be corrected to match the print."
+K-0139-4,M1-66,fix_quote,237e88e52235e161930e2ff7a241c5428305baaa8589357066546c11dd8645c6,3,livsmedelsförordningen (1971:807) samt föreskrifter meddelade med stöd av dessa,"The reference is outdated, but the quote must be corrected to match the print."
+K-0563-1,M2-107,fix_quote,05b02f90c25b7e5565e3926120551597082b963795d7541bd56a7ba0888cab0a,2,enligt 2 lagen (1990:1183) om tillfällig försäljning,"The reference is outdated, but the quote must be corrected to match the print."
+K-1466-2,B4-012,fix_quote,81d1e2ea60611538415b1e41a093f931574e54ab0a87d731fd965263a4a92068,18,I enlighet med definitionen av förpackning i förordningen (2018:1462) om producentansvar för förpackningar.,"The reference is outdated, but the quote must be corrected to match the print."

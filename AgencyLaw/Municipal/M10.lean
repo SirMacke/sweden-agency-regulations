@@ -190,18 +190,10 @@ noncomputable def findings : List Claim := [
   ⟨⟨"K-2462-1", .refToInactive,
     ⟨"2462", "Vilhelmina / avfall", "PDF 4", "SHA256 21f937afac58a029dbfd3f1328b4d6633401b0afda99727c9e94855e16815c8f", "https://vilhelmina.se/media/j55f0jrg/f%C3%B6reskrifter-om-avfallshantering-f%C3%B6r-vilhelmina-kommun-antagen-2025-12-08.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
-    .actInactive SweLaw.S.y2014.cat 111 "sfs-2014-1075", "M10-96"⟩, ""⟩,
-  ⟨⟨"K-2584-3", .refToInactive,
-    ⟨"2584", "Kiruna / avfall", "PDF 3", "SHA256 d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef", "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M10-246"⟩, ""⟩,
-  ⟨⟨"K-2584-4", .refToInactive,
-    ⟨"2584", "Kiruna / avfall", "PDF 3", "SHA256 d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef", "https://kiruna.se/download/18.22bd3f5d17597b58e4e486/1604915768873/foreskrifter-for-avfallshantering-i-kiruna-kommun.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M10-248"⟩, ""⟩
+    .actInactive SweLaw.S.y2014.cat 111 "sfs-2014-1075", "M10-96"⟩, ""⟩
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 46 := by decide +kernel
+theorem count : findings.length = 44 := by decide +kernel
 
 end AgencyLaw.Municipal.M10

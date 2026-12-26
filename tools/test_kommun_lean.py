@@ -15,8 +15,8 @@ class MunicipalRelease(unittest.TestCase):
             rows = list(csv.DictReader(f))
         records = json.loads((ROOT / "site/data/kommuner.json").read_text())["records"]
         live = {r["id"]: r for r in records if "intended" not in r}
-        self.assertEqual(len(records) - len(live), 88)
-        self.assertEqual(len(live), 574)
+        self.assertEqual(len(records) - len(live), 89)
+        self.assertEqual(len(live), 565)
         self.assertCountEqual([r["id"] for r in rows], list(live))
         expected = Counter()
         for r in rows:
@@ -36,8 +36,8 @@ class MunicipalRelease(unittest.TestCase):
             else:
                 self.assertFalse(r["module"] or r["token"])
         self.assertEqual(Counter((r["proof"], bool(r["missing_section"])) for r in rows),
-                         {("proved", False): 398, ("proved", True): 159,
-                          ("unproved", False): 2, ("unproved", True): 15})
+                         {("proved", False): 391, ("proved", True): 158,
+                          ("unproved", False): 1, ("unproved", True): 15})
         actual = Counter()
         self.assertIn("import AgencyLaw.Municipal\n", (ROOT / "AgencyLaw.lean").read_text())
         for line in (ROOT / "AgencyLaw/Municipal.lean").read_text().splitlines():
