@@ -61,17 +61,30 @@ def check(code, sources):
     assert len(found) == len(combined) == int(checked["regs_checked"])
     gaps_file = src / "unresolved.csv"
     gaps = {r["reg"] for r in read(gaps_file)} if gaps_file.exists() else set()
-    assert not gaps & found and len(gaps | found) == int(checked["in_force"])
+    # The frozen follow-up predates December 25. Some of its gaps were
+    # subsequently filled by reading the register copies of these decisions.
+    recovered = {r["reg"] for r in combined if r["version_note"].startswith("Eftergranskning 2026-12-25.")}
+    assert gaps & found == recovered and len(gaps | found) == int(checked["in_force"])
     citations = read(replay / "citations.csv")
     candidates = read(replay / "candidates.csv")
     assert (len(gaps | found), len(regs), len(citations), len(candidates)) == EXPECTED[code]
+    # Late print readings for the same bases are additional to the original scan.
+    followup = set()
     for path, rows in [(archive.with_suffix(".csv"), citations),
                        (verified.with_name(coll + "-candidates.csv"), candidates)]:
         previous = [r for r in read(path) if r["reg"] in regs]
+        additions = [r for r in previous if r["version_note"].startswith("Eftergranskning 2026-12-25.")]
+        previous = [r for r in previous if r not in additions]
+        if additions:
+            assert all(r["text_kind"] == "printed" and r["cited_sfs"] == "1961:568" for r in additions)
+            if followup:
+                assert followup == set(map(key, additions))
+            followup = set(map(key, additions))
         # Older tables omit the optional title-match field when empty.
         assert [{"best_match": ""} | r for r in previous] == rows, path
     decisions = [r for r in read(verified.with_suffix(".csv")) if r["reg"] in regs]
-    assert keys(candidates) == keys(decisions), coll
+    assert keys(candidates) + Counter(followup) == keys(decisions), coll
+    decisions = [r for r in decisions if key(r) not in followup]
     if code == "01":
         check_reviews(decisions)
     if sources:

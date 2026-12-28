@@ -24,10 +24,11 @@ def reviewed_citations():
     rows = read_csv("results/reviewed-citations.csv")
     expected = {f"B{i:02}": "bemyndigande" for i in range(1, 28)}
     expected.update({"F01": "eu_artikel", "F02": "eu_artikel"})
+    expected.update({f"EU-{n:02}": "eu_upphavd" for n in [*range(1, 11), 13]})
     if len(rows) != len(expected) or {r["id"]: r["category"] for r in rows} != expected:
         raise ValueError("Unexpected reviewed citation IDs or categories")
     for row in rows:
-        if (row["lean_proof"] != "no" or row["reviewed"] != "2026-12-24"
+        if (row["lean_proof"] != "no" or row["reviewed"] != ("2026-12-25" if row["category"] == "eu_upphavd" else "2026-12-24")
                 or not re.fullmatch(r"[1-9][0-9]*", row["page"])
                 or not re.fullmatch(r"[0-9a-f]{64}", row["sha256"])
                 or not all(row[k].startswith("https://") for k in ("source_url", "comparison_url"))

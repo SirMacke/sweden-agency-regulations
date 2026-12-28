@@ -16,4 +16,30 @@ example : (Claim.mk (mk "1990: 1" "1990: 1" (.actInactive cat 1 "sfs-1990-1")) "
 example : (Claim.mk (mk "1990:2" "1990:2" (.actInactive cat 1 "sfs-1990-1")) "").ok = false := by decide +kernel
 example : actKey "1971.511" = "sfs-1971-511".toList := by decide +kernel
 
+def title : FutureClaim :=
+  ⟨"test", site, "4 kap. 8 § avfallsförordningen", "avfallsförordningen", "4 kap. 8 §", ""⟩
+
+example : title.ok = true := by decide +kernel
+example : ({ title with marker := "4 kap. 9 §" } : FutureClaim).ok = false := by decide +kernel
+example : ({ title with cites := "2020:614" } : FutureClaim).ok = false := by decide +kernel
+
+def future : FutureWording :=
+  ⟨⟨[⟨"sfs-2020-614", .inForce, 2020, [⟨"4:8", .inForce, []⟩]⟩],
+    0, "sfs-2020-614", some 0, "4:8", "", none⟩,
+    "2020/614/kap-4/8.md", "8 § /Träder i kraft I:2028-01-01/", 20261028, 20280101⟩
+
+example : future.ok = true := by decide +kernel
+example : ({ future with snapshot := 20280101 } : FutureWording).ok = false := by decide +kernel
+example : ({ future with heading := "8 § /Träder i kraft I:2027-01-01/" } : FutureWording).ok = false := by decide +kernel
+example : ({ future with loc := { future.loc with art := "4:9" } } : FutureWording).ok = false := by decide +kernel
+
+def paired : ContextClaim :=
+  ⟨⟨mk "avfallsförordningen (2011:927)" "2011:927"
+      (.actInactive [⟨"sfs-2011-927", .repealed, 2011, []⟩] 0 "sfs-2011-927"), ""⟩,
+    "enligt 24 § Avfallsförordningen", "24 § Avfallsförordningen"⟩
+
+example : paired.ok = true := by decide +kernel
+example : ({ paired with marker := "12 § Avfallsförordningen" } : ContextClaim).ok = false := by decide +kernel
+example : ({ paired with anchor := missing } : ContextClaim).ok = false := by decide +kernel
+
 end AgencyLaw.Municipal.Test

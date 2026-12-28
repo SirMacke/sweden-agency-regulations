@@ -1,0 +1,25 @@
+id,verdict_id,sha256,status,provision,page,quote
+K-0684-1,M3-106,43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302,basis_clause,,4,"3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)"
+K-0685-2,M3-118,43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302,basis_clause,,4,"3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)"
+K-0760-1,M3-114,43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302,basis_clause,,4,"3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)"
+K-0880-2,M3-90,43aad983080f09e90b35d0c717dba7183f6528b0e3a4d7b74de7b39db62aa302,basis_clause,,4,"3 kap. 1e § och 9 kap. 1,2 och 3 §§ avfallsförordningen (2020:614)"
+K-0885-2,M4-59,d6475f7f8c13a2780f4182a45cdb8dcaa4c9842614338c76708cf0e76fa02190,basis_clause,,3,"3 kap. 1 e § och 9 kap. 1–2 §§, avfallsförordningen (2020:614)"
+K-1060-3,M4-65,5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0,basis_clause,,9,3 kap 1 e § avfallsförordning (2020:614)
+K-1261-1,M4-61,c038710dfe1f0f21056084b6ceaeed4f88cc38a5f90f0b92a5cfd31036efb4ae,basis_clause,,12,3 kap 1e § avfallsförordningen (2020:614)
+K-1262-1,M4-63,41bb2579339b882309f1be316c8ab3705a22842707491e2e222d19f576d95246,basis_clause,,10,3 kap 1e § avfallsförordningen (2020:614)
+K-1263-1,M4-70,5e57bc19cc7fe214434e2d669a0be150b2ffb5e6f5b573f792f6e66ff155cdec,basis_clause,,10,3 kap 1e § avfallsförordningen (2020:614)
+K-1264-1,M4-69,a4920d19e96528d4daee358742144adcf607302e64031f8bb94358ec457320fb,basis_clause,,9,3 kap 1 e § avfallsförordningen (2020:614)
+K-1265-1,M4-68,1c9276946b2eafabb8dcf385a60c1ae893ef7889f2dacd5350a90d0fb1dbd05b,basis_clause,,9,3 kap 1e § avfallsförordningen (2020:614)
+K-1293-1,M5-17,d7ba6a8fbf034198cb032d93ef5bb8eac22884cbd46dcef4c29b5199c8e8ad8a,basis_clause,,4,3 kap. 1 e § avfallsförordningen (2020:614)
+K-1315-1,M5-27,6c427594edd8a1530841f1cbbcfb2ab70b0d980722c3440e837204a9d341acfe,basis_clause,,4,74–75 §§ avfallsförordningen (2011:927)
+K-1383-1,M5-67,926f841360d61fbcb1b68815f358e181759d55e0749d7aa8dea0450bacde2d56,basis_clause,,3,74-75 §§ avfallsförordningen (2011:927)
+K-1487-1,M6-193,19a9f9c28e3c62026c2a22fe28acb888d9798b72e3dba47431426bf0aa2dc82a,basis_clause,,11,Med stöd av 3 kap 1 e§ avfallsförordningen gäller följande förbud eller begränsningar av eldning av trädgårds och parkavfall
+K-0140-1,M1-27,a3f633850f1adf68e2bff03c64c1e7241d64ded22c6467d6b8d05297ce090ab7,reanchor,2 §,4,markerat med * i bilaga 4 till avfallsförordningen
+K-0617-4,M2-25,31d0272d2812ab79fb60f9fec21ebb24891bd4374c7edad1a5bae92f19803bce,reanchor,2 §,1,markerat med * i bilaga 4 till avfallsförordningen
+K-0665-1,M3-58,6714a6a7cdcddae147449339a293d5f4c38a536bfa103b21ab2150677118f76c,reanchor,2 §,1,markerat med * i bilaga 4 till avfallsförordningen
+K-0683-2,M3-81,10df98ec8366882a47ebe62a2c311fc365b8265d8f2fd6bfaf3cc50f93981677,reanchor,2 §,1,markerat med * i bilaga 4 till avfallsförordningen
+K-0860-1,M3-22,c339acacdb2b01c691bb8fa2091124de4fa48c6298e01474b17603ec87b30b27,reanchor,,15,Farligt avfall enligt avfallsförordningen (2011:927)
+K-0861-1,M3-38,6b2ae33312897594951bcda210859d18b5b14201d92a03b2dfdc40676106a0e5,reanchor,2 §,1,markerat med * i bilaga 4 till avfallsförordningen
+K-0884-1,M3-74,59a1386d4d498d8fe99ccb181fceb6d0239ea79e9f2e58c540093b30d538a899,reanchor,,15,Farligt avfall enligt avfallsförordningen (2011:927)
+K-1382-2,B4-003,9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937,reanchor,26 § första stycket,10,ska enligt Avfallsförordningen 74§ 4p. lämna de uppgifter
+K-2584-1,M10-40,d1836946bb51a171fcf9a8a8257f730b8b5ad243e335a0c7bcbcc1806b6c6eef,reanchor,,5,Farligt avfall enligt avfallsförordningen (2011:927)

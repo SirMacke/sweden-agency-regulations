@@ -21,7 +21,7 @@ import SweLaw.S.y2014
 namespace AgencyLaw.F.PMFS
 open SweLaw AgencyLaw
 
-noncomputable def findings : List Finding := [
+private noncomputable def batch1 : List Finding := [
   ⟨"P2-PMFS-1", .refToInactive,
    ⟨"PMFS", "PMFS 2025:7", "1 §", "no amendments listed", "https://polisen.se/4577a32a05fbdd65ccafbbf210e5b6fd/siteassets/forfattningssamling/fap-nummer/fap550-01-pmfs2025-07/"⟩,
    "vapenlagen (1996:67)", "1996:67",
@@ -69,7 +69,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-12", .refToInactive,
    ⟨"PMFS", "PMFS 2017:10", "bilaga 11", "no amendments listed", "https://polisen.se/51c6d188c6f3e356864df71f694502a6/siteassets/forfattningssamling/fap-nummer/fap573-01-pmfs2017-10/"⟩,
    "17 kap. 1 § vapenförordningen (1996:70)", "1996:70",
-   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "Utbildningsplanen i bilaga 11 hänvisar till 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70). Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩,
+   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "Utbildningsplanen i bilaga 11 hänvisar till 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70). Förordningen upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩
+]
+private theorem batch1_ok : batch1.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch2 : List Finding := [
   ⟨"P2-PMFS-13", .refToInactive,
    ⟨"PMFS", "PMFS 2017:10", "bilaga 12", "no amendments listed", "https://polisen.se/51c6d188c6f3e356864df71f694502a6/siteassets/forfattningssamling/fap-nummer/fap573-01-pmfs2017-10/"⟩,
    "vapenförordningen (1996:70)", "1996:70",
@@ -117,7 +121,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-24", .refToInactive,
    ⟨"PMFS", "RPSFS 2012:22", "2 §", "no amendments listed", "https://polisen.se/084d8ec577875d1bfbddfdfffd5e2565/siteassets/forfattningssamling/fap-nummer/fap331-08-rpsfs2012-22/"⟩,
    "Polisdatalagen (1998:622)", "1998:622",
-   .actInactive SweLaw.S.y1998.cat 83 "sfs-1998-622", "2 § anger att polisdatalagen (1998:622) innehåller särskilda regler om behandling av personuppgifter. Den lagen upphävdes den 1 mars 2012 och ersattes av polisdatalagen (2010:361), som i sin tur ersattes den 1 januari 2019 av lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område."⟩,
+   .actInactive SweLaw.S.y1998.cat 83 "sfs-1998-622", "2 § anger att polisdatalagen (1998:622) innehåller särskilda regler om behandling av personuppgifter. Den lagen upphävdes den 1 mars 2012 och ersattes av polisdatalagen (2010:361), som i sin tur ersattes den 1 januari 2019 av lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område."⟩
+]
+private theorem batch2_ok : batch2.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch3 : List Finding := [
   ⟨"P2-PMFS-25", .refToInactive,
    ⟨"PMFS", "RPSFS 2012:22", "2 §", "no amendments listed", "https://polisen.se/084d8ec577875d1bfbddfdfffd5e2565/siteassets/forfattningssamling/fap-nummer/fap331-08-rpsfs2012-22/"⟩,
    "polisdataförordningen (1999:81)", "1999:81",
@@ -165,7 +173,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-36", .refToInactive,
    ⟨"PMFS", "RPSFS 2009:21", "20 §", "no amendments listed", "https://polisen.se/b8ad68063b377aac792fc6dd7a5a9f68/siteassets/forfattningssamling/fap-nummer/fap699-01-rpsfs2009-21/"⟩,
    "19 § säkerhetsskyddslagen (1996:627)", "1996:627",
-   .actInactive SweLaw.S.y1996.cat 113 "sfs-1996-627", "20 § hänvisar till registerkontroll enligt 14 § och samtycke enligt 19 § säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585)."⟩,
+   .actInactive SweLaw.S.y1996.cat 113 "sfs-1996-627", "20 § hänvisar till registerkontroll enligt 14 § och samtycke enligt 19 § säkerhetsskyddslagen (1996:627). Den lagen upphävdes den 1 april 2019 och ersattes av säkerhetsskyddslagen (2018:585)."⟩
+]
+private theorem batch3_ok : batch3.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch4 : List Finding := [
   ⟨"P2-PMFS-37", .refToInactive,
    ⟨"PMFS", "RPSFS 2009:21", "22 §", "no amendments listed", "https://polisen.se/b8ad68063b377aac792fc6dd7a5a9f68/siteassets/forfattningssamling/fap-nummer/fap699-01-rpsfs2009-21/"⟩,
    "lagen (1966:374)", "1966:374",
@@ -213,7 +225,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-48", .refToInactive,
    ⟨"PMFS", "RPSFS 2009:13", "16 kap. 1 §", "last amendment PMFS 2024:2", "https://polisen.se/bafe8683e5e347149a71c4f60f15ef47/siteassets/forfattningssamling/fap-nummer/fap551-3-rpsfs2009-13/"⟩,
    "8 kap. 2 § vapenförordningen (1996:70)", "1996:70",
-   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "16 kap. 1 § anger att den som tar emot skjutvapen för reparation eller översyn ska föra en reparationsförteckning enligt 8 kap. 2 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩,
+   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "16 kap. 1 § anger att den som tar emot skjutvapen för reparation eller översyn ska föra en reparationsförteckning enligt 8 kap. 2 § vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩
+]
+private theorem batch4_ok : batch4.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch5 : List Finding := [
   ⟨"P2-PMFS-49", .refToInactive,
    ⟨"PMFS", "RPSFS 2009:13", "17 kap. 1 §", "last amendment PMFS 2024:2", "https://polisen.se/bafe8683e5e347149a71c4f60f15ef47/siteassets/forfattningssamling/fap-nummer/fap551-3-rpsfs2009-13/"⟩,
    "5 kap. 1 § vapenlagen (1996:67)", "1996:67",
@@ -261,7 +277,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-60", .refToInactive,
    ⟨"PMFS", "RPSFS 2005:9", "4 kap. 9 §", "last amendment PMFS 2023:4", "https://polisen.se/ab02f251b33a97f8b0f68f8d770c5209/siteassets/forfattningssamling/fap-nummer/fap943-01-rpsfs2005-09/"⟩,
    "5 kap. 2 § andra stycket vapenlagen (1996:67)", "1996:67",
-   .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "4 kap. 9 § hänvisar till förvaring enligt 5 kap. 2 § andra stycket vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408)."⟩,
+   .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "4 kap. 9 § hänvisar till förvaring enligt 5 kap. 2 § andra stycket vapenlagen (1996:67). Lagen upphävdes den 1 juni 2026 och ersattes av vapenlagen (2026:408)."⟩
+]
+private theorem batch5_ok : batch5.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch6 : List Finding := [
   ⟨"P2-PMFS-61", .refToInactive,
    ⟨"PMFS", "RPSFS 2005:4", "1 kap. 1 §", "no amendments listed", "https://polisen.se/5bbe4cccaaf98d7dd0063381e01d1ad7/siteassets/forfattningssamling/fap-nummer/fap556-02-rpsfs2005-04/"⟩,
    "vapenlagen (1996:67)", "1996:67",
@@ -309,7 +329,11 @@ noncomputable def findings : List Finding := [
   ⟨"P2-PMFS-72", .refToInactive,
    ⟨"PMFS", "RPSFS 2000:59", "2 kap. 1 §", "no amendments listed", "https://polisen.se/dabc464bbcbb89f112fa7d51ad6813d1/siteassets/forfattningssamling/fap-nummer/fap553-01-rpsfs2000-59/"⟩,
    "2 kap. 7 § första stycket vapenförordningen (1996:70)", "1996:70",
-   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "2 kap. 1 § gäller intyg om godkännande av förvärv av skjutvapen i ett annat EU-land enligt 2 kap. 7 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩,
+   .actInactive SweLaw.S.y1996.cat 16 "sfs-1996-70", "2 kap. 1 § gäller intyg om godkännande av förvärv av skjutvapen i ett annat EU-land enligt 2 kap. 7 § första stycket vapenförordningen (1996:70). Förordningen, som föreskrifterna meddelades med stöd av, upphävdes den 1 juni 2026 och ersattes av vapenförordningen (2026:409)."⟩
+]
+private theorem batch6_ok : batch6.all Finding.ok = true := by decide +kernel
+
+private noncomputable def batch7 : List Finding := [
   ⟨"P2-PMFS-73", .refToInactive,
    ⟨"PMFS", "RPSFS 2000:59", "3 kap. 1 §", "no amendments listed", "https://polisen.se/dabc464bbcbb89f112fa7d51ad6813d1/siteassets/forfattningssamling/fap-nummer/fap553-01-rpsfs2000-59/"⟩,
    "6 kap. 1 § första stycket vapenförordningen (1996:70)", "1996:70",
@@ -323,9 +347,14 @@ noncomputable def findings : List Finding := [
    "7 kap. 10 § körkortsförordningen (1998:980)", "1998:980",
    .inactive ⟨SweLaw.S.y1998.cat, 140, "sfs-1998-980", some 97, "7:10", "", none⟩, "6 kap. 2 § gäller anmälan till Vägverket enligt 7 kap. 10 § körkortsförordningen (1998:980). Den paragrafen upphävdes den 1 januari 2010 genom förordningen (2009:1369)."⟩
 ]
+private theorem batch7_ok : batch7.all Finding.ok = true := by decide +kernel
+
+noncomputable def findings : List Finding := batch1 ++ batch2 ++ batch3 ++ batch4 ++ batch5 ++ batch6 ++ batch7
 
 /-- Every finding in PMFS holds: the words cite the act, and the SFS structure proves the fault. -/
-theorem findings_ok : findings.all Finding.ok = true := by decide +kernel
+theorem findings_ok : findings.all Finding.ok = true := by
+  simp only [findings, List.all_append, batch1_ok, batch2_ok, batch3_ok, batch4_ok, batch5_ok, batch6_ok, batch7_ok]
+  <;> rfl
 
 theorem count : findings.length = 75 := by decide +kernel
 

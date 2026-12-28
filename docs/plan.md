@@ -197,6 +197,13 @@ hand will cost more than the scan itself.
     is a misprint. Four quotations changed. See `withdrawn_after_review` in the candidate export and the
     [municipal correction log](../data/kommun/corrections_20261225.csv). Retired IDs stay reserved.
 
+34. **December recheck.** Max approved the four proposals. The live correction is `c718068`.
+    The [agency follow-up](../data/recheck/README.md) and [municipal update](../data/kommun/review_20261225.md)
+    include only the selected evidence. Separate original municipal powers from errors and add 11 EU citations
+    to the non-Lean review. Keep the two older-vehicle references out. Await visual approval before deployment.
+    On 4 January 2027 recheck the year-end changes, including Stenungsund, P2-STAFS-S1 and P2-SISFS-1,
+    and the scheduled follow-up in item 30.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.

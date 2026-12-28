@@ -1,13 +1,14 @@
 # Results
 
-## Reviewed citations (24 December 2026)
+## Reviewed citations (24–25 December 2026)
 
 [reviewed-citations.csv](reviewed-citations.csv) accompanies the [Swedish review](../docs/hanvisningsfel.md).
-The two categories answer different questions and are separate from the registers below.
+The three categories answer different questions and are separate from the registers below.
 
 - B01–B27 (`bemyndigande`) record one incorrect or incomplete citation of rule-making power per decision
   at the time of issue. Decisions include amendments, so 27 decisions concern 26 base regulations.
 - F01–F02 (`eu_artikel`) record two fisheries references affected by later changes to EU articles.
+- EU-01–10 and EU-13 (`eu_upphavd`) cover eleven citations of repealed EU rules.
 
 Use `decision` for the printed instrument and `base` for the underlying regulation. Compare `excerpt_sv`
 with `provision` on the physical PDF page in `page`, counting the first page as 1. The SHA-256 digest
@@ -21,11 +22,11 @@ separate question of whether an operative provision refers to repealed law.
 
 ## Municipalities
 
-[municipal.csv](municipal.csv) lists 565 reviewed references by stable site ID. Filter `proof` for the
-549 proved or 16 unproved records. The `module` column identifies the Lean file, for example
+[municipal.csv](municipal.csv) lists 614 reviewed references by stable site ID. Filter `proof` for the
+599 proved or 15 unproved records. The `module` column identifies the Lean file, for example
 `AgencyLaw.Municipal.M1` is [M1.lean](../AgencyLaw/Municipal/M1.lean). The file includes the source URL,
 PDF hash, reviewed quote and physical page. For Trosa B4-212, `page` is the numbered occurrence on page 3
-and `site_pages` preserves the original reference on page 11. The 89 misprints remain separate.
+and `site_pages` preserves the original reference on page 11. The 97 misprints and 17 statements of legal basis remain separate. See [proof limits](../data/kommun/review_20261225.md).
 
 See [the review](../docs/municipal-summary.md) and [build instructions](../REPRODUCE.md#municipal-site).
 

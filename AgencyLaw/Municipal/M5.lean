@@ -68,10 +68,6 @@ noncomputable def findings : List Claim := [
     ⟨"1401", "Härryda / torg", "PDF 2", "SHA256 8ac784016062d7be8da64b410d38051daba3e74544d699bab1f2d1893ff44856", "https://www.harryda.se/download/18.7cb052ad182e93dee7ed62a/1663327561966/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel.pdf"⟩,
     "lagen (1990:1183)", "1990:1183",
     .actInactive SweLaw.S.y1990.cat 178 "sfs-1990-1183", "M5-16"⟩, ""⟩,
-  ⟨⟨"K-1293-1", .danglingRef,
-    ⟨"1293", "Hässleholm / avfall", "PDF 4", "SHA256 d7ba6a8fbf034198cb032d93ef5bb8eac22884cbd46dcef4c29b5199c8e8ad8a", "https://www.hassleholm.se/download/18.1e8ad32019a05229a848e0e7/1763637004774/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"⟩,
-    "3 kap. 1 e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M5-17"⟩, "3 kap. 1 e §"⟩,
   ⟨⟨"K-1293-2", .refToInactive,
     ⟨"1293", "Hässleholm / avfall", "PDF 5", "SHA256 d7ba6a8fbf034198cb032d93ef5bb8eac22884cbd46dcef4c29b5199c8e8ad8a", "https://www.hassleholm.se/download/18.1e8ad32019a05229a848e0e7/1763637004774/Avfallsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -96,10 +92,6 @@ noncomputable def findings : List Claim := [
     ⟨"1284", "Höganäs / torg", "PDF 2", "SHA256 734b3a447878a588885d560f43286604a520604ad34b1284a76e8278783f215a", "https://www.hoganas.se/download/18.3d4a511a188bd9ee1364e16/1687336210088/Ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20och%20street%20food%20KFS%202023:06.pdf"⟩,
     "lagen (1990:1183)", "1990:1183",
     .actInactive SweLaw.S.y1990.cat 178 "sfs-1990-1183", "M5-26"⟩, ""⟩,
-  ⟨⟨"K-1315-1", .refToInactive,
-    ⟨"1315", "Hylte / avfall", "PDF 4", "SHA256 6c427594edd8a1530841f1cbbcfb2ab70b0d980722c3440e837204a9d341acfe", "https://www.hylte.se/download/18.8cccb0a187da6d9bebc93/1683033170622/F%C3%B6reskrifter%20om%20avfallshantering%20-%20Renh%C3%A5llningsordning%20f%C3%B6r%20Hylte%20kommun.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M5-27"⟩, ""⟩,
   ⟨⟨"K-1290-1", .refToInactive,
     ⟨"1290", "Kristianstad / avfall", "PDF 3", "SHA256 dc09e57922388761517d20f3541cbb4decc42b13f489d0e66ebd39b852d1ca2a", "https://www.kristianstad.se/download/18.706672e318c6244728520f5/1734503426356/F%C3%B6reskrifter%20om%20avfallshantering%20f%C3%B6r%20Kristianstads%20kommun.pdf"⟩,
     "förordning (2014:1075)", "2014:1075",
@@ -208,10 +200,6 @@ noncomputable def findings : List Claim := [
     ⟨"1415", "Stenungsund / torg", "PDF 3", "SHA256 4bb28fe6874940b146657ff1b8779986ed852d76dc1e80fe6da14e20fdeac690", "https://www.stenungsund.se/download/18.462ebf0718e384faa4c17f/1710362429650/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%20torghandel.pdf"⟩,
     "livsmedelsförordningen (1971:807)", "1971:807",
     .actInactive SweLaw.S.y1971.cat 50 "sfs-1971-807", "M5-63"⟩, ""⟩,
-  ⟨⟨"K-1383-1", .refToInactive,
-    ⟨"1383", "Varberg / avfall", "PDF 3", "SHA256 926f841360d61fbcb1b68815f358e181759d55e0749d7aa8dea0450bacde2d56", "https://varberg.se/download/18.2b514d9b18a92e6fafc4cc6b/1553782913984/Avfallsf%C3%B6reskrifter%20Varbergs%20kommun.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M5-67"⟩, ""⟩,
   ⟨⟨"K-1383-2", .refToInactive,
     ⟨"1383", "Varberg / avfall", "PDF 4", "SHA256 926f841360d61fbcb1b68815f358e181759d55e0749d7aa8dea0450bacde2d56", "https://varberg.se/download/18.2b514d9b18a92e6fafc4cc6b/1553782913984/Avfallsf%C3%B6reskrifter%20Varbergs%20kommun.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -243,6 +231,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 56 := by decide +kernel
+theorem count : findings.length = 53 := by decide +kernel
 
 end AgencyLaw.Municipal.M5

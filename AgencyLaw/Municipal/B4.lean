@@ -11,10 +11,6 @@ namespace AgencyLaw.Municipal.B4
 open SweLaw AgencyLaw AgencyLaw.Municipal
 
 noncomputable def findings : List Claim := [
-  ⟨⟨"K-1382-2", .refToInactive,
-    ⟨"1382", "Falkenberg / avfall", "PDF 3", "SHA256 9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937", "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "B4-003"⟩, ""⟩,
   ⟨⟨"K-1382-4", .refToInactive,
     ⟨"1382", "Falkenberg / avfall", "PDF 3", "SHA256 9ab1bd9a34dcd99ebb5b524577d5be227b3610d71d07a8b2ee88e69ffc2c4937", "https://vivab.se/document/166-avfallsf%C3%B6reskrifter-falkenbergs-kommun"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -138,6 +134,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 31 := by decide +kernel
+theorem count : findings.length = 30 := by decide +kernel
 
 end AgencyLaw.Municipal.B4

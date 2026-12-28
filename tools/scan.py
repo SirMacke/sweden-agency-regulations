@@ -13,6 +13,7 @@ What is read:
 Verdicts (against build/sfs_index.json, i.e. lean-swedish-law's Lean structure, text as in force 2026-10-28):
   ok            act in force; paragraph (if any) present and in force
   actInactive   the act is repealed / not in force              -> Evidence.actInactive
+  futureWording only later wording available, requires separate date review
   inactive      the paragraph exists and "har upphävts"           -> Evidence.inactive
   noArt         the act is in force but has no such paragraph     -> Evidence.noArt
   unknown       the act is not in the index or its status is unknown
@@ -166,6 +167,8 @@ def check(sfs, kap, par):
     des = f"{norm_des(kap)}:{norm_des(par)}" if kap else norm_des(par)
     for a in act["arts"]:
         if a["id"] == des:
+            if a.get("future_from"):
+                return "futureWording", k, a["ai"]
             return ("ok" if a["status"] == "inForce" else "inactive"), k, a["ai"]
     if kap:
         for a in act["arts"]:

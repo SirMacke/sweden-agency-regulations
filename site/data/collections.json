@@ -463,8 +463,8 @@
     "in_force_is_estimate": false,
     "estimate_method": "",
     "status": "findings",
-    "checked_scope": "57 av 61 gällande grundföreskrifter (fyra saknar läsbar text i lagar); text från textsamlingen lagar (insamlad 29–30 oktober 2026).",
-    "findings": 10,
+    "checked_scope": "57 av 61 i den tidigare textinsamlingen och 3 ytterligare beteckningar i tryck.",
+    "findings": 12,
     "url": "https://www.naturvardsverket.se/nfs"
   },
   {
@@ -916,10 +916,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 40 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 46,
     "url": "https://www.lansstyrelsen.se/dalarna/om-oss/om-lansstyrelsen-i-dalarnas-lan/lanets-forfattningssamling.html"
   },
   {
@@ -929,10 +929,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 8 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 8,
     "url": "https://www.lansstyrelsen.se/gotland/om-oss/om-lansstyrelsen-i-gotlands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -945,7 +945,7 @@
     "estimate_method": "Uppskattning utifrån länets förteckning. 86 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; sju lästa med maskinell OCR. Fem saknar text och en ändringstext har återfunnits med OCR men inte arbetats in i den tidigare lästa grundtexten. Publiceringar till och med 21FS 2026:14 har granskats.",
     "status": "findings",
     "checked_scope": "86 av 91 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026; sju lästa med maskinell OCR. Fem saknar text och en ändringstext har återfunnits med OCR men inte arbetats in i den tidigare lästa grundtexten. Publiceringar till och med 21FS 2026:14 har granskats.",
-    "findings": 11,
+    "findings": 32,
     "url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling.html"
   },
   {
@@ -955,10 +955,10 @@
     "kind": "county",
     "in_force": 101,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad.",
-    "status": "checked_clean",
-    "checked_scope": "68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad.",
-    "findings": 0,
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad. Tillägg 25 december: 6 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "status": "findings",
+    "checked_scope": "Tidigare granskning: 68 av 101 utvalda beteckningar (inte säkert skilda grundförfattningar) i den äldre regelförteckningen per den 31 december 2020; 33 saknar läsbar text och gällande status i dag är inte verifierad. Tillägg 25 december: 6 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 1,
     "url": "https://www.lansstyrelsen.se/halland/om-oss/om-lansstyrelsen-i-hallands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -968,10 +968,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 43 beteckningar med belagda hänvisningar. Äldre förteckning per 31 december 2018. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 69,
     "url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -981,10 +981,10 @@
     "kind": "county",
     "in_force": 79,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad.",
-    "status": "checked_clean",
-    "checked_scope": "51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad.",
-    "findings": 0,
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad. Tillägg 25 december: 9 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "status": "findings",
+    "checked_scope": "Tidigare granskning: 51 av 79 grundförfattningar i den äldre regelförteckningen per den 31 december 2019; gällande status i dag är inte verifierad. Tillägg 25 december: 9 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 17,
     "url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1020,10 +1020,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 11 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 7,
     "url": "https://www.lansstyrelsen.se/norrbotten/om-oss/om-lansstyrelsen-i-norrbottens-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1046,10 +1046,10 @@
     "kind": "county",
     "in_force": 226,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 221 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Årslistorna för 2025 och 2026 har kontrollerats. Senare ändringar kan saknas.",
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 221 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Årslistorna för 2025 och 2026 har kontrollerats. Senare ändringar kan saknas. Tillägg 25 december: 2 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
     "status": "findings",
-    "checked_scope": "221 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Årslistorna för 2025 och 2026 har kontrollerats. Senare ändringar kan saknas.",
-    "findings": 24,
+    "checked_scope": "Tidigare granskning: 221 av 226 identifierade 01FS-beteckningar i regelförteckningen per den 31 december 2024; äldre beteckningar och svårlästa tabellrader ingår inte i nämnaren. Årslistorna för 2025 och 2026 har kontrollerats. Senare ändringar kan saknas. Tillägg 25 december: 2 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 39,
     "url": "https://www.lansstyrelsen.se/stockholm/om-oss/om-lansstyrelsen-stockholm/lanets-forfattningssamling.html"
   },
   {
@@ -1062,7 +1062,7 @@
     "estimate_method": "Uppskattning utifrån länets förteckning. 50 av 53 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 176 naturvårdsbeslut utelämnades. Två ändringstexter saknas.",
     "status": "findings",
     "checked_scope": "50 av 53 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 176 naturvårdsbeslut utelämnades. Två ändringstexter saknas.",
-    "findings": 3,
+    "findings": 4,
     "url": "https://www.lansstyrelsen.se/sodermanland/om-oss/om-lansstyrelsen-i-sodermanlands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1072,10 +1072,10 @@
     "kind": "county",
     "in_force": 55,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 50 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. Två äldre kungörelser lästes med OCR. En motstridig ortsuppgift återstår att utreda.",
-    "status": "checked_clean",
-    "checked_scope": "50 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. Två äldre kungörelser lästes med OCR. En motstridig ortsuppgift återstår att utreda.",
-    "findings": 0,
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 50 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. Två äldre kungörelser lästes med OCR. En motstridig ortsuppgift återstår att utreda. Tillägg 25 december: 1 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "status": "findings",
+    "checked_scope": "Tidigare granskning: 50 av 55 grundförfattningar i den odaterade regelförteckning som publicerades den 6 februari 2025. Två äldre kungörelser lästes med OCR. En motstridig ortsuppgift återstår att utreda. Tillägg 25 december: 1 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 4,
     "url": "https://www.lansstyrelsen.se/uppsala/om-oss/om-lansstyrelsen-i-uppsala-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1085,10 +1085,10 @@
     "kind": "county",
     "in_force": 75,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst.",
-    "status": "checked_clean",
-    "checked_scope": "47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst.",
-    "findings": 0,
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst. Tillägg 25 december: 20 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "status": "findings",
+    "checked_scope": "Tidigare granskning: 47 av 75 utvalda grundförfattningar i regelförteckningen per den 1 januari 2026, efter avdrag för två senare upphävanden; 12 lästa med maskinell OCR. 28 saknar text, sex ändringar har inte granskats och en grundförfattning är bara delvis läst. Tillägg 25 december: 20 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 31,
     "url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html"
   },
   {
@@ -1101,7 +1101,7 @@
     "estimate_method": "Uppskattning utifrån länets förteckning. 38 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 14 lästa med maskinell OCR. En saknar text och tre ändringstexter saknas. Publiceringar till och med oktober 2026 har granskats; 24FS 2026:55 ändrar inte någon grundförfattning i listan, senare arkiv inte fullständigt tillgängligt.",
     "status": "findings",
     "checked_scope": "38 av 39 utvalda grundförfattningar i regelförteckningen per den 31 december 2025; 14 lästa med maskinell OCR. En saknar text och tre ändringstexter saknas. Publiceringar till och med oktober 2026 har granskats; 24FS 2026:55 ändrar inte någon grundförfattning i listan, senare arkiv inte fullständigt tillgängligt.",
-    "findings": 1,
+    "findings": 2,
     "url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1111,10 +1111,10 @@
     "kind": "county",
     "in_force": 151,
     "in_force_is_estimate": true,
-    "estimate_method": "Uppskattning utifrån länets förteckning. 147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext.",
+    "estimate_method": "Uppskattning utifrån länets förteckning. Tidigare granskning: 147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext. Tillägg 25 december: 2 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
     "status": "findings",
-    "checked_scope": "147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext.",
-    "findings": 43,
+    "checked_scope": "Tidigare granskning: 147 av 151 utvalda grundförfattningar i regelförteckningen per den 31 december 2024, varav två lästa med maskinell OCR; ändringar 2025–2026 har sökts. Fyra saknar text och fem tidigare granskade grundförfattningar saknar fullständig ändringstext. Tillägg 25 december: 2 tidigare inte räknade beteckningar med kontrollerade hänvisningar. Urvalet kan även omfatta beslut utanför förteckningen.",
+    "findings": 52,
     "url": "https://www.lansstyrelsen.se/vasternorrland/om-oss/om-lansstyrelsen-i-vasternorrlands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1124,10 +1124,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 10 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 12,
     "url": "https://www.lansstyrelsen.se/vastmanland/om-oss/om-lansstyrelsen-i-vastmanlands-lan/lanets-forfattningssamling.html"
   },
   {
@@ -1150,10 +1150,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 24 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 38,
     "url": "https://www.lansstyrelsen.se/orebro/om-oss/lanets-forfattningssamling.html"
   },
   {
@@ -1163,10 +1163,10 @@
     "kind": "county",
     "in_force": 200,
     "in_force_is_estimate": true,
-    "estimate_method": "Schablon: 200 författningar per län. Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "status": "not_checked",
-    "checked_scope": "Ej granskad: Ingen samlad förteckning över gällande föreskrifter hittades. Årsarkivet innehåller även äldre beslut och ändringar. Antalet gällande föreskrifter är okänt.",
-    "findings": 0,
+    "estimate_method": "Schablon: 200 författningar per län.",
+    "status": "findings",
+    "checked_scope": "Urval av 16 beteckningar med belagda hänvisningar. Ingen samlad aktuell regelförteckning hittades. Bedömningen bygger på länets publiceringar och Naturvårdsregistret. Senare ändringar kan saknas.",
+    "findings": 15,
     "url": "https://www.lansstyrelsen.se/ostergotland/om-oss/om-lansstyrelsen-i-ostergotlands-lan/lanets-forfattningssamling.html"
   },
   {

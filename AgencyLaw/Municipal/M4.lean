@@ -178,26 +178,10 @@ noncomputable def findings : List Claim := [
     ⟨"1270", "Tomelilla / torg", "PDF 4", "SHA256 b57ff1bae1a86fd94ae99a9becc33ee79fa5ba775c42bb0481ae5fedf2c9db66", "https://tomelilla.se/download/18.398b0c521900fce4d5762d97/1719491302029/A%202302%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandeln%20i%20Tomelilla%20kommun.pdf"⟩,
     "lagen (1990:1183)", "1990:1183",
     .actInactive SweLaw.S.y1990.cat 178 "sfs-1990-1183", "M4-58"⟩, ""⟩,
-  ⟨⟨"K-0885-2", .danglingRef,
-    ⟨"0885", "Borgholm / avfall", "PDF 3", "SHA256 d6475f7f8c13a2780f4182a45cdb8dcaa4c9842614338c76708cf0e76fa02190", "https://www.borgholm.se/wp-content/uploads/2025/11/Foreskrifter-om-avfallshantering-for-Borgholms-kommun-Antaget-KF-2025-09-15-111-1.pdf"⟩,
-    "3 kap. 1 e § och 9 kap. 1–2 §§, avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-59"⟩, "3 kap. 1 e §"⟩,
   ⟨⟨"K-0885-3", .danglingRef,
     ⟨"0885", "Borgholm / avfall", "PDF 26", "SHA256 d6475f7f8c13a2780f4182a45cdb8dcaa4c9842614338c76708cf0e76fa02190", "https://www.borgholm.se/wp-content/uploads/2025/11/Foreskrifter-om-avfallshantering-for-Borgholms-kommun-Antaget-KF-2025-09-15-111-1.pdf"⟩,
     "3 kap. 4 a § avfallsförordningen (2020:614)", "2020:614",
     .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:4a", "M4-60"⟩, "3 kap. 4 a §"⟩,
-  ⟨⟨"K-1261-1", .danglingRef,
-    ⟨"1261", "Kävlinge / avfall", "PDF 12", "SHA256 c038710dfe1f0f21056084b6ceaeed4f88cc38a5f90f0b92a5cfd31036efb4ae", "https://www.kavlinge.se/download/18.58bea5691a217d7dc204088/1796045439684/Avfallsf%C3%B6reskrifter.pdf"⟩,
-    "3 kap 1e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-61"⟩, "3 kap 1e §"⟩,
-  ⟨⟨"K-1262-1", .danglingRef,
-    ⟨"1262", "Lomma / avfall", "PDF 10", "SHA256 41bb2579339b882309f1be316c8ab3705a22842707491e2e222d19f576d95246", "https://www.sysav.se/media/dk4byri1/avfallsf%C3%B6reskrifter-lomma-2026-03-01-1.pdf"⟩,
-    "3 kap 1e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-63"⟩, "3 kap 1e §"⟩,
-  ⟨⟨"K-1060-3", .danglingRef,
-    ⟨"1060", "Olofström / avfall", "PDF 9", "SHA256 5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0", "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf"⟩,
-    "3 kap 1 e § avfallsförordning (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-65"⟩, "3 kap 1 e §"⟩,
   ⟨⟨"K-1060-4", .refToInactive,
     ⟨"1060", "Olofström / avfall", "PDF 18", "SHA256 5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0", "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf"⟩,
     "förpackningar (2014:1073)", "2014:1073",
@@ -206,18 +190,6 @@ noncomputable def findings : List Claim := [
     ⟨"1060", "Olofström / avfall", "PDF 18", "SHA256 5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0", "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf"⟩,
     "returpapper (2014:1074)", "2014:1074",
     .actInactive SweLaw.S.y2014.cat 110 "sfs-2014-1074", "M4-67"⟩, ""⟩,
-  ⟨⟨"K-1265-1", .danglingRef,
-    ⟨"1265", "Sjöbo / avfall", "PDF 9", "SHA256 1c9276946b2eafabb8dcf385a60c1ae893ef7889f2dacd5350a90d0fb1dbd05b", "https://www.sjobo.se/download/18.500c9bec19b2bf8b4c982895/1768566538299/F%C3%B6reskrifter%20f%C3%B6r%20avfallshanteringen%20inklusive%20bilagor.pdf"⟩,
-    "3 kap 1e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-68"⟩, "3 kap 1e §"⟩,
-  ⟨⟨"K-1264-1", .danglingRef,
-    ⟨"1264", "Skurup / avfall", "PDF 9", "SHA256 a4920d19e96528d4daee358742144adcf607302e64031f8bb94358ec457320fb", "https://www.skurup.se/download/18.279e701a1919736c6694f5bb/1776146675017/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering%20antagen%202024-04-29.pdf"⟩,
-    "3 kap 1 e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-69"⟩, "3 kap 1 e §"⟩,
-  ⟨⟨"K-1263-1", .danglingRef,
-    ⟨"1263", "Svedala / avfall", "PDF 10", "SHA256 5e57bc19cc7fe214434e2d669a0be150b2ffb5e6f5b573f792f6e66ff155cdec", "https://www.sysav.se/media/xvfj2wty/avfallsf%C3%B6reskrifter-svedala-1-april-2026.pdf"⟩,
-    "3 kap 1e § avfallsförordningen (2020:614)", "2020:614",
-    .noArt SweLaw.S.y2020.cat 64 "sfs-2020-614" "3:1e", "M4-70"⟩, "3 kap 1e §"⟩,
   ⟨⟨"K-1060-6", .refToInactive,
     ⟨"1060", "Olofström / avfall", "PDF 1", "SHA256 5cdda7dc77a81a7b716a660155021020522c675d02df04dec899bb96d29533f0", "https://olofstrom.se/download/18.506734c51817fe18b912cee/1758540834831/F%C3%B6reskrift%20f%C3%B6r%20avfallshantering.pdf"⟩,
     "avfallsförordningen (2011:927)", "2011:927",
@@ -245,6 +217,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 57 := by decide +kernel
+theorem count : findings.length = 50 := by decide +kernel
 
 end AgencyLaw.Municipal.M4

@@ -35,6 +35,7 @@ class ScanTest(unittest.TestCase):
                 "sfs-2010-1011": {"status": "inForce", "arts": [
                     {"id": "2:18", "status": "inForce", "ai": 0},
                     {"id": "2:36", "status": "inForce", "ai": 1},
+                    {"id": "2:37", "status": "inForce", "ai": 2, "future_from": "2028-01-01"},
                 ]},
                 "sfs-2011-1553": {"status": "inForce", "arts": []},
                 "sfs-2011-1533": {"status": "inForce", "arts": []},
@@ -62,6 +63,11 @@ class ScanTest(unittest.TestCase):
                                               str(path / "laws.csv")],
                                              text=True)
             return list(csv.DictReader(io.StringIO(output)))
+
+    def test_only_future_wording_requires_review(self):
+        row, = self.scan("Enligt 2 kap. 37 § lagen (2010:1011).")
+        self.assertEqual(row["verdict"], "futureWording")
+        self.assertEqual(row["ai_or_des"], "2")
 
     def test_chapter_and_range_start(self):
         for dash in ("–", "-", "—"):

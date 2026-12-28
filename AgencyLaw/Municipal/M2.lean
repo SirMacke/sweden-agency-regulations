@@ -68,10 +68,6 @@ noncomputable def findings : List Claim := [
     ⟨"0617", "Gnosjö / ordning", "PDF 8", "SHA256 1498570d13897a7a5a50453fef2edcde07ef95833aeb14358adbe6119b40b3a7", "https://www.gnosjo.se/download/18.3ab40392190125a00f4512d/1719924161573/Lokala%20ordningsf%C3%B6reskrifter%20inkl%20bilagor%2C%20antagen%202024-06-27.pdf"⟩,
     "livsmedelsförordningen (1971:807)", "1971:807",
     .actInactive SweLaw.S.y1971.cat 50 "sfs-1971-807", "M2-24"⟩, ""⟩,
-  ⟨⟨"K-0617-4", .refToInactive,
-    ⟨"0617", "Gnosjö / avfall", "PDF 1", "SHA256 31d0272d2812ab79fb60f9fec21ebb24891bd4374c7edad1a5bae92f19803bce", "https://www.gnosjo.se/download/18.62fbdffe185a6f6efc35b90/1676305717388/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering.pdf"⟩,
-    "avfallsförordningen (2011:927)", "2011:927",
-    .actInactive SweLaw.S.y2011.cat 100 "sfs-2011-927", "M2-25"⟩, ""⟩,
   ⟨⟨"K-0617-5", .refToInactive,
     ⟨"0617", "Gnosjö / avfall", "PDF 1", "SHA256 31d0272d2812ab79fb60f9fec21ebb24891bd4374c7edad1a5bae92f19803bce", "https://www.gnosjo.se/download/18.62fbdffe185a6f6efc35b90/1676305717388/F%C3%B6reskrifter%20f%C3%B6r%20avfallshantering.pdf"⟩,
     "förordningen (2014:1075)", "2014:1075",
@@ -287,6 +283,6 @@ noncomputable def findings : List Claim := [
 ]
 
 theorem findings_ok : findings.all Claim.ok = true := by decide +kernel
-theorem count : findings.length = 68 := by decide +kernel
+theorem count : findings.length = 67 := by decide +kernel
 
 end AgencyLaw.Municipal.M2

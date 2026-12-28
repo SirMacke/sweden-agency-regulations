@@ -1,4 +1,4 @@
-# References to repealed law in Swedish agency regulations: a pilot of 78 collections
+# References to repealed law in Swedish agency regulations: a pilot of 85 collections
 
 Draft, December 2026. Short English version of [RAPPORT.md](RAPPORT.md), which is the full report and has every
 finding with its note. No lawyer has reviewed the page or the data, and no agency has been contacted.
@@ -8,43 +8,42 @@ collections each in batches 1–3, seven in batch 4, ten in batch 5, twelve in b
 batch 8, three each in batches 9 and 10, two each in batches 11 and 12, one in batch 13, county texts fetched in a browser in batches 15 and 16, SJVFS in
 batch 17 and SKVFS in batches 18–19; batch 14, SKOLFS, gave no findings), with TSFS checked between batches 5 and 6. Batches
 7–10 are the county boards' collections, checked against dated lists of regulations in force, often with large
-gaps. We have checked at least part of 14 of 21 county collections. Seven county boards and six central
+gaps. The [25 December supplement](data/recheck/README.md) extends partial coverage to all 21 counties. Six central
 collections remain outside the totals. See the [county breakdown](docs/collections/county-coverage.md)
 and [central collection checks](docs/collections/central-gaps-2026-12.md). The summary and tables below
 cover the agency and county-board audit of references to repealed law. The two updates have separate totals.
 
-## Citation review (24 December 2026)
+## Citation review (24–25 December 2026)
 
 [The Swedish review](docs/hanvisningsfel.md) documents incorrect or incomplete citations of rule-making
 powers in **27 decisions** (22 central and five county). A citation error alone cannot establish that the
 issuer lacked authority. **Two fisheries references** were correct when issued, but the EU articles
 changed on 10 January 2026. These [reviewed observations](results/reviewed-citations.csv) have no Lean
-proofs and are outside the 414 findings in the main register.
+proofs and are outside the 711 findings in the main register. They include 11 further references to repealed EU rules.
 
-## Municipal proofs (22 December 2026)
+## Municipal proofs
 
 The separate audit of local waste and public-order regulations has obtained source text from **289 of 290 municipalities**
-(Karlstad is missing). Independent second review has confirmed **565 live references** and **89 misprints**; another
-**1,029 candidates remain held**. The [municipal section](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
-shows the reviewed results separately. Lean checks 391 references to repealed acts or ordinances and 158 to missing sections.
-The [municipal register](results/municipal.csv) marks 16 as unproved because the quotation leaves the edition
+(Karlstad is missing). Independent second review has confirmed **614 live references** and **97 misprints**; **17 statements of legal basis** are shown separately. The [municipal section](https://sirmacke.github.io/sweden-agency-regulations/#kommun-karta)
+shows the reviewed results separately. Lean checks 422 references to repealed acts, 166 to missing sections and 11 to a later wording.
+The [municipal register](results/municipal.csv) marks 15 as unproved because the quotation leaves the edition
 uncertain. All municipal results are excluded from the agency and county totals below. See [municipal audit summary](docs/municipal-summary.md).
 
 ## Summary
 
-- **414 references to SFS law that is no longer in force**, in 258 regulations. Each was checked against the current
+- **711 references to SFS law that is no longer in force**, in 484 regulations. Each was checked against the current
   text and against the printed regulation, and each is proved in Lean.
-  - **270 are in provisions that still apply** (177 regulations). These are editorial errors that the agency can fix
+  - **567 are in provisions that still apply** (403 regulations). These are editorial errors that the agency can fix
     at its next amendment.
   - **144 are in regulations that serve a scheme or act that has ended** (81 regulations). Here the question is
     rather whether the regulation is still needed.
-- **50 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
+- **77 misprinted SFS numbers** (for example "inkassolagen (1974:82)" for 1974:182). They cannot be proved in Lean and
   are listed separately.
 - **5 places where the agency's consolidated version differs from the printed text**: the consolidated version keeps
   a reference that a printed amending regulation has already removed.
 - **10 earlier Phase 1 findings were withdrawn** after the check against the printed text (see Reliability). No
   published Phase 2 finding was withdrawn.
-- Candidates reviewed: 1,388 from the scanner and two found by hand (counts per collection in
+- Candidates reviewed: 1,701 in the citation tables and two found by hand (counts per collection in
   [RAPPORT.md](RAPPORT.md)). Unpublished candidates include transitional provisions, provisions already amended, references
   redirected by a rule in SFS, law that enters into force after 28 October 2026 and items still awaiting
   verification.
@@ -62,14 +61,18 @@ uncertain. All municipal results are excluded from the agency and county totals 
 | Havs- och vattenmyndigheten (HVMFS) | 5 | 0 |
 | Energimarknadsinspektionen (EIFS) | 1 | 1 |
 | Kronofogdemyndigheten (KFMFS) | 0 | 0 |
+| Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
+| Naturvårdsverket (NFS) | 10 | 2 |
 | Lantmäteriet (LMFS) | 1 | 0 |
 | Kammarkollegiet (KAMFS) | 0 | 0 |
 | Pensionsmyndigheten (PFS) | 3 | 0 |
 | Statistiska centralbyrån (SCB-FS) | 0 | 0 |
 | Centrala studiestödsnämnden (CSNFS) | 1 | 0 |
-| Statens energimyndighet (STEMFS) | 3 | 0 |
+| Statens energimyndighet (STEMFS) | 2 | 0 |
 | Migrationsverket (MIGRFS) | 1 | 0 |
 | Polismyndigheten (PMFS) | 44 | 31 |
+| Spelinspektionen (SIFS) | 0 | 0 |
+| Trafikverket (TRVFS) | 0 | 0 |
 | Inspektionen för arbetslöshetsförsäkringen (IAFFS) | 0 | 0 |
 | Integritetsskyddsmyndigheten (IMYFS) | 0 | 0 |
 | Kommerskollegium (KFS) | 1 | 0 |
@@ -78,23 +81,20 @@ uncertain. All municipal results are excluded from the agency and county totals 
 | Sveriges geologiska undersökning (SGU-FS) | 0 | 0 |
 | Statens institutionsstyrelse (SiSFS) | 1 | 0 |
 | Universitets- och högskolerådet (UHRFS) | 0 | 0 |
+| Arbetsförmedlingen (AFFS) | 1 | 0 |
+| Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
+| Försvarsmakten (FFS) | 10 | 4 |
 | Mediemyndigheten (MEMYFS) | 0 | 0 |
 | Myndigheten för digital förvaltning (MDFFS) | 0 | 0 |
 | Myndigheten för tillväxtpolitiska utvärderingar och analyser (MTFS) | 0 | 0 |
+| Statens jordbruksverk (SJVFS) | 16 | 39 |
 | Statens kulturråd (KRFS) | 0 | 0 |
 | Tillväxtverket (TVFS) | 0 | 4 |
 | Totalförsvarets plikt- och prövningsverk (TPPVFS) | 1 | 0 |
 | Upphandlingsmyndigheten (UFS) | 0 | 0 |
-| Kriminalvården (KVFS) | 1 | 0 |
+| Kriminalvården (KVFS) | 0 | 0 |
 | Kustbevakningen (KBVFS) | 0 | 0 |
-| Arbetsförmedlingen (AFFS) | 1 | 0 |
-| Elsäkerhetsverket (ELSÄK-FS) | 0 | 0 |
-| Spelinspektionen (SIFS) | 0 | 0 |
-| Trafikverket (TRVFS) | 0 | 0 |
 | Konsumentverket (KOVFS) | 0 | 0 |
-| Naturvårdsverket (NFS) | 8 | 2 |
-| Affärsverket svenska kraftnät (SvKFS) | 1 | 0 |
-| Försvarsmakten (FFS) | 10 | 4 |
 | Transportstyrelsen (TSFS) | 16 | 3 |
 | Valmyndigheten (VALFS) | 0 | 0 |
 | Vetenskapsrådet (VRFS) | 0 | 0 |
@@ -108,19 +108,33 @@ uncertain. All municipal results are excluded from the agency and county totals 
 | Domstolsverket (DVFS) | 1 | 0 |
 | Försäkringskassan (FKFS) | 0 | 0 |
 | Åklagarmyndigheten (ÅFS) | 10 | 0 |
-| Statens jordbruksverk (SJVFS) | 16 | 45 |
-| Skatteverket (SKVFS) | 2 | 16 |
-| Bolagsverket (BOLFS) | 4 | 0 |
-| Riksdagsförvaltningen (RFS) | 4 | 0 |
-| Swedac (STAFS) | 1 | 0 |
-| Länsstyrelsen i Stockholms län (01FS) | 24 | 0 |
-| Länsstyrelsen i Södermanlands län (04FS) | 2 | 1 |
-| Länsstyrelsen i Kronobergs län (07FS) | 0 | 1 |
-| Länsstyrelsen i Kalmar län (08FS) | 7 | 0 |
+| Länsstyrelsen i Stockholms län (01FS) | 39 | 0 |
+| Länsstyrelsen i Skåne län (12FS) | 0 | 0 |
 | Länsstyrelsen i Västra Götalands län (14FS) | 2 | 2 |
-| Länsstyrelsen i Gävleborgs län (21FS) | 11 | 0 |
-| Länsstyrelsen i Västernorrlands län (22FS) | 49 | 0 |
-| Länsstyrelsen i Västerbottens län (24FS) | 1 | 0 |
+| Länsstyrelsen i Uppsala län (03FS) | 4 | 0 |
+| Länsstyrelsen i Södermanlands län (04FS) | 3 | 1 |
+| Länsstyrelsen i Jönköpings län (06FS) | 17 | 0 |
+| Länsstyrelsen i Kronobergs län (07FS) | 0 | 1 |
+| Länsstyrelsen i Kalmars län (08FS) | 7 | 0 |
+| Länsstyrelsen i Blekinge län (10FS) | 0 | 0 |
+| Länsstyrelsen i Hallands län (13FS) | 1 | 0 |
+| Länsstyrelsen i Värmlands län (17FS) | 31 | 0 |
+| Länsstyrelsen i Gävleborgs län (21FS) | 32 | 0 |
+| Länsstyrelsen i Västernorrlands län (22FS) | 52 | 0 |
+| Länsstyrelsen i Västerbottens län (24FS) | 2 | 0 |
+| Riksdagsförvaltningen (RFS) | 3 | 0 |
+| Swedac (STAFS) | 1 | 0 |
+| Konkurrensverket (KKVFS) | 0 | 0 |
+| Post- och telestyrelsen (PTSFS) | 0 | 0 |
+| Bolagsverket (BOLFS) | 4 | 0 |
+| Skatteverket (SKVFS, RSFS) | 2 | 16 |
+| Länsstyrelsen i Östergötlands län (05FS) | 15 | 0 |
+| Länsstyrelsen i Gotlands län (09FS) | 8 | 0 |
+| Länsstyrelsen i Örebro län (18FS) | 38 | 0 |
+| Länsstyrelsen i Västmanlands län (19FS) | 12 | 0 |
+| Länsstyrelsen i Dalarnas län (20FS) | 46 | 0 |
+| Länsstyrelsen i Jämtlands län (23FS) | 69 | 0 |
+| Länsstyrelsen i Norrbottens län (25FS) | 7 | 0 |
 
 Most of the MCFFS findings (25 of 31) are in regulations for a scheme that has ended. 20 of them are in eight older
 regulations from Sprängämnesinspektionen (SÄIFS), Statens räddningsverk (SRVFS) and MSB (MSBFS 2009:7) that were
@@ -198,7 +212,7 @@ Some examples:
 The purpose is to help. Every finding is something the agency can correct itself, often as part of its next
 amendment.
 
-## What was checked
+## Original coverage before the [December supplement](data/recheck/README.md)
 
 | Collection | Agency | Base regulations in force, with text | Source |
 |---|---|---|---|
@@ -281,18 +295,17 @@ amendment.
 | SJVFS | Statens jordbruksverk | 201 base regulations in the register as of 30 June 2026 (ten read in part by OCR); amendments through September 2026 screened | jordbruksverket.se, printed issues fetched in a browser |
 | SKVFS | Skatteverket (with the older RSFS series) | 301 of 318 base regulations in the register as of 1 January 2026, with every listed amendment; the 18 issues from 2026 not read | 17 printed PDFs fetched in a browser; 284 from web.archive.org snapshots of Skatteverket's own PDFs |
 
-3,525 regulations in all, with 20,175 citations read by the scanner (3,538 in Phase 1; 1,767, 2,502, 352, 361,
+3,720 regulations in all, with 20,488 citations (3,538 in Phase 1; 1,767, 2,502, 352, 361,
 1,398, 1,758, 430, 485, 223, 402, 401, 251 and 81 in Phase 2 batches 1–13; 2,158 in TSFS; 64 more after the scanner
-fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; 1,516 in batch 17, SJVFS; and 1,587 in batches 18–19, SKVFS, plus 411 in the 12 December county follow-up). Those fixes (context of a citation, a number that belongs to a different act than the one
+fixes of 10 December; 327 and 163 in batches 15 and 16, the county texts fetched in a browser; 1,516 in batch 17, SJVFS; and 1,587 in batches 18–19, SKVFS, 411 in the 12 December county follow-up and 313 additional reviewed citations on 25 December). Those fixes (context of a citation, a number that belongs to a different act than the one
 named, and bare "SFS" numbers) gave 89 more candidates, of which 7 findings and 3 misprints are published.
 Where available, we read a consolidation covering the latest amendment or the base regulation with its amendments.
 Some collections lack texts or have older registers. Their results describe the material examined.
-For the county boards the scope is the latest list of regulations in force that could be found (18 c §
+For the initial county checks the scope was the latest list of regulations in force that could be found (18 c §
 förordningen (1976:725)); its date and the known gaps are in the table and in [docs/collections/](docs/collections/).
-Where the list is older than about two years (06FS, 13FS) no finding is published as current. Separate
+The initial pass withheld current findings from lists older than about two years (06FS, 13FS). Separate
 nature-protection registers and local traffic rules (STFS/RDT) are not covered. No list was found for 05FS, 09FS,
-18FS, 19FS, 20FS, 23FS and 25FS, and FRAFS and UBMFS have no full register to check against; these nine are not
-counted as checked.
+18FS, 19FS, 20FS, 23FS and 25FS, and FRAFS and UBMFS have no full register to check against; those nine were outside the first count. The supplement uses selected prints for the seven counties.
 The pilot began on 9 December 2026. The [12 December follow-up](docs/collections/county-coverage.md)
 added 242 listed texts across five counties. Stockholm accounted for all 23 additional findings and both
 misprints. Three Stockholm references remain unresolved. The 14 available county lists supplied 1,343
@@ -359,7 +372,7 @@ step is for. Nor does it show that the provision has no legal effect: transition
 can still give it effect. The report notes such cases.
 
 **The check against the printed text.** Many texts were read from consolidated versions, which are not official.
-All 414 published findings were therefore checked against the printed PDF. The initial print check withdrew no Phase 2 findings. A later review withdrew 15 on other grounds. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
+All 711 published findings were therefore checked against the printed PDF. The initial print check withdrew no Phase 2 findings. A later review withdrew 15 on other grounds. In Phase 1 the check withdrew 10 findings that had been confirmed and proved earlier:
 
 - 8 in BOFS 1984:8 (Boverket). The printed amending regulation BFS 1993:50 had replaced the agency provisions, and the
   cited acts appeared in quoted statute text or explanatory information, not in the agency's own rules.
@@ -372,7 +385,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Limits
 
-- **A pilot.** 78 collections out of 91, some only partially. AGVFS and the targeted SKOLFS sample are outside the totals. In
+- **A pilot.** 85 collections out of 91, some only partially. AGVFS and the targeted SKOLFS sample are outside the totals. In
   the shared HSLF-FS only Socialstyrelsen's own regulations were checked. Each finding needs to be read by someone
   at the agency before it is corrected.
 - **Some regulations could not be read.** LMVFS 1994:4 and RPSFS 2009:22 exist only as images, KAMFS 2000:1 and
@@ -393,7 +406,7 @@ is not the intended act, and a consolidation difference is about which text is r
 
 ## Data and reproduction
 
-- Findings: `results/findings.csv` (414 rows). Candidates not published: `results/candidates.jsonl`. Counts:
+- Findings: `results/findings.csv` (711 rows). Candidates not published: `results/candidates.jsonl`. Counts:
   `results/summary.json`. Lean proofs: `AgencyLaw/F/*.lean` (one theorem `findings_ok` per collection), with data in
   `data/findings.csv`. Printed-text check: `data/verified/print_check.csv`.
 - Steps and commands: [REPRODUCE.md](REPRODUCE.md).

@@ -33,15 +33,39 @@ def print_checks():
     return by_id
 
 
+# Literal alternatives checked in the December re-read. The catalogue key
+# stays canonical, but the proof must check the token actually in the print.
+# The two titles have distinct wording from their successors.
+_ALTERNATIVE = {
+    "1961:568": (
+        r"1961(?:-12-01)?,? (?:\((?:SFS )?nr\.? 568\)|nr 568)"
+        r"|förordning(?:en)?(?: den 1 dec(?:ember)? 1961| 1\.12\.1961)? om brandfarliga varor"
+    ),
+    "1975:69": r"lagen om explosiva och brandfarliga varor",
+    "1981:574": r"1981: 574",
+}
+
+
+def print_token(sfs, words, *, literal_only=False):
+    """Match one exact SFS token or one of the reviewed title/number forms."""
+    if re.search(rf"(?<![0-9]){re.escape(sfs)}(?![0-9])", words):
+        return sfs
+    if not literal_only and sfs in _ALTERNATIVE:
+        m = re.search(rf"(?<!\w)(?:{_ALTERNATIVE[sfs]})(?:(?!\w)|(?<=\)))", words)
+        if m:
+            return m[0]
+    return None
+
+
 def matching_print_check(coll, row, prints, *, typo=False, required=True):
     """Require an exact provision and SFS number in the evidence, not row order."""
     candidates = [p for p in prints.values()
                   if (re.fullmatch(rf"P2-{re.escape(coll)}-S?[0-9]+", p["id"]) or
                       (typo and p["id"] in (f"TYPO-{row['reg']}", f"TYPO-{row['reg']} ({row['prov']})")))
                   and p["reg"] == row["reg"] and p["prov"] == row["prov"]]
-    sfs = re.escape(row["cited_sfs"].strip())
+    sfs = row["cited_sfs"].strip()
     matches = [p for p in candidates
-               if re.search(rf"(?<![0-9]){sfs}(?![0-9])", p["printed_quote"])]
+               if print_token(sfs, p["printed_quote"], literal_only=typo)]
     if not matches and not required:
         return None
     if len(matches) != 1:
