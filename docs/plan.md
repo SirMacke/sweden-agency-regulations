@@ -204,6 +204,10 @@ hand will cost more than the scan itself.
     On 4 January 2027 recheck the year-end changes, including Stenungsund, P2-STAFS-S1 and P2-SISFS-1,
     and the scheduled follow-up in item 30.
 
+35. **New Year check and v0.4.0 (Max, 2 Jan).** PR #5 went live at `0a7f1f9`. Run the check on 4 January 2027 as described in the
+    [brief](newyear-2027-brief.md), mainly with Opus 5.6. Max sees the result before the page changes. Release v0.4.0 afterwards.
+    Then pause the project.
+
 ## Backlog (ideas only, not started)
 
 Added 2026-12-10 from the landscape survey (`docs/landscape.md`), at Max's request. Do not start without his go.
